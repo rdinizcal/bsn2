@@ -4,6 +4,8 @@ launches it; for a direct run use `ros2 launch central_hub emergency_detection_l
 
 import os
 import re
+import select
+import signal
 import subprocess
 import sys
 import time
@@ -20,6 +22,7 @@ from utils.interface_map import (  # noqa: E402
     CENTRAL_HUB_NODE, LOGGER_NODE, PERSIST_TOPIC, SENSORS, TARGET_SYSTEM_TOPIC, sensor_topic as _sensor_topic,
 )
 from utils.parsers import capture_topic_data_with_timeout  # noqa: E402
+from utils.observations import observe  # noqa: E402
 
 # Every lifecycle node the full launch file brings up.
 LIFECYCLE_NODES = (
@@ -41,40 +44,28 @@ def _nodes_online(*node_names):
         ["ros2", "node", "list"], stdout=subprocess.PIPE, stderr=subprocess.PIPE
     )
     node_list = result.stdout.decode("utf-8").splitlines()
+    observe("node_list", nodes=node_list, expected=node_names, returncode=result.returncode,
+            stderr=result.stderr.decode())
     for name in node_names:
         assert f"/{name}" in node_list, f"Node /{name} is not online"
 
 
 def _kill_central_hub():
-    """Shared by every "hub is down" Given step: killing (not lifecycle-deactivating) is the only reliable
-    way to keep it down, since LifecycleManager's ~5s auto-recovery timer can silently reactivate a
-    deactivated hub."""
-    # SIGKILL, not SIGTERM: emergency_detection doesn't die on SIGTERM at
-    # all - rclpy only wires shutdown to SIGINT.
-    subprocess.run(
-        ["pkill", "-9", "-f", "emergency_detection"],
-        stdout=subprocess.PIPE,
-        stderr=subprocess.PIPE,
-        timeout=5,
-    )
-
-    # `ros2 node list` won't do here: DDS discovery doesn't notice a killed
-    # participant leaving and keeps reporting it online well after the
-    # process is actually gone.
-    deadline = time.time() + 5
-    while time.time() < deadline:
-        result = subprocess.run(
-            ["pgrep", "-f", "emergency_detection"],
-            stdout=subprocess.PIPE,
-            stderr=subprocess.PIPE,
-        )
-        if result.returncode != 0:
-            return
-        time.sleep(0.2)
-    pytest.fail(
-        f"Failed to kill {CENTRAL_HUB_NODE} (emergency_detection); "
-        f"this scenario's precondition never took effect"
-    )
+    """Preserve abrupt loss and target only the hub owned by this launch."""
+    pid_text = os.getenv("BSN_BDD_HUB_PID", "")
+    assert pid_text.isdecimal() and int(pid_text) > 1, "Expected the test launch's BSN_BDD_HUB_PID"
+    pid = int(pid_text)
+    fd = os.pidfd_open(pid)
+    try:
+        with open(f"/proc/{pid}/cmdline", "rb") as command_line:
+            argv = command_line.read().split(b"\0")
+        assert any(os.path.basename(arg) == b"emergency_detection" for arg in argv), argv
+        signal.pidfd_send_signal(fd, signal.SIGKILL)
+        exited = bool(select.select([fd], [], [], 5)[0])
+        observe("hub_exit", pid=pid, signal="SIGKILL", exited=exited)
+        assert exited, f"Failed to stop {CENTRAL_HUB_NODE} (PID {pid})"
+    finally:
+        os.close(fd)
 
 
 # Patient simulator node name, and the Markov state index of a vital sign's HighRisk1 range
@@ -165,7 +156,23 @@ def patient_vital_pinned_to_high_risk(vital_sign):
 @pytest.fixture
 def bdd():
     """Per-scenario state, standing in for behave's `context`."""
-    return SimpleNamespace(topic_data={})
+    context = SimpleNamespace(topic_data={})
+    yield context
+    if context.topic_data:
+        observe("assertion_input", topic_data=context.topic_data)
+
+
+def pytest_runtest_logreport(report):
+    observe(
+        "pytest_report", nodeid=report.nodeid, phase=report.when, outcome=report.outcome,
+        duration_s=report.duration, wasxfail=getattr(report, "wasxfail", None),
+        longrepr=report.longreprtext if report.outcome != "passed" else None,
+    )
+
+
+def pytest_bdd_step_error(request, step, exception):
+    observe("step_error", nodeid=request.node.nodeid, step=step.name, step_type=step.type,
+            exception_type=type(exception).__name__, message=str(exception))
 
 
 @given(parsers.parse("the patient is being monitored by {sensor}"))

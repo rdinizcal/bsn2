@@ -1,0 +1,246 @@
+"""Execute existing ROS 2 test entry points and preserve their evidence."""
+
+import argparse
+import hashlib
+import json
+import os
+import shlex
+import shutil
+import signal
+import subprocess
+import sys
+import time
+from datetime import datetime, timezone
+from importlib import metadata
+from pathlib import Path
+from uuid import uuid4
+
+ROOT = Path(__file__).resolve().parents[2]
+FEATURES = ROOT / "features"
+REPORTS = ROOT / "reports/behavioral_validation"
+SAMPLE_PATH = Path(__file__).with_name("sample.json")
+PACKAGES = ("adaptation", "central_hub", "patient", "sensor", "shared_components", "system_monitor")
+VERSIONS = ("pytest", "pytest-bdd", "pytest-cov", "coverage", "colcon-core", "colcon-ros",
+            "launch", "launch-ros", "launch-testing", "launch-testing-ros",
+            "rclpy", "ros2cli", "numpy", "lark", "PyYAML", "setuptools")
+PYTEST = [sys.executable, "-m", "pytest"]
+
+
+def utcnow():
+    return datetime.now(timezone.utc).isoformat()
+
+
+def write_json(path, data):
+    path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+
+def sha256(path):
+    with path.open("rb") as contents:
+        return hashlib.file_digest(contents, "sha256").hexdigest()
+
+
+def git(*args):
+    return subprocess.check_output(["git", *args], cwd=ROOT, text=True)
+
+
+def invoke(argv, *, cwd, env, log, timeout):
+    """Log the native stream as it arrives and give launch time to shut down."""
+    command = {"argv": argv, "cwd": str(cwd), "log": str(log),
+               "started_at": utcnow(), "timeout_s": timeout}
+    print(f"{shlex.join(argv)} -> {log}", flush=True)
+    started = time.monotonic()
+    with log.open("xb") as stream:
+        process = subprocess.Popen(argv, cwd=cwd, env=env, stdout=stream,
+                                   stderr=subprocess.STDOUT, start_new_session=True)
+        try:
+            process.wait(timeout=timeout)
+        except (subprocess.TimeoutExpired, KeyboardInterrupt) as error:
+            command["interrupted"] = type(error).__name__
+            try:
+                # launch_testing handles SIGINT in its own main process.
+                process.send_signal(signal.SIGINT)
+                process.wait(timeout=20)
+            except subprocess.TimeoutExpired:
+                os.killpg(process.pid, signal.SIGKILL)
+                process.wait()
+            if isinstance(error, KeyboardInterrupt):
+                raise
+    command.update(returncode=process.returncode, ended_at=utcnow(),
+                   duration_s=time.monotonic() - started)
+    return command
+
+
+def collect_nodeids(log):
+    return [line.strip() for line in log.read_text().splitlines()
+            if line.startswith("steps/") and "::" in line]
+
+
+def groups(sample, chosen, explicit, individual, all_nodeids):
+    if not chosen and not explicit and all_nodeids is not None:
+        suites = sorted({nodeid.split("::", 1)[0] for nodeid in all_nodeids})
+        return [(Path(suite).stem.removeprefix("test_"), suite, [],
+                 [nodeid for nodeid in all_nodeids if nodeid.split("::", 1)[0] == suite])
+                for suite in suites]
+
+    planned = []
+    for tag in chosen or sample:
+        cases = sample[tag]["cases"]
+        selected = [nodeid for nodeid in cases if not explicit or nodeid in explicit]
+        if individual or explicit:
+            planned.extend((f"{tag}-{cases.index(nodeid) + 1:02d}", nodeid.split("::", 1)[0],
+                            [nodeid], [nodeid]) for nodeid in selected)
+        elif selected:
+            planned.append((tag, selected[0].split("::", 1)[0], selected, selected))
+    return planned
+
+
+def source_inventory():
+    paths = git("ls-files", "-z", "features", *PACKAGES, "bsn_interfaces",
+                "tools/behavioral_validation").split("\0")
+    return {name: sha256(ROOT / name) for name in paths if name and (ROOT / name).is_file()}
+
+
+def dependencies(path, env):
+    lines = [sys.version, f"Python executable: {sys.executable}", os.uname().release]
+    lines.extend(Path("/etc/os-release").read_text().splitlines())
+    for name in VERSIONS:
+        try:
+            value = metadata.version(name)
+        except metadata.PackageNotFoundError:
+            value = "not installed"
+        lines.append(f"{name}: {value}")
+    for name in ("ROS_DISTRO", "ROS_DOMAIN_ID", "ROS_AUTOMATIC_DISCOVERY_RANGE",
+                 "RMW_IMPLEMENTATION", "PYTHONPATH", "AMENT_PREFIX_PATH",
+                 "COLCON_PREFIX_PATH", "LD_LIBRARY_PATH"):
+        lines.append(f"{name}={env.get(name, '')}")
+    path.write_text("\n".join(lines) + "\n")
+
+
+def run(args):
+    if os.environ.get("ROS_DISTRO") != "jazzy":
+        raise RuntimeError("Source ROS 2 Jazzy and the colcon overlay before invoking this runner")
+    sample = json.loads(SAMPLE_PATH.read_text())
+    wanted = {nodeid for entry in sample.values() for nodeid in entry["cases"]}
+    if set(args.nodeid) - wanted or (args.nodeid and args.scenario):
+        raise ValueError("--nodeid requires exact sample node IDs and cannot be mixed with --scenario")
+
+    status = git("status", "--porcelain=v1", "--untracked-files=all")
+    run_id = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ") + "-" + uuid4().hex[:8]
+    path = (args.output or REPORTS / "ros2" / args.version).resolve() / run_id
+    native = path / "native"
+    native.mkdir(parents=True)
+    (path / "derived").mkdir()
+    print(f"Execution {run_id}: {path}", flush=True)
+    (path / "git_head.txt").write_text(git("rev-parse", "HEAD"))
+    (path / "git_status.txt").write_text(status)
+    (path / "git_diff.patch").write_text(git("diff", "--binary", "HEAD"))
+    manifest = {
+        "id": run_id, "started_at": utcnow(), "branch": git("branch", "--show-current").strip(),
+        "head": (path / "git_head.txt").read_text().strip(), "repository": git(
+            "remote", "get-url", "origin").strip(),
+        "evidence": "produced in this investigation", "version": args.version, "scope": args.scope,
+        "test_sources": source_inventory(), "sample_sha256": sha256(SAMPLE_PATH),
+        "launch_plan": [],
+    }
+    commands = []
+    env = os.environ.copy()
+    for variable in ("PYTEST_ADDOPTS", "COVERAGE_PROCESS_START", "COVERAGE_FILE",
+                     "BSN_BDD_NODEIDS", "BSN_BDD_ARTIFACTS", "BSN_BDD_OBSERVATIONS"):
+        env.pop(variable, None)
+    env.update(ROS_DOMAIN_ID=str(args.domain), ROS_AUTOMATIC_DISCOVERY_RANGE="LOCALHOST",
+               RMW_IMPLEMENTATION="rmw_fastrtps_cpp", ROS_LOG_DIR=str(native / "ros"))
+    dependencies(path / "environment.txt", env)
+
+    def execute(argv, log, *, cwd=ROOT, command_env=env, timeout=60):
+        entry = invoke(argv, cwd=cwd, env=command_env, log=log, timeout=timeout)
+        commands.append(entry)
+        write_json(path / "commands.json", commands)
+        with (path / "execution.log").open("a", encoding="utf-8") as stream:
+            stream.write(f"{entry['started_at']} {shlex.join(argv)}\n")
+            stream.write(f"{entry['returncode']} ({entry['duration_s']:.3f} s) {log.relative_to(path)}\n")
+        return entry["returncode"] == 0 and "interrupted" not in entry
+
+    success = False
+    try:
+        write_json(path / "manifest.json", manifest)
+        if args.scope != "packages":
+            collected = execute([*PYTEST, "--collect-only", "-q", "steps"], native / "collect.log",
+                                cwd=FEATURES)
+            if not collected:
+                return 1
+            all_nodeids = collect_nodeids(native / "collect.log")
+            if missing := wanted - set(all_nodeids):
+                raise RuntimeError(f"Sample cases absent from native collection: {sorted(missing)}")
+            manifest.update(native_collected=len(all_nodeids), sample_collected=len(wanted))
+            write_json(path / "derived" / "selection.json", {
+                "sample": sample, "other_nodeids": [nodeid for nodeid in all_nodeids if nodeid not in wanted],
+            })
+        if args.scope == "collect":
+            success = True
+            return 0
+
+        if not execute([sys.executable, "-c",
+                        "import socket; s=socket.socket(socket.AF_INET,socket.SOCK_DGRAM); "
+                        "s.bind(('127.0.0.1',0)); print(s.getsockname())"],
+                       native / "dds-preflight.log"):
+            return 1
+
+        if args.scope == "packages":
+            success = execute([
+                "colcon", "--log-base", str(native / "colcon-log"), "test", "--packages-select", *PACKAGES,
+                "--test-result-base", str(native / "colcon-results"), "--return-code-on-test-failure",
+                "--event-handlers", "console_cohesion+",
+            ], native / "colcon-test.log", timeout=1800)
+            execute(["colcon", "test-result", "--all", "--verbose",
+                     "--test-result-base", str(native / "colcon-results")],
+                    native / "colcon-test-result.log")
+        else:
+            launches = groups(sample, args.scenario, args.nodeid, args.individual,
+                              all_nodeids if args.scope == "bdd" else None)
+            manifest["launch_plan"] = [
+                {"id": key, "steps": steps, "selected": selected, "expected": expected}
+                for key, steps, selected, expected in launches
+            ]
+            write_json(path / "manifest.json", manifest)
+            success = bool(launches)
+            for key, steps, selected, _ in launches:
+                outer = f"test/{Path(steps).stem}_bdd.py"
+                output = native / key
+                output.mkdir()
+                test_env = dict(env, BSN_BDD_ARTIFACTS=str(output),
+                                ROS_LOG_DIR=str(output / "ros"), BSN_BDD_NODEIDS=json.dumps(selected))
+                result = execute([
+                    *PYTEST, "-s", "-vv", "-rA", "-o", "junit_logging=all",
+                    "--junitxml", str(output / "junit.xml"), outer,
+                ], output / "launch.log", cwd=FEATURES, command_env=test_env, timeout=660)
+                success = result and success
+                execute(["ros2", "daemon", "stop"], output / "daemon-stop.log", command_env=test_env)
+        return 0 if success else 1
+    finally:
+        manifest.update(ended_at=utcnow(), commands_completed=len(commands), success=success)
+        write_json(path / "manifest.json", manifest)
+        write_json(path / "sha256.json", {
+            str(file.relative_to(path)): sha256(file)
+            for file in sorted(path.rglob("*")) if file.is_file() and file.name != "sha256.json"
+        })
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--version", choices=("original", "revised"), required=True)
+    parser.add_argument("--scope", choices=("collect", "sample", "bdd", "packages"), default="sample")
+    parser.add_argument("--scenario", choices=tuple(json.loads(SAMPLE_PATH.read_text())), action="append")
+    parser.add_argument("--nodeid", action="append", default=[])
+    parser.add_argument("--individual", action="store_true")
+    parser.add_argument("--domain", type=int, default=117)
+    parser.add_argument("--output", type=Path)
+    args = parser.parse_args()
+    if not shutil.which("ros2"):
+        parser.error("ros2 is unavailable")
+    if args.scope != "sample" and (args.scenario or args.nodeid or args.individual):
+        parser.error("Case selection requires --scope sample")
+    return run(args)
+
+
+if __name__ == "__main__":
+    sys.exit(main())

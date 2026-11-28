@@ -3,8 +3,10 @@ import importlib
 import concurrent.futures
 import os
 import select
+import tempfile
 import time
 from utils.constants import SENSOR_TOPICS, NON_SENSOR_TOPICS
+from utils.observations import observe
 
 def format_entity(raw_string):
     # Check if any words in the string start with an uppercase letter
@@ -104,6 +106,8 @@ def get_message_attributes(topic_name):
         stderr=subprocess.PIPE,
         timeout=5,
     )
+    observe("topic_type", topic=topic_name, returncode=result.returncode,
+            stdout=result.stdout.decode(), stderr=result.stderr.decode())
     if result.returncode != 0:
         #raise Exception(f"Error getting topic info: {result.stderr.decode('utf-8')}")
         print(f"Error getting topic info: {result.stderr.decode('utf-8')}")
@@ -279,32 +283,39 @@ def capture_csv_data_with_timeout(topic, timeout=3.0, filter_expr=None):
     if filter_expr:
         cmd += ["--filter", filter_expr]
     cmd.append(topic)
-    process = subprocess.Popen(
-        cmd,
-        stdout=subprocess.PIPE,
-        stderr=subprocess.PIPE,
-        text=True,
-    )
-
-    deadline = time.time() + timeout
-    try:
-        while True:
-            remaining = deadline - time.time()
-            if remaining <= 0:
-                break
-            ready, _, _ = select.select([process.stdout], [], [], remaining)
-            if not ready:  # timed out waiting for the next line
-                break
-            line = process.stdout.readline()
-            if not line:
-                break
-            values = line.strip().split(",")
-            if len(values) == len(output):
-                for key, value in zip(output.keys(), values):
-                    output[key].append(value)
-    finally:
-        process.terminate()
-        process.wait()
+    with tempfile.TemporaryFile(mode="w+", encoding="utf-8") as stderr:
+        process = subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=stderr, text=True)
+        started = time.monotonic()
+        deadline = time.time() + timeout
+        accepted, rejected = 0, 0
+        try:
+            while True:
+                remaining = deadline - time.time()
+                if remaining <= 0:
+                    break
+                ready, _, _ = select.select([process.stdout], [], [], remaining)
+                if not ready:
+                    break
+                line = process.stdout.readline()
+                if not line:
+                    break
+                values = line.strip().split(",")
+                if len(values) == len(output):
+                    accepted += 1
+                    for key, value in zip(output.keys(), values):
+                        output[key].append(value)
+                else:
+                    rejected += 1
+        finally:
+            before_cleanup = process.poll()
+            process.terminate()
+            process.wait()
+            process.stdout.close()
+            stderr.seek(0)
+            observe("csv_capture", topic=topic, command=cmd, requested_s=timeout,
+                    duration_s=time.monotonic() - started, rows_accepted=accepted,
+                    rows_rejected=rejected, status_before_cleanup=before_cleanup,
+                    returncode=process.returncode, stderr=stderr.read())
 
     return output
 

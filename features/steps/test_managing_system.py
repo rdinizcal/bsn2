@@ -26,6 +26,7 @@ from utils.interface_map import (  # noqa: E402
 from utils.parsers import get_rosnode_info_ros2  # noqa: E402
 
 from bsn_interfaces.msg import AdaptationCommand, Persist  # noqa: E402
+from utils.observations import observe  # noqa: E402
 
 FEATURE_FILE = os.path.join(FEATURES_DIR, "managing_system.feature")
 
@@ -69,6 +70,8 @@ def _node_info(node_name):
         ["ros2", "node", "info", f"/{node_name}"],
         stdout=subprocess.PIPE, stderr=subprocess.PIPE, timeout=5,
     )
+    observe("node_info", node=node_name, returncode=result.returncode,
+            stdout=result.stdout.decode(), stderr=result.stderr.decode())
     assert result.returncode == 0, f"Failed to get info for /{node_name}: {result.stderr.decode()}"
     return get_rosnode_info_ros2(result.stdout.decode("utf-8").splitlines())
 

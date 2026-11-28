@@ -38,11 +38,11 @@ def generate_test_description():
 
 class TestHealthStatus(unittest.TestCase):
 
-    def test_bdd_scenarios(self):
+    def test_bdd_scenarios(self, proc_info):
         pending = wait_for_lifecycle_active(LIFECYCLE_NODES)
         assert not pending, f"Nodes never reached 'active': {pending}"
 
-        result = run_bdd_steps("steps/test_health_status.py")
+        result = run_bdd_steps("steps/test_health_status.py", proc_info)
         assert result.returncode == 0, (
             "steps/test_health_status.py failed - see the "
             "pytest output above for which scenario and why"
