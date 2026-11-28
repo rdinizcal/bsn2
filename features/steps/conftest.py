@@ -222,6 +222,24 @@ def bdd():
     return SimpleNamespace(topic_data={})
 
 
+def wait_for_message(topic, message_type, timeout=30.0):
+    import rclpy
+    from rclpy.node import Node
+    if not rclpy.ok():
+        rclpy.init()
+    node = Node("bdd_first_message")
+    received = []
+    node.create_subscription(message_type, topic, received.append, 10)
+    try:
+        deadline = time.monotonic() + timeout
+        while not received and time.monotonic() < deadline:
+            rclpy.spin_once(node, timeout_sec=0.05)
+        assert received, f"No message on {topic} within {timeout}s"
+        return received[0]
+    finally:
+        node.destroy_node()
+
+
 @given(parsers.parse("the patient is being monitored by {sensor}"))
 def patient_monitored_by_sensor(sensor):
     # Shared across check_bsn.feature and health_status.feature - see
@@ -229,6 +247,9 @@ def patient_monitored_by_sensor(sensor):
     # being redefined per test_*.py file.
     assert sensor in SENSORS, f"Unknown sensor '{sensor}'; see SENSORS map"
     _nodes_online(SENSORS[sensor]["node"], CENTRAL_HUB_NODE)
+    from bsn_interfaces.msg import SensorData, TargetSystemData
+    wait_for_message(_sensor_topic(sensor), SensorData)
+    wait_for_message(TARGET_SYSTEM_TOPIC, TargetSystemData)
 
 
 # One wall-clock window for every topic this step captures: ~12 sensor readings (1 Hz) and ~72 hub

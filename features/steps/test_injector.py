@@ -40,13 +40,13 @@ GAP_REASON = (
 )
 
 
-@pytest.mark.xfail(reason=GAP_REASON)
+@pytest.mark.xfail(reason=GAP_REASON, strict=True, raises=AssertionError)
 @scenario(FEATURE_FILE, "The uncertainty injector is wired to each body sensor")
 def test_injector_wired_to_each_body_sensor():
     pass
 
 
-@pytest.mark.xfail(reason=GAP_REASON)
+@pytest.mark.xfail(reason=GAP_REASON, strict=True, raises=AssertionError)
 @scenario(FEATURE_FILE, "The uncertainty injector is wired to the system log")
 def test_injector_wired_to_system_log():
     pass

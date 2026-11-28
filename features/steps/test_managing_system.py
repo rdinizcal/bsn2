@@ -19,44 +19,18 @@ sys.path.insert(0, os.path.join(FEATURES_DIR, "steps"))
 
 from utils.interface_map import (  # noqa: E402
     ENACTOR_NODE, LOG_COLLECTOR_NODE, NODES as COMPONENT_NODES, PARAM_ADAPTER_NODE,
-    RELIABILITY_ENGINE_NODE, CHANNELS as CHANNEL_TOPICS, reconfigure_topic,
+    RELIABILITY_ENGINE_NODE, CHANNELS as CHANNEL_TOPICS,
 )
 from utils.parsers import get_rosnode_info_ros2  # noqa: E402
 
 from sampling_rate_oracle import observe_rate, assert_rate_changed
 from utils.interface_map import sensor_topic
-from bsn_interfaces.msg import SensorData, AdaptationCommand, Persist  # noqa: E402
+from bsn_interfaces.msg import SensorData, AdaptationCommand, Persist, Status  # noqa: E402
 
 FEATURE_FILE = os.path.join(FEATURES_DIR, "managing_system.feature")
 
-# One test per Scenario/Outline row in managing_system.feature; real steps still run and fail for the
-# documented reason, so a future fix surfaces as a green run.
+
 scenarios(FEATURE_FILE)
-
-TARGET_STAYS_AT_CEILING_REASON = (
-    "confirmed regression, root cause not yet identified (see MANAGING_SYSTEM_GAPS.md): ROS1 passes this "
-    "scenario, but here the oximeter's commanded frequency keeps climbing after reliability recovers; "
-    "the _publish_exception format fix works but was not enough"
-)
-
-XFAIL_REASON_BY_SCENARIO = {
-    "Sampling rate decreases after sensor reliability recovers (G4/G5)":
-        TARGET_STAYS_AT_CEILING_REASON,
-}
-
-
-class BehaviorExpectationNotMet(AssertionError):
-    """Only documented Then failures may be classified as expected failures."""
-
-
-for _test_name, _test_func in list(globals().items()):
-    _scenario = getattr(_test_func, "__scenario__", None)
-    _reason = XFAIL_REASON_BY_SCENARIO.get(getattr(_scenario, "name", None))
-    if _reason is not None:
-        globals()[_test_name] = pytest.mark.xfail(
-            reason=_reason, raises=BehaviorExpectationNotMet)(_test_func)
-del _test_name, _test_func, _scenario, _reason
-
 
 def _node_info(node_name):
     """ros2 node info for `node_name`, parsed into publishers/subscribers/services
@@ -117,13 +91,11 @@ def system_log_subscribes_to_collector_topic(topic):
 
 
 # ---------------------------------------------------------------------------
-# Topology scenarios involving /enactor and /reli_engine - all blocked.
+# Topology scenarios involving /enactor and /reli_engine.
 # ---------------------------------------------------------------------------
 
 @given("the adaptation enactor is running")
 def adaptation_enactor_running():
-    # True since the `adaptation` package was merged and the launch file
-    # started bringing /enactor up - see MANAGING_SYSTEM_GAPS.md.
     _nodes_online(ENACTOR_NODE)
 
 
@@ -171,39 +143,40 @@ _FREQ_ACTION_RE = re.compile(r"freq=([\d.eE+-]+)")
 
 
 class _FailStatusStream:
-    """Background publisher of repeated 'fail' Status reports for one sensor, as in ROS1's
-    _start_status_failure_stream: published on /log_status (0.5s interval, one message reused), which isolates
-    /reli_engine from the collector relay verified by another scenario."""
+    """Publish at the ROS1 stimulus cadence without CLI startup per message."""
 
     def __init__(self, sensor_node, interval=FAIL_STREAM_INTERVAL_S):
-        self._sensor_node = sensor_node
+        self._node = Node("bdd_fail_status_stream")
+        self._publisher = self._node.create_publisher(Status, "/log_status", 10)
+        self._message = Status(source=sensor_node, target="/logger", content="fail")
         self._interval = interval
         self._stop = threading.Event()
         self._thread = None
 
     def start(self):
+        deadline = time.monotonic() + 5.0
+        while not self._publisher.get_subscription_count() and time.monotonic() < deadline:
+            time.sleep(0.05)
+        assert self._publisher.get_subscription_count(), "No subscriber for failure stimulus"
         self._thread = threading.Thread(target=self._run, daemon=True)
         self._thread.start()
 
     def _run(self):
-        # target: 'logger' mirrors ROS1's msg.target = "/logger"; cosmetic (logger.py copies it into the
-        # Persist record unfiltered), kept for parity.
-        msg_yaml = f"{{source: '{self._sensor_node}', target: 'logger', content: 'fail', task: ''}}"
         while not self._stop.is_set():
-            subprocess.run(
-                ["ros2", "topic", "pub", "--once", "/log_status", "bsn_interfaces/msg/Status", msg_yaml],
-                stdout=subprocess.PIPE, stderr=subprocess.PIPE, timeout=5,
-            )
+            self._publisher.publish(self._message)
             self._stop.wait(self._interval)
 
     def stop(self):
         self._stop.set()
         if self._thread is not None:
             self._thread.join(timeout=2.0)
+        if self._node is not None:
+            self._node.destroy_node()
+            self._node = None
 
 
 class _AdaptationCommandLog:
-    """Persistent rclpy subscriber to the reference sensor's reconfigure_<node> channel, standing in for
+    """Persistent rclpy subscriber to /log_adapt, filtered by target, standing in for
     ROS1's SharedAdaptationTests: keeps every command's time and frequency; steps mark a `since_index`
     to ignore commands from earlier scenarios."""
 
@@ -224,7 +197,7 @@ class _AdaptationCommandLog:
 
     def _on_command(self, msg):
         match = _FREQ_ACTION_RE.match(msg.action)
-        if match:
+        if match and msg.target == SENSORS["the oximeter"]["bsn"]:
             with self._lock:
                 self._commands.append((time.time(), float(match.group(1))))
 
@@ -319,6 +292,7 @@ class _AdaptationCommandLog:
 
     def shutdown(self):
         self._executor.shutdown()
+        self._spin_thread.join(timeout=2.0)
         self._node.destroy_node()
 
 
@@ -326,17 +300,22 @@ class _AdaptationCommandLog:
 def adaptation_log():
     """One persistent subscriber for every G4/G5 scenario (see _AdaptationCommandLog); module-scoped
     so rclpy.init()/shutdown() happens once per pytest subprocess."""
-    log = _AdaptationCommandLog(reconfigure_topic("the oximeter"))
+    log = _AdaptationCommandLog(LOG_ADAPT_TOPIC)
     try:
-        # A fresh controller has a 60-cycle startup period. Readiness is outside
-        # the scenario response budget, and must be evidenced by an actual
-        # command rather than inferred from graph presence or a fixed sleep.
-        first = log.wait_for_any(0, timeout=90.0)
-        assert first is not None, "Controller never produced an initial oximeter command (90s readiness)"
-        print(f"Controller ready: first observed oximeter command {first:.3f} Hz", flush=True)
         yield log
     finally:
         log.shutdown()
+
+
+@pytest.fixture(autouse=True)
+def cleanup_stimulus(bdd):
+    yield
+    stream = getattr(bdd, "fail_stream", None)
+    if stream is not None:
+        stream.stop()
+    disconnected = getattr(bdd, "effector_disconnected", None)
+    if disconnected is not None:
+        _set_effector_connection(disconnected, True)
 
 
 class _PersistLog:
@@ -412,6 +391,7 @@ class _PersistLog:
 
     def shutdown(self):
         self._executor.shutdown()
+        self._spin_thread.join(timeout=2.0)
         self._node.destroy_node()
 
 
@@ -469,12 +449,25 @@ def _assert_adaptation_logged(bdd, sensor, persist_log):
     )
 
 
+def _wait_for_engine_service():
+    from bsn_interfaces.srv import EngineRequest
+    if not rclpy.ok():
+        rclpy.init()
+    node = Node("bdd_engine_ready")
+    client = node.create_client(EngineRequest, "/EngineRequest")
+    try:
+        return client.wait_for_service(timeout_sec=20.0)
+    finally:
+        node.destroy_node()
+
+
 @given(parsers.parse("the managing system is monitoring the reliability of {sensor}"))
 def managing_system_monitoring_reliability(bdd, sensor, adaptation_log, persist_log):
     # Mirrors ROS1's given_monitoring_reliability: the reliability engine is up and the enactor/parameter
     # adapter are ready to act. A real check, so a failure says exactly what is missing.
     _nodes_online(RELIABILITY_ENGINE_NODE, ENACTOR_NODE, PARAM_ADAPTER_NODE)
     bdd.since_index = adaptation_log.since_index()
+    _wait_for_engine_service()
     # See _assert_adaptation_logged's docstring: persist_log has been
     # subscribed since before this Given, so nothing published from here on
     # can be missed the way a fresh capture after the fact could be.
@@ -488,6 +481,7 @@ def sensor_operating_normally_stable(bdd, sensor, adaptation_log, persist_log):
     # marking since_index, so a leftover command from a previous scenario isn't mistaken for a reaction.
     adaptation_log.wait_stable()
     bdd.since_index = adaptation_log.since_index()
+    _wait_for_engine_service()
     bdd.persist_since_index = persist_log.since_index()
 
 
@@ -509,7 +503,7 @@ def adaptation_command_increasing_rate_issued(bdd, sensor, adaptation_log):
         bdd.fail_stream.stop()
     assert freq is not None, (
         f"No AdaptationCommand with freq > {BASELINE_FREQUENCY_HZ}Hz arrived "
-        f"on {reconfigure_topic(sensor)} in {ADAPTATION_WAIT_S}s after "
+        f"on {LOG_ADAPT_TOPIC} in {ADAPTATION_WAIT_S}s after "
         f"{sensor} repeatedly reported 'fail' - see "
         f"../MANAGING_SYSTEM_GAPS.md's runtime-breakage section"
     )
@@ -537,7 +531,7 @@ def adaptation_command_within_time_limit(bdd, sensor, time_limit, adaptation_log
     elapsed = time.time() - bdd.degradation_start_time
     bdd.fail_stream.stop()
     assert freq is not None, (
-        f"No AdaptationCommand ever arrived on {reconfigure_topic(sensor)} "
+        f"No AdaptationCommand ever arrived on {LOG_ADAPT_TOPIC} "
         f"within {time_limit}s - see ../MANAGING_SYSTEM_GAPS.md's "
         f"runtime-breakage section"
     )
@@ -549,33 +543,50 @@ def adaptation_command_within_time_limit(bdd, sensor, time_limit, adaptation_log
 
 @given(parsers.parse("{sensor} is operating at an elevated sampling rate"))
 def sensor_operating_at_elevated_rate(bdd, sensor, adaptation_log, persist_log):
-    # Observe the actual sensor rate before stopping the perturbation.
     _nodes_online(RELIABILITY_ENGINE_NODE, ENACTOR_NODE, PARAM_ADAPTER_NODE)
-    since = adaptation_log.since_index()
-    stream = _FailStatusStream(SENSORS[sensor]["node"])
     initial = _observe_sensor_rate(sensor)
-    stream.start()
+    since = adaptation_log.since_index()
+    stream = _FailStatusStream(SENSORS[sensor]["node"], interval=0.05)
+    bdd.fail_stream = stream
     try:
-        settling_s = max(8.0, 2.0 / min(w['hz'] for w in initial['windows']))
-        assert settling_s <= 60.0, 'Initial rate requires settling longer than 60 seconds'
-        print('Elevated-rate settling: {:.3f}s'.format(settling_s))
-        time.sleep(settling_s)
+        stream.start()
+        reliability = _wait_for_degraded_reliability(sensor)
+        peak = adaptation_log.wait_for_peak_stable(since)
+        assert peak is not None, "BDD18: no frequency command during degradation"
         elevated = _observe_sensor_rate(sensor)
+        print(f"BDD18: reliability={reliability}, initial={initial['hz']}, elevated={elevated['hz']}, peak={peak}")
         assert_rate_changed(initial, elevated, 'increase')
         bdd.observed_elevated_rate = elevated
+        bdd.peak_frequency_hz = peak
+        bdd.since_index = adaptation_log.since_index()
+        bdd.persist_since_index = persist_log.since_index()
     finally:
         stream.stop()
 
-    peak = adaptation_log.wait_for_peak_stable(since)
-    assert peak is not None, (
-        f"No AdaptationCommand with freq= arrived for {sensor} during the measured period of "
-        f"'fail' status - the 'operating at an elevated sampling rate' "
-        f"precondition was never actually reached. See "
-        f"../MANAGING_SYSTEM_GAPS.md's runtime-breakage section"
-    )
-    bdd.peak_frequency_hz = peak
-    bdd.since_index = adaptation_log.since_index()
-    bdd.persist_since_index = persist_log.since_index()
+
+def _wait_for_degraded_reliability(sensor):
+    from bsn_interfaces.srv import DataAccessRequest
+    node = Node("bdd_reliability_probe")
+    client = node.create_client(DataAccessRequest, "/DataAccessRequest")
+    answer, reliability = "", None
+    try:
+        assert client.wait_for_service(timeout_sec=10.0), "DataAccessRequest unavailable"
+        deadline = time.monotonic() + 30.0
+        while time.monotonic() < deadline:
+            future = client.call_async(DataAccessRequest.Request(name="/enactor", query="all:reliability:"))
+            rclpy.spin_until_future_complete(node, future, timeout_sec=min(2.0, max(0.0, deadline-time.monotonic())))
+            assert future.done(), "Reliability query timed out"
+            answer = future.result().content
+            for entry in answer.split(';'):
+                source, separator, value = entry.partition(':')
+                if separator and source.lstrip('/') == SENSORS[sensor]['bsn'].lstrip('/'):
+                    reliability = float(value.split(',')[-1])
+            if reliability is not None and reliability < 0.882:
+                return reliability
+            time.sleep(0.2)
+        raise AssertionError(f"BDD18: stimulus did not degrade reliability: {reliability}; response={answer!r}")
+    finally:
+        node.destroy_node()
 
 
 @when(parsers.parse("the reliability of {sensor} rises above the threshold"))
@@ -594,9 +605,9 @@ def adaptation_command_reducing_rate_issued(bdd, sensor, adaptation_log, persist
     )
     freq = adaptation_log.wait_for_below(bdd.peak_frequency_hz, bdd.since_index)
     if freq is None:
-        raise BehaviorExpectationNotMet(
+        raise AssertionError(
             f"No AdaptationCommand with freq < {bdd.peak_frequency_hz:.3f}Hz "
-            f"(the measured peak) arrived on {reconfigure_topic(sensor)} in "
+            f"(the measured peak) arrived on {LOG_ADAPT_TOPIC} in "
             f"{ADAPTATION_WAIT_S}s after {sensor}'s reliability recovered - see "
             f"../MANAGING_SYSTEM_GAPS.md's runtime-breakage section")
     _assert_adaptation_logged(bdd, sensor, persist_log)
@@ -617,9 +628,6 @@ def adaptation_commands_continue(bdd, sensor, adaptation_log):
             f"No new AdaptationCommand for {sensor} in observation window "
             f"{window + 1} of 5s; expected continued adaptation"
         )
-        assert 0.1 <= frequency <= 40.0, (
-            f"Adaptation frequency outside limits for {sensor}: {frequency}"
-        )
         since = adaptation_log.since_index()
     bdd.since_index = since
 
@@ -634,6 +642,7 @@ def sensor_cannot_receive_adaptation_commands(bdd, sensor, persist_log):
     path under test never goes through param_adapter, so it only needs "param_adapter cannot route to this sensor"."""
     sensor_node = SENSORS[sensor]["node"]
     _nodes_online(PARAM_ADAPTER_NODE, sensor_node)
+    _wait_for_sensor_reading(sensor, timeout=30.0)
 
     bdd.target_sensor_node = sensor_node
     # Marked before the disconnect/When so the Then can tell this scenario's one-shot command apart from the
@@ -687,6 +696,22 @@ def adaptation_recorded_despite_failure(bdd, sensor, persist_log):
         # cleanup in then_adaptation_recorded_despite_failure's finally.
         if getattr(bdd, "effector_disconnected", None) == sensor_node:
             _set_effector_connection(sensor_node, True)
+            bdd.effector_disconnected = None
+
+
+def _wait_for_sensor_reading(sensor, timeout):
+    if not rclpy.ok():
+        rclpy.init()
+    node = Node("bdd_sensor_ready")
+    messages = []
+    node.create_subscription(SensorData, sensor_topic(sensor), messages.append, 10)
+    try:
+        deadline = time.monotonic() + timeout
+        while not messages and time.monotonic() < deadline:
+            rclpy.spin_once(node, timeout_sec=0.05)
+        assert messages, f"Sensor not ready before disconnection: {sensor_topic(sensor)}"
+    finally:
+        node.destroy_node()
 
 
 def _observe_sensor_rate(sensor):

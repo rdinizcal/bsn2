@@ -4,6 +4,10 @@ launch_testing harness."""
 
 import os
 import sys
+import time
+import rclpy
+from rclpy.node import Node
+from bsn_interfaces.msg import SensorData
 
 from pytest_bdd import given, parsers, scenarios, then, when
 
@@ -27,7 +31,7 @@ OXIMETER_VITAL_SIGN = "oxigenation"
 
 # Longer than the shared reading step's window: the pinned state only re-rolls every 5s
 # (oxigenation_Change 0.2), then the oximeter (1 Hz) collects and the hub echoes it.
-HIGH_RISK_CAPTURE_S = 25.0
+HIGH_RISK_CAPTURE_S = 20.0
 
 @given("the central hub is unavailable")
 def central_hub_unavailable():
@@ -55,6 +59,7 @@ def oximeter_reports_out_of_range_reading(bdd):
     # "Outside its normal range" is forced (conftest.patient_vital_pinned_to_high_risk), not awaited.
     # The capture stays open longer because the patient re-rolls its state only every 5s.
     with patient_vital_pinned_to_high_risk(OXIMETER_VITAL_SIGN):
+        _wait_for_high_risk_oximeter()
         capture_topic_data_with_timeout(
             bdd,
             [_sensor_topic("the oximeter"), TARGET_SYSTEM_TOPIC],
@@ -74,9 +79,7 @@ def hub_classifies_high_risk(bdd):
         f"score ({sensor_data['risk']}) and the central hub's {hub_risk_field} "
         f"({target_data[hub_risk_field]})"
     )
-    # Asserts the configured band (66-100, oximeter.yaml highrisk_percent), not ROS1's weaker `> 10`,
-    # which only passes there because ROS1 never forces a high-risk reading; with the patient pinned
-    # into HighRisk1, the real band is deterministic and is what the scenario says.
+    # Same high-risk band as the current ROS1 oracle.
     assert any_high_risk_percentage(matched_risks), (
         f"The oximeter never reported (and the central hub never echoed) a "
         f"high-risk (66-100) blood oxygenation reading, even though the "
@@ -94,3 +97,20 @@ def no_patient_risk_reported(bdd):
             f"Expected no {field} while the central hub is unavailable, "
             f"but captured: {target_data.get(field)}"
         )
+
+
+def _wait_for_high_risk_oximeter():
+    if not rclpy.ok():
+        rclpy.init()
+    node = Node("bdd_high_risk_ready")
+    risks = []
+    node.create_subscription(SensorData, _sensor_topic("the oximeter"), lambda msg: risks.append(msg.risk), 10)
+    try:
+        deadline = time.monotonic() + 60.0
+        while time.monotonic() < deadline:
+            rclpy.spin_once(node, timeout_sec=0.05)
+            if any(66.0 <= risk <= 100.0 for risk in risks):
+                return
+        raise AssertionError(f"Oximeter did not reach high risk (66–100) within 60s: {risks[-5:]}")
+    finally:
+        node.destroy_node()

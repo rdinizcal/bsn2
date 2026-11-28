@@ -2,11 +2,17 @@
 Same structure as test_check_bsn.py / test_health_status.py; assumes the system under test is already running."""
 
 import os
-import subprocess
 import sys
+import time
+import threading
+import uuid
+import rclpy
+from rclpy.node import Node
+from rclpy.executors import SingleThreadedExecutor
+from bsn_interfaces.msg import Status, Persist
 
 import pytest
-from pytest_bdd import given, scenario, then
+from pytest_bdd import given, when, scenario, then
 
 from conftest import LOGGER_NODE, PERSIST_TOPIC, SENSORS, _sensor_topic  # noqa: E402
 
@@ -16,14 +22,9 @@ sys.path.insert(0, os.path.join(FEATURES_DIR, "steps"))
 THERMOMETER_TOPIC = _sensor_topic("the thermometer")
 FEATURE_FILE = os.path.join(FEATURES_DIR, "data_persistance.feature")
 
-# The When step is conftest.py's shared sensor_reports_reading, which already captures PERSIST_TOPIC
-# alongside the usual topics.
-
 THERMOMETER_NODE = SENSORS["the thermometer"]["node"]
 
-# Happy path passes (measured live); "with the value reported" is new scope, neither version stores
-# the value. Sad path is xfail (not skip): no version implements a storage-failure record - see
-# FAILURE_SCENARIO_IS_UNSATISFIABLE and ../DATA_PERSISTANCE_GAPS.md.
+# BDD06 checks forwarding; BDD07 retains the unsupported storage-failure contract.
 
 FAILURE_SCENARIO_IS_UNSATISFIABLE = (
     "gap in both versions, not a regression: no storage-failure branch in ROS1 (DataAccess.cpp) or "
@@ -32,57 +33,23 @@ FAILURE_SCENARIO_IS_UNSATISFIABLE = (
 )
 
 
-@scenario(FEATURE_FILE, "A vital sign reading collected by a sensor is persisted in the knowledge repository (BSN-P08)")
-def test_reading_persisted_in_knowledge_repository():
+@scenario(FEATURE_FILE, "A marked sensor status reaches the persistence channel (BSN-P08 observation)")
+def test_sensor_status_forwarded_to_persistence_channel():
     pass
 
 
-@pytest.mark.xfail(reason=FAILURE_SCENARIO_IS_UNSATISFIABLE)
+@pytest.mark.xfail(reason=FAILURE_SCENARIO_IS_UNSATISFIABLE, strict=True, raises=AssertionError)
 @scenario(FEATURE_FILE, "A persistence failure is recorded when the knowledge repository cannot store a reading (BSN-P08)")
 def test_persistence_failure_recorded():
     pass
 
 
 @given("the knowledge repository is experiencing storage failures")
-def knowledge_repository_storage_failures():
-    # logger.py has no 'storage_failure_simulated' parameter (only 'frequency'). `ros2 param set` on an
-    # undeclared parameter still exits 0 (error only on stderr), so check for "Set parameter successful"
-    # in stdout to catch this gap here instead of three steps later.
-    result = subprocess.run(
-        ["ros2", "param", "set", LOGGER_NODE, "storage_failure_simulated", "true"],
-        stdout=subprocess.PIPE,
-        stderr=subprocess.PIPE,
-        timeout=5,
-    )
-    assert result.returncode == 0 and "successful" in result.stdout.decode(), (
-        f"Failed to simulate a knowledge-repository storage failure on "
-        f"{LOGGER_NODE}: stdout={result.stdout.decode()!r} "
-        f"stderr={result.stderr.decode()!r}"
-    )
-
-
-@then("that reading should be retrievable from the knowledge repository with the value reported")
-def reading_retrievable_from_knowledge_repository(bdd):
-    # Asserts what ROS1's equivalent step asserted (the sensor's activity reaches /persist), not the literal
-    # "with the value reported", which no version satisfies; stricter than ROS1 in tying the record to *this* sensor.
-    sensor_data = bdd.topic_data[THERMOMETER_TOPIC]
-    persist_data = bdd.topic_data[PERSIST_TOPIC]
-
-    assert any(sensor_data.values()), (
-        f"No thermometer reading was captured during the window, so this "
-        f"scenario proved nothing either way: {sensor_data}"
-    )
-
-    # The shared When filters /persist to this sensor's records (source == 'thermometer_node'); the type
-    # check keeps an empty/garbled row from counting as a record.
-    persisted_types = [t for t in persist_data.get("type", []) if t]
-    assert persisted_types, (
-        f"Nothing the thermometer reported reached the knowledge repository's "
-        f"persistence channel ({PERSIST_TOPIC}) while it was publishing "
-        f"readings. Expected records with source='{THERMOMETER_NODE}' - the "
-        f"chain is component_status -> node_monitor -> log_status -> logger -> "
-        f"{PERSIST_TOPIC}; captured instead: {persist_data}"
-    )
+def knowledge_repository_storage_failures(bdd):
+    from conftest import _nodes_online
+    _nodes_online(LOGGER_NODE, "data_access")
+    # Neither port exposes a storage-failure injection API; the Then retains the gap.
+    bdd.simulate_persistence_failure = True
 
 
 @then("a persistence failure record identifying that reading should be available in the system log")
@@ -104,3 +71,71 @@ def persistence_failure_recorded(bdd):
         f"but none identified the thermometer reading actually reported "
         f"({sensor_data['sensor_datapoint']})"
     )
+
+
+@pytest.fixture
+def persistence_probe():
+    if not rclpy.ok():
+        rclpy.init()
+    node = Node("bdd_persistence")
+    executor = SingleThreadedExecutor()
+    executor.add_node(node)
+    probe = {'records': [], 'lock': threading.Lock()}
+
+    def receive(msg):
+        with probe['lock']:
+            probe['records'].append(msg)
+
+    sub = node.create_subscription(Persist, '/persist', receive, 100)
+    pub = node.create_publisher(Status, '/log_status', 10)
+    probe['publisher'] = pub
+    spin = threading.Thread(target=executor.spin, daemon=True)
+    spin.start()
+    try:
+        deadline = time.time() + 10.0
+        while time.time() < deadline:
+            if pub.get_subscription_count() and sub.get_publisher_count():
+                break
+            time.sleep(0.05)
+        assert pub.get_subscription_count(), 'Logger status input not connected'
+        assert sub.get_publisher_count(), 'Persistence output not connected'
+        yield probe
+    finally:
+        executor.shutdown()
+        spin.join(timeout=2.0)
+        node.destroy_node()
+
+
+@given('the logger persistence channel is ready for a controlled sensor status')
+def persistence_ready(persistence_probe):
+    pass
+
+
+@when('a uniquely marked thermometer status is sent to the logger')
+def send_marked_status(persistence_probe):
+    msg = Status()
+    msg.source = THERMOMETER_NODE
+    msg.target = '/bdd06/' + uuid.uuid4().hex
+    msg.content = 'success'
+    persistence_probe['expected'] = msg
+    persistence_probe['publisher'].publish(msg)
+
+
+def matches_status(record, expected):
+    return (record.type == 'Status' and record.source == expected.source
+            and record.target == expected.target and record.content == expected.content)
+
+
+@then('a corresponding Status record with the same source target and content reaches persist')
+def status_reaches_persist(persistence_probe):
+    expected = persistence_probe['expected']
+    deadline = time.time() + 10.0
+    while time.time() < deadline:
+        with persistence_probe['lock']:
+            records = list(persistence_probe['records'])
+        if any(matches_status(record, expected) for record in records):
+            return
+        time.sleep(0.01)
+    raise AssertionError('No matching Status on /persist for source={} target={}; records={}'.format(
+        expected.source, expected.target,
+        [(r.type, r.source, r.target, r.content) for r in records]))

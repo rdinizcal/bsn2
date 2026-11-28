@@ -8,6 +8,10 @@ import os
 import re
 import subprocess
 import sys
+import time
+import rclpy
+from rclpy.node import Node
+from bsn_interfaces.msg import SensorData
 
 import yaml
 from ament_index_python.packages import get_package_share_directory
@@ -71,6 +75,18 @@ def component_is_running(component):
 @then(parsers.parse('{sensor} should publish "vital sign data" to the central hub'))
 def sensor_publishes_vital_sign_data(sensor):
     _assert_wired(resolve_node(sensor), resolve_node("the central hub"), sensor_topic(sensor))
+    if not rclpy.ok():
+        rclpy.init()
+    node = Node("bdd_target_sensor_probe")
+    received = []
+    node.create_subscription(SensorData, sensor_topic(sensor), received.append, 10)
+    try:
+        deadline = time.monotonic() + 10.0
+        while not received and time.monotonic() < deadline:
+            rclpy.spin_once(node, timeout_sec=0.05)
+        assert received, f"No vital sign data on {sensor_topic(sensor)}"
+    finally:
+        node.destroy_node()
 
 
 @then(parsers.parse('the parameter adapter should publish "reconfiguration command" to {target}'))
