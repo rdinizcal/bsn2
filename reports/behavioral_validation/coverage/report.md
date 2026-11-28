@@ -1,5 +1,7 @@
 # Cobertura estrutural da BSN no ROS 2
 
+As campanhas BDD abaixo usaram os oráculos revisados. A união inclui esses dados BDD e os perfis dos testes de pacotes. A rodada de referência com os oráculos de origem ocorreu sem cobertura. [Referência observacional](../summary/report.md)
+
 O coverage.py 7.4.4 produziu perfis SQLite dos executáveis ROS 2 e dos processos pytest que exercitaram módulos de produção nos testes de pacotes. O escopo tem 54 arquivos, 3.140 linhas executáveis e 884 ramos nos pacotes `adaptation`, `central_hub`, `patient`, `sensor`, `shared_components` e `system_monitor`. O escopo usa as raízes de produção, com exclusão de `test_components` e módulos auxiliares `*_tests.py`. Os testes BDD, arquivos de instalação e interfaces geradas estão fora dessas raízes. O JSON nativo de formato 2 apresenta os resultados por arquivo. A associação a classes e métodos foi obtida por AST no branch de Feature Location. [Arquivos incluídos e excluídos](../summary/tables/coverage_scope.csv) · [Configuração](sample/20261128T172307Z-aa2da275/coverage.ini) · [Manifesto da amostra](sample/20261128T172307Z-aa2da275/manifest.json)
 
 | Conjunto | Linhas executadas / executáveis | Ramos executados / possíveis | JSON | XML | HTML |

@@ -5,7 +5,7 @@ for this file (`colcon test`); see its module docstring. For a direct
 `python3 -m pytest steps/test_bsn_p03.py` run, launch it
 yourself first:
 
-    ros2 launch central_hub emergency_detection_adaptation_launch.py
+    ros2 launch features/test/launch/emergency_detection_adaptation_launch.py
 
 (not emergency_detection_launch.py - see that launch file's docstring for
 why this feature needs the adaptation variant). The `bsn_system` fixture
@@ -83,7 +83,7 @@ OVERLOAD_MIN_SAMPLES = 20  # well above baseline, well below MAX * window
 LOW_RISK_TEMPERATURE = 37.0
 LOW_RISK_VALUE = 10.0
 
-# central_hub/launch/emergency_detection_adaptation_launch.py only starts
+# features/test/launch/emergency_detection_adaptation_launch.py only starts
 # these two as LifecycleNodes; patient_node and param_adapter are plain
 # rclpy.node.Node and never leave the (non-lifecycle) "unconfigured" state.
 LIFECYCLE_NODES = (THERMOMETER_NODE, CENTRAL_HUB_NODE)
@@ -130,7 +130,7 @@ def bsn_system():
     if pending:
         pytest.exit(
             f"Nodes never reached 'active': {pending}. Is `ros2 launch "
-            f"central_hub emergency_detection_adaptation_launch.py` running?",
+            "features/test/launch/emergency_detection_adaptation_launch.py` running?",
             returncode=1,
         )
 

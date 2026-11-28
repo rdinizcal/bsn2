@@ -9,7 +9,7 @@ import signal
 import subprocess
 import sys
 import time
-from contextlib import ExitStack, contextmanager
+from contextlib import contextmanager
 from types import SimpleNamespace
 
 import pytest
@@ -160,17 +160,6 @@ def bdd():
     yield context
     if context.topic_data:
         observe("assertion_input", topic_data=context.topic_data)
-
-
-@pytest.fixture
-def reading_observers():
-    from utils.typed_observation import reading_observer
-
-    with ExitStack() as stack:
-        def open_observer(sensor_topic):
-            return stack.enter_context(reading_observer(sensor_topic))
-
-        yield open_observer
 
 
 def pytest_runtest_logreport(report):

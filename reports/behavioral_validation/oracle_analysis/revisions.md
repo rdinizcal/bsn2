@@ -1,5 +1,7 @@
 # Revisões dos oráculos e relação com a campanha de Richard Viana
 
+Registro dos ensaios exploratórios. A referência observacional e o fluxo atual de `metrics-bdd` usam os oráculos de `unit_tests`. [Referência observacional](../summary/report.md)
+
 A matriz original foi construída a partir de `unit_tests` e da amostra informada na tarefa. Depois da inspeção, consultei seletivamente os commits posteriores. O commit local `4940aac` contém os oráculos revisados e seus testes unitários. A redação dos cenários e os node IDs da amostra foram mantidos para vincular as duas execuções. [Matriz original](original.md) · [Testes unitários e validação da extração](../preparation/native/validation/junit.xml) · [Hashes dos materiais históricos](historical-sha256.txt)
 
 | Ação | Decisão desta investigação | Revisão de Richard |

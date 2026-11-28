@@ -176,7 +176,7 @@ def run(args):
     env = os.environ.copy()
     for variable in ("PYTEST_ADDOPTS", "COVERAGE_PROCESS_START", "COVERAGE_FILE", "COVERAGE_RCFILE",
                      "BSN_BDD_NODEIDS", "BSN_BDD_ARTIFACTS", "BSN_BDD_OBSERVATIONS",
-                     "BSN_BDD_HUB_PID", "BSN_BDD_MANAGING_ENACTOR"):
+                     "BSN_BDD_HUB_PID"):
         env.pop(variable, None)
     env.update(ROS_DOMAIN_ID=str(args.domain), ROS_AUTOMATIC_DISCOVERY_RANGE="LOCALHOST",
                RMW_IMPLEMENTATION="rmw_fastrtps_cpp", ROS_LOG_DIR=str(native / "ros"))
@@ -255,8 +255,7 @@ def run(args):
             launches = groups(sample, args.scenario, args.nodeid, args.individual,
                               all_nodeids if args.scope == "bdd" else None)
             manifest["launch_plan"] = [
-                {"id": key, "steps": steps, "selected": selected, "expected": expected,
-                 "enactor": args.scope == "bdd" and steps == MANAGING_FILE, "domain": domain}
+                {"id": key, "steps": steps, "selected": selected, "expected": expected, "domain": domain}
                 for domain, (key, steps, selected, expected) in enumerate(launches, start=args.domain)
             ]
             write_json(path / "manifest.json", manifest)
@@ -274,8 +273,6 @@ def run(args):
                     continue
                 test_env = dict(launch_env, BSN_BDD_ARTIFACTS=str(output),
                                 BSN_BDD_NODEIDS=json.dumps(selected))
-                if args.scope == "bdd" and steps == MANAGING_FILE:
-                    test_env["BSN_BDD_MANAGING_ENACTOR"] = "1"
                 if config:
                     test_env = coverage_evidence.environment(test_env, output / "coverage", config)
                 result = execute([
@@ -313,7 +310,7 @@ def run(args):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--version", choices=("original", "revised"), required=True)
+    parser.add_argument("--version", choices=("original",), default="original")
     parser.add_argument("--scope", choices=("collect", "sample", "bdd", "packages"), default="sample")
     parser.add_argument("--scenario", choices=tuple(json.loads(SAMPLE_PATH.read_text())), action="append")
     parser.add_argument("--nodeid", action="append", default=[])

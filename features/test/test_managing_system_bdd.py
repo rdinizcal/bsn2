@@ -6,7 +6,6 @@ import os
 import unittest
 
 import launch
-from launch_ros.actions import Node
 import launch_testing.actions
 import pytest
 from ament_index_python.packages import get_package_share_directory
@@ -27,17 +26,12 @@ def generate_test_description():
     launch_file = os.path.join(
         get_package_share_directory("central_hub"), "launch", "emergency_detection_launch.py"
     )
-    actions = [
+    return launch.LaunchDescription([
         launch.actions.IncludeLaunchDescription(
             launch.launch_description_sources.PythonLaunchDescriptionSource(launch_file)
         ),
-    ]
-    if os.getenv("BSN_BDD_MANAGING_ENACTOR") == "1":
-        config = os.path.join(get_package_share_directory("adaptation"), "config", "enactor.yaml")
-        actions.append(Node(package="adaptation", executable="enactor", name="enactor",
-                            output="screen", parameters=[config]))
-    actions.append(launch_testing.actions.ReadyToTest())
-    return launch.LaunchDescription(actions)
+        launch_testing.actions.ReadyToTest(),
+    ])
 
 
 class TestManagingSystem(unittest.TestCase):

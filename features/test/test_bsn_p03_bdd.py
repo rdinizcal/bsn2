@@ -14,7 +14,6 @@ import unittest
 import launch
 import launch_testing.actions
 import pytest
-from ament_index_python.packages import get_package_share_directory
 
 from harness import nodes_online, run_bdd_steps, wait_for_lifecycle_active
 
@@ -27,7 +26,7 @@ PLAIN_NODES = ("patient_node", "param_adapter")
 @pytest.mark.launch_test
 def generate_test_description():
     launch_file = os.path.join(
-        get_package_share_directory("central_hub"),
+        os.path.dirname(__file__),
         "launch",
         "emergency_detection_adaptation_launch.py",
     )
