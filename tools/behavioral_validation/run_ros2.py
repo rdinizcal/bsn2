@@ -15,6 +15,8 @@ from importlib import metadata
 from pathlib import Path
 from uuid import uuid4
 
+import coverage_evidence
+
 ROOT = Path(__file__).resolve().parents[2]
 FEATURES = ROOT / "features"
 REPORTS = ROOT / "reports/behavioral_validation"
@@ -126,7 +128,8 @@ def run(args):
 
     status = git("status", "--porcelain=v1", "--untracked-files=all")
     run_id = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ") + "-" + uuid4().hex[:8]
-    path = (args.output or REPORTS / "ros2" / args.version).resolve() / run_id
+    default_output = REPORTS / "coverage" / args.scope if args.coverage else REPORTS / "ros2" / args.version
+    path = (args.output or default_output).resolve() / run_id
     native = path / "native"
     native.mkdir(parents=True)
     (path / "derived").mkdir()
@@ -140,16 +143,28 @@ def run(args):
             "remote", "get-url", "origin").strip(),
         "evidence": "produced in this investigation", "version": args.version, "scope": args.scope,
         "test_sources": source_inventory(), "sample_sha256": sha256(SAMPLE_PATH),
-        "launch_plan": [],
+        "launch_plan": [], "domain": args.domain,
     }
     commands = []
     env = os.environ.copy()
-    for variable in ("PYTEST_ADDOPTS", "COVERAGE_PROCESS_START", "COVERAGE_FILE",
+    for variable in ("PYTEST_ADDOPTS", "COVERAGE_PROCESS_START", "COVERAGE_FILE", "COVERAGE_RCFILE",
                      "BSN_BDD_NODEIDS", "BSN_BDD_ARTIFACTS", "BSN_BDD_OBSERVATIONS"):
         env.pop(variable, None)
     env.update(ROS_DOMAIN_ID=str(args.domain), ROS_AUTOMATIC_DISCOVERY_RANGE="LOCALHOST",
                RMW_IMPLEMENTATION="rmw_fastrtps_cpp", ROS_LOG_DIR=str(native / "ros"))
     dependencies(path / "environment.txt", env)
+
+    config = None
+    if args.coverage:
+        manifest["coverage"] = {
+            "tool": "coverage.py", "version": metadata.version("coverage"),
+            "source": [f"{name}/{name}" for name in PACKAGES], "omit": coverage_evidence.OMIT,
+            "startup": "coverage.process_startup via sitecustomize",
+            "bootstrap_sha256": sha256(coverage_evidence.BOOTSTRAP / "sitecustomize.py"),
+            "report_directory": "native/coverage",
+        }
+        config = coverage_evidence.write_config(path, [ROOT / directory
+                                                for directory in manifest["coverage"]["source"]])
 
     def execute(argv, log, *, cwd=ROOT, command_env=env, timeout=60):
         entry = invoke(argv, cwd=cwd, env=command_env, log=log, timeout=timeout)
@@ -161,6 +176,7 @@ def run(args):
         return entry["returncode"] == 0 and "interrupted" not in entry
 
     success = False
+    raw_inputs = []
     try:
         write_json(path / "manifest.json", manifest)
         if args.scope != "packages":
@@ -186,14 +202,24 @@ def run(args):
             return 1
 
         if args.scope == "packages":
+            command_env = env
+            coverage_output = native / "coverage"
+            if config:
+                command_env = coverage_evidence.environment(env, coverage_output, config, packages=True)
             success = execute([
                 "colcon", "--log-base", str(native / "colcon-log"), "test", "--packages-select", *PACKAGES,
                 "--test-result-base", str(native / "colcon-results"), "--return-code-on-test-failure",
-                "--event-handlers", "console_cohesion+",
-            ], native / "colcon-test.log", timeout=1800)
+                "--event-handlers", "console_cohesion+", "--pytest-args", " -rA",
+                " -o", " junit_logging=all", *([" --no-cov"] if config else []),
+            ], native / "colcon-test.log", command_env=command_env, timeout=1200)
             execute(["colcon", "test-result", "--all", "--verbose",
                      "--test-result-base", str(native / "colcon-results")],
                     native / "colcon-test-result.log")
+            execute(["ros2", "daemon", "stop"], native / "daemon-stop.log")
+            if config:
+                evidence = coverage_evidence.inventory(ROOT, coverage_output)
+                if evidence["profiles"]:
+                    raw_inputs.append(coverage_output / "raw")
         else:
             launches = groups(sample, args.scenario, args.nodeid, args.individual,
                               all_nodeids if args.scope == "bdd" else None)
@@ -209,12 +235,31 @@ def run(args):
                 output.mkdir()
                 test_env = dict(env, BSN_BDD_ARTIFACTS=str(output),
                                 ROS_LOG_DIR=str(output / "ros"), BSN_BDD_NODEIDS=json.dumps(selected))
+                if config:
+                    test_env = coverage_evidence.environment(test_env, output / "coverage", config)
                 result = execute([
                     *PYTEST, "-s", "-vv", "-rA", "-o", "junit_logging=all",
                     "--junitxml", str(output / "junit.xml"), outer,
                 ], output / "launch.log", cwd=FEATURES, command_env=test_env, timeout=660)
                 success = result and success
-                execute(["ros2", "daemon", "stop"], output / "daemon-stop.log", command_env=test_env)
+                execute(["ros2", "daemon", "stop"], output / "daemon-stop.log")
+                if config:
+                    coverage_output = output / "coverage"
+                    evidence = coverage_evidence.inventory(ROOT, coverage_output)
+                    if evidence["profiles"]:
+                        raw = coverage_output / "raw"
+                        raw_inputs.append(raw)
+                        coverage_evidence.generate(coverage_output, config, [raw], execute)
+        if config:
+            coverage_output = native / "coverage"
+            coverage_output.mkdir(exist_ok=True)
+            coverage_ok = coverage_evidence.generate(coverage_output, config, raw_inputs, execute,
+                                                     full=True) if raw_inputs else False
+            manifest["coverage"].update(
+                report_generated=coverage_ok,
+                inputs=[str(raw.relative_to(path)) for raw in raw_inputs],
+            )
+            success = coverage_ok and success
         return 0 if success else 1
     finally:
         manifest.update(ended_at=utcnow(), commands_completed=len(commands), success=success)
@@ -232,6 +277,7 @@ def main():
     parser.add_argument("--scenario", choices=tuple(json.loads(SAMPLE_PATH.read_text())), action="append")
     parser.add_argument("--nodeid", action="append", default=[])
     parser.add_argument("--individual", action="store_true")
+    parser.add_argument("--coverage", action="store_true")
     parser.add_argument("--domain", type=int, default=117)
     parser.add_argument("--output", type=Path)
     args = parser.parse_args()
@@ -239,6 +285,8 @@ def main():
         parser.error("ros2 is unavailable")
     if args.scope != "sample" and (args.scenario or args.nodeid or args.individual):
         parser.error("Case selection requires --scope sample")
+    if args.coverage and args.scope == "collect":
+        parser.error("Coverage requires running tests")
     return run(args)
 
 
