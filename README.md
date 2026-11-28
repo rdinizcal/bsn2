@@ -311,6 +311,11 @@ montagens e `combined.sqlite`, `report.json`, `report.xml` e
 [Índice de evidências](reports/behavioral_validation/README.md) ·
 [Tabelas e matriz de proveniência](reports/behavioral_validation/replication/report.md)
 
+O Git ignora novas pastas de execução geradas pelo runner. Para conferir o
+inventário completo das campanhas compactadas em um checkout novo, extraia
+os logs individuais e perfis por processo nos diretórios de origem.
+[Arquivos e comando de extração](reports/behavioral_validation/replication/report.md#logs-e-perfis-compactados)
+
 `PASS` e `FAIL` vêm do JUnit interno. Um `FAIL` pode decorrer da asserção ou
 da preparação ou captura, conforme as fases e logs. `NOT_RUN` indica caso
 planejado sem resultado interno. `TIMEOUT` registra o limite excedido.

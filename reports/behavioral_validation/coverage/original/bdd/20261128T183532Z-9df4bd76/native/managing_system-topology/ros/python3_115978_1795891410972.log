@@ -1,7 +1,0 @@
-[INFO] [1795891411.207141711] [logger]: Configuring logger...
-[INFO] [1795891411.303231174] [logger]: Lifecycle publishers created
-[INFO] [1795891411.317864524] [logger]: Subscribers created
-[INFO] [1795891411.318753611] [logger]: Logger configured successfully
-[INFO] [1795891411.319425840] [logger]: Activating logger...
-[INFO] [1795891411.320017640] [logger]: Logger activated - ready to process messages
-[INFO] [1795891411.320694797] [logger]: Logger lifecycle node initialized, configured, and activated

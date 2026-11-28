@@ -1,9 +1,0 @@
-[INFO] [1795891591.424781080] [param_adapter]: Starting ParamAdapter
-[INFO] [1795891591.473854290] [param_adapter]: ParamAdapter initialized and ready to register components
-[INFO] [1795891591.570711746] [param_adapter]: Component registered: glucosemeter_node
-[INFO] [1795891591.588219463] [param_adapter]: Component registered: central_hub_node
-[INFO] [1795891591.598793210] [param_adapter]: Component registered: oximeter_node
-[INFO] [1795891591.604623904] [param_adapter]: Component registered: thermometer_node
-[INFO] [1795891591.662502605] [param_adapter]: Component registered: abpd_node
-[INFO] [1795891591.706214823] [param_adapter]: Component registered: abps_node
-[INFO] [1795891591.710648639] [param_adapter]: Component registered: ecg_node

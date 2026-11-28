@@ -74,3 +74,6 @@ docs/site/
 .venv-metrics
 .venv-semgrep
 __pycache__/
+
+# Generated ROS 2 runs. Add selected evidence explicitly when archiving a campaign.
+/reports/behavioral_validation/**/20??????T??????Z-????????/

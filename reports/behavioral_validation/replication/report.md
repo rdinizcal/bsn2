@@ -68,6 +68,23 @@ A campanha reutilizada de pacotes executou 421 testes em `3f4bf04` e registrou 3
 
 Os bancos individuais estão em `native/<montagem>/coverage/raw/` nas campanhas BDD e em `native/coverage/raw/` na campanha de pacotes. Cada montagem instrumentada com perfis tem inventário, banco combinado e JSON próprios. As campanhas agregadas guardam também `combined.sqlite`, XML, HTML e logs nativos. `manifest.json`, `commands.json`, `environment.txt` e `sha256.json` acompanham cada rodada instrumentada. A união guarda os hashes das entradas e seus próprios relatórios nativos. [Manifesto da amostra](../coverage/original/sample/20261128T183533Z-88e1683f/manifest.json) · [Manifesto da suíte](../coverage/original/bdd/20261128T183532Z-9df4bd76/manifest.json) · [Manifesto dos pacotes](../coverage/packages/20261128T172109Z-7c9c102f/manifest.json)
 
+### Logs e perfis compactados
+
+Os logs individuais do ROS e os bancos SQLite por processo estão reunidos em arquivos por campanha. Os manifestos, JUnit, observações, logs principais de launch e relatórios agregados podem ser consultados diretamente. A extração recupera as entradas originais de `sha256.json`.
+
+| Campanha | Arquivo |
+| --- | --- |
+| Amostra com cobertura | [Logs e perfis](../coverage/original/sample/20261128T183533Z-88e1683f/native-extra.tar.gz) |
+| Suíte BDD com cobertura | [Logs e perfis](../coverage/original/bdd/20261128T183532Z-9df4bd76/native-extra.tar.gz) |
+| Reexecução de ECG e pressão diastólica | [Logs](../ros2/original/20261128T183645Z-bdbb8e9c/native-extra.tar.gz) |
+
+Num checkout novo, extraia o arquivo antes de usar as ferramentas que conferem o inventário completo. Execute na raiz do repositório e substitua `execucao` pelo diretório da campanha desejada.
+
+```bash
+execucao=reports/behavioral_validation/coverage/original/sample/20261128T183533Z-88e1683f
+tar -xzf "$execucao/native-extra.tar.gz" -C "$execucao"
+```
+
 ### Processos sem perfil
 
 A conferência cruzou os PIDs iniciados no launch com os sufixos dos bancos persistidos. A amostra tem 167 perfis de 169 processos lançados. A suíte tem 158 de 160. Os quatro perfis ausentes são do CentralHub interrompido pelos próprios passos negativos, com retorno `-9`. Os seis processos de teste dos pacotes persistiram seus bancos. Cobertura executada nos processos interrompidos só pode aparecer na agregação se algum outro perfil também registrar aquelas regiões. [Tabela de PIDs, sinais e registros](tables/missing-profiles.csv) · [Inventário dos pacotes](../coverage/packages/20261128T172109Z-7c9c102f/native/coverage/profiles.json)
