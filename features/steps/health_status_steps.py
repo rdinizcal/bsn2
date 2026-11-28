@@ -1,8 +1,8 @@
 from behave import given, when, then
-from utils.parsers import capture_topic_data
+from utils.parsers import capture_topic_data, capture_csv_data, activate_node, deactivate_node
 from utils.asserts import count_matching_elements
 import subprocess
-
+import time
 
 @given("that nodes thermometer and central hub are online")
 def step_given_nodes_online(context):
@@ -12,8 +12,11 @@ def step_given_nodes_online(context):
     )
     node_list = result.stdout.decode("utf-8").splitlines()
     required_nodes = ["/thermometer_node", "/central_hub_node"]
+    if '/central_hub_node' not in node_list:
+        if activate_node('/central_hub_node'):
+            node_list.append('/central_hub_node')
     for node in required_nodes:
-        assert node in node_list, f"Node {node} is not online"
+        assert node in node_list, f"Node {node} is not online : {node_list}"
 
 
 @when("I listen to thermometer")
@@ -24,6 +27,11 @@ def step_when_listen_to_thermometer(context):
     context.topic_data = context.topic_data if hasattr(context, "topic_data") else {}
     capture_topic_data(context, topics, line_limit)
 
+@when('an internal processing error occurs in g4t1')
+def step_when_database_error_occurs(context):
+    """Simulate a database error preventing persistence."""
+    deactivate_node('central_hub_node') 
+    time.sleep(5)
 
 @then("g4t1 will detect new patient health status")
 def step_then_detect_health_status(context):
@@ -60,6 +68,7 @@ def step_then_detect_health_status(context):
 @then("Central hub will fail to detect the new patient health status")
 def step_then_fail_to_detect_health_status(context):
     # Simulate a failure in detecting health status
-    print("Simulating a failure in detecting health status in the central hub.")
-    assert "internal_error" in context, "Internal processing error was not simulated"
-    assert context.internal_error, "Central hub did not fail as expected"
+    target_system = capture_csv_data('/target_system_data')
+    assert target_system is None or 'patient_status' not in target_system or not target_system['patient_status'], "Patient status should not be detected due to internal processing error."
+
+    assert activate_node('central_hub_node'), "Failed to restart the central hub node after processing error"
