@@ -34,16 +34,6 @@ def central_hub_unable_to_process():
     _kill_central_hub()
 
 
-@when("the thermometer reports a reading")
-def thermometer_reports_reading_bounded(bdd):
-    # Bounded capture: see health_status.feature's D-healthstatus-01 comment.
-    # timeout=5.0: the thermometer publishes at ~1Hz (sensor/config/
-    # thermometer.yaml) and `ros2 topic echo` needs time to discover the
-    # topic - a shorter timeout measured 0 rows captured, which would have
-    # let no_new_health_status_produced pass without exercising anything.
-    capture_topic_data_with_timeout(bdd, [THERMOMETER_TOPIC, TARGET_SYSTEM_TOPIC], timeout=5.0)
-
-
 @then("valid and varying patient health status values should be observed")
 def patient_health_status_available(bdd):
     assert_health_observation(

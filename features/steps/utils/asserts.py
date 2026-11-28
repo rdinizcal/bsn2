@@ -24,8 +24,7 @@ def is_valid_percentage(values):
 
 def any_high_risk_percentage(values):
     """True if at least one item in `values` parses as a number in the high-risk band (66-100).
-    Any match, not every value (unlike is_valid_percentage); stricter than ROS1's `risk > 10` because
-    check_bsn.feature drives the patient into HighRisk1 (conftest.patient_vital_pinned_to_high_risk)."""
+    Any match, not every value; the current ROS1 suite uses this same band."""
     try:
         return any(66.0 <= float(v) <= 100.0 for v in values)
     except (TypeError, ValueError):
