@@ -1,0 +1,31 @@
+[INFO] [1795885854.184219787] [data_access]: Starting DataAccess component
+[INFO] [1795885854.187897686] [data_access]: Initializing component in status and events: g3t1_2
+[INFO] [1795885854.188291897] [data_access]: Initializing component in status and events: g4t1
+[INFO] [1795885854.189590550] [data_access]: Initializing component in status and events: g3t1_1
+[INFO] [1795885854.192501496] [data_access]: Initializing component in status and events: g3t1_6
+[INFO] [1795885854.192890703] [data_access]: Initializing component in status and events: g3t1_5
+[INFO] [1795885854.193412335] [data_access]: Initializing component in status and events: g3t1_3
+[INFO] [1795885854.193923606] [data_access]: Initializing component in status and events: g3t1_4
+[INFO] [1795885854.208982937] [data_access]: Loaded and parsed reliability formula: ((CTX_G3_T1_1*F_G3_T1_1*R_G3_T1_1*CTX_G3_T1_2*F_G3_T1_2*R_G3_T1_2*CTX_G3_T1_3*F_G3_T1_3*R_G3_T1_3*CTX_G3_T1_4*F_G3_T1_4*R_G3_T1_4*CTX_G3_T1_5*F_G3_T1_5*R_G3_T1_5*CTX_G3_T1_6*F_G3_T1_6*R_G3_T1_6)*CTX_G4_T1*F_G4_T1*R_G4_T1)
+[INFO] [1795885854.209611657] [data_access]: Loaded cost formula
+[INFO] [1795885854.210322504] [data_access]: Loaded goal model
+[INFO] [1795885854.210768473] [data_access]: DataAccess initialized successfully
+[INFO] [1795885854.211215786] [data_access]: DataAccess node started
+[INFO] [1795885864.211865037] [data_access]: Loaded and parsed reliability formula: ((CTX_G3_T1_1*F_G3_T1_1*R_G3_T1_1*CTX_G3_T1_2*F_G3_T1_2*R_G3_T1_2*CTX_G3_T1_3*F_G3_T1_3*R_G3_T1_3*CTX_G3_T1_4*F_G3_T1_4*R_G3_T1_4*CTX_G3_T1_5*F_G3_T1_5*R_G3_T1_5*CTX_G3_T1_6*F_G3_T1_6*R_G3_T1_6)*CTX_G4_T1*F_G4_T1*R_G4_T1)
+[INFO] [1795885864.212513324] [data_access]: Loaded cost formula
+[INFO] [1795885864.213012341] [data_access]: Loaded goal model
+[INFO] [1795885874.330469894] [data_access]: Loaded and parsed reliability formula: ((CTX_G3_T1_1*F_G3_T1_1*R_G3_T1_1*CTX_G3_T1_2*F_G3_T1_2*R_G3_T1_2*CTX_G3_T1_3*F_G3_T1_3*R_G3_T1_3*CTX_G3_T1_4*F_G3_T1_4*R_G3_T1_4*CTX_G3_T1_5*F_G3_T1_5*R_G3_T1_5*CTX_G3_T1_6*F_G3_T1_6*R_G3_T1_6)*CTX_G4_T1*F_G4_T1*R_G4_T1)
+[INFO] [1795885874.330864285] [data_access]: Loaded cost formula
+[INFO] [1795885874.331223870] [data_access]: Loaded goal model
+[INFO] [1795885885.211457163] [data_access]: Loaded and parsed reliability formula: ((CTX_G3_T1_1*F_G3_T1_1*R_G3_T1_1*CTX_G3_T1_2*F_G3_T1_2*R_G3_T1_2*CTX_G3_T1_3*F_G3_T1_3*R_G3_T1_3*CTX_G3_T1_4*F_G3_T1_4*R_G3_T1_4*CTX_G3_T1_5*F_G3_T1_5*R_G3_T1_5*CTX_G3_T1_6*F_G3_T1_6*R_G3_T1_6)*CTX_G4_T1*F_G4_T1*R_G4_T1)
+[INFO] [1795885885.211857064] [data_access]: Loaded cost formula
+[INFO] [1795885885.212358479] [data_access]: Loaded goal model
+[INFO] [1795885895.211724858] [data_access]: Loaded and parsed reliability formula: ((CTX_G3_T1_1*F_G3_T1_1*R_G3_T1_1*CTX_G3_T1_2*F_G3_T1_2*R_G3_T1_2*CTX_G3_T1_3*F_G3_T1_3*R_G3_T1_3*CTX_G3_T1_4*F_G3_T1_4*R_G3_T1_4*CTX_G3_T1_5*F_G3_T1_5*R_G3_T1_5*CTX_G3_T1_6*F_G3_T1_6*R_G3_T1_6)*CTX_G4_T1*F_G4_T1*R_G4_T1)
+[INFO] [1795885895.212201486] [data_access]: Loaded cost formula
+[INFO] [1795885895.212583641] [data_access]: Loaded goal model
+[INFO] [1795885905.211560629] [data_access]: Loaded and parsed reliability formula: ((CTX_G3_T1_1*F_G3_T1_1*R_G3_T1_1*CTX_G3_T1_2*F_G3_T1_2*R_G3_T1_2*CTX_G3_T1_3*F_G3_T1_3*R_G3_T1_3*CTX_G3_T1_4*F_G3_T1_4*R_G3_T1_4*CTX_G3_T1_5*F_G3_T1_5*R_G3_T1_5*CTX_G3_T1_6*F_G3_T1_6*R_G3_T1_6)*CTX_G4_T1*F_G4_T1*R_G4_T1)
+[INFO] [1795885905.212033442] [data_access]: Loaded cost formula
+[INFO] [1795885905.212461864] [data_access]: Loaded goal model
+[INFO] [1795885917.211837827] [data_access]: Loaded and parsed reliability formula: ((CTX_G3_T1_1*F_G3_T1_1*R_G3_T1_1*CTX_G3_T1_2*F_G3_T1_2*R_G3_T1_2*CTX_G3_T1_3*F_G3_T1_3*R_G3_T1_3*CTX_G3_T1_4*F_G3_T1_4*R_G3_T1_4*CTX_G3_T1_5*F_G3_T1_5*R_G3_T1_5*CTX_G3_T1_6*F_G3_T1_6*R_G3_T1_6)*CTX_G4_T1*F_G4_T1*R_G4_T1)
+[INFO] [1795885917.212334608] [data_access]: Loaded cost formula
+[INFO] [1795885917.212749694] [data_access]: Loaded goal model

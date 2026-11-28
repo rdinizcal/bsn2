@@ -1,0 +1,38 @@
+[1.485s] Invoking command in '/home/gabri/projetos/bdd/bsn2/build/adaptation': PYTHONPATH=/home/gabri/projetos/bdd/bsn2/build/adaptation/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gabri/projetos/bdd/bsn2/install/adaptation/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/gabri/projetos/bdd/bsn2/build/adaptation/build --no-deps symlink_data
+[1.723s] running develop
+[1.874s] running egg_info
+[1.874s] creating adaptation.egg-info
+[1.884s] writing adaptation.egg-info/PKG-INFO
+[1.885s] writing dependency_links to adaptation.egg-info/dependency_links.txt
+[1.885s] writing entry points to adaptation.egg-info/entry_points.txt
+[1.885s] writing requirements to adaptation.egg-info/requires.txt
+[1.885s] writing top-level names to adaptation.egg-info/top_level.txt
+[1.885s] writing manifest file 'adaptation.egg-info/SOURCES.txt'
+[1.912s] reading manifest file 'adaptation.egg-info/SOURCES.txt'
+[1.912s] writing manifest file 'adaptation.egg-info/SOURCES.txt'
+[1.924s] running build_ext
+[1.925s] Creating /home/gabri/projetos/bdd/bsn2/install/adaptation/lib/python3.12/site-packages/adaptation.egg-link (link to .)
+[1.925s] Installing data_access script to /home/gabri/projetos/bdd/bsn2/install/adaptation/lib/adaptation
+[1.926s] Installing enactor script to /home/gabri/projetos/bdd/bsn2/install/adaptation/lib/adaptation
+[1.926s] Installing reli_engine script to /home/gabri/projetos/bdd/bsn2/install/adaptation/lib/adaptation
+[1.927s] 
+[1.927s] Installed /home/gabri/projetos/bdd/bsn2/build/adaptation
+[1.927s] running symlink_data
+[1.927s] creating /home/gabri/projetos/bdd/bsn2/install/adaptation/share/ament_index
+[1.927s] creating /home/gabri/projetos/bdd/bsn2/install/adaptation/share/ament_index/resource_index
+[1.927s] creating /home/gabri/projetos/bdd/bsn2/install/adaptation/share/ament_index/resource_index/packages
+[1.929s] symbolically linking /home/gabri/projetos/bdd/bsn2/build/adaptation/resource/adaptation -> /home/gabri/projetos/bdd/bsn2/install/adaptation/share/ament_index/resource_index/packages
+[1.929s] symbolically linking /home/gabri/projetos/bdd/bsn2/build/adaptation/package.xml -> /home/gabri/projetos/bdd/bsn2/install/adaptation/share/adaptation
+[1.931s] creating /home/gabri/projetos/bdd/bsn2/install/adaptation/share/adaptation/config
+[1.931s] symbolically linking /home/gabri/projetos/bdd/bsn2/build/adaptation/config/enactor.yaml -> /home/gabri/projetos/bdd/bsn2/install/adaptation/share/adaptation/config
+[1.931s] symbolically linking /home/gabri/projetos/bdd/bsn2/build/adaptation/config/param_adapter.yaml -> /home/gabri/projetos/bdd/bsn2/install/adaptation/share/adaptation/config
+[1.932s] symbolically linking /home/gabri/projetos/bdd/bsn2/build/adaptation/config/data_access.yaml -> /home/gabri/projetos/bdd/bsn2/install/adaptation/share/adaptation/config
+[1.932s] symbolically linking /home/gabri/projetos/bdd/bsn2/build/adaptation/config/cost_engine.yaml -> /home/gabri/projetos/bdd/bsn2/install/adaptation/share/adaptation/config
+[1.934s] symbolically linking /home/gabri/projetos/bdd/bsn2/build/adaptation/config/reli_engine.yaml -> /home/gabri/projetos/bdd/bsn2/install/adaptation/share/adaptation/config
+[1.939s] creating /home/gabri/projetos/bdd/bsn2/install/adaptation/share/adaptation/resource
+[1.939s] creating /home/gabri/projetos/bdd/bsn2/install/adaptation/share/adaptation/resource/model
+[1.940s] symbolically linking /home/gabri/projetos/bdd/bsn2/build/adaptation/resource/model/param.zip -> /home/gabri/projetos/bdd/bsn2/install/adaptation/share/adaptation/resource/model
+[1.940s] symbolically linking /home/gabri/projetos/bdd/bsn2/build/adaptation/resource/model/cost.formula -> /home/gabri/projetos/bdd/bsn2/install/adaptation/share/adaptation/resource/model
+[1.940s] symbolically linking /home/gabri/projetos/bdd/bsn2/build/adaptation/resource/model/goalModel.json -> /home/gabri/projetos/bdd/bsn2/install/adaptation/share/adaptation/resource/model
+[1.941s] symbolically linking /home/gabri/projetos/bdd/bsn2/build/adaptation/resource/model/reliability.formula -> /home/gabri/projetos/bdd/bsn2/install/adaptation/share/adaptation/resource/model
+[1.996s] Invoked command in '/home/gabri/projetos/bdd/bsn2/build/adaptation' returned '0': PYTHONPATH=/home/gabri/projetos/bdd/bsn2/build/adaptation/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gabri/projetos/bdd/bsn2/install/adaptation/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/gabri/projetos/bdd/bsn2/build/adaptation/build --no-deps symlink_data

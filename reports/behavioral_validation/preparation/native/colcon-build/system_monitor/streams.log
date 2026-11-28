@@ -1,0 +1,28 @@
+[1.508s] Invoking command in '/home/gabri/projetos/bdd/bsn2/build/system_monitor': PYTHONPATH=/home/gabri/projetos/bdd/bsn2/build/system_monitor/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gabri/projetos/bdd/bsn2/install/system_monitor/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/gabri/projetos/bdd/bsn2/build/system_monitor/build --no-deps symlink_data
+[1.753s] running develop
+[1.898s] running egg_info
+[1.898s] creating system_monitor.egg-info
+[1.909s] writing system_monitor.egg-info/PKG-INFO
+[1.909s] writing dependency_links to system_monitor.egg-info/dependency_links.txt
+[1.910s] writing entry points to system_monitor.egg-info/entry_points.txt
+[1.910s] writing requirements to system_monitor.egg-info/requires.txt
+[1.910s] writing top-level names to system_monitor.egg-info/top_level.txt
+[1.910s] writing manifest file 'system_monitor.egg-info/SOURCES.txt'
+[1.947s] reading manifest file 'system_monitor.egg-info/SOURCES.txt'
+[1.948s] writing manifest file 'system_monitor.egg-info/SOURCES.txt'
+[1.965s] running build_ext
+[1.965s] Creating /home/gabri/projetos/bdd/bsn2/install/system_monitor/lib/python3.12/site-packages/system-monitor.egg-link (link to .)
+[1.966s] Installing logger script to /home/gabri/projetos/bdd/bsn2/install/system_monitor/lib/system_monitor
+[1.966s] Installing param_adapter script to /home/gabri/projetos/bdd/bsn2/install/system_monitor/lib/system_monitor
+[1.967s] Installing system_monitor script to /home/gabri/projetos/bdd/bsn2/install/system_monitor/lib/system_monitor
+[1.967s] 
+[1.967s] Installed /home/gabri/projetos/bdd/bsn2/build/system_monitor
+[1.967s] running symlink_data
+[1.967s] creating /home/gabri/projetos/bdd/bsn2/install/system_monitor/share/ament_index
+[1.968s] creating /home/gabri/projetos/bdd/bsn2/install/system_monitor/share/ament_index/resource_index
+[1.969s] creating /home/gabri/projetos/bdd/bsn2/install/system_monitor/share/ament_index/resource_index/packages
+[1.969s] symbolically linking /home/gabri/projetos/bdd/bsn2/build/system_monitor/resource/system_monitor -> /home/gabri/projetos/bdd/bsn2/install/system_monitor/share/ament_index/resource_index/packages
+[1.970s] creating /home/gabri/projetos/bdd/bsn2/install/system_monitor/share/system_monitor/config
+[1.970s] symbolically linking /home/gabri/projetos/bdd/bsn2/build/system_monitor/config/monitor_config.yaml -> /home/gabri/projetos/bdd/bsn2/install/system_monitor/share/system_monitor/config
+[1.970s] symbolically linking /home/gabri/projetos/bdd/bsn2/build/system_monitor/package.xml -> /home/gabri/projetos/bdd/bsn2/install/system_monitor/share/system_monitor
+[2.031s] Invoked command in '/home/gabri/projetos/bdd/bsn2/build/system_monitor' returned '0': PYTHONPATH=/home/gabri/projetos/bdd/bsn2/build/system_monitor/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gabri/projetos/bdd/bsn2/install/system_monitor/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/gabri/projetos/bdd/bsn2/build/system_monitor/build --no-deps symlink_data

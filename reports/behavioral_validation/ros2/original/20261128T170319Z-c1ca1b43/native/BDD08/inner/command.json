@@ -1,0 +1,17 @@
+{
+  "argv": [
+    "/usr/bin/python3",
+    "-m",
+    "pytest",
+    "-vv",
+    "steps/test_health_status.py::test_a_patient_health_status_is_available_after_a_sensor_reports_a_reading_bsnp10",
+    "-rA",
+    "--show-capture=all",
+    "-o",
+    "junit_logging=all",
+    "--junitxml",
+    "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/ros2/original/20261128T170319Z-c1ca1b43/native/BDD08/inner/junit.xml"
+  ],
+  "cwd": "/home/gabri/projetos/bdd/bsn2/features",
+  "hub_pid": "62687"
+}

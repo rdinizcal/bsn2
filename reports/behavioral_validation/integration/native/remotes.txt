@@ -1,0 +1,4 @@
+origin	git@github.com:rdinizcal/bsn2.git (fetch)
+origin	git@github.com:rdinizcal/bsn2.git (push)
+richard	https://github.com/richardjlv/bsn2.git (fetch)
+richard	https://github.com/richardjlv/bsn2.git (push)

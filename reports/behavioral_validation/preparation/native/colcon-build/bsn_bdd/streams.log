@@ -1,0 +1,22 @@
+[1.225s] Invoking command in '/home/gabri/projetos/bdd/bsn2/build/bsn_bdd': AMENT_PREFIX_PATH=/home/gabri/projetos/bdd/bsn2/install/central_hub:/home/gabri/projetos/bdd/bsn2/install/shared_components:/home/gabri/projetos/bdd/bsn2/install/system_monitor:/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/gabri/projetos/bdd/bsn2/build/bsn_bdd/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gabri/projetos/bdd/bsn2/install/bsn_bdd/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/build/central_hub:/home/gabri/projetos/bdd/bsn2/install/central_hub/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/build/shared_components:/home/gabri/projetos/bdd/bsn2/install/shared_components/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/build/system_monitor:/home/gabri/projetos/bdd/bsn2/install/system_monitor/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/gabri/projetos/bdd/bsn2/build/bsn_bdd/build --no-deps symlink_data
+[1.393s] running develop
+[1.492s] running egg_info
+[1.492s] creating bsn_bdd.egg-info
+[1.501s] writing bsn_bdd.egg-info/PKG-INFO
+[1.501s] writing dependency_links to bsn_bdd.egg-info/dependency_links.txt
+[1.502s] writing requirements to bsn_bdd.egg-info/requires.txt
+[1.502s] writing top-level names to bsn_bdd.egg-info/top_level.txt
+[1.502s] writing manifest file 'bsn_bdd.egg-info/SOURCES.txt'
+[1.511s] reading manifest file 'bsn_bdd.egg-info/SOURCES.txt'
+[1.511s] writing manifest file 'bsn_bdd.egg-info/SOURCES.txt'
+[1.520s] running build_ext
+[1.529s] Creating /home/gabri/projetos/bdd/bsn2/install/bsn_bdd/lib/python3.12/site-packages/bsn-bdd.egg-link (link to .)
+[1.530s] 
+[1.530s] Installed /home/gabri/projetos/bdd/bsn2/build/bsn_bdd
+[1.530s] running symlink_data
+[1.530s] creating /home/gabri/projetos/bdd/bsn2/install/bsn_bdd/share/ament_index
+[1.530s] creating /home/gabri/projetos/bdd/bsn2/install/bsn_bdd/share/ament_index/resource_index
+[1.530s] creating /home/gabri/projetos/bdd/bsn2/install/bsn_bdd/share/ament_index/resource_index/packages
+[1.531s] symbolically linking /home/gabri/projetos/bdd/bsn2/build/bsn_bdd/resource/bsn_bdd -> /home/gabri/projetos/bdd/bsn2/install/bsn_bdd/share/ament_index/resource_index/packages
+[1.531s] symbolically linking /home/gabri/projetos/bdd/bsn2/build/bsn_bdd/package.xml -> /home/gabri/projetos/bdd/bsn2/install/bsn_bdd/share/bsn_bdd
+[1.548s] Invoked command in '/home/gabri/projetos/bdd/bsn2/build/bsn_bdd' returned '0': AMENT_PREFIX_PATH=/home/gabri/projetos/bdd/bsn2/install/central_hub:/home/gabri/projetos/bdd/bsn2/install/shared_components:/home/gabri/projetos/bdd/bsn2/install/system_monitor:/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/gabri/projetos/bdd/bsn2/build/bsn_bdd/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gabri/projetos/bdd/bsn2/install/bsn_bdd/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/build/central_hub:/home/gabri/projetos/bdd/bsn2/install/central_hub/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/build/shared_components:/home/gabri/projetos/bdd/bsn2/install/shared_components/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/build/system_monitor:/home/gabri/projetos/bdd/bsn2/install/system_monitor/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/gabri/projetos/bdd/bsn2/build/bsn_bdd/build --no-deps symlink_data

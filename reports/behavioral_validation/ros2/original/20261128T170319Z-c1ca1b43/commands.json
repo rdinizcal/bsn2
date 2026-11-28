@@ -1,0 +1,249 @@
+[
+  {
+    "argv": [
+      "/usr/bin/python3",
+      "-m",
+      "pytest",
+      "--collect-only",
+      "-q",
+      "steps"
+    ],
+    "cwd": "/home/gabri/projetos/bdd/bsn2/features",
+    "log": "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/ros2/original/20261128T170319Z-c1ca1b43/native/collect.log",
+    "started_at": "2026-11-28T17:03:19.833197+00:00",
+    "timeout_s": 60,
+    "returncode": 0,
+    "ended_at": "2026-11-28T17:03:20.297613+00:00",
+    "duration_s": 0.46440160000202013
+  },
+  {
+    "argv": [
+      "/usr/bin/python3",
+      "-c",
+      "import socket; s=socket.socket(socket.AF_INET,socket.SOCK_DGRAM); s.bind(('127.0.0.1',0)); print(s.getsockname())"
+    ],
+    "cwd": "/home/gabri/projetos/bdd/bsn2",
+    "log": "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/ros2/original/20261128T170319Z-c1ca1b43/native/dds-preflight.log",
+    "started_at": "2026-11-28T17:03:20.298153+00:00",
+    "timeout_s": 60,
+    "returncode": 0,
+    "ended_at": "2026-11-28T17:03:20.313761+00:00",
+    "duration_s": 0.015588337999361102
+  },
+  {
+    "argv": [
+      "/usr/bin/python3",
+      "-m",
+      "pytest",
+      "-s",
+      "-vv",
+      "-rA",
+      "-o",
+      "junit_logging=all",
+      "--junitxml",
+      "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/ros2/original/20261128T170319Z-c1ca1b43/native/BDD03/junit.xml",
+      "test/test_check_bsn_bdd.py"
+    ],
+    "cwd": "/home/gabri/projetos/bdd/bsn2/features",
+    "log": "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/ros2/original/20261128T170319Z-c1ca1b43/native/BDD03/launch.log",
+    "started_at": "2026-11-28T17:03:20.314788+00:00",
+    "timeout_s": 660,
+    "returncode": 0,
+    "ended_at": "2026-11-28T17:05:35.474227+00:00",
+    "duration_s": 121.83749195100245
+  },
+  {
+    "argv": [
+      "ros2",
+      "daemon",
+      "stop"
+    ],
+    "cwd": "/home/gabri/projetos/bdd/bsn2",
+    "log": "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/ros2/original/20261128T170319Z-c1ca1b43/native/BDD03/daemon-stop.log",
+    "started_at": "2026-11-28T17:05:35.475859+00:00",
+    "timeout_s": 60,
+    "returncode": 0,
+    "ended_at": "2026-11-28T17:05:35.841730+00:00",
+    "duration_s": 0.36560470699623693
+  },
+  {
+    "argv": [
+      "/usr/bin/python3",
+      "-m",
+      "pytest",
+      "-s",
+      "-vv",
+      "-rA",
+      "-o",
+      "junit_logging=all",
+      "--junitxml",
+      "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/ros2/original/20261128T170319Z-c1ca1b43/native/BDD04/junit.xml",
+      "test/test_check_bsn_bdd.py"
+    ],
+    "cwd": "/home/gabri/projetos/bdd/bsn2/features",
+    "log": "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/ros2/original/20261128T170319Z-c1ca1b43/native/BDD04/launch.log",
+    "started_at": "2026-11-28T17:05:35.842721+00:00",
+    "timeout_s": 660,
+    "returncode": 0,
+    "ended_at": "2026-11-28T17:07:45.468500+00:00",
+    "duration_s": 116.27660773200478
+  },
+  {
+    "argv": [
+      "ros2",
+      "daemon",
+      "stop"
+    ],
+    "cwd": "/home/gabri/projetos/bdd/bsn2",
+    "log": "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/ros2/original/20261128T170319Z-c1ca1b43/native/BDD04/daemon-stop.log",
+    "started_at": "2026-11-28T17:07:45.469307+00:00",
+    "timeout_s": 60,
+    "returncode": 0,
+    "ended_at": "2026-11-28T17:07:45.783660+00:00",
+    "duration_s": 0.31434534300205996
+  },
+  {
+    "argv": [
+      "/usr/bin/python3",
+      "-m",
+      "pytest",
+      "-s",
+      "-vv",
+      "-rA",
+      "-o",
+      "junit_logging=all",
+      "--junitxml",
+      "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/ros2/original/20261128T170319Z-c1ca1b43/native/BDD05/junit.xml",
+      "test/test_check_bsn_bdd.py"
+    ],
+    "cwd": "/home/gabri/projetos/bdd/bsn2/features",
+    "log": "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/ros2/original/20261128T170319Z-c1ca1b43/native/BDD05/launch.log",
+    "started_at": "2026-11-28T17:07:45.785347+00:00",
+    "timeout_s": 660,
+    "returncode": 0,
+    "ended_at": "2026-11-28T17:08:47.154227+00:00",
+    "duration_s": 54.7107045179946
+  },
+  {
+    "argv": [
+      "ros2",
+      "daemon",
+      "stop"
+    ],
+    "cwd": "/home/gabri/projetos/bdd/bsn2",
+    "log": "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/ros2/original/20261128T170319Z-c1ca1b43/native/BDD05/daemon-stop.log",
+    "started_at": "2026-11-28T17:08:47.154959+00:00",
+    "timeout_s": 60,
+    "returncode": 0,
+    "ended_at": "2026-11-28T17:08:47.469231+00:00",
+    "duration_s": 0.3142557389946887
+  },
+  {
+    "argv": [
+      "/usr/bin/python3",
+      "-m",
+      "pytest",
+      "-s",
+      "-vv",
+      "-rA",
+      "-o",
+      "junit_logging=all",
+      "--junitxml",
+      "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/ros2/original/20261128T170319Z-c1ca1b43/native/BDD08/junit.xml",
+      "test/test_health_status_bdd.py"
+    ],
+    "cwd": "/home/gabri/projetos/bdd/bsn2/features",
+    "log": "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/ros2/original/20261128T170319Z-c1ca1b43/native/BDD08/launch.log",
+    "started_at": "2026-11-28T17:08:47.470249+00:00",
+    "timeout_s": 660,
+    "returncode": 0,
+    "ended_at": "2026-11-28T17:09:54.856469+00:00",
+    "duration_s": 60.72838912800216
+  },
+  {
+    "argv": [
+      "ros2",
+      "daemon",
+      "stop"
+    ],
+    "cwd": "/home/gabri/projetos/bdd/bsn2",
+    "log": "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/ros2/original/20261128T170319Z-c1ca1b43/native/BDD08/daemon-stop.log",
+    "started_at": "2026-11-28T17:09:54.857032+00:00",
+    "timeout_s": 60,
+    "returncode": 0,
+    "ended_at": "2026-11-28T17:09:55.171427+00:00",
+    "duration_s": 0.3144379100049264
+  },
+  {
+    "argv": [
+      "/usr/bin/python3",
+      "-m",
+      "pytest",
+      "-s",
+      "-vv",
+      "-rA",
+      "-o",
+      "junit_logging=all",
+      "--junitxml",
+      "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/ros2/original/20261128T170319Z-c1ca1b43/native/BDD09/junit.xml",
+      "test/test_health_status_bdd.py"
+    ],
+    "cwd": "/home/gabri/projetos/bdd/bsn2/features",
+    "log": "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/ros2/original/20261128T170319Z-c1ca1b43/native/BDD09/launch.log",
+    "started_at": "2026-11-28T17:09:55.172522+00:00",
+    "timeout_s": 660,
+    "returncode": 0,
+    "ended_at": "2026-11-28T17:10:52.813478+00:00",
+    "duration_s": 50.958214607002446
+  },
+  {
+    "argv": [
+      "ros2",
+      "daemon",
+      "stop"
+    ],
+    "cwd": "/home/gabri/projetos/bdd/bsn2",
+    "log": "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/ros2/original/20261128T170319Z-c1ca1b43/native/BDD09/daemon-stop.log",
+    "started_at": "2026-11-28T17:10:52.815149+00:00",
+    "timeout_s": 60,
+    "returncode": 0,
+    "ended_at": "2026-11-28T17:10:53.179915+00:00",
+    "duration_s": 0.3647404750008718
+  },
+  {
+    "argv": [
+      "/usr/bin/python3",
+      "-m",
+      "pytest",
+      "-s",
+      "-vv",
+      "-rA",
+      "-o",
+      "junit_logging=all",
+      "--junitxml",
+      "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/ros2/original/20261128T170319Z-c1ca1b43/native/BDD15/junit.xml",
+      "test/test_managing_system_bdd.py"
+    ],
+    "cwd": "/home/gabri/projetos/bdd/bsn2/features",
+    "log": "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/ros2/original/20261128T170319Z-c1ca1b43/native/BDD15/launch.log",
+    "started_at": "2026-11-28T17:10:53.181740+00:00",
+    "timeout_s": 660,
+    "returncode": 0,
+    "ended_at": "2026-11-28T17:11:58.833788+00:00",
+    "duration_s": 58.99370107999857
+  },
+  {
+    "argv": [
+      "ros2",
+      "daemon",
+      "stop"
+    ],
+    "cwd": "/home/gabri/projetos/bdd/bsn2",
+    "log": "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/ros2/original/20261128T170319Z-c1ca1b43/native/BDD15/daemon-stop.log",
+    "started_at": "2026-11-28T17:11:58.836038+00:00",
+    "timeout_s": 60,
+    "returncode": 0,
+    "ended_at": "2026-11-28T17:11:59.201490+00:00",
+    "duration_s": 0.3654308589975699
+  }
+]

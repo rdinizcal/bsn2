@@ -1,0 +1,2 @@
+# Preserve native bytes, including the CRLF produced by launch's emulated TTY.
+**/native/** -text -diff

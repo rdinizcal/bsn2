@@ -1,0 +1,22 @@
+[1.285s] Invoking command in '/home/gabri/projetos/bdd/bsn2/build/shared_components': AMENT_PREFIX_PATH=/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/gabri/projetos/bdd/bsn2/build/shared_components/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gabri/projetos/bdd/bsn2/install/shared_components/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/gabri/projetos/bdd/bsn2/build/shared_components/build --no-deps symlink_data
+[1.513s] running develop
+[1.629s] running egg_info
+[1.629s] creating shared_components.egg-info
+[1.641s] writing shared_components.egg-info/PKG-INFO
+[1.641s] writing dependency_links to shared_components.egg-info/dependency_links.txt
+[1.641s] writing requirements to shared_components.egg-info/requires.txt
+[1.642s] writing top-level names to shared_components.egg-info/top_level.txt
+[1.642s] writing manifest file 'shared_components.egg-info/SOURCES.txt'
+[1.665s] reading manifest file 'shared_components.egg-info/SOURCES.txt'
+[1.665s] writing manifest file 'shared_components.egg-info/SOURCES.txt'
+[1.677s] running build_ext
+[1.678s] Creating /home/gabri/projetos/bdd/bsn2/install/shared_components/lib/python3.12/site-packages/shared-components.egg-link (link to .)
+[1.678s] 
+[1.678s] Installed /home/gabri/projetos/bdd/bsn2/build/shared_components
+[1.678s] running symlink_data
+[1.678s] creating /home/gabri/projetos/bdd/bsn2/install/shared_components/share/ament_index
+[1.678s] creating /home/gabri/projetos/bdd/bsn2/install/shared_components/share/ament_index/resource_index
+[1.679s] creating /home/gabri/projetos/bdd/bsn2/install/shared_components/share/ament_index/resource_index/packages
+[1.679s] symbolically linking /home/gabri/projetos/bdd/bsn2/build/shared_components/resource/shared_components -> /home/gabri/projetos/bdd/bsn2/install/shared_components/share/ament_index/resource_index/packages
+[1.679s] symbolically linking /home/gabri/projetos/bdd/bsn2/build/shared_components/package.xml -> /home/gabri/projetos/bdd/bsn2/install/shared_components/share/shared_components
+[1.712s] Invoked command in '/home/gabri/projetos/bdd/bsn2/build/shared_components' returned '0': AMENT_PREFIX_PATH=/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/gabri/projetos/bdd/bsn2/build/shared_components/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gabri/projetos/bdd/bsn2/install/shared_components/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/gabri/projetos/bdd/bsn2/build/shared_components/build --no-deps symlink_data

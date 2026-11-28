@@ -1,0 +1,33 @@
+[1.408s] Invoking command in '/home/gabri/projetos/bdd/bsn2/build/sensor': AMENT_PREFIX_PATH=/home/gabri/projetos/bdd/bsn2/install/system_monitor:/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/gabri/projetos/bdd/bsn2/build/sensor/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gabri/projetos/bdd/bsn2/install/sensor/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/build/system_monitor:/home/gabri/projetos/bdd/bsn2/install/system_monitor/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/gabri/projetos/bdd/bsn2/build/sensor/build --no-deps symlink_data
+[1.624s] running develop
+[1.781s] running egg_info
+[1.782s] creating sensor.egg-info
+[1.804s] writing sensor.egg-info/PKG-INFO
+[1.804s] writing dependency_links to sensor.egg-info/dependency_links.txt
+[1.805s] writing entry points to sensor.egg-info/entry_points.txt
+[1.805s] writing requirements to sensor.egg-info/requires.txt
+[1.805s] writing top-level names to sensor.egg-info/top_level.txt
+[1.805s] writing manifest file 'sensor.egg-info/SOURCES.txt'
+[1.834s] reading manifest file 'sensor.egg-info/SOURCES.txt'
+[1.835s] writing manifest file 'sensor.egg-info/SOURCES.txt'
+[1.846s] running build_ext
+[1.846s] Creating /home/gabri/projetos/bdd/bsn2/install/sensor/lib/python3.12/site-packages/sensor.egg-link (link to .)
+[1.846s] Installing sensor script to /home/gabri/projetos/bdd/bsn2/install/sensor/lib/sensor
+[1.847s] 
+[1.847s] Installed /home/gabri/projetos/bdd/bsn2/build/sensor
+[1.847s] running symlink_data
+[1.847s] creating /home/gabri/projetos/bdd/bsn2/install/sensor/share/ament_index
+[1.847s] creating /home/gabri/projetos/bdd/bsn2/install/sensor/share/ament_index/resource_index
+[1.847s] creating /home/gabri/projetos/bdd/bsn2/install/sensor/share/ament_index/resource_index/packages
+[1.848s] symbolically linking /home/gabri/projetos/bdd/bsn2/build/sensor/resource/sensor -> /home/gabri/projetos/bdd/bsn2/install/sensor/share/ament_index/resource_index/packages
+[1.848s] symbolically linking /home/gabri/projetos/bdd/bsn2/build/sensor/package.xml -> /home/gabri/projetos/bdd/bsn2/install/sensor/share/sensor
+[1.848s] creating /home/gabri/projetos/bdd/bsn2/install/sensor/share/sensor/launch
+[1.848s] symbolically linking /home/gabri/projetos/bdd/bsn2/build/sensor/launch/sensor_testing_launch.py -> /home/gabri/projetos/bdd/bsn2/install/sensor/share/sensor/launch
+[1.849s] creating /home/gabri/projetos/bdd/bsn2/install/sensor/share/sensor/config
+[1.849s] symbolically linking /home/gabri/projetos/bdd/bsn2/build/sensor/config/glucosemeter.yaml -> /home/gabri/projetos/bdd/bsn2/install/sensor/share/sensor/config
+[1.849s] symbolically linking /home/gabri/projetos/bdd/bsn2/build/sensor/config/abpd.yaml -> /home/gabri/projetos/bdd/bsn2/install/sensor/share/sensor/config
+[1.849s] symbolically linking /home/gabri/projetos/bdd/bsn2/build/sensor/config/oximeter.yaml -> /home/gabri/projetos/bdd/bsn2/install/sensor/share/sensor/config
+[1.850s] symbolically linking /home/gabri/projetos/bdd/bsn2/build/sensor/config/ecg.yaml -> /home/gabri/projetos/bdd/bsn2/install/sensor/share/sensor/config
+[1.850s] symbolically linking /home/gabri/projetos/bdd/bsn2/build/sensor/config/abps.yaml -> /home/gabri/projetos/bdd/bsn2/install/sensor/share/sensor/config
+[1.850s] symbolically linking /home/gabri/projetos/bdd/bsn2/build/sensor/config/thermometer.yaml -> /home/gabri/projetos/bdd/bsn2/install/sensor/share/sensor/config
+[1.872s] Invoked command in '/home/gabri/projetos/bdd/bsn2/build/sensor' returned '0': AMENT_PREFIX_PATH=/home/gabri/projetos/bdd/bsn2/install/system_monitor:/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/gabri/projetos/bdd/bsn2/build/sensor/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gabri/projetos/bdd/bsn2/install/sensor/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/build/system_monitor:/home/gabri/projetos/bdd/bsn2/install/system_monitor/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/gabri/projetos/bdd/bsn2/build/sensor/build --no-deps symlink_data

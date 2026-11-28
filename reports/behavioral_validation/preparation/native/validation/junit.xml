@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites><testsuite name="pytest" errors="0" failures="0" skipped="0" tests="29" time="0.553" timestamp="2026-11-28T14:16:07.183131" hostname="gabripc"><testcase classname="tools.behavioral_validation.test_oracles" name="test_transition_matches_value_after_publication_across_seconds" time="0.000"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tools.behavioral_validation.test_oracles" name="test_intersection_or_stale_values_do_not_establish_a_transition[targets0]" time="0.000"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tools.behavioral_validation.test_oracles" name="test_intersection_or_stale_values_do_not_establish_a_transition[targets1]" time="0.000"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tools.behavioral_validation.test_oracles" name="test_intersection_or_stale_values_do_not_establish_a_transition[targets2]" time="0.000"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tools.behavioral_validation.test_oracles" name="test_intersection_or_stale_values_do_not_establish_a_transition[targets3]" time="0.000"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tools.behavioral_validation.test_oracles" name="test_constant_input_cannot_discriminate_new_output_from_retained_value" time="0.000"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tools.behavioral_validation.test_oracles" name="test_high_risk_is_matched_with_its_own_reading" time="0.000"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tools.behavioral_validation.test_oracles" name="test_silence_with_valid_input" time="0.000"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tools.behavioral_validation.test_oracles" name="test_silence_with_empty_or_invalid_input_is_inconclusive[messages0]" time="0.000"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tools.behavioral_validation.test_oracles" name="test_silence_with_empty_or_invalid_input_is_inconclusive[messages1]" time="0.000"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tools.behavioral_validation.test_oracles" name="test_silence_with_empty_or_invalid_input_is_inconclusive[messages2]" time="0.000"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tools.behavioral_validation.test_oracles" name="test_zero_filled_hub_output_is_still_an_output" time="0.000"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tools.behavioral_validation.test_oracles" name="test_health_status_is_a_finite_percentage[0-True]" time="0.000"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tools.behavioral_validation.test_oracles" name="test_health_status_is_a_finite_percentage[100-True]" time="0.000"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tools.behavioral_validation.test_oracles" name="test_health_status_is_a_finite_percentage[-1-False]" time="0.000"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tools.behavioral_validation.test_oracles" name="test_health_status_is_a_finite_percentage[101-False]" time="0.000"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tools.behavioral_validation.test_oracles" name="test_health_status_is_a_finite_percentage[nan-False]" time="0.000"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tools.behavioral_validation.test_oracles" name="test_health_status_is_a_finite_percentage[inf-False]" time="0.000"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tools.behavioral_validation.test_evidence" name="test_parameterized_junit_identity_preserves_spaces" time="0.000"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tools.behavioral_validation.test_evidence" name="test_native_outcomes[-PASS]" time="0.000"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tools.behavioral_validation.test_evidence" name="test_native_outcomes[&lt;error message=&quot;setup&quot;/&gt;-ERROR]" time="0.000"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tools.behavioral_validation.test_evidence" name="test_native_outcomes[&lt;failure message=&quot;mismatch&quot;/&gt;-FAIL]" time="0.000"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tools.behavioral_validation.test_evidence" name="test_native_outcomes[&lt;failure message=&quot;[XPASS(strict)] unexpected&quot;/&gt;-XPASS]" time="0.000"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tools.behavioral_validation.test_evidence" name="test_native_outcomes[&lt;skipped type=&quot;pytest.xfail&quot; message=&quot;known&quot;/&gt;-XFAIL]" time="0.000"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tools.behavioral_validation.test_evidence" name="test_native_outcomes[&lt;skipped type=&quot;pytest.skip&quot; message=&quot;skip&quot;/&gt;-SKIP]" time="0.000"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tools.behavioral_validation.test_evidence" name="test_nonstrict_xpass_uses_pytest_phase" time="0.000"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tools.behavioral_validation.test_evidence" name="test_timeout_and_missing_setup_are_not_behavior_passes" time="0.000"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tools.behavioral_validation.test_evidence" name="test_classification_distinguishes_oracle_violation_from_inconclusive_capture" time="0.000"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tools.behavioral_validation.test_evidence" name="test_native_coverage_combines_complementary_branches_and_retains_profiles" time="0.518"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase></testsuite></testsuites>

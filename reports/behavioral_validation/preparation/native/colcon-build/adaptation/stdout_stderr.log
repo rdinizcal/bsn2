@@ -1,0 +1,36 @@
+running develop
+running egg_info
+creating adaptation.egg-info
+writing adaptation.egg-info/PKG-INFO
+writing dependency_links to adaptation.egg-info/dependency_links.txt
+writing entry points to adaptation.egg-info/entry_points.txt
+writing requirements to adaptation.egg-info/requires.txt
+writing top-level names to adaptation.egg-info/top_level.txt
+writing manifest file 'adaptation.egg-info/SOURCES.txt'
+reading manifest file 'adaptation.egg-info/SOURCES.txt'
+writing manifest file 'adaptation.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/gabri/projetos/bdd/bsn2/install/adaptation/lib/python3.12/site-packages/adaptation.egg-link (link to .)
+Installing data_access script to /home/gabri/projetos/bdd/bsn2/install/adaptation/lib/adaptation
+Installing enactor script to /home/gabri/projetos/bdd/bsn2/install/adaptation/lib/adaptation
+Installing reli_engine script to /home/gabri/projetos/bdd/bsn2/install/adaptation/lib/adaptation
+
+Installed /home/gabri/projetos/bdd/bsn2/build/adaptation
+running symlink_data
+creating /home/gabri/projetos/bdd/bsn2/install/adaptation/share/ament_index
+creating /home/gabri/projetos/bdd/bsn2/install/adaptation/share/ament_index/resource_index
+creating /home/gabri/projetos/bdd/bsn2/install/adaptation/share/ament_index/resource_index/packages
+symbolically linking /home/gabri/projetos/bdd/bsn2/build/adaptation/resource/adaptation -> /home/gabri/projetos/bdd/bsn2/install/adaptation/share/ament_index/resource_index/packages
+symbolically linking /home/gabri/projetos/bdd/bsn2/build/adaptation/package.xml -> /home/gabri/projetos/bdd/bsn2/install/adaptation/share/adaptation
+creating /home/gabri/projetos/bdd/bsn2/install/adaptation/share/adaptation/config
+symbolically linking /home/gabri/projetos/bdd/bsn2/build/adaptation/config/enactor.yaml -> /home/gabri/projetos/bdd/bsn2/install/adaptation/share/adaptation/config
+symbolically linking /home/gabri/projetos/bdd/bsn2/build/adaptation/config/param_adapter.yaml -> /home/gabri/projetos/bdd/bsn2/install/adaptation/share/adaptation/config
+symbolically linking /home/gabri/projetos/bdd/bsn2/build/adaptation/config/data_access.yaml -> /home/gabri/projetos/bdd/bsn2/install/adaptation/share/adaptation/config
+symbolically linking /home/gabri/projetos/bdd/bsn2/build/adaptation/config/cost_engine.yaml -> /home/gabri/projetos/bdd/bsn2/install/adaptation/share/adaptation/config
+symbolically linking /home/gabri/projetos/bdd/bsn2/build/adaptation/config/reli_engine.yaml -> /home/gabri/projetos/bdd/bsn2/install/adaptation/share/adaptation/config
+creating /home/gabri/projetos/bdd/bsn2/install/adaptation/share/adaptation/resource
+creating /home/gabri/projetos/bdd/bsn2/install/adaptation/share/adaptation/resource/model
+symbolically linking /home/gabri/projetos/bdd/bsn2/build/adaptation/resource/model/param.zip -> /home/gabri/projetos/bdd/bsn2/install/adaptation/share/adaptation/resource/model
+symbolically linking /home/gabri/projetos/bdd/bsn2/build/adaptation/resource/model/cost.formula -> /home/gabri/projetos/bdd/bsn2/install/adaptation/share/adaptation/resource/model
+symbolically linking /home/gabri/projetos/bdd/bsn2/build/adaptation/resource/model/goalModel.json -> /home/gabri/projetos/bdd/bsn2/install/adaptation/share/adaptation/resource/model
+symbolically linking /home/gabri/projetos/bdd/bsn2/build/adaptation/resource/model/reliability.formula -> /home/gabri/projetos/bdd/bsn2/install/adaptation/share/adaptation/resource/model

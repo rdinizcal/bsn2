@@ -1,0 +1,25 @@
+steps/test_check_bsn.py::test_the_central_hub_receives_the_vital_sign_reading_reported_by_a_body_sensor_bsnp08[the oximeter]
+steps/test_check_bsn.py::test_the_central_hub_receives_the_vital_sign_reading_reported_by_a_body_sensor_bsnp08[the ECG sensor]
+steps/test_check_bsn.py::test_the_central_hub_receives_the_vital_sign_reading_reported_by_a_body_sensor_bsnp08[the thermometer]
+steps/test_check_bsn.py::test_the_central_hub_receives_the_vital_sign_reading_reported_by_a_body_sensor_bsnp08[the SBP sensor]
+steps/test_check_bsn.py::test_the_central_hub_receives_the_vital_sign_reading_reported_by_a_body_sensor_bsnp08[the DBP sensor]
+steps/test_check_bsn.py::test_the_central_hub_receives_the_vital_sign_reading_reported_by_a_body_sensor_bsnp08[the glucometer]
+steps/test_check_bsn.py::test_the_central_hub_classifies_a_vital_sign_reading_outside_the_normal_range_as_high_risk_bsnp08
+steps/test_check_bsn.py::test_no_patient_risk_level_is_reported_while_the_central_hub_is_unavailable_bsnp08
+steps/test_health_status.py::test_a_patient_health_status_is_available_after_a_sensor_reports_a_reading_bsnp10
+steps/test_health_status.py::test_no_patient_health_status_is_produced_when_the_central_hub_cannot_process_a_reading_bsnp10
+
+==================================== ERRORS ====================================
+________________ ERROR collecting steps/test_managing_system.py ________________
+ImportError while importing test module '/home/gabri/projetos/bdd/bsn2/features/steps/test_managing_system.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+steps/test_managing_system.py:28: in <module>
+    from bsn_interfaces.msg import AdaptationCommand, Persist  # noqa: E402
+E   ModuleNotFoundError: No module named 'bsn_interfaces'
+=========================== short test summary info ============================
+ERROR steps/test_managing_system.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+10 tests collected, 1 error in 0.24s

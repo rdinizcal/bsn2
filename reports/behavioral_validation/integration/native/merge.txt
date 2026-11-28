@@ -1,0 +1,8 @@
+commit 4efc19bf1f8ba2c331e0457e469bb1f54af4b36b
+Merge: e06541e 46cba80
+Author:     gabrielbfranca <gabrielbfranca@gmail.com>
+AuthorDate: Sat Nov 28 13:55:22 2026 -0300
+Commit:     gabrielbfranca <gabrielbfranca@gmail.com>
+CommitDate: Sat Nov 28 13:55:22 2026 -0300
+
+    Merge remote-tracking branch 'richard/unit_tests' into metrics-bdd

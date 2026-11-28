@@ -1,0 +1,31 @@
+running develop
+running egg_info
+creating sensor.egg-info
+writing sensor.egg-info/PKG-INFO
+writing dependency_links to sensor.egg-info/dependency_links.txt
+writing entry points to sensor.egg-info/entry_points.txt
+writing requirements to sensor.egg-info/requires.txt
+writing top-level names to sensor.egg-info/top_level.txt
+writing manifest file 'sensor.egg-info/SOURCES.txt'
+reading manifest file 'sensor.egg-info/SOURCES.txt'
+writing manifest file 'sensor.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/gabri/projetos/bdd/bsn2/install/sensor/lib/python3.12/site-packages/sensor.egg-link (link to .)
+Installing sensor script to /home/gabri/projetos/bdd/bsn2/install/sensor/lib/sensor
+
+Installed /home/gabri/projetos/bdd/bsn2/build/sensor
+running symlink_data
+creating /home/gabri/projetos/bdd/bsn2/install/sensor/share/ament_index
+creating /home/gabri/projetos/bdd/bsn2/install/sensor/share/ament_index/resource_index
+creating /home/gabri/projetos/bdd/bsn2/install/sensor/share/ament_index/resource_index/packages
+symbolically linking /home/gabri/projetos/bdd/bsn2/build/sensor/resource/sensor -> /home/gabri/projetos/bdd/bsn2/install/sensor/share/ament_index/resource_index/packages
+symbolically linking /home/gabri/projetos/bdd/bsn2/build/sensor/package.xml -> /home/gabri/projetos/bdd/bsn2/install/sensor/share/sensor
+creating /home/gabri/projetos/bdd/bsn2/install/sensor/share/sensor/launch
+symbolically linking /home/gabri/projetos/bdd/bsn2/build/sensor/launch/sensor_testing_launch.py -> /home/gabri/projetos/bdd/bsn2/install/sensor/share/sensor/launch
+creating /home/gabri/projetos/bdd/bsn2/install/sensor/share/sensor/config
+symbolically linking /home/gabri/projetos/bdd/bsn2/build/sensor/config/glucosemeter.yaml -> /home/gabri/projetos/bdd/bsn2/install/sensor/share/sensor/config
+symbolically linking /home/gabri/projetos/bdd/bsn2/build/sensor/config/abpd.yaml -> /home/gabri/projetos/bdd/bsn2/install/sensor/share/sensor/config
+symbolically linking /home/gabri/projetos/bdd/bsn2/build/sensor/config/oximeter.yaml -> /home/gabri/projetos/bdd/bsn2/install/sensor/share/sensor/config
+symbolically linking /home/gabri/projetos/bdd/bsn2/build/sensor/config/ecg.yaml -> /home/gabri/projetos/bdd/bsn2/install/sensor/share/sensor/config
+symbolically linking /home/gabri/projetos/bdd/bsn2/build/sensor/config/abps.yaml -> /home/gabri/projetos/bdd/bsn2/install/sensor/share/sensor/config
+symbolically linking /home/gabri/projetos/bdd/bsn2/build/sensor/config/thermometer.yaml -> /home/gabri/projetos/bdd/bsn2/install/sensor/share/sensor/config

@@ -1,0 +1,20 @@
+running develop
+running egg_info
+creating bsn_bdd.egg-info
+writing bsn_bdd.egg-info/PKG-INFO
+writing dependency_links to bsn_bdd.egg-info/dependency_links.txt
+writing requirements to bsn_bdd.egg-info/requires.txt
+writing top-level names to bsn_bdd.egg-info/top_level.txt
+writing manifest file 'bsn_bdd.egg-info/SOURCES.txt'
+reading manifest file 'bsn_bdd.egg-info/SOURCES.txt'
+writing manifest file 'bsn_bdd.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/gabri/projetos/bdd/bsn2/install/bsn_bdd/lib/python3.12/site-packages/bsn-bdd.egg-link (link to .)
+
+Installed /home/gabri/projetos/bdd/bsn2/build/bsn_bdd
+running symlink_data
+creating /home/gabri/projetos/bdd/bsn2/install/bsn_bdd/share/ament_index
+creating /home/gabri/projetos/bdd/bsn2/install/bsn_bdd/share/ament_index/resource_index
+creating /home/gabri/projetos/bdd/bsn2/install/bsn_bdd/share/ament_index/resource_index/packages
+symbolically linking /home/gabri/projetos/bdd/bsn2/build/bsn_bdd/resource/bsn_bdd -> /home/gabri/projetos/bdd/bsn2/install/bsn_bdd/share/ament_index/resource_index/packages
+symbolically linking /home/gabri/projetos/bdd/bsn2/build/bsn_bdd/package.xml -> /home/gabri/projetos/bdd/bsn2/install/bsn_bdd/share/bsn_bdd

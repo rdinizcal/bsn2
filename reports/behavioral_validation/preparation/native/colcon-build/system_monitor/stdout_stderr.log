@@ -1,0 +1,26 @@
+running develop
+running egg_info
+creating system_monitor.egg-info
+writing system_monitor.egg-info/PKG-INFO
+writing dependency_links to system_monitor.egg-info/dependency_links.txt
+writing entry points to system_monitor.egg-info/entry_points.txt
+writing requirements to system_monitor.egg-info/requires.txt
+writing top-level names to system_monitor.egg-info/top_level.txt
+writing manifest file 'system_monitor.egg-info/SOURCES.txt'
+reading manifest file 'system_monitor.egg-info/SOURCES.txt'
+writing manifest file 'system_monitor.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/gabri/projetos/bdd/bsn2/install/system_monitor/lib/python3.12/site-packages/system-monitor.egg-link (link to .)
+Installing logger script to /home/gabri/projetos/bdd/bsn2/install/system_monitor/lib/system_monitor
+Installing param_adapter script to /home/gabri/projetos/bdd/bsn2/install/system_monitor/lib/system_monitor
+Installing system_monitor script to /home/gabri/projetos/bdd/bsn2/install/system_monitor/lib/system_monitor
+
+Installed /home/gabri/projetos/bdd/bsn2/build/system_monitor
+running symlink_data
+creating /home/gabri/projetos/bdd/bsn2/install/system_monitor/share/ament_index
+creating /home/gabri/projetos/bdd/bsn2/install/system_monitor/share/ament_index/resource_index
+creating /home/gabri/projetos/bdd/bsn2/install/system_monitor/share/ament_index/resource_index/packages
+symbolically linking /home/gabri/projetos/bdd/bsn2/build/system_monitor/resource/system_monitor -> /home/gabri/projetos/bdd/bsn2/install/system_monitor/share/ament_index/resource_index/packages
+creating /home/gabri/projetos/bdd/bsn2/install/system_monitor/share/system_monitor/config
+symbolically linking /home/gabri/projetos/bdd/bsn2/build/system_monitor/config/monitor_config.yaml -> /home/gabri/projetos/bdd/bsn2/install/system_monitor/share/system_monitor/config
+symbolically linking /home/gabri/projetos/bdd/bsn2/build/system_monitor/package.xml -> /home/gabri/projetos/bdd/bsn2/install/system_monitor/share/system_monitor

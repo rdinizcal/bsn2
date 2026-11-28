@@ -1,0 +1,23 @@
+{
+  "run": "reports/behavioral_validation/ros2/original/20261128T170319Z-c1ca1b43",
+  "native_hash_inventory": "ffd1796d969f9930051b099a30f727ff60dc5dac6315f09fdc87d3faf9605c82",
+  "derived_at": "2026-11-28T17:16:07.155008+00:00",
+  "script_sha256": "ff4d8939aeb30398e6dcde0f9e6eb23ee7378b047eaac9d7cfc58fb84d2ab363",
+  "fields": [
+    "run",
+    "launch",
+    "bdd",
+    "contract",
+    "nodeid",
+    "case",
+    "outcome",
+    "category",
+    "duration_s",
+    "junit",
+    "observations",
+    "message"
+  ],
+  "junit_key": "testcase[@classname, @name]",
+  "duration_s": "sum of JUnit testcase.@time for the native case",
+  "categories": "JUnit + pytest observed phases/step errors + launch and process completion"
+}

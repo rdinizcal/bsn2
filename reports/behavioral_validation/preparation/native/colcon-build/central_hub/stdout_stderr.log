@@ -1,0 +1,32 @@
+running develop
+running egg_info
+creating central_hub.egg-info
+writing central_hub.egg-info/PKG-INFO
+writing dependency_links to central_hub.egg-info/dependency_links.txt
+writing entry points to central_hub.egg-info/entry_points.txt
+writing requirements to central_hub.egg-info/requires.txt
+writing top-level names to central_hub.egg-info/top_level.txt
+writing manifest file 'central_hub.egg-info/SOURCES.txt'
+reading manifest file 'central_hub.egg-info/SOURCES.txt'
+writing manifest file 'central_hub.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/gabri/projetos/bdd/bsn2/install/central_hub/lib/python3.12/site-packages/central-hub.egg-link (link to .)
+Installing emergency_detection script to /home/gabri/projetos/bdd/bsn2/install/central_hub/lib/central_hub
+
+Installed /home/gabri/projetos/bdd/bsn2/build/central_hub
+running symlink_data
+creating /home/gabri/projetos/bdd/bsn2/install/central_hub/share/ament_index
+creating /home/gabri/projetos/bdd/bsn2/install/central_hub/share/ament_index/resource_index
+creating /home/gabri/projetos/bdd/bsn2/install/central_hub/share/ament_index/resource_index/packages
+symbolically linking /home/gabri/projetos/bdd/bsn2/build/central_hub/resource/central_hub -> /home/gabri/projetos/bdd/bsn2/install/central_hub/share/ament_index/resource_index/packages
+symbolically linking /home/gabri/projetos/bdd/bsn2/build/central_hub/package.xml -> /home/gabri/projetos/bdd/bsn2/install/central_hub/share/central_hub
+creating /home/gabri/projetos/bdd/bsn2/install/central_hub/share/central_hub/launch
+symbolically linking /home/gabri/projetos/bdd/bsn2/build/central_hub/launch/high_frequency_launch.py -> /home/gabri/projetos/bdd/bsn2/install/central_hub/share/central_hub/launch
+symbolically linking /home/gabri/projetos/bdd/bsn2/build/central_hub/launch/emergency_detection_launch.py -> /home/gabri/projetos/bdd/bsn2/install/central_hub/share/central_hub/launch
+symbolically linking /home/gabri/projetos/bdd/bsn2/build/central_hub/launch/ED_no_adaptation_launch.py -> /home/gabri/projetos/bdd/bsn2/install/central_hub/share/central_hub/launch
+symbolically linking /home/gabri/projetos/bdd/bsn2/build/central_hub/launch/emergency_detection_simplified.launch.py -> /home/gabri/projetos/bdd/bsn2/install/central_hub/share/central_hub/launch
+symbolically linking /home/gabri/projetos/bdd/bsn2/build/central_hub/launch/patient_mock_launch.py -> /home/gabri/projetos/bdd/bsn2/install/central_hub/share/central_hub/launch
+symbolically linking /home/gabri/projetos/bdd/bsn2/build/central_hub/launch/central_hub_standalone_launch.py -> /home/gabri/projetos/bdd/bsn2/install/central_hub/share/central_hub/launch
+symbolically linking /home/gabri/projetos/bdd/bsn2/build/central_hub/launch/persistance_launch.py -> /home/gabri/projetos/bdd/bsn2/install/central_hub/share/central_hub/launch
+creating /home/gabri/projetos/bdd/bsn2/install/central_hub/share/central_hub/config
+symbolically linking /home/gabri/projetos/bdd/bsn2/build/central_hub/config/central_hub.yaml -> /home/gabri/projetos/bdd/bsn2/install/central_hub/share/central_hub/config

@@ -1,0 +1,20 @@
+running develop
+running egg_info
+creating shared_components.egg-info
+writing shared_components.egg-info/PKG-INFO
+writing dependency_links to shared_components.egg-info/dependency_links.txt
+writing requirements to shared_components.egg-info/requires.txt
+writing top-level names to shared_components.egg-info/top_level.txt
+writing manifest file 'shared_components.egg-info/SOURCES.txt'
+reading manifest file 'shared_components.egg-info/SOURCES.txt'
+writing manifest file 'shared_components.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/gabri/projetos/bdd/bsn2/install/shared_components/lib/python3.12/site-packages/shared-components.egg-link (link to .)
+
+Installed /home/gabri/projetos/bdd/bsn2/build/shared_components
+running symlink_data
+creating /home/gabri/projetos/bdd/bsn2/install/shared_components/share/ament_index
+creating /home/gabri/projetos/bdd/bsn2/install/shared_components/share/ament_index/resource_index
+creating /home/gabri/projetos/bdd/bsn2/install/shared_components/share/ament_index/resource_index/packages
+symbolically linking /home/gabri/projetos/bdd/bsn2/build/shared_components/resource/shared_components -> /home/gabri/projetos/bdd/bsn2/install/shared_components/share/ament_index/resource_index/packages
+symbolically linking /home/gabri/projetos/bdd/bsn2/build/shared_components/package.xml -> /home/gabri/projetos/bdd/bsn2/install/shared_components/share/shared_components

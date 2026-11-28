@@ -1,0 +1,30 @@
+[1.293s] Invoking command in '/home/gabri/projetos/bdd/bsn2/build/patient': AMENT_PREFIX_PATH=/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/gabri/projetos/bdd/bsn2/build/patient/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gabri/projetos/bdd/bsn2/install/patient/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/gabri/projetos/bdd/bsn2/build/patient/build --no-deps symlink_data
+[1.512s] running develop
+[1.636s] running egg_info
+[1.636s] creating patient.egg-info
+[1.646s] writing patient.egg-info/PKG-INFO
+[1.646s] writing dependency_links to patient.egg-info/dependency_links.txt
+[1.646s] writing entry points to patient.egg-info/entry_points.txt
+[1.646s] writing requirements to patient.egg-info/requires.txt
+[1.646s] writing top-level names to patient.egg-info/top_level.txt
+[1.647s] writing manifest file 'patient.egg-info/SOURCES.txt'
+[1.677s] reading manifest file 'patient.egg-info/SOURCES.txt'
+[1.677s] writing manifest file 'patient.egg-info/SOURCES.txt'
+[1.693s] running build_ext
+[1.693s] Creating /home/gabri/projetos/bdd/bsn2/install/patient/lib/python3.12/site-packages/patient.egg-link (link to .)
+[1.693s] Installing patient script to /home/gabri/projetos/bdd/bsn2/install/patient/lib/patient
+[1.695s] 
+[1.695s] Installed /home/gabri/projetos/bdd/bsn2/build/patient
+[1.695s] running symlink_data
+[1.695s] creating /home/gabri/projetos/bdd/bsn2/install/patient/share/ament_index
+[1.695s] creating /home/gabri/projetos/bdd/bsn2/install/patient/share/ament_index/resource_index
+[1.696s] creating /home/gabri/projetos/bdd/bsn2/install/patient/share/ament_index/resource_index/packages
+[1.696s] symbolically linking /home/gabri/projetos/bdd/bsn2/build/patient/resource/patient -> /home/gabri/projetos/bdd/bsn2/install/patient/share/ament_index/resource_index/packages
+[1.696s] symbolically linking /home/gabri/projetos/bdd/bsn2/build/patient/package.xml -> /home/gabri/projetos/bdd/bsn2/install/patient/share/patient
+[1.697s] creating /home/gabri/projetos/bdd/bsn2/install/patient/share/patient/launch
+[1.697s] symbolically linking /home/gabri/projetos/bdd/bsn2/build/patient/launch/patient_test_launch.py -> /home/gabri/projetos/bdd/bsn2/install/patient/share/patient/launch
+[1.697s] creating /home/gabri/projetos/bdd/bsn2/install/patient/share/patient/config
+[1.698s] symbolically linking /home/gabri/projetos/bdd/bsn2/build/patient/config/patient_test_params.yaml -> /home/gabri/projetos/bdd/bsn2/install/patient/share/patient/config
+[1.698s] symbolically linking /home/gabri/projetos/bdd/bsn2/build/patient/config/mock_patient.yaml -> /home/gabri/projetos/bdd/bsn2/install/patient/share/patient/config
+[1.699s] symbolically linking /home/gabri/projetos/bdd/bsn2/build/patient/config/patient_params.yaml -> /home/gabri/projetos/bdd/bsn2/install/patient/share/patient/config
+[1.758s] Invoked command in '/home/gabri/projetos/bdd/bsn2/build/patient' returned '0': AMENT_PREFIX_PATH=/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/gabri/projetos/bdd/bsn2/build/patient/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gabri/projetos/bdd/bsn2/install/patient/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/gabri/projetos/bdd/bsn2/build/patient/build --no-deps symlink_data

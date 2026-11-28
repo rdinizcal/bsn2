@@ -1,0 +1,28 @@
+running develop
+running egg_info
+creating patient.egg-info
+writing patient.egg-info/PKG-INFO
+writing dependency_links to patient.egg-info/dependency_links.txt
+writing entry points to patient.egg-info/entry_points.txt
+writing requirements to patient.egg-info/requires.txt
+writing top-level names to patient.egg-info/top_level.txt
+writing manifest file 'patient.egg-info/SOURCES.txt'
+reading manifest file 'patient.egg-info/SOURCES.txt'
+writing manifest file 'patient.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/gabri/projetos/bdd/bsn2/install/patient/lib/python3.12/site-packages/patient.egg-link (link to .)
+Installing patient script to /home/gabri/projetos/bdd/bsn2/install/patient/lib/patient
+
+Installed /home/gabri/projetos/bdd/bsn2/build/patient
+running symlink_data
+creating /home/gabri/projetos/bdd/bsn2/install/patient/share/ament_index
+creating /home/gabri/projetos/bdd/bsn2/install/patient/share/ament_index/resource_index
+creating /home/gabri/projetos/bdd/bsn2/install/patient/share/ament_index/resource_index/packages
+symbolically linking /home/gabri/projetos/bdd/bsn2/build/patient/resource/patient -> /home/gabri/projetos/bdd/bsn2/install/patient/share/ament_index/resource_index/packages
+symbolically linking /home/gabri/projetos/bdd/bsn2/build/patient/package.xml -> /home/gabri/projetos/bdd/bsn2/install/patient/share/patient
+creating /home/gabri/projetos/bdd/bsn2/install/patient/share/patient/launch
+symbolically linking /home/gabri/projetos/bdd/bsn2/build/patient/launch/patient_test_launch.py -> /home/gabri/projetos/bdd/bsn2/install/patient/share/patient/launch
+creating /home/gabri/projetos/bdd/bsn2/install/patient/share/patient/config
+symbolically linking /home/gabri/projetos/bdd/bsn2/build/patient/config/patient_test_params.yaml -> /home/gabri/projetos/bdd/bsn2/install/patient/share/patient/config
+symbolically linking /home/gabri/projetos/bdd/bsn2/build/patient/config/mock_patient.yaml -> /home/gabri/projetos/bdd/bsn2/install/patient/share/patient/config
+symbolically linking /home/gabri/projetos/bdd/bsn2/build/patient/config/patient_params.yaml -> /home/gabri/projetos/bdd/bsn2/install/patient/share/patient/config

@@ -1,0 +1,34 @@
+[1.051s] Invoking command in '/home/gabri/projetos/bdd/bsn2/build/central_hub': AMENT_PREFIX_PATH=/home/gabri/projetos/bdd/bsn2/install/shared_components:/home/gabri/projetos/bdd/bsn2/install/system_monitor:/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/gabri/projetos/bdd/bsn2/build/central_hub/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gabri/projetos/bdd/bsn2/install/central_hub/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/build/shared_components:/home/gabri/projetos/bdd/bsn2/install/shared_components/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/build/system_monitor:/home/gabri/projetos/bdd/bsn2/install/system_monitor/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/gabri/projetos/bdd/bsn2/build/central_hub/build --no-deps symlink_data
+[1.214s] running develop
+[1.303s] running egg_info
+[1.303s] creating central_hub.egg-info
+[1.311s] writing central_hub.egg-info/PKG-INFO
+[1.312s] writing dependency_links to central_hub.egg-info/dependency_links.txt
+[1.312s] writing entry points to central_hub.egg-info/entry_points.txt
+[1.312s] writing requirements to central_hub.egg-info/requires.txt
+[1.312s] writing top-level names to central_hub.egg-info/top_level.txt
+[1.312s] writing manifest file 'central_hub.egg-info/SOURCES.txt'
+[1.329s] reading manifest file 'central_hub.egg-info/SOURCES.txt'
+[1.330s] writing manifest file 'central_hub.egg-info/SOURCES.txt'
+[1.339s] running build_ext
+[1.339s] Creating /home/gabri/projetos/bdd/bsn2/install/central_hub/lib/python3.12/site-packages/central-hub.egg-link (link to .)
+[1.339s] Installing emergency_detection script to /home/gabri/projetos/bdd/bsn2/install/central_hub/lib/central_hub
+[1.340s] 
+[1.340s] Installed /home/gabri/projetos/bdd/bsn2/build/central_hub
+[1.340s] running symlink_data
+[1.340s] creating /home/gabri/projetos/bdd/bsn2/install/central_hub/share/ament_index
+[1.340s] creating /home/gabri/projetos/bdd/bsn2/install/central_hub/share/ament_index/resource_index
+[1.341s] creating /home/gabri/projetos/bdd/bsn2/install/central_hub/share/ament_index/resource_index/packages
+[1.341s] symbolically linking /home/gabri/projetos/bdd/bsn2/build/central_hub/resource/central_hub -> /home/gabri/projetos/bdd/bsn2/install/central_hub/share/ament_index/resource_index/packages
+[1.341s] symbolically linking /home/gabri/projetos/bdd/bsn2/build/central_hub/package.xml -> /home/gabri/projetos/bdd/bsn2/install/central_hub/share/central_hub
+[1.341s] creating /home/gabri/projetos/bdd/bsn2/install/central_hub/share/central_hub/launch
+[1.342s] symbolically linking /home/gabri/projetos/bdd/bsn2/build/central_hub/launch/high_frequency_launch.py -> /home/gabri/projetos/bdd/bsn2/install/central_hub/share/central_hub/launch
+[1.342s] symbolically linking /home/gabri/projetos/bdd/bsn2/build/central_hub/launch/emergency_detection_launch.py -> /home/gabri/projetos/bdd/bsn2/install/central_hub/share/central_hub/launch
+[1.343s] symbolically linking /home/gabri/projetos/bdd/bsn2/build/central_hub/launch/ED_no_adaptation_launch.py -> /home/gabri/projetos/bdd/bsn2/install/central_hub/share/central_hub/launch
+[1.343s] symbolically linking /home/gabri/projetos/bdd/bsn2/build/central_hub/launch/emergency_detection_simplified.launch.py -> /home/gabri/projetos/bdd/bsn2/install/central_hub/share/central_hub/launch
+[1.343s] symbolically linking /home/gabri/projetos/bdd/bsn2/build/central_hub/launch/patient_mock_launch.py -> /home/gabri/projetos/bdd/bsn2/install/central_hub/share/central_hub/launch
+[1.344s] symbolically linking /home/gabri/projetos/bdd/bsn2/build/central_hub/launch/central_hub_standalone_launch.py -> /home/gabri/projetos/bdd/bsn2/install/central_hub/share/central_hub/launch
+[1.344s] symbolically linking /home/gabri/projetos/bdd/bsn2/build/central_hub/launch/persistance_launch.py -> /home/gabri/projetos/bdd/bsn2/install/central_hub/share/central_hub/launch
+[1.344s] creating /home/gabri/projetos/bdd/bsn2/install/central_hub/share/central_hub/config
+[1.345s] symbolically linking /home/gabri/projetos/bdd/bsn2/build/central_hub/config/central_hub.yaml -> /home/gabri/projetos/bdd/bsn2/install/central_hub/share/central_hub/config
+[1.365s] Invoked command in '/home/gabri/projetos/bdd/bsn2/build/central_hub' returned '0': AMENT_PREFIX_PATH=/home/gabri/projetos/bdd/bsn2/install/shared_components:/home/gabri/projetos/bdd/bsn2/install/system_monitor:/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/gabri/projetos/bdd/bsn2/build/central_hub/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gabri/projetos/bdd/bsn2/install/central_hub/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/build/shared_components:/home/gabri/projetos/bdd/bsn2/install/shared_components/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/build/system_monitor:/home/gabri/projetos/bdd/bsn2/install/system_monitor/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/gabri/projetos/bdd/bsn2/build/central_hub/build --no-deps symlink_data

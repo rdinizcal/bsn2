@@ -1,0 +1,888 @@
+[0.155s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install', '--event-handlers', 'console_cohesion+']
+[0.155s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=12, event_handlers=['console_cohesion+'], ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7061f278a6c0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7061f28ad8b0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7061f28ad8b0>>, mixin_verb=('build',))
+[0.188s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.188s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.188s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.188s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.188s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.188s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.188s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/gabri/projetos/bdd/bsn2'
+[0.188s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.188s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.188s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.188s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.189s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.189s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.189s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.189s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.189s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(adaptation) by extensions ['ignore', 'ignore_ament_install']
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(adaptation) by extension 'ignore'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(adaptation) by extension 'ignore_ament_install'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(adaptation) by extensions ['colcon_pkg']
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(adaptation) by extension 'colcon_pkg'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(adaptation) by extensions ['colcon_meta']
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(adaptation) by extension 'colcon_meta'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(adaptation) by extensions ['ros']
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(adaptation) by extension 'ros'
+[0.212s] DEBUG:colcon.colcon_core.package_identification:Package 'adaptation' with type 'ros.ament_python' and name 'adaptation'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(bsn_interfaces) by extensions ['ignore', 'ignore_ament_install']
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(bsn_interfaces) by extension 'ignore'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(bsn_interfaces) by extension 'ignore_ament_install'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(bsn_interfaces) by extensions ['colcon_pkg']
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(bsn_interfaces) by extension 'colcon_pkg'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(bsn_interfaces) by extensions ['colcon_meta']
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(bsn_interfaces) by extension 'colcon_meta'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(bsn_interfaces) by extensions ['ros']
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(bsn_interfaces) by extension 'ros'
+[0.213s] DEBUG:colcon.colcon_core.package_identification:Package 'bsn_interfaces' with type 'ros.ament_cmake' and name 'bsn_interfaces'
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(central_hub) by extensions ['ignore', 'ignore_ament_install']
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(central_hub) by extension 'ignore'
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(central_hub) by extension 'ignore_ament_install'
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(central_hub) by extensions ['colcon_pkg']
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(central_hub) by extension 'colcon_pkg'
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(central_hub) by extensions ['colcon_meta']
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(central_hub) by extension 'colcon_meta'
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(central_hub) by extensions ['ros']
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(central_hub) by extension 'ros'
+[0.214s] DEBUG:colcon.colcon_core.package_identification:Package 'central_hub' with type 'ros.ament_python' and name 'central_hub'
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extensions ['ignore', 'ignore_ament_install']
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extension 'ignore'
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extension 'ignore_ament_install'
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extensions ['colcon_pkg']
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extension 'colcon_pkg'
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extensions ['colcon_meta']
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extension 'colcon_meta'
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extensions ['ros']
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extension 'ros'
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extensions ['cmake', 'python']
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extension 'cmake'
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extension 'python'
+[0.215s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extensions ['python_setup_py']
+[0.215s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extension 'python_setup_py'
+[0.215s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs) by extensions ['ignore', 'ignore_ament_install']
+[0.215s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs) by extension 'ignore'
+[0.215s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs) by extension 'ignore_ament_install'
+[0.215s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs) by extensions ['colcon_pkg']
+[0.215s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs) by extension 'colcon_pkg'
+[0.215s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs) by extensions ['colcon_meta']
+[0.215s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs) by extension 'colcon_meta'
+[0.215s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs) by extensions ['ros']
+[0.215s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs) by extension 'ros'
+[0.215s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs) by extensions ['cmake', 'python']
+[0.215s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs) by extension 'cmake'
+[0.215s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs) by extension 'python'
+[0.215s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs) by extensions ['python_setup_py']
+[0.215s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs) by extension 'python_setup_py'
+[0.215s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/adaptation) by extensions ['ignore', 'ignore_ament_install']
+[0.215s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/adaptation) by extension 'ignore'
+[0.216s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/adaptation) by extension 'ignore_ament_install'
+[0.216s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/adaptation) by extensions ['colcon_pkg']
+[0.216s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/adaptation) by extension 'colcon_pkg'
+[0.216s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/adaptation) by extensions ['colcon_meta']
+[0.216s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/adaptation) by extension 'colcon_meta'
+[0.216s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/adaptation) by extensions ['ros']
+[0.216s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/adaptation) by extension 'ros'
+[0.216s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/adaptation) by extensions ['cmake', 'python']
+[0.216s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/adaptation) by extension 'cmake'
+[0.216s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/adaptation) by extension 'python'
+[0.216s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/adaptation) by extensions ['python_setup_py']
+[0.216s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/adaptation) by extension 'python_setup_py'
+[0.216s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/adaptation/goal_model) by extensions ['ignore', 'ignore_ament_install']
+[0.216s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/adaptation/goal_model) by extension 'ignore'
+[0.216s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/adaptation/goal_model) by extension 'ignore_ament_install'
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/adaptation/goal_model) by extensions ['colcon_pkg']
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/adaptation/goal_model) by extension 'colcon_pkg'
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/adaptation/goal_model) by extensions ['colcon_meta']
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/adaptation/goal_model) by extension 'colcon_meta'
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/adaptation/goal_model) by extensions ['ros']
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/adaptation/goal_model) by extension 'ros'
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/adaptation/goal_model) by extensions ['cmake', 'python']
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/adaptation/goal_model) by extension 'cmake'
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/adaptation/goal_model) by extension 'python'
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/adaptation/goal_model) by extensions ['python_setup_py']
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/adaptation/goal_model) by extension 'python_setup_py'
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/adaptation/model) by extensions ['ignore', 'ignore_ament_install']
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/adaptation/model) by extension 'ignore'
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/adaptation/model) by extension 'ignore_ament_install'
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/adaptation/model) by extensions ['colcon_pkg']
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/adaptation/model) by extension 'colcon_pkg'
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/adaptation/model) by extensions ['colcon_meta']
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/adaptation/model) by extension 'colcon_meta'
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/adaptation/model) by extensions ['ros']
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/adaptation/model) by extension 'ros'
+[0.218s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/adaptation/model) by extensions ['cmake', 'python']
+[0.218s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/adaptation/model) by extension 'cmake'
+[0.218s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/adaptation/model) by extension 'python'
+[0.218s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/adaptation/model) by extensions ['python_setup_py']
+[0.218s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/adaptation/model) by extension 'python_setup_py'
+[0.218s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/central_hub) by extensions ['ignore', 'ignore_ament_install']
+[0.218s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/central_hub) by extension 'ignore'
+[0.218s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/central_hub) by extension 'ignore_ament_install'
+[0.218s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/central_hub) by extensions ['colcon_pkg']
+[0.218s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/central_hub) by extension 'colcon_pkg'
+[0.218s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/central_hub) by extensions ['colcon_meta']
+[0.218s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/central_hub) by extension 'colcon_meta'
+[0.218s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/central_hub) by extensions ['ros']
+[0.218s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/central_hub) by extension 'ros'
+[0.218s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/central_hub) by extensions ['cmake', 'python']
+[0.218s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/central_hub) by extension 'cmake'
+[0.218s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/central_hub) by extension 'python'
+[0.218s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/central_hub) by extensions ['python_setup_py']
+[0.218s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/central_hub) by extension 'python_setup_py'
+[0.218s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/central_hub/components) by extensions ['ignore', 'ignore_ament_install']
+[0.218s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/central_hub/components) by extension 'ignore'
+[0.218s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/central_hub/components) by extension 'ignore_ament_install'
+[0.219s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/central_hub/components) by extensions ['colcon_pkg']
+[0.219s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/central_hub/components) by extension 'colcon_pkg'
+[0.219s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/central_hub/components) by extensions ['colcon_meta']
+[0.219s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/central_hub/components) by extension 'colcon_meta'
+[0.219s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/central_hub/components) by extensions ['ros']
+[0.219s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/central_hub/components) by extension 'ros'
+[0.219s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/central_hub/components) by extensions ['cmake', 'python']
+[0.219s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/central_hub/components) by extension 'cmake'
+[0.219s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/central_hub/components) by extension 'python'
+[0.219s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/central_hub/components) by extensions ['python_setup_py']
+[0.219s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/central_hub/components) by extension 'python_setup_py'
+[0.219s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/central_hub/utils) by extensions ['ignore', 'ignore_ament_install']
+[0.219s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/central_hub/utils) by extension 'ignore'
+[0.219s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/central_hub/utils) by extension 'ignore_ament_install'
+[0.219s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/central_hub/utils) by extensions ['colcon_pkg']
+[0.219s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/central_hub/utils) by extension 'colcon_pkg'
+[0.219s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/central_hub/utils) by extensions ['colcon_meta']
+[0.219s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/central_hub/utils) by extension 'colcon_meta'
+[0.219s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/central_hub/utils) by extensions ['ros']
+[0.219s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/central_hub/utils) by extension 'ros'
+[0.219s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/central_hub/utils) by extensions ['cmake', 'python']
+[0.219s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/central_hub/utils) by extension 'cmake'
+[0.219s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/central_hub/utils) by extension 'python'
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/central_hub/utils) by extensions ['python_setup_py']
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/central_hub/utils) by extension 'python_setup_py'
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/patient) by extensions ['ignore', 'ignore_ament_install']
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/patient) by extension 'ignore'
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/patient) by extension 'ignore_ament_install'
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/patient) by extensions ['colcon_pkg']
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/patient) by extension 'colcon_pkg'
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/patient) by extensions ['colcon_meta']
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/patient) by extension 'colcon_meta'
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/patient) by extensions ['ros']
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/patient) by extension 'ros'
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/patient) by extensions ['cmake', 'python']
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/patient) by extension 'cmake'
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/patient) by extension 'python'
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/patient) by extensions ['python_setup_py']
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/patient) by extension 'python_setup_py'
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/sensor) by extensions ['ignore', 'ignore_ament_install']
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/sensor) by extension 'ignore'
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/sensor) by extension 'ignore_ament_install'
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/sensor) by extensions ['colcon_pkg']
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/sensor) by extension 'colcon_pkg'
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/sensor) by extensions ['colcon_meta']
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/sensor) by extension 'colcon_meta'
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/sensor) by extensions ['ros']
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/sensor) by extension 'ros'
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/sensor) by extensions ['cmake', 'python']
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/sensor) by extension 'cmake'
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/sensor) by extension 'python'
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/sensor) by extensions ['python_setup_py']
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/sensor) by extension 'python_setup_py'
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/sensor/components) by extensions ['ignore', 'ignore_ament_install']
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/sensor/components) by extension 'ignore'
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/sensor/components) by extension 'ignore_ament_install'
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/sensor/components) by extensions ['colcon_pkg']
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/sensor/components) by extension 'colcon_pkg'
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/sensor/components) by extensions ['colcon_meta']
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/sensor/components) by extension 'colcon_meta'
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/sensor/components) by extensions ['ros']
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/sensor/components) by extension 'ros'
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/sensor/components) by extensions ['cmake', 'python']
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/sensor/components) by extension 'cmake'
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/sensor/components) by extension 'python'
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/sensor/components) by extensions ['python_setup_py']
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/sensor/components) by extension 'python_setup_py'
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/sensor/utils) by extensions ['ignore', 'ignore_ament_install']
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/sensor/utils) by extension 'ignore'
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/sensor/utils) by extension 'ignore_ament_install'
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/sensor/utils) by extensions ['colcon_pkg']
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/sensor/utils) by extension 'colcon_pkg'
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/sensor/utils) by extensions ['colcon_meta']
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/sensor/utils) by extension 'colcon_meta'
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/sensor/utils) by extensions ['ros']
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/sensor/utils) by extension 'ros'
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/sensor/utils) by extensions ['cmake', 'python']
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/sensor/utils) by extension 'cmake'
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/sensor/utils) by extension 'python'
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/sensor/utils) by extensions ['python_setup_py']
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/sensor/utils) by extension 'python_setup_py'
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/shared_components) by extensions ['ignore', 'ignore_ament_install']
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/shared_components) by extension 'ignore'
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/shared_components) by extension 'ignore_ament_install'
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/shared_components) by extensions ['colcon_pkg']
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/shared_components) by extension 'colcon_pkg'
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/shared_components) by extensions ['colcon_meta']
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/shared_components) by extension 'colcon_meta'
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/shared_components) by extensions ['ros']
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/shared_components) by extension 'ros'
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/shared_components) by extensions ['cmake', 'python']
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/shared_components) by extension 'cmake'
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/shared_components) by extension 'python'
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/shared_components) by extensions ['python_setup_py']
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/shared_components) by extension 'python_setup_py'
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/system_monitor) by extensions ['ignore', 'ignore_ament_install']
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/system_monitor) by extension 'ignore'
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/system_monitor) by extension 'ignore_ament_install'
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/system_monitor) by extensions ['colcon_pkg']
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/system_monitor) by extension 'colcon_pkg'
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/system_monitor) by extensions ['colcon_meta']
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/system_monitor) by extension 'colcon_meta'
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/system_monitor) by extensions ['ros']
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/system_monitor) by extension 'ros'
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/system_monitor) by extensions ['cmake', 'python']
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/system_monitor) by extension 'cmake'
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/system_monitor) by extension 'python'
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/system_monitor) by extensions ['python_setup_py']
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs/system_monitor) by extension 'python_setup_py'
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(features) by extensions ['ignore', 'ignore_ament_install']
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(features) by extension 'ignore'
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(features) by extension 'ignore_ament_install'
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(features) by extensions ['colcon_pkg']
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(features) by extension 'colcon_pkg'
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(features) by extensions ['colcon_meta']
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(features) by extension 'colcon_meta'
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(features) by extensions ['ros']
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(features) by extension 'ros'
+[0.225s] DEBUG:colcon.colcon_core.package_identification:Package 'features' with type 'ros.ament_python' and name 'bsn_bdd'
+[0.225s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.225s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.225s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.225s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.225s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.225s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.225s] Level 1:colcon.colcon_core.package_identification:_identify(patient) by extensions ['ignore', 'ignore_ament_install']
+[0.225s] Level 1:colcon.colcon_core.package_identification:_identify(patient) by extension 'ignore'
+[0.225s] Level 1:colcon.colcon_core.package_identification:_identify(patient) by extension 'ignore_ament_install'
+[0.225s] Level 1:colcon.colcon_core.package_identification:_identify(patient) by extensions ['colcon_pkg']
+[0.226s] Level 1:colcon.colcon_core.package_identification:_identify(patient) by extension 'colcon_pkg'
+[0.226s] Level 1:colcon.colcon_core.package_identification:_identify(patient) by extensions ['colcon_meta']
+[0.226s] Level 1:colcon.colcon_core.package_identification:_identify(patient) by extension 'colcon_meta'
+[0.226s] Level 1:colcon.colcon_core.package_identification:_identify(patient) by extensions ['ros']
+[0.226s] Level 1:colcon.colcon_core.package_identification:_identify(patient) by extension 'ros'
+[0.226s] DEBUG:colcon.colcon_core.package_identification:Package 'patient' with type 'ros.ament_python' and name 'patient'
+[0.226s] Level 1:colcon.colcon_core.package_identification:_identify(reports) by extensions ['ignore', 'ignore_ament_install']
+[0.226s] Level 1:colcon.colcon_core.package_identification:_identify(reports) by extension 'ignore'
+[0.226s] Level 1:colcon.colcon_core.package_identification:_identify(reports) by extension 'ignore_ament_install'
+[0.227s] Level 1:colcon.colcon_core.package_identification:_identify(reports) by extensions ['colcon_pkg']
+[0.227s] Level 1:colcon.colcon_core.package_identification:_identify(reports) by extension 'colcon_pkg'
+[0.227s] Level 1:colcon.colcon_core.package_identification:_identify(reports) by extensions ['colcon_meta']
+[0.227s] Level 1:colcon.colcon_core.package_identification:_identify(reports) by extension 'colcon_meta'
+[0.227s] Level 1:colcon.colcon_core.package_identification:_identify(reports) by extensions ['ros']
+[0.227s] Level 1:colcon.colcon_core.package_identification:_identify(reports) by extension 'ros'
+[0.227s] Level 1:colcon.colcon_core.package_identification:_identify(reports) by extensions ['cmake', 'python']
+[0.227s] Level 1:colcon.colcon_core.package_identification:_identify(reports) by extension 'cmake'
+[0.227s] Level 1:colcon.colcon_core.package_identification:_identify(reports) by extension 'python'
+[0.227s] Level 1:colcon.colcon_core.package_identification:_identify(reports) by extensions ['python_setup_py']
+[0.227s] Level 1:colcon.colcon_core.package_identification:_identify(reports) by extension 'python_setup_py'
+[0.227s] Level 1:colcon.colcon_core.package_identification:_identify(reports/class_modularity) by extensions ['ignore', 'ignore_ament_install']
+[0.227s] Level 1:colcon.colcon_core.package_identification:_identify(reports/class_modularity) by extension 'ignore'
+[0.227s] Level 1:colcon.colcon_core.package_identification:_identify(reports/class_modularity) by extension 'ignore_ament_install'
+[0.227s] Level 1:colcon.colcon_core.package_identification:_identify(reports/class_modularity) by extensions ['colcon_pkg']
+[0.227s] Level 1:colcon.colcon_core.package_identification:_identify(reports/class_modularity) by extension 'colcon_pkg'
+[0.227s] Level 1:colcon.colcon_core.package_identification:_identify(reports/class_modularity) by extensions ['colcon_meta']
+[0.227s] Level 1:colcon.colcon_core.package_identification:_identify(reports/class_modularity) by extension 'colcon_meta'
+[0.227s] Level 1:colcon.colcon_core.package_identification:_identify(reports/class_modularity) by extensions ['ros']
+[0.227s] Level 1:colcon.colcon_core.package_identification:_identify(reports/class_modularity) by extension 'ros'
+[0.228s] Level 1:colcon.colcon_core.package_identification:_identify(reports/class_modularity) by extensions ['cmake', 'python']
+[0.228s] Level 1:colcon.colcon_core.package_identification:_identify(reports/class_modularity) by extension 'cmake'
+[0.228s] Level 1:colcon.colcon_core.package_identification:_identify(reports/class_modularity) by extension 'python'
+[0.228s] Level 1:colcon.colcon_core.package_identification:_identify(reports/class_modularity) by extensions ['python_setup_py']
+[0.228s] Level 1:colcon.colcon_core.package_identification:_identify(reports/class_modularity) by extension 'python_setup_py'
+[0.228s] Level 1:colcon.colcon_core.package_identification:_identify(reports/class_modularity/validation) by extensions ['ignore', 'ignore_ament_install']
+[0.228s] Level 1:colcon.colcon_core.package_identification:_identify(reports/class_modularity/validation) by extension 'ignore'
+[0.228s] Level 1:colcon.colcon_core.package_identification:_identify(reports/class_modularity/validation) by extension 'ignore_ament_install'
+[0.228s] Level 1:colcon.colcon_core.package_identification:_identify(reports/class_modularity/validation) by extensions ['colcon_pkg']
+[0.228s] Level 1:colcon.colcon_core.package_identification:_identify(reports/class_modularity/validation) by extension 'colcon_pkg'
+[0.228s] Level 1:colcon.colcon_core.package_identification:_identify(reports/class_modularity/validation) by extensions ['colcon_meta']
+[0.228s] Level 1:colcon.colcon_core.package_identification:_identify(reports/class_modularity/validation) by extension 'colcon_meta'
+[0.228s] Level 1:colcon.colcon_core.package_identification:_identify(reports/class_modularity/validation) by extensions ['ros']
+[0.228s] Level 1:colcon.colcon_core.package_identification:_identify(reports/class_modularity/validation) by extension 'ros'
+[0.228s] Level 1:colcon.colcon_core.package_identification:_identify(reports/class_modularity/validation) by extensions ['cmake', 'python']
+[0.228s] Level 1:colcon.colcon_core.package_identification:_identify(reports/class_modularity/validation) by extension 'cmake'
+[0.228s] Level 1:colcon.colcon_core.package_identification:_identify(reports/class_modularity/validation) by extension 'python'
+[0.228s] Level 1:colcon.colcon_core.package_identification:_identify(reports/class_modularity/validation) by extensions ['python_setup_py']
+[0.228s] Level 1:colcon.colcon_core.package_identification:_identify(reports/class_modularity/validation) by extension 'python_setup_py'
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(reports/class_modularity/validation/cases) by extensions ['ignore', 'ignore_ament_install']
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(reports/class_modularity/validation/cases) by extension 'ignore'
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(reports/class_modularity/validation/cases) by extension 'ignore_ament_install'
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(reports/class_modularity/validation/cases) by extensions ['colcon_pkg']
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(reports/class_modularity/validation/cases) by extension 'colcon_pkg'
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(reports/class_modularity/validation/cases) by extensions ['colcon_meta']
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(reports/class_modularity/validation/cases) by extension 'colcon_meta'
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(reports/class_modularity/validation/cases) by extensions ['ros']
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(reports/class_modularity/validation/cases) by extension 'ros'
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(reports/class_modularity/validation/cases) by extensions ['cmake', 'python']
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(reports/class_modularity/validation/cases) by extension 'cmake'
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(reports/class_modularity/validation/cases) by extension 'python'
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(reports/class_modularity/validation/cases) by extensions ['python_setup_py']
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(reports/class_modularity/validation/cases) by extension 'python_setup_py'
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(reports/isolation) by extensions ['ignore', 'ignore_ament_install']
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(reports/isolation) by extension 'ignore'
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(reports/isolation) by extension 'ignore_ament_install'
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(reports/isolation) by extensions ['colcon_pkg']
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(reports/isolation) by extension 'colcon_pkg'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(reports/isolation) by extensions ['colcon_meta']
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(reports/isolation) by extension 'colcon_meta'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(reports/isolation) by extensions ['ros']
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(reports/isolation) by extension 'ros'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(reports/isolation) by extensions ['cmake', 'python']
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(reports/isolation) by extension 'cmake'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(reports/isolation) by extension 'python'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(reports/isolation) by extensions ['python_setup_py']
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(reports/isolation) by extension 'python_setup_py'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(reports/lcom4) by extensions ['ignore', 'ignore_ament_install']
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(reports/lcom4) by extension 'ignore'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(reports/lcom4) by extension 'ignore_ament_install'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(reports/lcom4) by extensions ['colcon_pkg']
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(reports/lcom4) by extension 'colcon_pkg'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(reports/lcom4) by extensions ['colcon_meta']
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(reports/lcom4) by extension 'colcon_meta'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(reports/lcom4) by extensions ['ros']
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(reports/lcom4) by extension 'ros'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(reports/lcom4) by extensions ['cmake', 'python']
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(reports/lcom4) by extension 'cmake'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(reports/lcom4) by extension 'python'
+[0.231s] Level 1:colcon.colcon_core.package_identification:_identify(reports/lcom4) by extensions ['python_setup_py']
+[0.231s] Level 1:colcon.colcon_core.package_identification:_identify(reports/lcom4) by extension 'python_setup_py'
+[0.231s] Level 1:colcon.colcon_core.package_identification:_identify(reports/lcom4/validation) by extensions ['ignore', 'ignore_ament_install']
+[0.231s] Level 1:colcon.colcon_core.package_identification:_identify(reports/lcom4/validation) by extension 'ignore'
+[0.231s] Level 1:colcon.colcon_core.package_identification:_identify(reports/lcom4/validation) by extension 'ignore_ament_install'
+[0.231s] Level 1:colcon.colcon_core.package_identification:_identify(reports/lcom4/validation) by extensions ['colcon_pkg']
+[0.231s] Level 1:colcon.colcon_core.package_identification:_identify(reports/lcom4/validation) by extension 'colcon_pkg'
+[0.231s] Level 1:colcon.colcon_core.package_identification:_identify(reports/lcom4/validation) by extensions ['colcon_meta']
+[0.231s] Level 1:colcon.colcon_core.package_identification:_identify(reports/lcom4/validation) by extension 'colcon_meta'
+[0.231s] Level 1:colcon.colcon_core.package_identification:_identify(reports/lcom4/validation) by extensions ['ros']
+[0.231s] Level 1:colcon.colcon_core.package_identification:_identify(reports/lcom4/validation) by extension 'ros'
+[0.231s] Level 1:colcon.colcon_core.package_identification:_identify(reports/lcom4/validation) by extensions ['cmake', 'python']
+[0.231s] Level 1:colcon.colcon_core.package_identification:_identify(reports/lcom4/validation) by extension 'cmake'
+[0.231s] Level 1:colcon.colcon_core.package_identification:_identify(reports/lcom4/validation) by extension 'python'
+[0.231s] Level 1:colcon.colcon_core.package_identification:_identify(reports/lcom4/validation) by extensions ['python_setup_py']
+[0.231s] Level 1:colcon.colcon_core.package_identification:_identify(reports/lcom4/validation) by extension 'python_setup_py'
+[0.231s] Level 1:colcon.colcon_core.package_identification:_identify(reports/modularity) by extensions ['ignore', 'ignore_ament_install']
+[0.231s] Level 1:colcon.colcon_core.package_identification:_identify(reports/modularity) by extension 'ignore'
+[0.231s] Level 1:colcon.colcon_core.package_identification:_identify(reports/modularity) by extension 'ignore_ament_install'
+[0.231s] Level 1:colcon.colcon_core.package_identification:_identify(reports/modularity) by extensions ['colcon_pkg']
+[0.231s] Level 1:colcon.colcon_core.package_identification:_identify(reports/modularity) by extension 'colcon_pkg'
+[0.232s] Level 1:colcon.colcon_core.package_identification:_identify(reports/modularity) by extensions ['colcon_meta']
+[0.232s] Level 1:colcon.colcon_core.package_identification:_identify(reports/modularity) by extension 'colcon_meta'
+[0.232s] Level 1:colcon.colcon_core.package_identification:_identify(reports/modularity) by extensions ['ros']
+[0.232s] Level 1:colcon.colcon_core.package_identification:_identify(reports/modularity) by extension 'ros'
+[0.232s] Level 1:colcon.colcon_core.package_identification:_identify(reports/modularity) by extensions ['cmake', 'python']
+[0.232s] Level 1:colcon.colcon_core.package_identification:_identify(reports/modularity) by extension 'cmake'
+[0.232s] Level 1:colcon.colcon_core.package_identification:_identify(reports/modularity) by extension 'python'
+[0.232s] Level 1:colcon.colcon_core.package_identification:_identify(reports/modularity) by extensions ['python_setup_py']
+[0.232s] Level 1:colcon.colcon_core.package_identification:_identify(reports/modularity) by extension 'python_setup_py'
+[0.232s] Level 1:colcon.colcon_core.package_identification:_identify(sensor) by extensions ['ignore', 'ignore_ament_install']
+[0.232s] Level 1:colcon.colcon_core.package_identification:_identify(sensor) by extension 'ignore'
+[0.232s] Level 1:colcon.colcon_core.package_identification:_identify(sensor) by extension 'ignore_ament_install'
+[0.232s] Level 1:colcon.colcon_core.package_identification:_identify(sensor) by extensions ['colcon_pkg']
+[0.232s] Level 1:colcon.colcon_core.package_identification:_identify(sensor) by extension 'colcon_pkg'
+[0.232s] Level 1:colcon.colcon_core.package_identification:_identify(sensor) by extensions ['colcon_meta']
+[0.232s] Level 1:colcon.colcon_core.package_identification:_identify(sensor) by extension 'colcon_meta'
+[0.232s] Level 1:colcon.colcon_core.package_identification:_identify(sensor) by extensions ['ros']
+[0.232s] Level 1:colcon.colcon_core.package_identification:_identify(sensor) by extension 'ros'
+[0.233s] DEBUG:colcon.colcon_core.package_identification:Package 'sensor' with type 'ros.ament_python' and name 'sensor'
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(shared_components) by extensions ['ignore', 'ignore_ament_install']
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(shared_components) by extension 'ignore'
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(shared_components) by extension 'ignore_ament_install'
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(shared_components) by extensions ['colcon_pkg']
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(shared_components) by extension 'colcon_pkg'
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(shared_components) by extensions ['colcon_meta']
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(shared_components) by extension 'colcon_meta'
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(shared_components) by extensions ['ros']
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(shared_components) by extension 'ros'
+[0.233s] DEBUG:colcon.colcon_core.package_identification:Package 'shared_components' with type 'ros.ament_python' and name 'shared_components'
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(system_monitor) by extensions ['ignore', 'ignore_ament_install']
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(system_monitor) by extension 'ignore'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(system_monitor) by extension 'ignore_ament_install'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(system_monitor) by extensions ['colcon_pkg']
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(system_monitor) by extension 'colcon_pkg'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(system_monitor) by extensions ['colcon_meta']
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(system_monitor) by extension 'colcon_meta'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(system_monitor) by extensions ['ros']
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(system_monitor) by extension 'ros'
+[0.234s] DEBUG:colcon.colcon_core.package_identification:Package 'system_monitor' with type 'ros.ament_python' and name 'system_monitor'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(tools) by extensions ['ignore', 'ignore_ament_install']
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(tools) by extension 'ignore'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(tools) by extension 'ignore_ament_install'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(tools) by extensions ['colcon_pkg']
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(tools) by extension 'colcon_pkg'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(tools) by extensions ['colcon_meta']
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(tools) by extension 'colcon_meta'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(tools) by extensions ['ros']
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(tools) by extension 'ros'
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(tools) by extensions ['cmake', 'python']
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(tools) by extension 'cmake'
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(tools) by extension 'python'
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(tools) by extensions ['python_setup_py']
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(tools) by extension 'python_setup_py'
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(tools/semgrep) by extensions ['ignore', 'ignore_ament_install']
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(tools/semgrep) by extension 'ignore'
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(tools/semgrep) by extension 'ignore_ament_install'
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(tools/semgrep) by extensions ['colcon_pkg']
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(tools/semgrep) by extension 'colcon_pkg'
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(tools/semgrep) by extensions ['colcon_meta']
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(tools/semgrep) by extension 'colcon_meta'
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(tools/semgrep) by extensions ['ros']
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(tools/semgrep) by extension 'ros'
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(tools/semgrep) by extensions ['cmake', 'python']
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(tools/semgrep) by extension 'cmake'
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(tools/semgrep) by extension 'python'
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(tools/semgrep) by extensions ['python_setup_py']
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(tools/semgrep) by extension 'python_setup_py'
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(tools/semgrep/tests) by extensions ['ignore', 'ignore_ament_install']
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(tools/semgrep/tests) by extension 'ignore'
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(tools/semgrep/tests) by extension 'ignore_ament_install'
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(tools/semgrep/tests) by extensions ['colcon_pkg']
+[0.236s] Level 1:colcon.colcon_core.package_identification:_identify(tools/semgrep/tests) by extension 'colcon_pkg'
+[0.236s] Level 1:colcon.colcon_core.package_identification:_identify(tools/semgrep/tests) by extensions ['colcon_meta']
+[0.236s] Level 1:colcon.colcon_core.package_identification:_identify(tools/semgrep/tests) by extension 'colcon_meta'
+[0.236s] Level 1:colcon.colcon_core.package_identification:_identify(tools/semgrep/tests) by extensions ['ros']
+[0.236s] Level 1:colcon.colcon_core.package_identification:_identify(tools/semgrep/tests) by extension 'ros'
+[0.236s] Level 1:colcon.colcon_core.package_identification:_identify(tools/semgrep/tests) by extensions ['cmake', 'python']
+[0.236s] Level 1:colcon.colcon_core.package_identification:_identify(tools/semgrep/tests) by extension 'cmake'
+[0.236s] Level 1:colcon.colcon_core.package_identification:_identify(tools/semgrep/tests) by extension 'python'
+[0.236s] Level 1:colcon.colcon_core.package_identification:_identify(tools/semgrep/tests) by extensions ['python_setup_py']
+[0.236s] Level 1:colcon.colcon_core.package_identification:_identify(tools/semgrep/tests) by extension 'python_setup_py'
+[0.236s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.236s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.236s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.236s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.236s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.255s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.255s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.258s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 287 installed packages in /opt/ros/jazzy
+[0.259s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.290s] Level 5:colcon.colcon_core.verb:set package 'adaptation' build argument 'cmake_args' from command line to 'None'
+[0.290s] Level 5:colcon.colcon_core.verb:set package 'adaptation' build argument 'cmake_target' from command line to 'None'
+[0.290s] Level 5:colcon.colcon_core.verb:set package 'adaptation' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.290s] Level 5:colcon.colcon_core.verb:set package 'adaptation' build argument 'cmake_clean_cache' from command line to 'False'
+[0.290s] Level 5:colcon.colcon_core.verb:set package 'adaptation' build argument 'cmake_clean_first' from command line to 'False'
+[0.290s] Level 5:colcon.colcon_core.verb:set package 'adaptation' build argument 'cmake_force_configure' from command line to 'False'
+[0.290s] Level 5:colcon.colcon_core.verb:set package 'adaptation' build argument 'ament_cmake_args' from command line to 'None'
+[0.290s] Level 5:colcon.colcon_core.verb:set package 'adaptation' build argument 'catkin_cmake_args' from command line to 'None'
+[0.290s] Level 5:colcon.colcon_core.verb:set package 'adaptation' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.290s] DEBUG:colcon.colcon_core.verb:Building package 'adaptation' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/gabri/projetos/bdd/bsn2/build/adaptation', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/gabri/projetos/bdd/bsn2/install/adaptation', 'merge_install': False, 'path': '/home/gabri/projetos/bdd/bsn2/adaptation', 'symlink_install': True, 'test_result_base': None}
+[0.290s] Level 5:colcon.colcon_core.verb:set package 'bsn_interfaces' build argument 'cmake_args' from command line to 'None'
+[0.290s] Level 5:colcon.colcon_core.verb:set package 'bsn_interfaces' build argument 'cmake_target' from command line to 'None'
+[0.291s] Level 5:colcon.colcon_core.verb:set package 'bsn_interfaces' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.291s] Level 5:colcon.colcon_core.verb:set package 'bsn_interfaces' build argument 'cmake_clean_cache' from command line to 'False'
+[0.291s] Level 5:colcon.colcon_core.verb:set package 'bsn_interfaces' build argument 'cmake_clean_first' from command line to 'False'
+[0.291s] Level 5:colcon.colcon_core.verb:set package 'bsn_interfaces' build argument 'cmake_force_configure' from command line to 'False'
+[0.291s] Level 5:colcon.colcon_core.verb:set package 'bsn_interfaces' build argument 'ament_cmake_args' from command line to 'None'
+[0.291s] Level 5:colcon.colcon_core.verb:set package 'bsn_interfaces' build argument 'catkin_cmake_args' from command line to 'None'
+[0.291s] Level 5:colcon.colcon_core.verb:set package 'bsn_interfaces' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.291s] DEBUG:colcon.colcon_core.verb:Building package 'bsn_interfaces' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/gabri/projetos/bdd/bsn2/build/bsn_interfaces', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces', 'merge_install': False, 'path': '/home/gabri/projetos/bdd/bsn2/bsn_interfaces', 'symlink_install': True, 'test_result_base': None}
+[0.291s] Level 5:colcon.colcon_core.verb:set package 'system_monitor' build argument 'cmake_args' from command line to 'None'
+[0.291s] Level 5:colcon.colcon_core.verb:set package 'system_monitor' build argument 'cmake_target' from command line to 'None'
+[0.291s] Level 5:colcon.colcon_core.verb:set package 'system_monitor' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.291s] Level 5:colcon.colcon_core.verb:set package 'system_monitor' build argument 'cmake_clean_cache' from command line to 'False'
+[0.291s] Level 5:colcon.colcon_core.verb:set package 'system_monitor' build argument 'cmake_clean_first' from command line to 'False'
+[0.291s] Level 5:colcon.colcon_core.verb:set package 'system_monitor' build argument 'cmake_force_configure' from command line to 'False'
+[0.291s] Level 5:colcon.colcon_core.verb:set package 'system_monitor' build argument 'ament_cmake_args' from command line to 'None'
+[0.291s] Level 5:colcon.colcon_core.verb:set package 'system_monitor' build argument 'catkin_cmake_args' from command line to 'None'
+[0.291s] Level 5:colcon.colcon_core.verb:set package 'system_monitor' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.291s] DEBUG:colcon.colcon_core.verb:Building package 'system_monitor' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/gabri/projetos/bdd/bsn2/build/system_monitor', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/gabri/projetos/bdd/bsn2/install/system_monitor', 'merge_install': False, 'path': '/home/gabri/projetos/bdd/bsn2/system_monitor', 'symlink_install': True, 'test_result_base': None}
+[0.291s] Level 5:colcon.colcon_core.verb:set package 'patient' build argument 'cmake_args' from command line to 'None'
+[0.291s] Level 5:colcon.colcon_core.verb:set package 'patient' build argument 'cmake_target' from command line to 'None'
+[0.291s] Level 5:colcon.colcon_core.verb:set package 'patient' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.291s] Level 5:colcon.colcon_core.verb:set package 'patient' build argument 'cmake_clean_cache' from command line to 'False'
+[0.291s] Level 5:colcon.colcon_core.verb:set package 'patient' build argument 'cmake_clean_first' from command line to 'False'
+[0.291s] Level 5:colcon.colcon_core.verb:set package 'patient' build argument 'cmake_force_configure' from command line to 'False'
+[0.291s] Level 5:colcon.colcon_core.verb:set package 'patient' build argument 'ament_cmake_args' from command line to 'None'
+[0.291s] Level 5:colcon.colcon_core.verb:set package 'patient' build argument 'catkin_cmake_args' from command line to 'None'
+[0.291s] Level 5:colcon.colcon_core.verb:set package 'patient' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.291s] DEBUG:colcon.colcon_core.verb:Building package 'patient' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/gabri/projetos/bdd/bsn2/build/patient', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/gabri/projetos/bdd/bsn2/install/patient', 'merge_install': False, 'path': '/home/gabri/projetos/bdd/bsn2/patient', 'symlink_install': True, 'test_result_base': None}
+[0.291s] Level 5:colcon.colcon_core.verb:set package 'sensor' build argument 'cmake_args' from command line to 'None'
+[0.291s] Level 5:colcon.colcon_core.verb:set package 'sensor' build argument 'cmake_target' from command line to 'None'
+[0.291s] Level 5:colcon.colcon_core.verb:set package 'sensor' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.291s] Level 5:colcon.colcon_core.verb:set package 'sensor' build argument 'cmake_clean_cache' from command line to 'False'
+[0.291s] Level 5:colcon.colcon_core.verb:set package 'sensor' build argument 'cmake_clean_first' from command line to 'False'
+[0.291s] Level 5:colcon.colcon_core.verb:set package 'sensor' build argument 'cmake_force_configure' from command line to 'False'
+[0.291s] Level 5:colcon.colcon_core.verb:set package 'sensor' build argument 'ament_cmake_args' from command line to 'None'
+[0.291s] Level 5:colcon.colcon_core.verb:set package 'sensor' build argument 'catkin_cmake_args' from command line to 'None'
+[0.291s] Level 5:colcon.colcon_core.verb:set package 'sensor' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.291s] DEBUG:colcon.colcon_core.verb:Building package 'sensor' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/gabri/projetos/bdd/bsn2/build/sensor', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/gabri/projetos/bdd/bsn2/install/sensor', 'merge_install': False, 'path': '/home/gabri/projetos/bdd/bsn2/sensor', 'symlink_install': True, 'test_result_base': None}
+[0.291s] Level 5:colcon.colcon_core.verb:set package 'shared_components' build argument 'cmake_args' from command line to 'None'
+[0.291s] Level 5:colcon.colcon_core.verb:set package 'shared_components' build argument 'cmake_target' from command line to 'None'
+[0.292s] Level 5:colcon.colcon_core.verb:set package 'shared_components' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.292s] Level 5:colcon.colcon_core.verb:set package 'shared_components' build argument 'cmake_clean_cache' from command line to 'False'
+[0.292s] Level 5:colcon.colcon_core.verb:set package 'shared_components' build argument 'cmake_clean_first' from command line to 'False'
+[0.292s] Level 5:colcon.colcon_core.verb:set package 'shared_components' build argument 'cmake_force_configure' from command line to 'False'
+[0.292s] Level 5:colcon.colcon_core.verb:set package 'shared_components' build argument 'ament_cmake_args' from command line to 'None'
+[0.292s] Level 5:colcon.colcon_core.verb:set package 'shared_components' build argument 'catkin_cmake_args' from command line to 'None'
+[0.292s] Level 5:colcon.colcon_core.verb:set package 'shared_components' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.292s] DEBUG:colcon.colcon_core.verb:Building package 'shared_components' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/gabri/projetos/bdd/bsn2/build/shared_components', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/gabri/projetos/bdd/bsn2/install/shared_components', 'merge_install': False, 'path': '/home/gabri/projetos/bdd/bsn2/shared_components', 'symlink_install': True, 'test_result_base': None}
+[0.292s] Level 5:colcon.colcon_core.verb:set package 'central_hub' build argument 'cmake_args' from command line to 'None'
+[0.292s] Level 5:colcon.colcon_core.verb:set package 'central_hub' build argument 'cmake_target' from command line to 'None'
+[0.292s] Level 5:colcon.colcon_core.verb:set package 'central_hub' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.292s] Level 5:colcon.colcon_core.verb:set package 'central_hub' build argument 'cmake_clean_cache' from command line to 'False'
+[0.292s] Level 5:colcon.colcon_core.verb:set package 'central_hub' build argument 'cmake_clean_first' from command line to 'False'
+[0.292s] Level 5:colcon.colcon_core.verb:set package 'central_hub' build argument 'cmake_force_configure' from command line to 'False'
+[0.292s] Level 5:colcon.colcon_core.verb:set package 'central_hub' build argument 'ament_cmake_args' from command line to 'None'
+[0.292s] Level 5:colcon.colcon_core.verb:set package 'central_hub' build argument 'catkin_cmake_args' from command line to 'None'
+[0.292s] Level 5:colcon.colcon_core.verb:set package 'central_hub' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.292s] DEBUG:colcon.colcon_core.verb:Building package 'central_hub' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/gabri/projetos/bdd/bsn2/build/central_hub', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/gabri/projetos/bdd/bsn2/install/central_hub', 'merge_install': False, 'path': '/home/gabri/projetos/bdd/bsn2/central_hub', 'symlink_install': True, 'test_result_base': None}
+[0.292s] Level 5:colcon.colcon_core.verb:set package 'bsn_bdd' build argument 'cmake_args' from command line to 'None'
+[0.292s] Level 5:colcon.colcon_core.verb:set package 'bsn_bdd' build argument 'cmake_target' from command line to 'None'
+[0.292s] Level 5:colcon.colcon_core.verb:set package 'bsn_bdd' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.292s] Level 5:colcon.colcon_core.verb:set package 'bsn_bdd' build argument 'cmake_clean_cache' from command line to 'False'
+[0.292s] Level 5:colcon.colcon_core.verb:set package 'bsn_bdd' build argument 'cmake_clean_first' from command line to 'False'
+[0.292s] Level 5:colcon.colcon_core.verb:set package 'bsn_bdd' build argument 'cmake_force_configure' from command line to 'False'
+[0.292s] Level 5:colcon.colcon_core.verb:set package 'bsn_bdd' build argument 'ament_cmake_args' from command line to 'None'
+[0.292s] Level 5:colcon.colcon_core.verb:set package 'bsn_bdd' build argument 'catkin_cmake_args' from command line to 'None'
+[0.292s] Level 5:colcon.colcon_core.verb:set package 'bsn_bdd' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.292s] DEBUG:colcon.colcon_core.verb:Building package 'bsn_bdd' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/gabri/projetos/bdd/bsn2/build/bsn_bdd', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/gabri/projetos/bdd/bsn2/install/bsn_bdd', 'merge_install': False, 'path': '/home/gabri/projetos/bdd/bsn2/features', 'symlink_install': True, 'test_result_base': None}
+[0.292s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.293s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.293s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/gabri/projetos/bdd/bsn2/bsn_interfaces' with build type 'ament_cmake'
+[0.293s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/gabri/projetos/bdd/bsn2/bsn_interfaces'
+[0.300s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.300s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.300s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.303s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/gabri/projetos/bdd/bsn2/system_monitor' with build type 'ament_python'
+[0.303s] Level 1:colcon.colcon_core.shell:create_environment_hook('system_monitor', 'ament_prefix_path')
+[0.304s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/gabri/projetos/bdd/bsn2/install/system_monitor/share/system_monitor/hook/ament_prefix_path.ps1'
+[0.306s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/gabri/projetos/bdd/bsn2/install/system_monitor/share/system_monitor/hook/ament_prefix_path.dsv'
+[0.306s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/gabri/projetos/bdd/bsn2/install/system_monitor/share/system_monitor/hook/ament_prefix_path.sh'
+[0.307s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.307s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.309s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/gabri/projetos/bdd/bsn2/adaptation' with build type 'ament_python'
+[0.309s] Level 1:colcon.colcon_core.shell:create_environment_hook('adaptation', 'ament_prefix_path')
+[0.310s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/gabri/projetos/bdd/bsn2/install/adaptation/share/adaptation/hook/ament_prefix_path.ps1'
+[0.312s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/gabri/projetos/bdd/bsn2/install/adaptation/share/adaptation/hook/ament_prefix_path.dsv'
+[0.312s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/gabri/projetos/bdd/bsn2/install/adaptation/share/adaptation/hook/ament_prefix_path.sh'
+[0.312s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.312s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.318s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/gabri/projetos/bdd/bsn2/build/bsn_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/gabri/projetos/bdd/bsn2/bsn_interfaces -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces
+[0.465s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/gabri/projetos/bdd/bsn2/system_monitor'
+[0.465s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.465s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.661s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/gabri/projetos/bdd/bsn2/adaptation'
+[0.662s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.662s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.504s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: bdist_dumb, build_scripts, install_headers, register, install_lib, check, test, dist_info, install_data, extract_messages, init_catalog, bdist_rpm, compile_catalog, build_py, build_clib, build_ext, symlink_data, clean, install_scripts, upload, setopt, install_egg_info, build, bdist, update_catalog, sdist, alias, upload_docs, install, saveopts, rotate, egg_info, bdist_egg, easy_install, editable_wheel, develop
+[1.505s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: bdist_dumb, build_scripts, install_headers, register, install_lib, check, test, dist_info, install_data, extract_messages, init_catalog, bdist_rpm, compile_catalog, build_py, build_clib, build_ext, symlink_data, clean, install_scripts, upload, setopt, install_egg_info, build, bdist, update_catalog, sdist, alias, upload_docs, install, saveopts, rotate, egg_info, bdist_egg, easy_install, editable_wheel, develop
+[1.789s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools 'develop' options: --no-user-cfg, --dry-run, --install-dir, --no-deps, --user, --optimize, --exclude-scripts, --verbose, --help, --editable, --site-dirs, --version, --upgrade, --record, --prefix, --force-installation-into-system-dir, --uninstall, --always-copy, --zip-ok, --allow-hosts, --install-layout, --build-directory, --egg-path, --local-snapshots-ok, --no-find-links, --find-links, --always-unzip, --multi-version, --quiet, --script-dir, --index-url
+[1.795s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/gabri/projetos/bdd/bsn2/build/adaptation': PYTHONPATH=/home/gabri/projetos/bdd/bsn2/build/adaptation/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gabri/projetos/bdd/bsn2/install/adaptation/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/gabri/projetos/bdd/bsn2/build/adaptation/build --no-deps symlink_data
+[1.808s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools 'develop' options: --no-user-cfg, --dry-run, --install-dir, --no-deps, --user, --optimize, --exclude-scripts, --verbose, --help, --editable, --site-dirs, --version, --upgrade, --record, --prefix, --force-installation-into-system-dir, --uninstall, --always-copy, --zip-ok, --allow-hosts, --install-layout, --build-directory, --egg-path, --local-snapshots-ok, --no-find-links, --find-links, --always-unzip, --multi-version, --quiet, --script-dir, --index-url
+[1.811s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/gabri/projetos/bdd/bsn2/build/system_monitor': PYTHONPATH=/home/gabri/projetos/bdd/bsn2/build/system_monitor/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gabri/projetos/bdd/bsn2/install/system_monitor/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/gabri/projetos/bdd/bsn2/build/system_monitor/build --no-deps symlink_data
+[2.304s] Level 1:colcon.colcon_core.shell:create_environment_hook('adaptation', 'pythonpath_develop')
+[2.305s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/gabri/projetos/bdd/bsn2/build/adaptation/share/adaptation/hook/pythonpath_develop.ps1'
+[2.306s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/gabri/projetos/bdd/bsn2/build/adaptation' returned '0': PYTHONPATH=/home/gabri/projetos/bdd/bsn2/build/adaptation/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gabri/projetos/bdd/bsn2/install/adaptation/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/gabri/projetos/bdd/bsn2/build/adaptation/build --no-deps symlink_data
+[2.308s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/gabri/projetos/bdd/bsn2/build/adaptation/share/adaptation/hook/pythonpath_develop.dsv'
+[2.308s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/gabri/projetos/bdd/bsn2/build/adaptation/share/adaptation/hook/pythonpath_develop.sh'
+[2.324s] Level 1:colcon.colcon_core.environment:checking '/home/gabri/projetos/bdd/bsn2/install/adaptation' for CMake module files
+[2.324s] Level 1:colcon.colcon_core.environment:checking '/home/gabri/projetos/bdd/bsn2/install/adaptation' for CMake config files
+[2.325s] Level 1:colcon.colcon_core.environment:checking '/home/gabri/projetos/bdd/bsn2/install/adaptation/lib'
+[2.325s] Level 1:colcon.colcon_core.environment:checking '/home/gabri/projetos/bdd/bsn2/install/adaptation/bin'
+[2.325s] Level 1:colcon.colcon_core.environment:checking '/home/gabri/projetos/bdd/bsn2/install/adaptation/lib/pkgconfig/adaptation.pc'
+[2.326s] Level 1:colcon.colcon_core.environment:checking '/home/gabri/projetos/bdd/bsn2/install/adaptation/lib/python3.12/site-packages'
+[2.326s] Level 1:colcon.colcon_core.shell:create_environment_hook('adaptation', 'pythonpath')
+[2.326s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/gabri/projetos/bdd/bsn2/install/adaptation/share/adaptation/hook/pythonpath.ps1'
+[2.326s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/gabri/projetos/bdd/bsn2/install/adaptation/share/adaptation/hook/pythonpath.dsv'
+[2.327s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/gabri/projetos/bdd/bsn2/install/adaptation/share/adaptation/hook/pythonpath.sh'
+[2.328s] Level 1:colcon.colcon_core.environment:checking '/home/gabri/projetos/bdd/bsn2/install/adaptation/bin'
+[2.328s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(adaptation)
+[2.329s] INFO:colcon.colcon_core.shell:Creating package script '/home/gabri/projetos/bdd/bsn2/install/adaptation/share/adaptation/package.ps1'
+[2.329s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/gabri/projetos/bdd/bsn2/install/adaptation/share/adaptation/package.dsv'
+[2.330s] INFO:colcon.colcon_core.shell:Creating package script '/home/gabri/projetos/bdd/bsn2/install/adaptation/share/adaptation/package.sh'
+[2.331s] INFO:colcon.colcon_core.shell:Creating package script '/home/gabri/projetos/bdd/bsn2/install/adaptation/share/adaptation/package.bash'
+[2.331s] INFO:colcon.colcon_core.shell:Creating package script '/home/gabri/projetos/bdd/bsn2/install/adaptation/share/adaptation/package.zsh'
+[2.332s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/gabri/projetos/bdd/bsn2/install/adaptation/share/colcon-core/packages/adaptation)
+[2.334s] Level 1:colcon.colcon_core.shell:create_environment_hook('system_monitor', 'pythonpath_develop')
+[2.334s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/gabri/projetos/bdd/bsn2/build/system_monitor/share/system_monitor/hook/pythonpath_develop.ps1'
+[2.334s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/gabri/projetos/bdd/bsn2/build/system_monitor' returned '0': PYTHONPATH=/home/gabri/projetos/bdd/bsn2/build/system_monitor/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gabri/projetos/bdd/bsn2/install/system_monitor/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/gabri/projetos/bdd/bsn2/build/system_monitor/build --no-deps symlink_data
+[2.335s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/gabri/projetos/bdd/bsn2/build/system_monitor/share/system_monitor/hook/pythonpath_develop.dsv'
+[2.336s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/gabri/projetos/bdd/bsn2/build/system_monitor/share/system_monitor/hook/pythonpath_develop.sh'
+[2.337s] Level 1:colcon.colcon_core.environment:checking '/home/gabri/projetos/bdd/bsn2/install/system_monitor' for CMake module files
+[2.338s] Level 1:colcon.colcon_core.environment:checking '/home/gabri/projetos/bdd/bsn2/install/system_monitor' for CMake config files
+[2.338s] Level 1:colcon.colcon_core.environment:checking '/home/gabri/projetos/bdd/bsn2/install/system_monitor/lib'
+[2.338s] Level 1:colcon.colcon_core.environment:checking '/home/gabri/projetos/bdd/bsn2/install/system_monitor/bin'
+[2.339s] Level 1:colcon.colcon_core.environment:checking '/home/gabri/projetos/bdd/bsn2/install/system_monitor/lib/pkgconfig/system_monitor.pc'
+[2.339s] Level 1:colcon.colcon_core.environment:checking '/home/gabri/projetos/bdd/bsn2/install/system_monitor/lib/python3.12/site-packages'
+[2.339s] Level 1:colcon.colcon_core.shell:create_environment_hook('system_monitor', 'pythonpath')
+[2.339s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/gabri/projetos/bdd/bsn2/install/system_monitor/share/system_monitor/hook/pythonpath.ps1'
+[2.341s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/gabri/projetos/bdd/bsn2/install/system_monitor/share/system_monitor/hook/pythonpath.dsv'
+[2.341s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/gabri/projetos/bdd/bsn2/install/system_monitor/share/system_monitor/hook/pythonpath.sh'
+[2.342s] Level 1:colcon.colcon_core.environment:checking '/home/gabri/projetos/bdd/bsn2/install/system_monitor/bin'
+[2.342s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(system_monitor)
+[2.342s] INFO:colcon.colcon_core.shell:Creating package script '/home/gabri/projetos/bdd/bsn2/install/system_monitor/share/system_monitor/package.ps1'
+[2.343s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/gabri/projetos/bdd/bsn2/install/system_monitor/share/system_monitor/package.dsv'
+[2.343s] INFO:colcon.colcon_core.shell:Creating package script '/home/gabri/projetos/bdd/bsn2/install/system_monitor/share/system_monitor/package.sh'
+[2.344s] INFO:colcon.colcon_core.shell:Creating package script '/home/gabri/projetos/bdd/bsn2/install/system_monitor/share/system_monitor/package.bash'
+[2.344s] INFO:colcon.colcon_core.shell:Creating package script '/home/gabri/projetos/bdd/bsn2/install/system_monitor/share/system_monitor/package.zsh'
+[2.344s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/gabri/projetos/bdd/bsn2/install/system_monitor/share/colcon-core/packages/system_monitor)
+[4.909s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/gabri/projetos/bdd/bsn2/build/bsn_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/gabri/projetos/bdd/bsn2/bsn_interfaces -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces
+[4.910s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/gabri/projetos/bdd/bsn2/build/bsn_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/gabri/projetos/bdd/bsn2/build/bsn_interfaces -- -j12 -l12
+[12.900s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/gabri/projetos/bdd/bsn2/build/bsn_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/gabri/projetos/bdd/bsn2/build/bsn_interfaces -- -j12 -l12
+[12.911s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/gabri/projetos/bdd/bsn2/build/bsn_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/gabri/projetos/bdd/bsn2/build/bsn_interfaces
+[15.719s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(bsn_interfaces)
+[15.719s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/gabri/projetos/bdd/bsn2/build/bsn_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/gabri/projetos/bdd/bsn2/build/bsn_interfaces
+[15.723s] Level 1:colcon.colcon_core.environment:checking '/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces' for CMake module files
+[15.724s] Level 1:colcon.colcon_core.environment:checking '/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces' for CMake config files
+[15.727s] Level 1:colcon.colcon_core.shell:create_environment_hook('bsn_interfaces', 'cmake_prefix_path')
+[15.727s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/share/bsn_interfaces/hook/cmake_prefix_path.ps1'
+[15.730s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/share/bsn_interfaces/hook/cmake_prefix_path.dsv'
+[15.730s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/share/bsn_interfaces/hook/cmake_prefix_path.sh'
+[15.730s] Level 1:colcon.colcon_core.environment:checking '/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/lib'
+[15.731s] Level 1:colcon.colcon_core.shell:create_environment_hook('bsn_interfaces', 'ld_library_path_lib')
+[15.731s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/share/bsn_interfaces/hook/ld_library_path_lib.ps1'
+[15.731s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/share/bsn_interfaces/hook/ld_library_path_lib.dsv'
+[15.731s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/share/bsn_interfaces/hook/ld_library_path_lib.sh'
+[15.731s] Level 1:colcon.colcon_core.environment:checking '/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/bin'
+[15.731s] Level 1:colcon.colcon_core.environment:checking '/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/lib/pkgconfig/bsn_interfaces.pc'
+[15.732s] Level 1:colcon.colcon_core.environment:checking '/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/lib/python3.12/site-packages'
+[15.732s] Level 1:colcon.colcon_core.shell:create_environment_hook('bsn_interfaces', 'pythonpath')
+[15.732s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/share/bsn_interfaces/hook/pythonpath.ps1'
+[15.732s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/share/bsn_interfaces/hook/pythonpath.dsv'
+[15.733s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/share/bsn_interfaces/hook/pythonpath.sh'
+[15.733s] Level 1:colcon.colcon_core.environment:checking '/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/bin'
+[15.733s] INFO:colcon.colcon_core.shell:Creating package script '/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/share/bsn_interfaces/package.ps1'
+[15.734s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/share/bsn_interfaces/package.dsv'
+[15.734s] INFO:colcon.colcon_core.shell:Creating package script '/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/share/bsn_interfaces/package.sh'
+[15.735s] INFO:colcon.colcon_core.shell:Creating package script '/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/share/bsn_interfaces/package.bash'
+[15.735s] INFO:colcon.colcon_core.shell:Creating package script '/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/share/bsn_interfaces/package.zsh'
+[15.735s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/share/colcon-core/packages/bsn_interfaces)
+[15.737s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(bsn_interfaces)
+[15.737s] Level 1:colcon.colcon_core.environment:checking '/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces' for CMake module files
+[15.737s] Level 1:colcon.colcon_core.environment:checking '/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces' for CMake config files
+[15.739s] Level 1:colcon.colcon_core.shell:create_environment_hook('bsn_interfaces', 'cmake_prefix_path')
+[15.739s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/share/bsn_interfaces/hook/cmake_prefix_path.ps1'
+[15.740s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/share/bsn_interfaces/hook/cmake_prefix_path.dsv'
+[15.740s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/share/bsn_interfaces/hook/cmake_prefix_path.sh'
+[15.740s] Level 1:colcon.colcon_core.environment:checking '/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/lib'
+[15.740s] Level 1:colcon.colcon_core.shell:create_environment_hook('bsn_interfaces', 'ld_library_path_lib')
+[15.741s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/share/bsn_interfaces/hook/ld_library_path_lib.ps1'
+[15.741s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/share/bsn_interfaces/hook/ld_library_path_lib.dsv'
+[15.741s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/share/bsn_interfaces/hook/ld_library_path_lib.sh'
+[15.741s] Level 1:colcon.colcon_core.environment:checking '/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/bin'
+[15.741s] Level 1:colcon.colcon_core.environment:checking '/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/lib/pkgconfig/bsn_interfaces.pc'
+[15.742s] Level 1:colcon.colcon_core.environment:checking '/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/lib/python3.12/site-packages'
+[15.742s] Level 1:colcon.colcon_core.shell:create_environment_hook('bsn_interfaces', 'pythonpath')
+[15.742s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/share/bsn_interfaces/hook/pythonpath.ps1'
+[15.742s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/share/bsn_interfaces/hook/pythonpath.dsv'
+[15.742s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/share/bsn_interfaces/hook/pythonpath.sh'
+[15.743s] Level 1:colcon.colcon_core.environment:checking '/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/bin'
+[15.743s] INFO:colcon.colcon_core.shell:Creating package script '/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/share/bsn_interfaces/package.ps1'
+[15.743s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/share/bsn_interfaces/package.dsv'
+[15.743s] INFO:colcon.colcon_core.shell:Creating package script '/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/share/bsn_interfaces/package.sh'
+[15.744s] INFO:colcon.colcon_core.shell:Creating package script '/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/share/bsn_interfaces/package.bash'
+[15.744s] INFO:colcon.colcon_core.shell:Creating package script '/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/share/bsn_interfaces/package.zsh'
+[15.745s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/share/colcon-core/packages/bsn_interfaces)
+[15.745s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/gabri/projetos/bdd/bsn2/shared_components' with build type 'ament_python'
+[15.745s] Level 1:colcon.colcon_core.shell:create_environment_hook('shared_components', 'ament_prefix_path')
+[15.746s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/gabri/projetos/bdd/bsn2/install/shared_components/share/shared_components/hook/ament_prefix_path.ps1'
+[15.748s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/gabri/projetos/bdd/bsn2/install/shared_components/share/shared_components/hook/ament_prefix_path.dsv'
+[15.749s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/gabri/projetos/bdd/bsn2/install/shared_components/share/shared_components/hook/ament_prefix_path.sh'
+[15.749s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[15.749s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[15.752s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/gabri/projetos/bdd/bsn2/patient' with build type 'ament_python'
+[15.752s] Level 1:colcon.colcon_core.shell:create_environment_hook('patient', 'ament_prefix_path')
+[15.752s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/gabri/projetos/bdd/bsn2/install/patient/share/patient/hook/ament_prefix_path.ps1'
+[15.754s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/gabri/projetos/bdd/bsn2/install/patient/share/patient/hook/ament_prefix_path.dsv'
+[15.754s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/gabri/projetos/bdd/bsn2/install/patient/share/patient/hook/ament_prefix_path.sh'
+[15.754s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[15.754s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[15.757s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/gabri/projetos/bdd/bsn2/sensor' with build type 'ament_python'
+[15.757s] Level 1:colcon.colcon_core.shell:create_environment_hook('sensor', 'ament_prefix_path')
+[15.757s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/gabri/projetos/bdd/bsn2/install/sensor/share/sensor/hook/ament_prefix_path.ps1'
+[15.759s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/gabri/projetos/bdd/bsn2/install/sensor/share/sensor/hook/ament_prefix_path.dsv'
+[15.759s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/gabri/projetos/bdd/bsn2/install/sensor/share/sensor/hook/ament_prefix_path.sh'
+[15.759s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[15.759s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[16.007s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/gabri/projetos/bdd/bsn2/shared_components'
+[16.007s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[16.007s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[16.173s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/gabri/projetos/bdd/bsn2/patient'
+[16.173s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[16.173s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[16.350s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/gabri/projetos/bdd/bsn2/sensor'
+[16.350s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[16.350s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[16.773s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: bdist_dumb, build_scripts, install_headers, register, install_lib, check, test, dist_info, install_data, extract_messages, init_catalog, bdist_rpm, compile_catalog, build_py, build_clib, build_ext, symlink_data, clean, install_scripts, upload, setopt, install_egg_info, build, bdist, update_catalog, sdist, alias, upload_docs, install, saveopts, rotate, egg_info, bdist_egg, easy_install, editable_wheel, develop
+[16.783s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: bdist_dumb, build_scripts, install_headers, register, install_lib, check, test, dist_info, install_data, extract_messages, init_catalog, bdist_rpm, compile_catalog, build_py, build_clib, build_ext, symlink_data, clean, install_scripts, upload, setopt, install_egg_info, build, bdist, update_catalog, sdist, alias, upload_docs, install, saveopts, rotate, egg_info, bdist_egg, easy_install, editable_wheel, develop
+[16.926s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: bdist_dumb, build_scripts, install_headers, register, install_lib, check, test, dist_info, install_data, extract_messages, init_catalog, bdist_rpm, compile_catalog, build_py, build_clib, build_ext, symlink_data, clean, install_scripts, upload, setopt, install_egg_info, build, bdist, update_catalog, sdist, alias, upload_docs, install, saveopts, rotate, egg_info, bdist_egg, easy_install, editable_wheel, develop
+[17.029s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools 'develop' options: --no-user-cfg, --dry-run, --install-dir, --no-deps, --user, --optimize, --exclude-scripts, --verbose, --help, --editable, --site-dirs, --version, --upgrade, --record, --prefix, --force-installation-into-system-dir, --uninstall, --always-copy, --zip-ok, --allow-hosts, --install-layout, --build-directory, --egg-path, --local-snapshots-ok, --no-find-links, --find-links, --always-unzip, --multi-version, --quiet, --script-dir, --index-url
+[17.032s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/gabri/projetos/bdd/bsn2/build/shared_components': AMENT_PREFIX_PATH=/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/gabri/projetos/bdd/bsn2/build/shared_components/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gabri/projetos/bdd/bsn2/install/shared_components/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/gabri/projetos/bdd/bsn2/build/shared_components/build --no-deps symlink_data
+[17.039s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools 'develop' options: --no-user-cfg, --dry-run, --install-dir, --no-deps, --user, --optimize, --exclude-scripts, --verbose, --help, --editable, --site-dirs, --version, --upgrade, --record, --prefix, --force-installation-into-system-dir, --uninstall, --always-copy, --zip-ok, --allow-hosts, --install-layout, --build-directory, --egg-path, --local-snapshots-ok, --no-find-links, --find-links, --always-unzip, --multi-version, --quiet, --script-dir, --index-url
+[17.045s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/gabri/projetos/bdd/bsn2/build/patient': AMENT_PREFIX_PATH=/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/gabri/projetos/bdd/bsn2/build/patient/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gabri/projetos/bdd/bsn2/install/patient/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/gabri/projetos/bdd/bsn2/build/patient/build --no-deps symlink_data
+[17.161s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools 'develop' options: --no-user-cfg, --dry-run, --install-dir, --no-deps, --user, --optimize, --exclude-scripts, --verbose, --help, --editable, --site-dirs, --version, --upgrade, --record, --prefix, --force-installation-into-system-dir, --uninstall, --always-copy, --zip-ok, --allow-hosts, --install-layout, --build-directory, --egg-path, --local-snapshots-ok, --no-find-links, --find-links, --always-unzip, --multi-version, --quiet, --script-dir, --index-url
+[17.165s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/gabri/projetos/bdd/bsn2/build/sensor': AMENT_PREFIX_PATH=/home/gabri/projetos/bdd/bsn2/install/system_monitor:/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/gabri/projetos/bdd/bsn2/build/sensor/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gabri/projetos/bdd/bsn2/install/sensor/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/build/system_monitor:/home/gabri/projetos/bdd/bsn2/install/system_monitor/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/gabri/projetos/bdd/bsn2/build/sensor/build --no-deps symlink_data
+[17.458s] Level 1:colcon.colcon_core.shell:create_environment_hook('shared_components', 'pythonpath_develop')
+[17.458s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/gabri/projetos/bdd/bsn2/build/shared_components/share/shared_components/hook/pythonpath_develop.ps1'
+[17.458s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/gabri/projetos/bdd/bsn2/build/shared_components' returned '0': AMENT_PREFIX_PATH=/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/gabri/projetos/bdd/bsn2/build/shared_components/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gabri/projetos/bdd/bsn2/install/shared_components/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/gabri/projetos/bdd/bsn2/build/shared_components/build --no-deps symlink_data
+[17.460s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/gabri/projetos/bdd/bsn2/build/shared_components/share/shared_components/hook/pythonpath_develop.dsv'
+[17.460s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/gabri/projetos/bdd/bsn2/build/shared_components/share/shared_components/hook/pythonpath_develop.sh'
+[17.461s] Level 1:colcon.colcon_core.environment:checking '/home/gabri/projetos/bdd/bsn2/install/shared_components' for CMake module files
+[17.461s] Level 1:colcon.colcon_core.environment:checking '/home/gabri/projetos/bdd/bsn2/install/shared_components' for CMake config files
+[17.462s] Level 1:colcon.colcon_core.environment:checking '/home/gabri/projetos/bdd/bsn2/install/shared_components/lib'
+[17.462s] Level 1:colcon.colcon_core.environment:checking '/home/gabri/projetos/bdd/bsn2/install/shared_components/bin'
+[17.462s] Level 1:colcon.colcon_core.environment:checking '/home/gabri/projetos/bdd/bsn2/install/shared_components/lib/pkgconfig/shared_components.pc'
+[17.462s] Level 1:colcon.colcon_core.environment:checking '/home/gabri/projetos/bdd/bsn2/install/shared_components/lib/python3.12/site-packages'
+[17.462s] Level 1:colcon.colcon_core.shell:create_environment_hook('shared_components', 'pythonpath')
+[17.463s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/gabri/projetos/bdd/bsn2/install/shared_components/share/shared_components/hook/pythonpath.ps1'
+[17.463s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/gabri/projetos/bdd/bsn2/install/shared_components/share/shared_components/hook/pythonpath.dsv'
+[17.463s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/gabri/projetos/bdd/bsn2/install/shared_components/share/shared_components/hook/pythonpath.sh'
+[17.464s] Level 1:colcon.colcon_core.environment:checking '/home/gabri/projetos/bdd/bsn2/install/shared_components/bin'
+[17.464s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(shared_components)
+[17.464s] INFO:colcon.colcon_core.shell:Creating package script '/home/gabri/projetos/bdd/bsn2/install/shared_components/share/shared_components/package.ps1'
+[17.465s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/gabri/projetos/bdd/bsn2/install/shared_components/share/shared_components/package.dsv'
+[17.466s] INFO:colcon.colcon_core.shell:Creating package script '/home/gabri/projetos/bdd/bsn2/install/shared_components/share/shared_components/package.sh'
+[17.466s] INFO:colcon.colcon_core.shell:Creating package script '/home/gabri/projetos/bdd/bsn2/install/shared_components/share/shared_components/package.bash'
+[17.467s] INFO:colcon.colcon_core.shell:Creating package script '/home/gabri/projetos/bdd/bsn2/install/shared_components/share/shared_components/package.zsh'
+[17.467s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/gabri/projetos/bdd/bsn2/install/shared_components/share/colcon-core/packages/shared_components)
+[17.468s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/gabri/projetos/bdd/bsn2/central_hub' with build type 'ament_python'
+[17.468s] Level 1:colcon.colcon_core.shell:create_environment_hook('central_hub', 'ament_prefix_path')
+[17.469s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/gabri/projetos/bdd/bsn2/install/central_hub/share/central_hub/hook/ament_prefix_path.ps1'
+[17.471s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/gabri/projetos/bdd/bsn2/install/central_hub/share/central_hub/hook/ament_prefix_path.dsv'
+[17.471s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/gabri/projetos/bdd/bsn2/install/central_hub/share/central_hub/hook/ament_prefix_path.sh'
+[17.472s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[17.472s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[17.509s] Level 1:colcon.colcon_core.shell:create_environment_hook('patient', 'pythonpath_develop')
+[17.509s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/gabri/projetos/bdd/bsn2/build/patient/share/patient/hook/pythonpath_develop.ps1'
+[17.510s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/gabri/projetos/bdd/bsn2/build/patient' returned '0': AMENT_PREFIX_PATH=/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/gabri/projetos/bdd/bsn2/build/patient/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gabri/projetos/bdd/bsn2/install/patient/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/gabri/projetos/bdd/bsn2/build/patient/build --no-deps symlink_data
+[17.512s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/gabri/projetos/bdd/bsn2/build/patient/share/patient/hook/pythonpath_develop.dsv'
+[17.513s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/gabri/projetos/bdd/bsn2/build/patient/share/patient/hook/pythonpath_develop.sh'
+[17.513s] Level 1:colcon.colcon_core.environment:checking '/home/gabri/projetos/bdd/bsn2/install/patient' for CMake module files
+[17.514s] Level 1:colcon.colcon_core.environment:checking '/home/gabri/projetos/bdd/bsn2/install/patient' for CMake config files
+[17.514s] Level 1:colcon.colcon_core.environment:checking '/home/gabri/projetos/bdd/bsn2/install/patient/lib'
+[17.514s] Level 1:colcon.colcon_core.environment:checking '/home/gabri/projetos/bdd/bsn2/install/patient/bin'
+[17.514s] Level 1:colcon.colcon_core.environment:checking '/home/gabri/projetos/bdd/bsn2/install/patient/lib/pkgconfig/patient.pc'
+[17.515s] Level 1:colcon.colcon_core.environment:checking '/home/gabri/projetos/bdd/bsn2/install/patient/lib/python3.12/site-packages'
+[17.515s] Level 1:colcon.colcon_core.shell:create_environment_hook('patient', 'pythonpath')
+[17.515s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/gabri/projetos/bdd/bsn2/install/patient/share/patient/hook/pythonpath.ps1'
+[17.517s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/gabri/projetos/bdd/bsn2/install/patient/share/patient/hook/pythonpath.dsv'
+[17.518s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/gabri/projetos/bdd/bsn2/install/patient/share/patient/hook/pythonpath.sh'
+[17.523s] Level 1:colcon.colcon_core.environment:checking '/home/gabri/projetos/bdd/bsn2/install/patient/bin'
+[17.523s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(patient)
+[17.524s] INFO:colcon.colcon_core.shell:Creating package script '/home/gabri/projetos/bdd/bsn2/install/patient/share/patient/package.ps1'
+[17.524s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/gabri/projetos/bdd/bsn2/install/patient/share/patient/package.dsv'
+[17.525s] INFO:colcon.colcon_core.shell:Creating package script '/home/gabri/projetos/bdd/bsn2/install/patient/share/patient/package.sh'
+[17.526s] INFO:colcon.colcon_core.shell:Creating package script '/home/gabri/projetos/bdd/bsn2/install/patient/share/patient/package.bash'
+[17.526s] INFO:colcon.colcon_core.shell:Creating package script '/home/gabri/projetos/bdd/bsn2/install/patient/share/patient/package.zsh'
+[17.526s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/gabri/projetos/bdd/bsn2/install/patient/share/colcon-core/packages/patient)
+[17.628s] Level 1:colcon.colcon_core.shell:create_environment_hook('sensor', 'pythonpath_develop')
+[17.629s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/gabri/projetos/bdd/bsn2/build/sensor/share/sensor/hook/pythonpath_develop.ps1'
+[17.629s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/gabri/projetos/bdd/bsn2/build/sensor' returned '0': AMENT_PREFIX_PATH=/home/gabri/projetos/bdd/bsn2/install/system_monitor:/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/gabri/projetos/bdd/bsn2/build/sensor/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gabri/projetos/bdd/bsn2/install/sensor/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/build/system_monitor:/home/gabri/projetos/bdd/bsn2/install/system_monitor/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/gabri/projetos/bdd/bsn2/build/sensor/build --no-deps symlink_data
+[17.630s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/gabri/projetos/bdd/bsn2/build/sensor/share/sensor/hook/pythonpath_develop.dsv'
+[17.631s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/gabri/projetos/bdd/bsn2/build/sensor/share/sensor/hook/pythonpath_develop.sh'
+[17.631s] Level 1:colcon.colcon_core.environment:checking '/home/gabri/projetos/bdd/bsn2/install/sensor' for CMake module files
+[17.632s] Level 1:colcon.colcon_core.environment:checking '/home/gabri/projetos/bdd/bsn2/install/sensor' for CMake config files
+[17.632s] Level 1:colcon.colcon_core.environment:checking '/home/gabri/projetos/bdd/bsn2/install/sensor/lib'
+[17.632s] Level 1:colcon.colcon_core.environment:checking '/home/gabri/projetos/bdd/bsn2/install/sensor/bin'
+[17.632s] Level 1:colcon.colcon_core.environment:checking '/home/gabri/projetos/bdd/bsn2/install/sensor/lib/pkgconfig/sensor.pc'
+[17.633s] Level 1:colcon.colcon_core.environment:checking '/home/gabri/projetos/bdd/bsn2/install/sensor/lib/python3.12/site-packages'
+[17.633s] Level 1:colcon.colcon_core.shell:create_environment_hook('sensor', 'pythonpath')
+[17.633s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/gabri/projetos/bdd/bsn2/install/sensor/share/sensor/hook/pythonpath.ps1'
+[17.634s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/gabri/projetos/bdd/bsn2/install/sensor/share/sensor/hook/pythonpath.dsv'
+[17.634s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/gabri/projetos/bdd/bsn2/install/sensor/share/sensor/hook/pythonpath.sh'
+[17.634s] Level 1:colcon.colcon_core.environment:checking '/home/gabri/projetos/bdd/bsn2/install/sensor/bin'
+[17.634s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(sensor)
+[17.635s] INFO:colcon.colcon_core.shell:Creating package script '/home/gabri/projetos/bdd/bsn2/install/sensor/share/sensor/package.ps1'
+[17.635s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/gabri/projetos/bdd/bsn2/install/sensor/share/sensor/package.dsv'
+[17.635s] INFO:colcon.colcon_core.shell:Creating package script '/home/gabri/projetos/bdd/bsn2/install/sensor/share/sensor/package.sh'
+[17.636s] INFO:colcon.colcon_core.shell:Creating package script '/home/gabri/projetos/bdd/bsn2/install/sensor/share/sensor/package.bash'
+[17.636s] INFO:colcon.colcon_core.shell:Creating package script '/home/gabri/projetos/bdd/bsn2/install/sensor/share/sensor/package.zsh'
+[17.636s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/gabri/projetos/bdd/bsn2/install/sensor/share/colcon-core/packages/sensor)
+[17.858s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/gabri/projetos/bdd/bsn2/central_hub'
+[17.859s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[17.859s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[18.347s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: bdist_dumb, build_scripts, install_headers, register, install_lib, check, test, dist_info, install_data, extract_messages, init_catalog, bdist_rpm, compile_catalog, build_py, build_clib, build_ext, symlink_data, clean, install_scripts, upload, setopt, install_egg_info, build, bdist, update_catalog, sdist, alias, upload_docs, install, saveopts, rotate, egg_info, bdist_egg, easy_install, editable_wheel, develop
+[18.515s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools 'develop' options: --no-user-cfg, --dry-run, --install-dir, --no-deps, --user, --optimize, --exclude-scripts, --verbose, --help, --editable, --site-dirs, --version, --upgrade, --record, --prefix, --force-installation-into-system-dir, --uninstall, --always-copy, --zip-ok, --allow-hosts, --install-layout, --build-directory, --egg-path, --local-snapshots-ok, --no-find-links, --find-links, --always-unzip, --multi-version, --quiet, --script-dir, --index-url
+[18.521s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/gabri/projetos/bdd/bsn2/build/central_hub': AMENT_PREFIX_PATH=/home/gabri/projetos/bdd/bsn2/install/shared_components:/home/gabri/projetos/bdd/bsn2/install/system_monitor:/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/gabri/projetos/bdd/bsn2/build/central_hub/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gabri/projetos/bdd/bsn2/install/central_hub/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/build/shared_components:/home/gabri/projetos/bdd/bsn2/install/shared_components/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/build/system_monitor:/home/gabri/projetos/bdd/bsn2/install/system_monitor/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/gabri/projetos/bdd/bsn2/build/central_hub/build --no-deps symlink_data
+[18.834s] Level 1:colcon.colcon_core.shell:create_environment_hook('central_hub', 'pythonpath_develop')
+[18.834s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/gabri/projetos/bdd/bsn2/build/central_hub/share/central_hub/hook/pythonpath_develop.ps1'
+[18.835s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/gabri/projetos/bdd/bsn2/build/central_hub' returned '0': AMENT_PREFIX_PATH=/home/gabri/projetos/bdd/bsn2/install/shared_components:/home/gabri/projetos/bdd/bsn2/install/system_monitor:/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/gabri/projetos/bdd/bsn2/build/central_hub/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gabri/projetos/bdd/bsn2/install/central_hub/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/build/shared_components:/home/gabri/projetos/bdd/bsn2/install/shared_components/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/build/system_monitor:/home/gabri/projetos/bdd/bsn2/install/system_monitor/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/gabri/projetos/bdd/bsn2/build/central_hub/build --no-deps symlink_data
+[18.836s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/gabri/projetos/bdd/bsn2/build/central_hub/share/central_hub/hook/pythonpath_develop.dsv'
+[18.837s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/gabri/projetos/bdd/bsn2/build/central_hub/share/central_hub/hook/pythonpath_develop.sh'
+[18.837s] Level 1:colcon.colcon_core.environment:checking '/home/gabri/projetos/bdd/bsn2/install/central_hub' for CMake module files
+[18.837s] Level 1:colcon.colcon_core.environment:checking '/home/gabri/projetos/bdd/bsn2/install/central_hub' for CMake config files
+[18.838s] Level 1:colcon.colcon_core.environment:checking '/home/gabri/projetos/bdd/bsn2/install/central_hub/lib'
+[18.838s] Level 1:colcon.colcon_core.environment:checking '/home/gabri/projetos/bdd/bsn2/install/central_hub/bin'
+[18.838s] Level 1:colcon.colcon_core.environment:checking '/home/gabri/projetos/bdd/bsn2/install/central_hub/lib/pkgconfig/central_hub.pc'
+[18.838s] Level 1:colcon.colcon_core.environment:checking '/home/gabri/projetos/bdd/bsn2/install/central_hub/lib/python3.12/site-packages'
+[18.838s] Level 1:colcon.colcon_core.shell:create_environment_hook('central_hub', 'pythonpath')
+[18.838s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/gabri/projetos/bdd/bsn2/install/central_hub/share/central_hub/hook/pythonpath.ps1'
+[18.839s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/gabri/projetos/bdd/bsn2/install/central_hub/share/central_hub/hook/pythonpath.dsv'
+[18.839s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/gabri/projetos/bdd/bsn2/install/central_hub/share/central_hub/hook/pythonpath.sh'
+[18.839s] Level 1:colcon.colcon_core.environment:checking '/home/gabri/projetos/bdd/bsn2/install/central_hub/bin'
+[18.839s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(central_hub)
+[18.839s] INFO:colcon.colcon_core.shell:Creating package script '/home/gabri/projetos/bdd/bsn2/install/central_hub/share/central_hub/package.ps1'
+[18.840s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/gabri/projetos/bdd/bsn2/install/central_hub/share/central_hub/package.dsv'
+[18.840s] INFO:colcon.colcon_core.shell:Creating package script '/home/gabri/projetos/bdd/bsn2/install/central_hub/share/central_hub/package.sh'
+[18.840s] INFO:colcon.colcon_core.shell:Creating package script '/home/gabri/projetos/bdd/bsn2/install/central_hub/share/central_hub/package.bash'
+[18.841s] INFO:colcon.colcon_core.shell:Creating package script '/home/gabri/projetos/bdd/bsn2/install/central_hub/share/central_hub/package.zsh'
+[18.841s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/gabri/projetos/bdd/bsn2/install/central_hub/share/colcon-core/packages/central_hub)
+[18.842s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/gabri/projetos/bdd/bsn2/features' with build type 'ament_python'
+[18.842s] Level 1:colcon.colcon_core.shell:create_environment_hook('bsn_bdd', 'ament_prefix_path')
+[18.842s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/gabri/projetos/bdd/bsn2/install/bsn_bdd/share/bsn_bdd/hook/ament_prefix_path.ps1'
+[18.844s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/gabri/projetos/bdd/bsn2/install/bsn_bdd/share/bsn_bdd/hook/ament_prefix_path.dsv'
+[18.844s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/gabri/projetos/bdd/bsn2/install/bsn_bdd/share/bsn_bdd/hook/ament_prefix_path.sh'
+[18.844s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[18.845s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[19.276s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/gabri/projetos/bdd/bsn2/features'
+[19.277s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[19.277s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[19.889s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: bdist_dumb, build_scripts, install_headers, register, install_lib, check, test, dist_info, install_data, extract_messages, init_catalog, bdist_rpm, compile_catalog, build_py, build_clib, build_ext, symlink_data, clean, install_scripts, upload, setopt, install_egg_info, build, bdist, update_catalog, sdist, alias, upload_docs, install, saveopts, rotate, egg_info, bdist_egg, easy_install, editable_wheel, develop
+[20.066s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools 'develop' options: --no-user-cfg, --dry-run, --install-dir, --no-deps, --user, --optimize, --exclude-scripts, --verbose, --help, --editable, --site-dirs, --version, --upgrade, --record, --prefix, --force-installation-into-system-dir, --uninstall, --always-copy, --zip-ok, --allow-hosts, --install-layout, --build-directory, --egg-path, --local-snapshots-ok, --no-find-links, --find-links, --always-unzip, --multi-version, --quiet, --script-dir, --index-url
+[20.068s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/gabri/projetos/bdd/bsn2/build/bsn_bdd': AMENT_PREFIX_PATH=/home/gabri/projetos/bdd/bsn2/install/central_hub:/home/gabri/projetos/bdd/bsn2/install/shared_components:/home/gabri/projetos/bdd/bsn2/install/system_monitor:/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/gabri/projetos/bdd/bsn2/build/bsn_bdd/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gabri/projetos/bdd/bsn2/install/bsn_bdd/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/build/central_hub:/home/gabri/projetos/bdd/bsn2/install/central_hub/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/build/shared_components:/home/gabri/projetos/bdd/bsn2/install/shared_components/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/build/system_monitor:/home/gabri/projetos/bdd/bsn2/install/system_monitor/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/gabri/projetos/bdd/bsn2/build/bsn_bdd/build --no-deps symlink_data
+[20.390s] Level 1:colcon.colcon_core.shell:create_environment_hook('bsn_bdd', 'pythonpath_develop')
+[20.390s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/gabri/projetos/bdd/bsn2/build/bsn_bdd/share/bsn_bdd/hook/pythonpath_develop.ps1'
+[20.391s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/gabri/projetos/bdd/bsn2/build/bsn_bdd' returned '0': AMENT_PREFIX_PATH=/home/gabri/projetos/bdd/bsn2/install/central_hub:/home/gabri/projetos/bdd/bsn2/install/shared_components:/home/gabri/projetos/bdd/bsn2/install/system_monitor:/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/gabri/projetos/bdd/bsn2/build/bsn_bdd/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gabri/projetos/bdd/bsn2/install/bsn_bdd/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/build/central_hub:/home/gabri/projetos/bdd/bsn2/install/central_hub/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/build/shared_components:/home/gabri/projetos/bdd/bsn2/install/shared_components/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/build/system_monitor:/home/gabri/projetos/bdd/bsn2/install/system_monitor/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/gabri/projetos/bdd/bsn2/build/bsn_bdd/build --no-deps symlink_data
+[20.392s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/gabri/projetos/bdd/bsn2/build/bsn_bdd/share/bsn_bdd/hook/pythonpath_develop.dsv'
+[20.393s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/gabri/projetos/bdd/bsn2/build/bsn_bdd/share/bsn_bdd/hook/pythonpath_develop.sh'
+[20.393s] Level 1:colcon.colcon_core.environment:checking '/home/gabri/projetos/bdd/bsn2/install/bsn_bdd' for CMake module files
+[20.393s] Level 1:colcon.colcon_core.environment:checking '/home/gabri/projetos/bdd/bsn2/install/bsn_bdd' for CMake config files
+[20.394s] Level 1:colcon.colcon_core.environment:checking '/home/gabri/projetos/bdd/bsn2/install/bsn_bdd/lib'
+[20.394s] Level 1:colcon.colcon_core.environment:checking '/home/gabri/projetos/bdd/bsn2/install/bsn_bdd/bin'
+[20.394s] Level 1:colcon.colcon_core.environment:checking '/home/gabri/projetos/bdd/bsn2/install/bsn_bdd/lib/pkgconfig/bsn_bdd.pc'
+[20.394s] Level 1:colcon.colcon_core.environment:checking '/home/gabri/projetos/bdd/bsn2/install/bsn_bdd/lib/python3.12/site-packages'
+[20.394s] Level 1:colcon.colcon_core.shell:create_environment_hook('bsn_bdd', 'pythonpath')
+[20.394s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/gabri/projetos/bdd/bsn2/install/bsn_bdd/share/bsn_bdd/hook/pythonpath.ps1'
+[20.394s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/gabri/projetos/bdd/bsn2/install/bsn_bdd/share/bsn_bdd/hook/pythonpath.dsv'
+[20.395s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/gabri/projetos/bdd/bsn2/install/bsn_bdd/share/bsn_bdd/hook/pythonpath.sh'
+[20.395s] Level 1:colcon.colcon_core.environment:checking '/home/gabri/projetos/bdd/bsn2/install/bsn_bdd/bin'
+[20.395s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(bsn_bdd)
+[20.395s] INFO:colcon.colcon_core.shell:Creating package script '/home/gabri/projetos/bdd/bsn2/install/bsn_bdd/share/bsn_bdd/package.ps1'
+[20.396s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/gabri/projetos/bdd/bsn2/install/bsn_bdd/share/bsn_bdd/package.dsv'
+[20.396s] INFO:colcon.colcon_core.shell:Creating package script '/home/gabri/projetos/bdd/bsn2/install/bsn_bdd/share/bsn_bdd/package.sh'
+[20.396s] INFO:colcon.colcon_core.shell:Creating package script '/home/gabri/projetos/bdd/bsn2/install/bsn_bdd/share/bsn_bdd/package.bash'
+[20.396s] INFO:colcon.colcon_core.shell:Creating package script '/home/gabri/projetos/bdd/bsn2/install/bsn_bdd/share/bsn_bdd/package.zsh'
+[20.397s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/gabri/projetos/bdd/bsn2/install/bsn_bdd/share/colcon-core/packages/bsn_bdd)
+[20.397s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[20.398s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[20.398s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[20.398s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[20.431s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.notify_send': Could not find 'notify-send'
+[20.431s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[20.431s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[20.431s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[20.432s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.AccessDenied: Failed to connect to socket /run/user/1000/bus: Operation not permitted
+[20.432s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[20.432s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/gabri/projetos/bdd/bsn2/install/local_setup.ps1'
+[20.433s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/gabri/projetos/bdd/bsn2/install/_local_setup_util_ps1.py'
+[20.434s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/gabri/projetos/bdd/bsn2/install/setup.ps1'
+[20.434s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/gabri/projetos/bdd/bsn2/install/local_setup.sh'
+[20.435s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/gabri/projetos/bdd/bsn2/install/_local_setup_util_sh.py'
+[20.435s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/gabri/projetos/bdd/bsn2/install/setup.sh'
+[20.436s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/gabri/projetos/bdd/bsn2/install/local_setup.bash'
+[20.436s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/gabri/projetos/bdd/bsn2/install/setup.bash'
+[20.437s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/gabri/projetos/bdd/bsn2/install/local_setup.zsh'
+[20.437s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/gabri/projetos/bdd/bsn2/install/setup.zsh'

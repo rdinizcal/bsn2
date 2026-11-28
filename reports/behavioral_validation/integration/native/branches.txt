@@ -1,0 +1,19 @@
+  main                                                   ee71b3c79f3aa6d20423f8e706640bd7379ec06d [origin/main] Merge pull request #29 from rdinizcal/adding-modules
+  metrics                                                e06541e63788439303ec6e5aa3ed03178f06dda4 [origin/metrics] adionando métricas para investigar modularidade e testabildade
+* metrics-bdd                                            9c7a955a287320a49717a63f4093c5284e528f67 [origin/metrics-bdd: ahead 1] Preserva a execução e as evidências nativas dos testes BDD ROS 2
+  remotes/origin/8-heartbeat-is-my-node-running          2b4b612f56ebc339328e54d1fb514d07adfcc31e Merge pull request #10 from rdinizcal/5-add-interface-to-markov-models-for-patients
+  remotes/origin/HEAD                                    -> origin/main
+  remotes/origin/adaptation-engine                       a4334ed9987ed90e5db79901d52288aa8effa747 engines implementation
+  remotes/origin/addin_coverage_and_energetic_management 39174be14e6211cbbaf506edb5842db19196a5be diagnostics implementation
+  remotes/origin/adding-adaptation                       dea035920cf35ec2e922b270813a5a006f18a80a adding adaptation configuration
+  remotes/origin/bdd-implementation                      5898db2b46b00f85aefe71dbcb7da4f268bbef4a removing check
+  remotes/origin/colector-event-reimplementation         1bcd43a1e40d69eb93bd4d41cfdb6adbf449b60a Merge remote-tracking branch 'origin/bdd-implementation' into colector-event-reimplementation merging
+  remotes/origin/coverage_lifecycle_monitoring           0d8bc626717d7aede2deb3ee2f6ed525be8134cf fixing heartbeat
+  remotes/origin/data-persistance-testing                83e3946ff6e44d37327d299020d39f4a8c2f4bb4 event fix on node_monitor
+  remotes/origin/main                                    ee71b3c79f3aa6d20423f8e706640bd7379ec06d Merge pull request #29 from rdinizcal/adding-modules
+  remotes/origin/metrics                                 e06541e63788439303ec6e5aa3ed03178f06dda4 adionando métricas para investigar modularidade e testabildade
+  remotes/origin/metrics-bdd                             4efc19bf1f8ba2c331e0457e469bb1f54af4b36b Merge remote-tracking branch 'richard/unit_tests' into metrics-bdd
+  remotes/origin/pytest-bdd-setup-approach               c5de464eb0aae0b1da91c03a001b46c993853445 pytest-bdd-approach
+  remotes/richard/campanhas/traces-features-2026-10-21   6734de7e9e6249897a032b96348b180e7654a0d1 Alinha observacao da taxa do sensor ao criterio ROS 1
+  remotes/richard/main                                   ee71b3c79f3aa6d20423f8e706640bd7379ec06d Merge pull request #29 from rdinizcal/adding-modules
+  remotes/richard/unit_tests                             46cba804ef9faae3c8173a05f4246ee96b2f7dbf Refactor and clean up sensor and system monitor tests
