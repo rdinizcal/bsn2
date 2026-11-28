@@ -1,0 +1,54 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-7.4.4, pluggy-1.4.0
+cachedir: /home/gabri/projetos/bdd/bsn2/build/shared_components/.pytest_cache
+rootdir: /home/gabri/projetos/bdd/bsn2/shared_components
+configfile: pytest.ini
+testpaths: test
+plugins: ament-lint-0.17.5, launch-testing-3.4.12, ament-pep257-0.17.5, launch-testing-ros-0.26.13, ament-copyright-0.17.5, ament-xmllint-0.17.5, ament-flake8-0.17.5, cov-4.1.0, colcon-core-0.21.3, bdd-5.0.0
+collected 36 items
+
+test/test_adaptation_handler.py .......                                  [ 19%]
+test/test_battery.py .....                                               [ 33%]
+test/test_copyright.py s                                                 [ 36%]
+test/test_lifecycle_manager.py .......................                   [100%]
+
+==================================== PASSES ====================================
+- generated xml file: /home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/packages/20261128T172109Z-7c9c102f/native/colcon-results/shared_components/pytest.xml -
+=========================== short test summary info ============================
+PASSED test/test_adaptation_handler.py::TestAdaptationHandler::test_initialization
+PASSED test/test_adaptation_handler.py::TestAdaptationHandler::test_register_with_effector
+PASSED test/test_adaptation_handler.py::TestAdaptationHandler::test_failed_registration
+PASSED test/test_adaptation_handler.py::TestAdaptationHandler::test_registration_exception
+PASSED test/test_adaptation_handler.py::TestAdaptationHandler::test_process_adaptation_command
+PASSED test/test_adaptation_handler.py::TestAdaptationHandler::test_process_invalid_adaptation_command
+PASSED test/test_adaptation_handler.py::TestAdaptationHandler::test_multiple_parameters
+PASSED test/test_battery.py::TestBattery::test_init_valid_parameters
+PASSED test/test_battery.py::TestBattery::test_init_invalid_parameters
+PASSED test/test_battery.py::TestBattery::test_consume
+PASSED test/test_battery.py::TestBattery::test_generate
+PASSED test/test_battery.py::TestBattery::test_string_representation
+PASSED test/test_lifecycle_manager.py::TestLifecycleManager::test_initialization
+PASSED test/test_lifecycle_manager.py::TestLifecycleManager::test_configure_node
+PASSED test/test_lifecycle_manager.py::TestLifecycleManager::test_activate_node
+PASSED test/test_lifecycle_manager.py::TestLifecycleManager::test_deactivate_node
+PASSED test/test_lifecycle_manager.py::TestLifecycleManager::test_cleanup_node
+PASSED test/test_lifecycle_manager.py::TestLifecycleManager::test_shutdown_node
+PASSED test/test_lifecycle_manager.py::TestLifecycleManager::test_restart_node
+PASSED test/test_lifecycle_manager.py::TestLifecycleManager::test_get_battery_level
+PASSED test/test_lifecycle_manager.py::TestLifecycleManager::test_battery_threshold_activation
+PASSED test/test_lifecycle_manager.py::TestLifecycleManager::test_auto_management_start_stop
+PASSED test/test_lifecycle_manager.py::TestLifecycleManager::test_set_auto_management_flags
+PASSED test/test_lifecycle_manager.py::TestLifecycleManager::test_configure_thresholds
+PASSED test/test_lifecycle_manager.py::TestLifecycleManager::test_get_lifecycle_status
+PASSED test/test_lifecycle_manager.py::TestLifecycleManager::test_error_handling
+PASSED test/test_lifecycle_manager.py::TestLifecycleManager::test_monitor_lifecycle_state
+PASSED test/test_lifecycle_manager.py::TestLifecycleManager::test_initial_setup
+PASSED test/test_lifecycle_manager.py::TestLifecycleManager::test_battery_aware_deactivation
+PASSED test/test_lifecycle_manager.py::TestLifecycleManager::test_monitor_without_auto_manage
+PASSED test/test_lifecycle_manager.py::TestLifecycleManager::test_monitor_unconfigured_node
+PASSED test/test_lifecycle_manager.py::TestLifecycleManager::test_monitor_with_battery_threshold
+PASSED test/test_lifecycle_manager.py::TestLifecycleManager::test_failed_lifecycle_transitions
+PASSED test/test_lifecycle_manager.py::TestLifecycleManager::test_timer_callbacks
+PASSED test/test_lifecycle_manager.py::TestLifecycleManager::test_special_cases
+SKIPPED [1] test/test_copyright.py:20: No copyright header has been placed in the generated source file.
+======================== 35 passed, 1 skipped in 0.57s =========================

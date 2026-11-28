@@ -1,0 +1,2 @@
+run,launch,bdd,contract,nodeid,case,native_outcome,outcome,category,duration_s,junit,observations,message
+20261128T175909Z-6a843aff,BDD08,BDD08,BSN-P10,steps/test_health_status.py::test_a_patient_health_status_is_available_after_a_sensor_reports_a_reading_bsnp10,test_a_patient_health_status_is_available_after_a_sensor_reports_a_reading_bsnp10,PASS,PASS,oracle,28.58,native/BDD08/inner/junit.xml,native/BDD08/inner/observations.jsonl,

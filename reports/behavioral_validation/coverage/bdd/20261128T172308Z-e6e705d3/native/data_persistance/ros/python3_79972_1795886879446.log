@@ -1,0 +1,8 @@
+[INFO] [1795886879.545773317] [logger]: Configuring logger...
+[INFO] [1795886879.586061904] [logger]: Lifecycle publishers created
+[INFO] [1795886879.591586385] [logger]: Subscribers created
+[INFO] [1795886879.592065158] [logger]: Logger configured successfully
+[INFO] [1795886879.592549216] [logger]: Activating logger...
+[INFO] [1795886879.593030352] [logger]: Logger activated - ready to process messages
+[INFO] [1795886879.593569450] [logger]: Logger lifecycle node initialized, configured, and activated
+[WARN] [1795886947.937374993] [logger]: Failed to set parameter: Invalid access to undeclared parameter(s): []

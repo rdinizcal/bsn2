@@ -1,0 +1,3 @@
+run,launch,bdd,contract,nodeid,case,outcome,category,duration_s,junit,observations,message
+20261128T172308Z-651859e2,BDD05,BDD05,BSN-C02,steps/test_check_bsn.py::test_no_patient_risk_level_is_reported_while_the_central_hub_is_unavailable_bsnp08,test_no_patient_risk_level_is_reported_while_the_central_hub_is_unavailable_bsnp08,PASS,oracle,34.416,native/BDD05/inner/junit.xml,native/BDD05/inner/observations.jsonl,
+20261128T172308Z-651859e2,BDD09,BDD09,BSN-C04,steps/test_health_status.py::test_no_patient_health_status_is_produced_when_the_central_hub_cannot_process_a_reading_bsnp10,test_no_patient_health_status_is_produced_when_the_central_hub_cannot_process_a_reading_bsnp10,PASS,oracle,27.811,native/BDD09/inner/junit.xml,native/BDD09/inner/observations.jsonl,

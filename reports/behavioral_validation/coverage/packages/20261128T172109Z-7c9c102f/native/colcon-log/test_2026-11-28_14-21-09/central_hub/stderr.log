@@ -1,0 +1,14 @@
+=============================== warnings summary ===============================
+test/test_central_hub_charac.py::TestCentralHubIntegration::test_full_sensor_integration_flow
+  Warning: Expected None, but test/test_central_hub_charac.py::TestCentralHubIntegration::test_full_sensor_integration_flow returned 34.5, which will be an error in a future version of pytest.  Did you mean to use `assert` instead of `return`?
+
+test/test_central_hub_charac.py::TestCentralHubIntegration::test_emergency_scenario_integration
+  Warning: Expected None, but test/test_central_hub_charac.py::TestCentralHubIntegration::test_emergency_scenario_integration returned {'risk': 83.71337579617834, 'time': 1.903533935546875}, which will be an error in a future version of pytest.  Did you mean to use `assert` instead of `return`?
+
+test/test_central_hub_charac.py::TestCentralHubIntegration::test_system_overload_integration
+  Warning: Expected None, but test/test_central_hub_charac.py::TestCentralHubIntegration::test_system_overload_integration returned {'time': 1.3017654418945312, 'overloaded': False}, which will be an error in a future version of pytest.  Did you mean to use `assert` instead of `return`?
+
+test/test_central_hub_charac.py::TestCentralHubIntegration::test_sensor_recovery_integration
+  Warning: Expected None, but test/test_central_hub_charac.py::TestCentralHubIntegration::test_sensor_recovery_integration returned {'initial': 13.0, 'failure': 0.0, 'recovery': 15.600000000000001, 'recovered': True}, which will be an error in a future version of pytest.  Did you mean to use `assert` instead of `return`?
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html

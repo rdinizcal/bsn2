@@ -1,0 +1,114 @@
+[INFO] [1795887194.149181789] [glucosemeter_node]: Initialized sensor: glucosemeter, vital sign: glucose, frequency: 1.0Hz
+[INFO] [1795887194.153604439] [glucosemeter_node]: Lifecycle Manager initialized
+[INFO] [1795887194.158065344] [glucosemeter_node]: PublisherManagerBase initialized successfully
+[INFO] [1795887194.412466298] [glucosemeter_node]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795887194.413059535] [glucosemeter_node]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795887194.417386856] [glucosemeter_node]: Successfully registered with ParamAdapter
+[INFO] [1795887194.419745223] [glucosemeter_node]: Starting individual lifecycle management...
+[INFO] [1795887194.420625611] [glucosemeter_node]: Lifecycle auto-management started
+[INFO] [1795887196.420449082] [glucosemeter_node]: Auto-configuring node...
+[INFO] [1795887196.420775268] [glucosemeter_node]: Triggering node configuration...
+[INFO] [1795887196.421224899] [glucosemeter_node]: Configuring glucosemeter sensor...
+[INFO] [1795887196.424452562] [glucosemeter_node]: Risk ranges configured for glucosemeter: HR0=(20.0, 39.99), MR0=(40.0, 54.99), LR=(55.0, 95.99), MR1=(96.0, 119.99), HR1=(120.0, 200.0)
+[INFO] [1795887196.424899578] [glucosemeter_node]: Node configuration successful
+[INFO] [1795887197.519418629] [glucosemeter_node]: Triggering node activation...
+[INFO] [1795887197.521004636] [glucosemeter_node]: Activating glucosemeter sensor...
+[INFO] [1795887197.521859640] [glucosemeter_node]: Node activation successful
+[INFO] [1795887198.416656739] [glucosemeter_node]: Insufficient data for moving average. Current window size: 1
+[INFO] [1795887199.416382150] [glucosemeter_node]: Insufficient data for moving average. Current window size: 2
+[INFO] [1795887200.416459762] [glucosemeter_node]: Insufficient data for moving average. Current window size: 3
+[INFO] [1795887201.416838469] [glucosemeter_node]: Insufficient data for moving average. Current window size: 4
+[INFO] [1795887202.416962106] [glucosemeter_node]: ++Transfer++
+ Value: 68.50502806265416, Risk: 6.82%, Level: low, Battery: 99.6%
+[INFO] [1795887203.417394357] [glucosemeter_node]: ++Transfer++
+ Value: 67.9029526966278, Risk: 7.41%, Level: low, Battery: 99.4%
+[INFO] [1795887204.416511749] [glucosemeter_node]: ++Transfer++
+ Value: 67.65826077735171, Risk: 7.65%, Level: low, Battery: 99.3%
+[INFO] [1795887205.417013904] [glucosemeter_node]: ++Transfer++
+ Value: 69.96688890747508, Risk: 5.39%, Level: low, Battery: 99.2%
+[INFO] [1795887206.417465981] [glucosemeter_node]: ++Transfer++
+ Value: 64.32557816607097, Risk: 10.90%, Level: low, Battery: 99.1%
+[INFO] [1795887207.854860348] [glucosemeter_node]: ++Transfer++
+ Value: 65.4973651281833, Risk: 9.76%, Level: low, Battery: 98.9%
+[INFO] [1795887210.803248177] [glucosemeter_node]: ++Transfer++
+ Value: 70.35804580106148, Risk: 5.01%, Level: low, Battery: 98.8%
+[INFO] [1795887211.417090148] [glucosemeter_node]: ++Transfer++
+ Value: 74.73045961882079, Risk: 0.75%, Level: low, Battery: 98.7%
+[INFO] [1795887212.416915586] [glucosemeter_node]: ++Transfer++
+ Value: 72.87594785977811, Risk: 2.56%, Level: low, Battery: 98.6%
+[INFO] [1795887213.417269842] [glucosemeter_node]: ++Transfer++
+ Value: 78.82672668053273, Risk: 3.25%, Level: low, Battery: 98.4%
+[INFO] [1795887214.416941483] [glucosemeter_node]: ++Transfer++
+ Value: 83.21402232892932, Risk: 7.53%, Level: low, Battery: 98.3%
+[INFO] [1795887215.417728858] [glucosemeter_node]: ++Transfer++
+ Value: 83.10010061066016, Risk: 7.42%, Level: low, Battery: 98.2%
+[INFO] [1795887216.418311030] [glucosemeter_node]: ++Transfer++
+ Value: 80.2952361334887, Risk: 4.68%, Level: low, Battery: 98.1%
+[INFO] [1795887217.423444860] [glucosemeter_node]: ++Transfer++
+ Value: 78.00568004721629, Risk: 2.45%, Level: low, Battery: 97.9%
+[INFO] [1795887218.417889364] [glucosemeter_node]: ++Transfer++
+ Value: 69.82499820855165, Risk: 5.53%, Level: low, Battery: 97.8%
+[INFO] [1795887219.417425769] [glucosemeter_node]: ++Transfer++
+ Value: 60.779519452953615, Risk: 14.36%, Level: low, Battery: 97.7%
+[INFO] [1795887220.417186904] [glucosemeter_node]: ++Transfer++
+ Value: 51.73535893779619, Risk: 30.55%, Level: moderate, Battery: 97.6%
+[INFO] [1795887221.417941315] [glucosemeter_node]: ++Transfer++
+ Value: 46.5012415212325, Risk: 45.92%, Level: moderate, Battery: 97.4%
+[INFO] [1795887222.417151275] [glucosemeter_node]: ++Transfer++
+ Value: 45.45818988064127, Risk: 48.98%, Level: moderate, Battery: 97.3%
+[INFO] [1795887223.417262706] [glucosemeter_node]: ++Transfer++
+ Value: 47.60200019788896, Risk: 42.69%, Level: moderate, Battery: 97.2%
+[INFO] [1795887224.416912552] [glucosemeter_node]: ++Transfer++
+ Value: 48.06646286866574, Risk: 41.32%, Level: moderate, Battery: 97.1%
+[INFO] [1795887225.417128307] [glucosemeter_node]: ++Transfer++
+ Value: 46.755209007607235, Risk: 45.17%, Level: moderate, Battery: 96.9%
+[INFO] [1795887226.416947612] [glucosemeter_node]: ++Transfer++
+ Value: 46.110042125188315, Risk: 47.07%, Level: moderate, Battery: 96.8%
+[INFO] [1795887227.417179908] [glucosemeter_node]: ++Transfer++
+ Value: 60.12591027050422, Risk: 15.00%, Level: low, Battery: 96.7%
+[INFO] [1795887228.417577036] [glucosemeter_node]: ++Transfer++
+ Value: 69.25993264993109, Risk: 6.08%, Level: low, Battery: 96.6%
+[INFO] [1795887229.417145411] [glucosemeter_node]: ++Transfer++
+ Value: 83.76921092178426, Risk: 8.07%, Level: low, Battery: 96.4%
+[INFO] [1795887230.418000680] [glucosemeter_node]: ++Transfer++
+ Value: 95.05666590179932, Risk: 19.09%, Level: low, Battery: 96.3%
+[INFO] [1795887231.417683367] [glucosemeter_node]: ++Transfer++
+ Value: 108.39951996414277, Risk: 43.74%, Level: moderate, Battery: 96.2%
+[INFO] [1795887232.416860274] [glucosemeter_node]: ++Transfer++
+ Value: 109.0471152352605, Risk: 44.93%, Level: moderate, Battery: 96.1%
+[INFO] [1795887233.418159448] [glucosemeter_node]: ++Transfer++
+ Value: 112.63865470435776, Risk: 51.52%, Level: moderate, Battery: 95.9%
+[INFO] [1795887234.417907793] [glucosemeter_node]: ++Transfer++
+ Value: 108.68642748767743, Risk: 44.27%, Level: moderate, Battery: 95.8%
+[INFO] [1795887235.418228744] [glucosemeter_node]: ++Transfer++
+ Value: 110.20755898997022, Risk: 47.06%, Level: moderate, Battery: 95.7%
+[INFO] [1795887236.418419164] [glucosemeter_node]: ++Transfer++
+ Value: 111.67219988163785, Risk: 49.74%, Level: moderate, Battery: 95.6%
+[INFO] [1795887237.417547868] [glucosemeter_node]: ++Transfer++
+ Value: 117.4782539826055, Risk: 60.39%, Level: moderate, Battery: 95.4%
+[INFO] [1795887238.417524627] [glucosemeter_node]: ++Transfer++
+ Value: 133.42070669247533, Risk: 71.70%, Level: high, Battery: 95.3%
+[INFO] [1795887239.418190418] [glucosemeter_node]: ++Transfer++
+ Value: 148.74860114002175, Risk: 78.22%, Level: high, Battery: 95.2%
+[INFO] [1795887241.109233745] [glucosemeter_node]: ++Transfer++
+ Value: 153.75180176896907, Risk: 80.34%, Level: high, Battery: 95.1%
+[INFO] [1795887243.927400630] [glucosemeter_node]: ++Transfer++
+ Value: 154.0800068176532, Risk: 80.48%, Level: high, Battery: 94.9%
+[INFO] [1795887244.418562071] [glucosemeter_node]: ++Transfer++
+ Value: 152.33112125584177, Risk: 79.74%, Level: high, Battery: 94.8%
+[INFO] [1795887245.419226646] [glucosemeter_node]: ++Transfer++
+ Value: 145.0423692687903, Risk: 76.64%, Level: high, Battery: 94.7%
+[INFO] [1795887246.417905648] [glucosemeter_node]: ++Transfer++
+ Value: 146.31543153546158, Risk: 77.18%, Level: high, Battery: 94.6%
+[INFO] [1795887247.417256903] [glucosemeter_node]: ++Transfer++
+ Value: 146.8587225650123, Risk: 77.41%, Level: high, Battery: 94.4%
+[INFO] [1795887248.418354363] [glucosemeter_node]: ++Transfer++
+ Value: 149.8381086023568, Risk: 78.68%, Level: high, Battery: 94.3%
+[INFO] [1795887249.417056672] [glucosemeter_node]: ++Transfer++
+ Value: 158.7778291770508, Risk: 82.48%, Level: high, Battery: 94.2%
+[INFO] [1795888051.973459265] [glucosemeter_node]: ++Transfer++
+ Value: 137.70446574500232, Risk: 73.52%, Level: high, Battery: 94.1%
+[INFO] [1795888052.419804820] [glucosemeter_node]: ++Transfer++
+ Value: 115.21491587089118, Risk: 56.24%, Level: moderate, Battery: 93.9%
+[INFO] [1795888053.431701298] [glucosemeter_node]: ++Transfer++
+ Value: 106.13666456569862, Risk: 39.59%, Level: moderate, Battery: 93.8%

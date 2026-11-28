@@ -1,0 +1,56 @@
+[0.658s] Invoking command in '/home/gabri/projetos/bdd/bsn2/shared_components': AMENT_PREFIX_PATH=/home/gabri/projetos/bdd/bsn2/install/shared_components:/home/gabri/projetos/bdd/bsn2/install/sensor:/home/gabri/projetos/bdd/bsn2/install/central_hub:/home/gabri/projetos/bdd/bsn2/install/system_monitor:/home/gabri/projetos/bdd/bsn2/install/patient:/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces:/home/gabri/projetos/bdd/bsn2/install/bsn_bdd:/home/gabri/projetos/bdd/bsn2/install/adaptation:/opt/ros/jazzy PYTEST_ADDOPTS=--tb=short --junit-xml=/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/packages/20261128T172109Z-7c9c102f/native/colcon-results/shared_components/pytest.xml --junit-prefix=shared_components -o cache_dir=/home/gabri/projetos/bdd/bsn2/build/shared_components/.pytest_cache -rA -o junit_logging=all --no-cov PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=/home/gabri/projetos/bdd/bsn2/build/shared_components:/home/gabri/projetos/bdd/bsn2/install/shared_components/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/tools/behavioral_validation/coverage_bootstrap:/home/gabri/projetos/bdd/bsn2/build/sensor:/home/gabri/projetos/bdd/bsn2/install/sensor/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/build/central_hub:/home/gabri/projetos/bdd/bsn2/install/central_hub/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/build/system_monitor:/home/gabri/projetos/bdd/bsn2/install/system_monitor/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/build/patient:/home/gabri/projetos/bdd/bsn2/install/patient/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/build/bsn_bdd:/home/gabri/projetos/bdd/bsn2/install/bsn_bdd/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/build/adaptation:/home/gabri/projetos/bdd/bsn2/install/adaptation/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/python3 -m pytest
+[1.767s] ============================= test session starts ==============================
+[1.767s] platform linux -- Python 3.12.3, pytest-7.4.4, pluggy-1.4.0
+[1.767s] cachedir: /home/gabri/projetos/bdd/bsn2/build/shared_components/.pytest_cache
+[1.767s] rootdir: /home/gabri/projetos/bdd/bsn2/shared_components
+[1.767s] configfile: pytest.ini
+[1.767s] testpaths: test
+[1.767s] plugins: ament-lint-0.17.5, launch-testing-3.4.12, ament-pep257-0.17.5, launch-testing-ros-0.26.13, ament-copyright-0.17.5, ament-xmllint-0.17.5, ament-flake8-0.17.5, cov-4.1.0, colcon-core-0.21.3, bdd-5.0.0
+[1.767s] collected 36 items
+[1.767s] 
+[1.824s] test/test_adaptation_handler.py .......                                  [ 19%]
+[1.831s] test/test_battery.py .....                                               [ 33%]
+[1.832s] test/test_copyright.py s                                                 [ 36%]
+[1.871s] test/test_lifecycle_manager.py .......................                   [100%]
+[1.871s] 
+[1.871s] ==================================== PASSES ====================================
+[1.871s] - generated xml file: /home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/packages/20261128T172109Z-7c9c102f/native/colcon-results/shared_components/pytest.xml -
+[1.871s] =========================== short test summary info ============================
+[1.871s] PASSED test/test_adaptation_handler.py::TestAdaptationHandler::test_initialization
+[1.871s] PASSED test/test_adaptation_handler.py::TestAdaptationHandler::test_register_with_effector
+[1.871s] PASSED test/test_adaptation_handler.py::TestAdaptationHandler::test_failed_registration
+[1.871s] PASSED test/test_adaptation_handler.py::TestAdaptationHandler::test_registration_exception
+[1.871s] PASSED test/test_adaptation_handler.py::TestAdaptationHandler::test_process_adaptation_command
+[1.871s] PASSED test/test_adaptation_handler.py::TestAdaptationHandler::test_process_invalid_adaptation_command
+[1.871s] PASSED test/test_adaptation_handler.py::TestAdaptationHandler::test_multiple_parameters
+[1.871s] PASSED test/test_battery.py::TestBattery::test_init_valid_parameters
+[1.871s] PASSED test/test_battery.py::TestBattery::test_init_invalid_parameters
+[1.871s] PASSED test/test_battery.py::TestBattery::test_consume
+[1.871s] PASSED test/test_battery.py::TestBattery::test_generate
+[1.871s] PASSED test/test_battery.py::TestBattery::test_string_representation
+[1.871s] PASSED test/test_lifecycle_manager.py::TestLifecycleManager::test_initialization
+[1.871s] PASSED test/test_lifecycle_manager.py::TestLifecycleManager::test_configure_node
+[1.871s] PASSED test/test_lifecycle_manager.py::TestLifecycleManager::test_activate_node
+[1.871s] PASSED test/test_lifecycle_manager.py::TestLifecycleManager::test_deactivate_node
+[1.871s] PASSED test/test_lifecycle_manager.py::TestLifecycleManager::test_cleanup_node
+[1.871s] PASSED test/test_lifecycle_manager.py::TestLifecycleManager::test_shutdown_node
+[1.871s] PASSED test/test_lifecycle_manager.py::TestLifecycleManager::test_restart_node
+[1.871s] PASSED test/test_lifecycle_manager.py::TestLifecycleManager::test_get_battery_level
+[1.872s] PASSED test/test_lifecycle_manager.py::TestLifecycleManager::test_battery_threshold_activation
+[1.872s] PASSED test/test_lifecycle_manager.py::TestLifecycleManager::test_auto_management_start_stop
+[1.872s] PASSED test/test_lifecycle_manager.py::TestLifecycleManager::test_set_auto_management_flags
+[1.872s] PASSED test/test_lifecycle_manager.py::TestLifecycleManager::test_configure_thresholds
+[1.872s] PASSED test/test_lifecycle_manager.py::TestLifecycleManager::test_get_lifecycle_status
+[1.872s] PASSED test/test_lifecycle_manager.py::TestLifecycleManager::test_error_handling
+[1.872s] PASSED test/test_lifecycle_manager.py::TestLifecycleManager::test_monitor_lifecycle_state
+[1.872s] PASSED test/test_lifecycle_manager.py::TestLifecycleManager::test_initial_setup
+[1.872s] PASSED test/test_lifecycle_manager.py::TestLifecycleManager::test_battery_aware_deactivation
+[1.872s] PASSED test/test_lifecycle_manager.py::TestLifecycleManager::test_monitor_without_auto_manage
+[1.872s] PASSED test/test_lifecycle_manager.py::TestLifecycleManager::test_monitor_unconfigured_node
+[1.872s] PASSED test/test_lifecycle_manager.py::TestLifecycleManager::test_monitor_with_battery_threshold
+[1.872s] PASSED test/test_lifecycle_manager.py::TestLifecycleManager::test_failed_lifecycle_transitions
+[1.872s] PASSED test/test_lifecycle_manager.py::TestLifecycleManager::test_timer_callbacks
+[1.872s] PASSED test/test_lifecycle_manager.py::TestLifecycleManager::test_special_cases
+[1.872s] SKIPPED [1] test/test_copyright.py:20: No copyright header has been placed in the generated source file.
+[1.872s] ======================== 35 passed, 1 skipped in 0.57s =========================
+[1.981s] Invoked command in '/home/gabri/projetos/bdd/bsn2/shared_components' returned '0': AMENT_PREFIX_PATH=/home/gabri/projetos/bdd/bsn2/install/shared_components:/home/gabri/projetos/bdd/bsn2/install/sensor:/home/gabri/projetos/bdd/bsn2/install/central_hub:/home/gabri/projetos/bdd/bsn2/install/system_monitor:/home/gabri/projetos/bdd/bsn2/install/patient:/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces:/home/gabri/projetos/bdd/bsn2/install/bsn_bdd:/home/gabri/projetos/bdd/bsn2/install/adaptation:/opt/ros/jazzy PYTEST_ADDOPTS=--tb=short --junit-xml=/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/packages/20261128T172109Z-7c9c102f/native/colcon-results/shared_components/pytest.xml --junit-prefix=shared_components -o cache_dir=/home/gabri/projetos/bdd/bsn2/build/shared_components/.pytest_cache -rA -o junit_logging=all --no-cov PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=/home/gabri/projetos/bdd/bsn2/build/shared_components:/home/gabri/projetos/bdd/bsn2/install/shared_components/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/tools/behavioral_validation/coverage_bootstrap:/home/gabri/projetos/bdd/bsn2/build/sensor:/home/gabri/projetos/bdd/bsn2/install/sensor/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/build/central_hub:/home/gabri/projetos/bdd/bsn2/install/central_hub/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/build/system_monitor:/home/gabri/projetos/bdd/bsn2/install/system_monitor/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/build/patient:/home/gabri/projetos/bdd/bsn2/install/patient/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/build/bsn_bdd:/home/gabri/projetos/bdd/bsn2/install/bsn_bdd/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/build/adaptation:/home/gabri/projetos/bdd/bsn2/install/adaptation/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/python3 -m pytest

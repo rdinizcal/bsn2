@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="1" time="28.377" timestamp="2026-11-28T14:17:48.425231" hostname="gabripc"><testcase classname="steps.test_check_bsn" name="test_no_patient_risk_level_is_reported_while_the_central_hub_is_unavailable_bsnp08" time="24.882"><failure message="utils.reading_oracles.MissingObservation: No valid reading from oximeter in the observation window">request = &lt;FixtureRequest for &lt;Function test_no_patient_risk_level_is_reported_while_the_central_hub_is_unavailable_bsnp08&gt;&gt;
+_pytest_bdd_example = {}
+
+    @pytest.mark.usefixtures(*args)
+    def scenario_wrapper(request, _pytest_bdd_example):
+        scenario = templated_scenario.render(_pytest_bdd_example)
+&gt;       _execute_scenario(feature, scenario, request)
+
+/usr/lib/python3/dist-packages/pytest_bdd/scenario.py:174: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/lib/python3/dist-packages/pytest_bdd/scenario.py:144: in _execute_scenario
+    _execute_step_function(request, scenario, step, step_func)
+/usr/lib/python3/dist-packages/pytest_bdd/scenario.py:114: in _execute_step_function
+    return_value = step_func(**kwargs)
+steps/test_check_bsn.py:38: in central_hub_unavailable
+    bdd.observer.positive_control("oximeter")
+steps/utils/typed_observation.py:59: in positive_control
+    require_readings(window, sensor_type)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+window = {'hub': [OrderedDict({'header': OrderedDict({'stamp': OrderedDict({'sec': 1795886293, 'nanosec': 927913937}), 'frame_i...pd_data': 23.297964933967336, 'glc_data': 45.82173675611618, 'patient_status': 38.75786247777025}), ...], 'sensor': []}
+sensor_type = 'oximeter'
+
+    def require_readings(window, sensor_type):
+        readings = valid_readings(window["sensor"], sensor_type)
+        if not readings:
+&gt;           raise MissingObservation(f"No valid reading from {sensor_type} in the observation window")
+E           utils.reading_oracles.MissingObservation: No valid reading from oximeter in the observation window
+
+steps/utils/reading_oracles.py:31: MissingObservation</failure><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase></testsuite></testsuites>

@@ -1,0 +1,74 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-7.4.4, pluggy-1.4.0 -- /usr/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/gabri/projetos/bdd/bsn2
+plugins: cov-4.1.0, colcon-core-0.21.3, bdd-5.0.0
+collecting ... collected 31 items
+
+tools/behavioral_validation/test_oracles.py::test_transition_matches_value_after_publication_across_seconds PASSED [  3%]
+tools/behavioral_validation/test_oracles.py::test_intersection_or_stale_values_do_not_establish_a_transition[targets0] PASSED [  6%]
+tools/behavioral_validation/test_oracles.py::test_intersection_or_stale_values_do_not_establish_a_transition[targets1] PASSED [  9%]
+tools/behavioral_validation/test_oracles.py::test_intersection_or_stale_values_do_not_establish_a_transition[targets2] PASSED [ 12%]
+tools/behavioral_validation/test_oracles.py::test_intersection_or_stale_values_do_not_establish_a_transition[targets3] PASSED [ 16%]
+tools/behavioral_validation/test_oracles.py::test_constant_input_cannot_discriminate_new_output_from_retained_value PASSED [ 19%]
+tools/behavioral_validation/test_oracles.py::test_high_risk_is_matched_with_its_own_reading PASSED [ 22%]
+tools/behavioral_validation/test_oracles.py::test_silence_with_valid_input PASSED [ 25%]
+tools/behavioral_validation/test_oracles.py::test_silence_with_empty_or_invalid_input_is_inconclusive[messages0] PASSED [ 29%]
+tools/behavioral_validation/test_oracles.py::test_silence_with_empty_or_invalid_input_is_inconclusive[messages1] PASSED [ 32%]
+tools/behavioral_validation/test_oracles.py::test_silence_with_empty_or_invalid_input_is_inconclusive[messages2] PASSED [ 35%]
+tools/behavioral_validation/test_oracles.py::test_zero_filled_hub_output_is_still_an_output PASSED [ 38%]
+tools/behavioral_validation/test_oracles.py::test_health_status_is_a_finite_percentage[0-True] PASSED [ 41%]
+tools/behavioral_validation/test_oracles.py::test_health_status_is_a_finite_percentage[100-True] PASSED [ 45%]
+tools/behavioral_validation/test_oracles.py::test_health_status_is_a_finite_percentage[-1-False] PASSED [ 48%]
+tools/behavioral_validation/test_oracles.py::test_health_status_is_a_finite_percentage[101-False] PASSED [ 51%]
+tools/behavioral_validation/test_oracles.py::test_health_status_is_a_finite_percentage[nan-False] PASSED [ 54%]
+tools/behavioral_validation/test_oracles.py::test_health_status_is_a_finite_percentage[inf-False] PASSED [ 58%]
+tools/behavioral_validation/test_evidence.py::test_parameterized_junit_identity_preserves_spaces PASSED [ 61%]
+tools/behavioral_validation/test_evidence.py::test_native_outcomes[-PASS] PASSED [ 64%]
+tools/behavioral_validation/test_evidence.py::test_native_outcomes[<error message="setup"/>-ERROR] PASSED [ 67%]
+tools/behavioral_validation/test_evidence.py::test_native_outcomes[<failure message="mismatch"/>-FAIL] PASSED [ 70%]
+tools/behavioral_validation/test_evidence.py::test_native_outcomes[<failure message="[XPASS(strict)] unexpected"/>-XPASS] PASSED [ 74%]
+tools/behavioral_validation/test_evidence.py::test_native_outcomes[<skipped type="pytest.xfail" message="known"/>-XFAIL] PASSED [ 77%]
+tools/behavioral_validation/test_evidence.py::test_native_outcomes[<skipped type="pytest.skip" message="skip"/>-SKIP] PASSED [ 80%]
+tools/behavioral_validation/test_evidence.py::test_nonstrict_xpass_uses_pytest_phase PASSED [ 83%]
+tools/behavioral_validation/test_evidence.py::test_timeout_and_missing_setup_are_not_behavior_passes PASSED [ 87%]
+tools/behavioral_validation/test_evidence.py::test_classification_distinguishes_oracle_violation_from_inconclusive_capture PASSED [ 90%]
+tools/behavioral_validation/test_evidence.py::test_native_coverage_combines_complementary_branches_and_retains_profiles PASSED [ 93%]
+tools/behavioral_validation/test_evidence.py::test_launch_process_record_may_share_the_unittest_status_line PASSED [ 96%]
+tools/behavioral_validation/test_evidence.py::test_native_pass_with_a_shortened_capture_is_inconclusive PASSED [100%]
+
+==================================== PASSES ====================================
+- generated xml file: /home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/preparation/native/validation-current/junit.xml -
+=========================== short test summary info ============================
+PASSED tools/behavioral_validation/test_oracles.py::test_transition_matches_value_after_publication_across_seconds
+PASSED tools/behavioral_validation/test_oracles.py::test_intersection_or_stale_values_do_not_establish_a_transition[targets0]
+PASSED tools/behavioral_validation/test_oracles.py::test_intersection_or_stale_values_do_not_establish_a_transition[targets1]
+PASSED tools/behavioral_validation/test_oracles.py::test_intersection_or_stale_values_do_not_establish_a_transition[targets2]
+PASSED tools/behavioral_validation/test_oracles.py::test_intersection_or_stale_values_do_not_establish_a_transition[targets3]
+PASSED tools/behavioral_validation/test_oracles.py::test_constant_input_cannot_discriminate_new_output_from_retained_value
+PASSED tools/behavioral_validation/test_oracles.py::test_high_risk_is_matched_with_its_own_reading
+PASSED tools/behavioral_validation/test_oracles.py::test_silence_with_valid_input
+PASSED tools/behavioral_validation/test_oracles.py::test_silence_with_empty_or_invalid_input_is_inconclusive[messages0]
+PASSED tools/behavioral_validation/test_oracles.py::test_silence_with_empty_or_invalid_input_is_inconclusive[messages1]
+PASSED tools/behavioral_validation/test_oracles.py::test_silence_with_empty_or_invalid_input_is_inconclusive[messages2]
+PASSED tools/behavioral_validation/test_oracles.py::test_zero_filled_hub_output_is_still_an_output
+PASSED tools/behavioral_validation/test_oracles.py::test_health_status_is_a_finite_percentage[0-True]
+PASSED tools/behavioral_validation/test_oracles.py::test_health_status_is_a_finite_percentage[100-True]
+PASSED tools/behavioral_validation/test_oracles.py::test_health_status_is_a_finite_percentage[-1-False]
+PASSED tools/behavioral_validation/test_oracles.py::test_health_status_is_a_finite_percentage[101-False]
+PASSED tools/behavioral_validation/test_oracles.py::test_health_status_is_a_finite_percentage[nan-False]
+PASSED tools/behavioral_validation/test_oracles.py::test_health_status_is_a_finite_percentage[inf-False]
+PASSED tools/behavioral_validation/test_evidence.py::test_parameterized_junit_identity_preserves_spaces
+PASSED tools/behavioral_validation/test_evidence.py::test_native_outcomes[-PASS]
+PASSED tools/behavioral_validation/test_evidence.py::test_native_outcomes[<error message="setup"/>-ERROR]
+PASSED tools/behavioral_validation/test_evidence.py::test_native_outcomes[<failure message="mismatch"/>-FAIL]
+PASSED tools/behavioral_validation/test_evidence.py::test_native_outcomes[<failure message="[XPASS(strict)] unexpected"/>-XPASS]
+PASSED tools/behavioral_validation/test_evidence.py::test_native_outcomes[<skipped type="pytest.xfail" message="known"/>-XFAIL]
+PASSED tools/behavioral_validation/test_evidence.py::test_native_outcomes[<skipped type="pytest.skip" message="skip"/>-SKIP]
+PASSED tools/behavioral_validation/test_evidence.py::test_nonstrict_xpass_uses_pytest_phase
+PASSED tools/behavioral_validation/test_evidence.py::test_timeout_and_missing_setup_are_not_behavior_passes
+PASSED tools/behavioral_validation/test_evidence.py::test_classification_distinguishes_oracle_violation_from_inconclusive_capture
+PASSED tools/behavioral_validation/test_evidence.py::test_native_coverage_combines_complementary_branches_and_retains_profiles
+PASSED tools/behavioral_validation/test_evidence.py::test_launch_process_record_may_share_the_unittest_status_line
+PASSED tools/behavioral_validation/test_evidence.py::test_native_pass_with_a_shortened_capture_is_inconclusive
+============================== 31 passed in 0.80s ==============================

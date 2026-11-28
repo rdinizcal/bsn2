@@ -1,0 +1,14 @@
+[INFO] [1795886504.951352474] [central_hub_node]: Initialized Central Hub with frequency: 6.0Hz
+[INFO] [1795886504.951916126] [central_hub_node]: Lifecycle Manager initialized
+[INFO] [1795886504.952698633] [central_hub_node]: PublisherManagerBase initialized successfully
+[INFO] [1795886504.952979174] [central_hub_node]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=False
+[INFO] [1795886504.953282122] [central_hub_node]: Battery thresholds updated: low=2.0%, recovery=15.0%
+[INFO] [1795886504.953519210] [central_hub_node]: Direct test: Creating Central Hub node
+[INFO] [1795886504.960002890] [central_hub_node]: Configuring Central Hub...
+[INFO] [1795886505.062748371] [central_hub_node]: Activating Central Hub...
+[INFO] [1795886505.164217541] [central_hub_node]: Direct test: Cleaning up Central Hub node
+[INFO] [1795886505.164572879] [central_hub_node]: Deactivating node
+[INFO] [1795886505.164864898] [central_hub_node]: Deactivating Central Hub...
+[WARN] [1795886505.165182094] [central_hub_node]: activation state is False
+[INFO] [1795886505.366111134] [central_hub_node]: Cleaning up node
+[INFO] [1795886505.366555922] [central_hub_node]: Cleaning up Central Hub...

@@ -1,0 +1,90 @@
+[INFO] [1795886472.074157726] [test_engine_node]: Engine test_engine_node initialized
+[INFO] [1795886472.078325714] [test_engine_node]: Created subscriptions for testing
+[ERROR] [1795886473.093649299] [test_engine_node]: Tried to fetch formula string, but Data Access is not responding.
+[INFO] [1795886473.097597071] [test_engine_node]: Formula setup complete with 2 terms
+[INFO] [1795886473.097861977] [test_engine_node]: Initial QoS: 0.8
+[INFO] [1795886473.099996350] [test_engine_node]: Updated priority: T_G3_T1_1 = 60
+[INFO] [1795886473.101139280] [test_engine_node]: Updated priority: T_G4_T1 = 35
+[INFO] [1795886473.104341110] [test_engine_node]: Starting engine body loop...
+[INFO] [1795886473.106234771] [test_engine_node]: Formula setup complete with 2 terms
+[INFO] [1795886473.106486962] [test_engine_node]: Initial QoS: 0.8
+[ERROR] [1795886473.107651624] [test_engine_node]: Error calculating QoS: 'NoneType' object has no attribute 'set_term_value_map_dict'
+[ERROR] [1795886473.108141660] [test_engine_node]: Error setting up formula: Invalid formula 
+Formula: invalid_formula
+[INFO] [1795886473.109280352] [test_engine_node]: Updated priority: T_G3_T1_1 = 60
+[INFO] [1795886473.109556087] [test_engine_node]: Updated priority: T_G3_T1_2 = 60
+[INFO] [1795886473.109798593] [test_engine_node]: Updated priority: T_G4_T1 = 60
+[INFO] [1795886473.130807247] [data_access]: Starting DataAccess component
+[INFO] [1795886473.132047769] [data_access]: Initializing component in status and events: g3t1_5
+[INFO] [1795886473.132369825] [data_access]: Initializing component in status and events: g3t1_1
+[INFO] [1795886473.132635326] [data_access]: Initializing component in status and events: g3t1_4
+[INFO] [1795886473.132883225] [data_access]: Initializing component in status and events: g4t1
+[INFO] [1795886473.133116795] [data_access]: Initializing component in status and events: g3t1_6
+[INFO] [1795886473.133368518] [data_access]: Initializing component in status and events: g3t1_2
+[INFO] [1795886473.133597174] [data_access]: Initializing component in status and events: g3t1_3
+[INFO] [1795886473.137460591] [data_access]: Loaded and parsed reliability formula: ((CTX_G3_T1_1*F_G3_T1_1*R_G3_T1_1*CTX_G3_T1_2*F_G3_T1_2*R_G3_T1_2*CTX_G3_T1_3*F_G3_T1_3*R_G3_T1_3*CTX_G3_T1_4*F_G3_T1_4*R_G3_T1_4*CTX_G3_T1_5*F_G3_T1_5*R_G3_T1_5*CTX_G3_T1_6*F_G3_T1_6*R_G3_T1_6)*CTX_G4_T1*F_G4_T1*R_G4_T1)
+[INFO] [1795886473.137928787] [data_access]: Loaded cost formula
+[INFO] [1795886473.138478733] [data_access]: Loaded goal model
+[INFO] [1795886473.138791925] [data_access]: DataAccess initialized successfully
+[INFO] [1795886477.513460928] [enactor]: Starting BSN Enactor
+[INFO] [1795886477.517363480] [enactor]: Enactor initialized with freq=1.0
+[INFO] [1795886477.518971369] [enactor]: Controller initialized with kp=0.5
+[WARN] [1795886477.523627554] [rcl.logging_rosout]: Publisher already registered for node name: 'enactor'. If this is due to multiple nodes with the same name then all logs for the logger named 'enactor' will go out over the existing publisher. As soon as any node with that name is destructed it will unregister the publisher, preventing any further logs for that name from being published on the rosout topic.
+[INFO] [1795886477.526090115] [enactor]: Starting BSN Enactor
+[INFO] [1795886477.529724207] [enactor]: Enactor initialized with freq=1.0
+[INFO] [1795886477.531549762] [enactor]: Component /g3t1_1 activated with freq=2.5
+[INFO] [1795886477.532735993] [enactor]: Component /g3t1_1 deactivated
+[INFO] [1795886477.533923161] [enactor]: Received strategy: /g3t1_1:0.85;/g3t1_2:0.92
+[INFO] [1795886477.534933864] [enactor]: Received strategy: /g3t1_1:15.5;/g3t1_2:22.3
+[INFO] [1795886477.543868885] [enactor]: Sent adaptation to /g3t1_1: freq=2.00
+[INFO] [1795886477.546095611] [enactor]: Sent adaptation to /g3t1_1: freq=2.50
+[WARN] [1795886477.547238694] [enactor]: Published exception for /g3t1_1: 1
+[INFO] [1795886477.558380848] [enactor]: Tearing down controller
+[INFO] [1795886477.559545825] [enactor]: Component /g3t1_1 deactivated
+[INFO] [1795886477.559811641] [enactor]: Component /g3t1_1 activated with freq=1.0
+[INFO] [1795886477.560867791] [enactor]: Received strategy: /g3t1_1:0.85
+[INFO] [1795886477.561404337] [enactor]: Component /g3t1_1 deactivated
+[INFO] [1795886477.562491947] [enactor]: Received strategy: invalid:format
+[INFO] [1795886477.564129557] [enactor]: Component /g4t1 activated with freq=1.0
+[INFO] [1795886477.637419777] [reliability_engine]: Engine reliability_engine initialized
+[INFO] [1795886477.638779074] [reliability_engine]: ReliabilityEngine initialized
+[DEBUG] [1795886478.646477695] [reliability_engine]: Updated R_G3_T1_1 = 0.67
+[DEBUG] [1795886478.646796360] [reliability_engine]: Updated R_G3_T1_2 = 0.85
+[DEBUG] [1795886478.647904078] [reliability_engine]: Updated R_G3_T1_1 = 0.67
+[DEBUG] [1795886478.648198785] [reliability_engine]: Updated R_G3_T1_2 = 0.85
+[WARN] [1795886478.650108361] [reliability_engine]: Invalid reliability value: :
+[WARN] [1795886478.650483411] [reliability_engine]: Invalid reliability value: 
+[WARN] [1795886478.650783014] [reliability_engine]: Invalid reliability value: format
+[WARN] [1795886478.651093284] [reliability_engine]: Invalid reliability value: invalid_number
+[DEBUG] [1795886478.652544150] [reliability_engine]: Updated context CTX_G3_T1_1 for event: activate
+[DEBUG] [1795886478.652810498] [reliability_engine]: Updated context CTX_G3_T1_2 for event: deactivate
+[DEBUG] [1795886478.654152833] [reliability_engine]: Updated context CTX_G3_T1_1 for event: activate
+[DEBUG] [1795886478.654459578] [reliability_engine]: Updated context CTX_G3_T1_2 for event: deactivate
+[DEBUG] [1795886478.656511240] [reliability_engine]: Updated context CTX_G4_T1 for event: activate
+[DEBUG] [1795886478.657017282] [reliability_engine]: Updated context CTX_G4_T1 for event: deactivate
+[DEBUG] [1795886478.659776204] [reliability_engine]: Monitor phase started
+[DEBUG] [1795886478.661546809] [reliability_engine]: Analyze phase started
+[DEBUG] [1795886478.661822598] [reliability_engine]: Current reliability: 0.89, setpoint: 0.9, error: 0.010000000000000009
+[DEBUG] [1795886478.662280650] [reliability_engine]: Analyze phase started
+[DEBUG] [1795886478.662532038] [reliability_engine]: Current reliability: 0.8, setpoint: 0.9, error: 0.09999999999999998
+[INFO] [1795886478.662818323] [reliability_engine]: Reliability error detected: 0.1000 - Planning adaptation
+[DEBUG] [1795886478.664154978] [reliability_engine]: Analyze phase started
+[DEBUG] [1795886478.664424320] [reliability_engine]: Current reliability: 0.7, setpoint: 0.9, error: 0.20000000000000007
+[DEBUG] [1795886478.664975095] [reliability_engine]: Analyze phase started
+[DEBUG] [1795886478.665442688] [reliability_engine]: Current reliability: 0.7, setpoint: 0.9, error: 0.20000000000000007
+[INFO] [1795886478.665871001] [reliability_engine]: Reliability error detected: 0.2000 - Planning adaptation
+[DEBUG] [1795886478.668382173] [reliability_engine]: Plan phase started
+[DEBUG] [1795886478.668937493] [reliability_engine]: Planning: setpoint=0.9, r_curr=0.85, error=0.050000000000000044
+[INFO] [1795886478.669647736] [reliability_engine]: Did not converge :(
+[DEBUG] [1795886478.671885689] [reliability_engine]: Plan phase started
+[DEBUG] [1795886478.672378710] [reliability_engine]: Planning: setpoint=0.9, r_curr=0.9, error=0.0
+[INFO] [1795886478.673275833] [reliability_engine]: Found solution with reliability: 0.9000
+[DEBUG] [1795886478.675107158] [reliability_engine]: Execute phase started
+[INFO] [1795886478.675765652] [reliability_engine]: Published strategy: /g3t1_1:0.850000,/g3t1_2:0.900000,/g4t1:0.750000
+[DEBUG] [1795886478.677437203] [reliability_engine]: Execute phase started
+[INFO] [1795886478.678055967] [reliability_engine]: Published strategy: /g3t1_1:0.850000,/g3t1_2:0.900000,/g4t1:0.750000,/g5t2_3:0.800000
+[DEBUG] [1795886478.679868357] [reliability_engine]: Execute phase started
+[INFO] [1795886478.680344488] [reliability_engine]: Published strategy: /g3t1_1:0.850000,/g3t1_2:0.900000
+[ERROR] [1795886478.681992621] [reliability_engine]: Error calculating QoS: 'NoneType' object has no attribute 'set_term_value_map_dict'
+[WARN] [1795886478.683357301] [reliability_engine]: DataAccess service not available for reliability data
+[WARN] [1795886478.683727472] [reliability_engine]: DataAccess service not available for context data

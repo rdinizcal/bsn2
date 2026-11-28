@@ -1,0 +1,24 @@
+{
+  "run": "reports/behavioral_validation/coverage/bdd/20261128T172109Z-f61f859e",
+  "native_hash_inventory": "b9e60fb4d1d74848768dcd093e10821af0251496d32433d90b14ed5299980997",
+  "derived_at": "2026-11-28T18:04:14.571135+00:00",
+  "script_sha256": "1e129d369d8ca9884b3c2f29f195f977a2b940f8ef74e1f57f47665fe9e65499",
+  "fields": [
+    "run",
+    "launch",
+    "bdd",
+    "contract",
+    "nodeid",
+    "case",
+    "native_outcome",
+    "outcome",
+    "category",
+    "duration_s",
+    "junit",
+    "observations",
+    "message"
+  ],
+  "junit_key": "testcase[@classname, @name]",
+  "duration_s": "sum of JUnit testcase.@time for the native case",
+  "categories": "JUnit + pytest observed phases/step errors + launch and process completion"
+}

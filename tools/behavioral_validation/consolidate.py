@@ -71,6 +71,29 @@ def get_coverage(run, manifest, scope):
     }
 
 
+def get_source_scope(run, manifest):
+    configuration = manifest["coverage"]
+    native = run / configuration["report_directory"] / "report.json"
+    files = json.loads(native.read_text())["files"]
+    production = tuple(f"{name}/" for name in configuration["source"])
+    packages = tuple(f"{name.split('/')[0]}/" for name in production)
+    rows = []
+    for file, digest in sorted(manifest["test_sources"].items()):
+        if not file.endswith(".py") or not file.startswith((*packages, "features/")):
+            continue
+        fields = files.get(file, {}).get("summary")
+        if fields is not None:
+            scope = "included"
+        elif file.startswith(production):
+            scope = "omitted from the production roots by coverage configuration"
+        else:
+            scope = "outside the configured production roots"
+        rows.append({"file": file, "scope": scope, "sha256": digest,
+                     "num_statements": fields["num_statements"] if fields else None,
+                     "num_branches": fields["num_branches"] if fields else None})
+    return rows
+
+
 def csv_file(file, rows):
     if not rows:
         return
@@ -127,12 +150,14 @@ def main():
     ])
     csv_file(args.output / "package_cases.csv", package)
     csv_file(args.output / "coverage.csv", coverage)
+    csv_file(args.output / "coverage_scope.csv", get_source_scope(paths["sample"], manifests["sample"]))
     write_json(args.output / "results.json", {
         "kind": "derived from completed native artifacts", "generated_at": utcnow(),
         "script_sha256": sha256(Path(__file__)), "case_parser_sha256": sha256(Path(__file__).with_name("summarize_junit.py")),
         "runs": {label: {"path": paths[label].as_posix(), "id": manifests[label]["id"],
                          "manifest_sha256": sha256(paths[label] / "manifest.json")} for label in labels},
         "behavior": {label: {"outcomes": counts(rows),
+                             "native_outcomes": dict(sorted(Counter(row["native_outcome"] for row in rows).items())),
                              "per_contract": {bdd: counts(row for row in rows if row["bdd"] == bdd)
                                               for bdd in sample}} for label, rows in behavior.items()},
         "packages": {"total": len(package), "outcomes": counts(package)},

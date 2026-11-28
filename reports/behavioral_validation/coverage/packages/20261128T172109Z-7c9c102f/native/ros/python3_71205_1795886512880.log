@@ -1,0 +1,27 @@
+[INFO] [1795886512.889033227] [central_hub_node]: Initialized Central Hub with frequency: 6.0Hz
+[INFO] [1795886512.889583786] [central_hub_node]: Lifecycle Manager initialized
+[INFO] [1795886512.890356662] [central_hub_node]: PublisherManagerBase initialized successfully
+[INFO] [1795886512.890638745] [central_hub_node]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=False
+[INFO] [1795886512.890885904] [central_hub_node]: Battery thresholds updated: low=2.0%, recovery=15.0%
+[INFO] [1795886512.891093362] [central_hub_node]: Direct test: Creating Central Hub node
+[INFO] [1795886512.892357635] [central_hub_node]: Configuring Central Hub...
+[INFO] [1795886512.994927446] [central_hub_node]: Activating Central Hub...
+[WARN] [1795886513.095591910] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795886513.095987491] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            | waiting data      |                           |
+| abps            | waiting data      |                           |
+| ecg             | waiting data      |                           |
+| glucosemeter    | waiting data      |                           |
+| oximeter        | waiting data      |                           |
+| thermometer     | waiting data      |                           |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795886513.096400007] [central_hub_node]: Published TargetSystemData
+[INFO] [1795886513.097316662] [central_hub_node]: Direct test: Cleaning up Central Hub node
+[INFO] [1795886513.097566409] [central_hub_node]: Deactivating node
+[INFO] [1795886513.097807888] [central_hub_node]: Deactivating Central Hub...
+[WARN] [1795886513.098058816] [central_hub_node]: activation state is False
+[INFO] [1795886513.298654887] [central_hub_node]: Cleaning up node
+[INFO] [1795886513.298971776] [central_hub_node]: Cleaning up Central Hub...

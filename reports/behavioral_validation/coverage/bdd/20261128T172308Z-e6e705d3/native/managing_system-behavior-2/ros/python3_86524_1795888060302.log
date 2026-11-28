@@ -1,0 +1,136 @@
+[INFO] [1795888060.454537228] [ecg_node]: Initialized sensor: ecg, vital sign: heart_rate, frequency: 1.0Hz
+[INFO] [1795888060.465005998] [ecg_node]: Lifecycle Manager initialized
+[INFO] [1795888060.470460372] [ecg_node]: PublisherManagerBase initialized successfully
+[INFO] [1795888060.973872537] [ecg_node]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795888060.974447860] [ecg_node]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795888060.977044890] [ecg_node]: Starting individual lifecycle management...
+[INFO] [1795888060.978571342] [ecg_node]: Lifecycle auto-management started
+[INFO] [1795888060.979067014] [ecg_node]: Successfully registered with ParamAdapter
+[INFO] [1795888062.977821970] [ecg_node]: Auto-configuring node...
+[INFO] [1795888062.978168835] [ecg_node]: Triggering node configuration...
+[INFO] [1795888062.978647713] [ecg_node]: Configuring ecg sensor...
+[INFO] [1795888062.982453430] [ecg_node]: Risk ranges configured for ecg: HR0=(0.0, 70.0), MR0=(70.0, 85.0), LR=(85.0, 97.0), MR1=(97.0, 115.0), HR1=(115.0, 300.0)
+[INFO] [1795888062.982994701] [ecg_node]: Node configuration successful
+[INFO] [1795888063.984027834] [ecg_node]: Triggering node activation...
+[INFO] [1795888063.984777464] [ecg_node]: Activating ecg sensor...
+[INFO] [1795888063.985775756] [ecg_node]: Node activation successful
+[INFO] [1795888064.978386184] [ecg_node]: Insufficient data for moving average. Current window size: 1
+[INFO] [1795888065.978649698] [ecg_node]: Insufficient data for moving average. Current window size: 2
+[INFO] [1795888066.978505916] [ecg_node]: Insufficient data for moving average. Current window size: 3
+[INFO] [1795888067.978122869] [ecg_node]: Insufficient data for moving average. Current window size: 4
+[INFO] [1795888068.978998839] [ecg_node]: ++Transfer++
+ Value: 91.94263732684563, Risk: 3.14%, Level: low, Battery: 99.6%
+[INFO] [1795888070.183700554] [ecg_node]: ++Transfer++
+ Value: 92.72740852926036, Risk: 5.76%, Level: low, Battery: 99.4%
+[INFO] [1795888070.979156826] [ecg_node]: ++Transfer++
+ Value: 91.83965869317603, Risk: 2.80%, Level: low, Battery: 99.3%
+[INFO] [1795888071.978831827] [ecg_node]: ++Transfer++
+ Value: 91.52419981847595, Risk: 1.75%, Level: low, Battery: 99.2%
+[INFO] [1795888076.438756358] [ecg_node]: ++Transfer++
+ Value: 93.3146358861478, Risk: 7.72%, Level: low, Battery: 99.1%
+[INFO] [1795888076.979001355] [ecg_node]: ++Transfer++
+ Value: 93.00159250622063, Risk: 6.67%, Level: low, Battery: 98.9%
+[INFO] [1795888077.978855317] [ecg_node]: ++Transfer++
+ Value: 92.07962068719708, Risk: 3.60%, Level: low, Battery: 98.8%
+[INFO] [1795888078.982392947] [ecg_node]: ++Transfer++
+ Value: 90.98356359382345, Risk: 0.05%, Level: low, Battery: 98.7%
+[INFO] [1795888079.980181780] [ecg_node]: ++Transfer++
+ Value: 90.21438604148435, Risk: 2.62%, Level: low, Battery: 98.6%
+[INFO] [1795888080.978321912] [ecg_node]: ++Transfer++
+ Value: 89.17009439563596, Risk: 6.10%, Level: low, Battery: 98.4%
+[INFO] [1795888081.978491901] [ecg_node]: ++Transfer++
+ Value: 89.13201369555611, Risk: 6.23%, Level: low, Battery: 98.3%
+[INFO] [1795888082.978753712] [ecg_node]: ++Transfer++
+ Value: 88.5699369564021, Risk: 8.10%, Level: low, Battery: 98.2%
+[INFO] [1795888083.978467964] [ecg_node]: ++Transfer++
+ Value: 89.49753039315408, Risk: 5.01%, Level: low, Battery: 98.1%
+[INFO] [1795888084.978560640] [ecg_node]: ++Transfer++
+ Value: 89.02878860211095, Risk: 6.57%, Level: low, Battery: 97.9%
+[INFO] [1795888085.978759049] [ecg_node]: ++Transfer++
+ Value: 89.98682143384939, Risk: 3.38%, Level: low, Battery: 97.8%
+[INFO] [1795888086.978411880] [ecg_node]: ++Transfer++
+ Value: 90.23515134976988, Risk: 2.55%, Level: low, Battery: 97.7%
+[INFO] [1795888087.978555819] [ecg_node]: ++Transfer++
+ Value: 91.2313035689298, Risk: 0.77%, Level: low, Battery: 97.6%
+[INFO] [1795888088.978633269] [ecg_node]: ++Transfer++
+ Value: 91.37895578804924, Risk: 1.26%, Level: low, Battery: 97.4%
+[INFO] [1795888089.978544907] [ecg_node]: ++Transfer++
+ Value: 92.8168706794169, Risk: 6.06%, Level: low, Battery: 97.3%
+[INFO] [1795888090.978937439] [ecg_node]: ++Transfer++
+ Value: 91.55439607896217, Risk: 1.85%, Level: low, Battery: 97.2%
+[INFO] [1795888091.978073420] [ecg_node]: ++Transfer++
+ Value: 90.4292783869931, Risk: 1.90%, Level: low, Battery: 97.1%
+[INFO] [1795888092.978670200] [ecg_node]: ++Transfer++
+ Value: 90.3472947227055, Risk: 2.18%, Level: low, Battery: 96.9%
+[INFO] [1795888093.978485831] [ecg_node]: ++Transfer++
+ Value: 90.96580138192371, Risk: 0.11%, Level: low, Battery: 96.8%
+[INFO] [1795888094.979020040] [ecg_node]: ++Transfer++
+ Value: 90.98668718166763, Risk: 0.04%, Level: low, Battery: 96.7%
+[INFO] [1795888095.978397688] [ecg_node]: ++Transfer++
+ Value: 91.27330766003752, Risk: 0.91%, Level: low, Battery: 96.6%
+[INFO] [1795888096.978344191] [ecg_node]: ++Transfer++
+ Value: 91.63435576717862, Risk: 2.11%, Level: low, Battery: 96.4%
+[INFO] [1795888097.978459817] [ecg_node]: ++Transfer++
+ Value: 91.36561269302038, Risk: 1.22%, Level: low, Battery: 96.3%
+[INFO] [1795888098.978368575] [ecg_node]: ++Transfer++
+ Value: 91.42649372301818, Risk: 1.42%, Level: low, Battery: 96.2%
+[INFO] [1795888099.978908331] [ecg_node]: ++Transfer++
+ Value: 90.36432084486303, Risk: 2.12%, Level: low, Battery: 96.1%
+[INFO] [1795888100.978862423] [ecg_node]: ++Transfer++
+ Value: 91.37127518599007, Risk: 1.24%, Level: low, Battery: 95.9%
+[INFO] [1795888101.978442612] [ecg_node]: ++Transfer++
+ Value: 92.48166805527138, Risk: 4.94%, Level: low, Battery: 95.8%
+[INFO] [1795888102.978356173] [ecg_node]: ++Transfer++
+ Value: 93.14415949182165, Risk: 7.15%, Level: low, Battery: 95.7%
+[INFO] [1795888103.978474356] [ecg_node]: ++Transfer++
+ Value: 91.87746415484942, Risk: 2.92%, Level: low, Battery: 95.6%
+[INFO] [1795888104.978614183] [ecg_node]: ++Transfer++
+ Value: 91.15634202421866, Risk: 0.52%, Level: low, Battery: 95.4%
+[INFO] [1795888105.979359749] [ecg_node]: ++Transfer++
+ Value: 93.90197948605724, Risk: 9.67%, Level: low, Battery: 95.3%
+[INFO] [1795888106.978522447] [ecg_node]: ++Transfer++
+ Value: 96.15198649577714, Risk: 17.17%, Level: low, Battery: 95.2%
+[INFO] [1795888107.978376881] [ecg_node]: ++Transfer++
+ Value: 99.20728834725375, Risk: 26.40%, Level: moderate, Battery: 95.1%
+[INFO] [1795888108.978411458] [ecg_node]: ++Transfer++
+ Value: 102.90054451926918, Risk: 35.42%, Level: moderate, Battery: 94.9%
+[INFO] [1795888112.143597985] [ecg_node]: ++Transfer++
+ Value: 106.6231876444612, Risk: 44.52%, Level: moderate, Battery: 94.8%
+[INFO] [1795888112.978768923] [ecg_node]: ++Transfer++
+ Value: 107.94529369308032, Risk: 47.76%, Level: moderate, Battery: 94.7%
+[INFO] [1795888113.978310754] [ecg_node]: ++Transfer++
+ Value: 106.29798572623922, Risk: 43.73%, Level: moderate, Battery: 94.6%
+[INFO] [1795888114.978528957] [ecg_node]: ++Transfer++
+ Value: 106.45944201223992, Risk: 44.12%, Level: moderate, Battery: 94.4%
+[INFO] [1795888115.980410739] [ecg_node]: ++Transfer++
+ Value: 104.7002968671457, Risk: 39.82%, Level: moderate, Battery: 94.3%
+[INFO] [1795888116.978579338] [ecg_node]: ++Transfer++
+ Value: 105.73964662847416, Risk: 42.36%, Level: moderate, Battery: 94.2%
+[INFO] [1795888117.977974322] [ecg_node]: ++Transfer++
+ Value: 103.517485891284, Risk: 36.93%, Level: moderate, Battery: 94.1%
+[INFO] [1795888118.978806540] [ecg_node]: ++Transfer++
+ Value: 104.78745146608912, Risk: 40.04%, Level: moderate, Battery: 93.9%
+[INFO] [1795888119.978261963] [ecg_node]: ++Transfer++
+ Value: 104.28354993481878, Risk: 38.80%, Level: moderate, Battery: 93.8%
+[INFO] [1795888120.979148478] [ecg_node]: ++Transfer++
+ Value: 106.99061052238866, Risk: 45.42%, Level: moderate, Battery: 93.7%
+[INFO] [1795888121.978379690] [ecg_node]: ++Transfer++
+ Value: 107.55758585109845, Risk: 46.81%, Level: moderate, Battery: 93.6%
+[INFO] [1795888122.978738426] [ecg_node]: ++Transfer++
+ Value: 109.7732275570502, Risk: 52.22%, Level: moderate, Battery: 93.4%
+[INFO] [1795888123.977997032] [ecg_node]: ++Transfer++
+ Value: 108.6914295180676, Risk: 49.58%, Level: moderate, Battery: 93.3%
+[INFO] [1795888124.979353817] [ecg_node]: ++Transfer++
+ Value: 108.80563515557768, Risk: 49.86%, Level: moderate, Battery: 93.2%
+[INFO] [1795888125.978609186] [ecg_node]: ++Transfer++
+ Value: 107.9501720513347, Risk: 47.77%, Level: moderate, Battery: 93.1%
+[INFO] [1795888126.978681861] [ecg_node]: ++Transfer++
+ Value: 106.94486670747237, Risk: 45.31%, Level: moderate, Battery: 92.9%
+[INFO] [1795888127.978119850] [ecg_node]: ++Transfer++
+ Value: 102.12131937701842, Risk: 33.52%, Level: moderate, Battery: 92.8%
+[INFO] [1795888128.978660615] [ecg_node]: ++Transfer++
+ Value: 101.38514309506112, Risk: 31.72%, Level: moderate, Battery: 92.7%
+[INFO] [1795888129.978215624] [ecg_node]: ++Transfer++
+ Value: 98.95999068132099, Risk: 25.79%, Level: moderate, Battery: 92.6%
+[INFO] [1795888130.979154364] [ecg_node]: ++Transfer++
+ Value: 96.81109355215318, Risk: 19.37%, Level: low, Battery: 92.4%

@@ -1,0 +1,22 @@
+{
+  "argv": [
+    "/usr/bin/python3",
+    "-m",
+    "pytest",
+    "-vv",
+    "steps/test_managing_system.py::test_the_adaptation_enactor_exchanges_adaptation_strategies_with_the_reliability_engine",
+    "steps/test_managing_system.py::test_the_adaptation_enactor_exchanges_adaptation_records_with_the_system_log",
+    "steps/test_managing_system.py::test_the_system_log_receives_each_topic_collected_by_the_log_collector[sensor event]",
+    "steps/test_managing_system.py::test_the_system_log_receives_each_topic_collected_by_the_log_collector[sensor status]",
+    "steps/test_managing_system.py::test_the_system_log_receives_each_topic_collected_by_the_log_collector[sensor energy status]",
+    "steps/test_managing_system.py::test_the_system_log_sends_reconfiguration_requests_to_the_parameter_adapter",
+    "-rA",
+    "--show-capture=all",
+    "-o",
+    "junit_logging=all",
+    "--junitxml",
+    "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/bdd/20261128T172308Z-e6e705d3/native/managing_system-topology/inner/junit.xml"
+  ],
+  "cwd": "/home/gabri/projetos/bdd/bsn2/features",
+  "hub_pid": null
+}

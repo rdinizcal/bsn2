@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites><testsuite name="pytest" errors="0" failures="0" skipped="1" tests="1" time="44.322" timestamp="2026-11-28T14:48:06.970973" hostname="gabripc"><testcase classname="steps.test_managing_system" name="test_sampling_rate_decreases_after_sensor_reliability_recovers_g4g5" time="41.707"><skipped type="pytest.xfail" message="confirmed regression, root cause not yet identified (see MANAGING_SYSTEM_GAPS.md): ROS1 passes this scenario, but here the oximeter's commanded frequency keeps climbing after reliability recovers; the _publish_exception format fix works but was not enough" /><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase></testsuite></testsuites>

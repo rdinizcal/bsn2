@@ -1,0 +1,174 @@
+[INFO] [1795886507.834264086] [central_hub_node]: Initialized Central Hub with frequency: 6.0Hz
+[INFO] [1795886507.834869117] [central_hub_node]: Lifecycle Manager initialized
+[INFO] [1795886507.835701561] [central_hub_node]: PublisherManagerBase initialized successfully
+[INFO] [1795886507.836022426] [central_hub_node]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=False
+[INFO] [1795886507.836286511] [central_hub_node]: Battery thresholds updated: low=2.0%, recovery=15.0%
+[INFO] [1795886507.836559856] [central_hub_node]: Direct test: Creating Central Hub node
+[INFO] [1795886507.837867972] [central_hub_node]: Configuring Central Hub...
+[INFO] [1795886510.568645280] [central_hub_node]: Activating Central Hub...
+[WARN] [1795886510.669420937] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795886510.669848475] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            | waiting data      |                           |
+| abps            | waiting data      |                           |
+| ecg             | waiting data      |                           |
+| glucosemeter    | waiting data      |                           |
+| oximeter        | waiting data      |                           |
+| thermometer     | waiting data      |                           |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795886510.670154607] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 20.0%
+
+[INFO] [1795886510.670699002] [central_hub_node]: Published TargetSystemData
+[WARN] [1795886510.771537222] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795886510.772000369] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            | waiting data      |                           |
+| abps            | waiting data      |                           |
+| ecg             | waiting data      |                           |
+| glucosemeter    | waiting data      |                           |
+| oximeter        | waiting data      |                           |
+| thermometer     | waiting data      |                           |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795886510.772361379] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 20.0%
+
+[INFO] [1795886510.772818637] [central_hub_node]: Published TargetSystemData
+[WARN] [1795886510.873386590] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795886510.873788060] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            | waiting data      |                           |
+| abps            | waiting data      |                           |
+| ecg             | waiting data      |                           |
+| glucosemeter    | waiting data      |                           |
+| oximeter        | waiting data      |                           |
+| thermometer     | waiting data      |                           |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795886510.874111288] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 20.0%
+
+[INFO] [1795886510.874568673] [central_hub_node]: Published TargetSystemData
+[WARN] [1795886510.975416558] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795886510.975866810] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            | waiting data      |                           |
+| abps            | waiting data      |                           |
+| ecg             | waiting data      |                           |
+| glucosemeter    | waiting data      |                           |
+| oximeter        | waiting data      |                           |
+| thermometer     | waiting data      |                           |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795886510.976218974] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 20.0%
+
+[INFO] [1795886510.976662906] [central_hub_node]: Published TargetSystemData
+[WARN] [1795886511.077523525] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795886511.078051595] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            | waiting data      |                           |
+| abps            | waiting data      |                           |
+| ecg             | waiting data      |                           |
+| glucosemeter    | waiting data      |                           |
+| oximeter        | waiting data      |                           |
+| thermometer     | waiting data      |                           |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795886511.078373669] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 20.0%
+
+[INFO] [1795886511.078878691] [central_hub_node]: Published TargetSystemData
+[WARN] [1795886511.179473452] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795886511.180007834] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            | waiting data      |                           |
+| abps            | waiting data      |                           |
+| ecg             | waiting data      |                           |
+| glucosemeter    | waiting data      |                           |
+| oximeter        | waiting data      |                           |
+| thermometer     | waiting data      |                           |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795886511.180353875] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 20.0%
+
+[INFO] [1795886511.180861522] [central_hub_node]: Published TargetSystemData
+[WARN] [1795886511.281549926] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795886511.282365507] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            | waiting data      |                           |
+| abps            | waiting data      |                           |
+| ecg             | waiting data      |                           |
+| glucosemeter    | waiting data      |                           |
+| oximeter        | waiting data      |                           |
+| thermometer     | waiting data      |                           |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795886511.282874019] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 20.0%
+
+[INFO] [1795886511.283669249] [central_hub_node]: Published TargetSystemData
+[WARN] [1795886511.384340773] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795886511.384766183] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            | waiting data      |                           |
+| abps            | waiting data      |                           |
+| ecg             | waiting data      |                           |
+| glucosemeter    | waiting data      |                           |
+| oximeter        | waiting data      |                           |
+| thermometer     | waiting data      |                           |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795886511.385121629] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 20.0%
+
+[INFO] [1795886511.385576318] [central_hub_node]: Published TargetSystemData
+[WARN] [1795886511.486191206] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795886511.486665345] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            | waiting data      |                           |
+| abps            | waiting data      |                           |
+| ecg             | waiting data      |                           |
+| glucosemeter    | waiting data      |                           |
+| oximeter        | waiting data      |                           |
+| thermometer     | waiting data      |                           |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795886511.486926742] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 20.0%
+
+[INFO] [1795886511.487320439] [central_hub_node]: Published TargetSystemData
+[WARN] [1795886511.587945166] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795886511.588412424] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            | waiting data      |                           |
+| abps            | waiting data      |                           |
+| ecg             | waiting data      |                           |
+| glucosemeter    | waiting data      |                           |
+| oximeter        | waiting data      |                           |
+| thermometer     | waiting data      |                           |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795886511.588697149] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 20.0%
+
+[INFO] [1795886511.589150531] [central_hub_node]: Published TargetSystemData
+[INFO] [1795886511.690192617] [central_hub_node]: Direct test: Cleaning up Central Hub node
+[INFO] [1795886511.690517333] [central_hub_node]: Deactivating node
+[INFO] [1795886511.690815430] [central_hub_node]: Deactivating Central Hub...
+[WARN] [1795886511.691083554] [central_hub_node]: activation state is False
+[INFO] [1795886511.891704212] [central_hub_node]: Cleaning up node
+[INFO] [1795886511.892073004] [central_hub_node]: Cleaning up Central Hub...

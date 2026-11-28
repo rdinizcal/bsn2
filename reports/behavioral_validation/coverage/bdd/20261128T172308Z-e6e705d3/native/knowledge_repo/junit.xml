@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites><testsuite name="pytest" errors="0" failures="0" skipped="0" tests="1" time="50.848" timestamp="2026-11-28T14:31:20.124851" hostname="gabripc"><testcase classname="test.test_knowledge_repo_bdd" name="test_knowledge_repo_bdd" time="47.506"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase></testsuite></testsuites>

@@ -1,0 +1,204 @@
+diff --git a/reports/behavioral_validation/preparation/report.md b/reports/behavioral_validation/preparation/report.md
+index 4d2afc4..a009c07 100644
+--- a/reports/behavioral_validation/preparation/report.md
++++ b/reports/behavioral_validation/preparation/report.md
+@@ -11,3 +11,7 @@ source install/local_setup.bash
+ A coleta sem ativar o overlay falhou em `test_managing_system.py` por falta das interfaces geradas `bsn_interfaces`. O erro foi reproduzido partindo de um shell com Jazzy e sem o overlay. O runner registra a versão das ferramentas, os caminhos dos overlays e o domínio DDS em cada execução. O ambiente gerenciado bloqueia a abertura de sockets UDP no modo padrão. Os testes foram executados com loopback autorizado, `ROS_AUTOMATIC_DISCOVERY_RANGE=LOCALHOST` e `rmw_fastrtps_cpp`. [Falha de coleta](native/collect-without-overlay.log) · [Ambiente do ensaio original](../ros2/original/20261128T170319Z-c1ca1b43/environment.txt)
+ 
+ O commit local `9c7a955a287320a49717a63f4093c5284e528f67` precedeu a referência experimental. O harness passou a selecionar node IDs nativos, registrar JUnit interno, logs e observações, e sinalizar somente o processo do hub do launch corrente com o mesmo `SIGKILL` do teste original. O executor de BDD15 selecionado exige `logger` e `node_monitor`. O executor integral mantém as precondições de adaptação. Os passos de aceitação e seus predicados permaneciam na formulação de `unit_tests`.
++
++A montagem complementar de BSN-P03 foi instalada com `colcon build --symlink-install --packages-select central_hub --event-handlers console_cohesion+`. Os testes unitários dos oráculos e extratores passaram em 31 casos, incluindo o contraste de ramos em cobertura e a associação de um PID quando o texto do executor precede o evento de lançamento na mesma linha. [Build complementar](native/colcon-build-p03/central_hub/command.log) · [JUnit de validação](native/validation-current/junit.xml) · [Saída pytest](native/validation-current/pytest.log)
++
++Três tentativas com a opção `ros2 node list --all` encerraram-se no pré-teste porque o grafo incluiu o participante temporário `/_ros2cli_*` da própria consulta. A remoção da opção permitiu verificar o domínio sem contar o participante oculto da CLI. Os manifestos dessas tentativas registram os planos e os pré-testes. [Repetição comportamental](../ros2/revised/20261128T172108Z-e6a0cd35/manifest.json) · [Amostra instrumentada](../coverage/sample/20261128T172109Z-7f22ea79/manifest.json) · [Suíte BDD instrumentada](../coverage/bdd/20261128T172109Z-f61f859e/manifest.json)
+diff --git a/reports/behavioral_validation/ros2/original/20261128T170319Z-c1ca1b43/report.md b/reports/behavioral_validation/ros2/original/20261128T170319Z-c1ca1b43/report.md
+index b83b8f4..7dc006d 100644
+--- a/reports/behavioral_validation/ros2/original/20261128T170319Z-c1ca1b43/report.md
++++ b/reports/behavioral_validation/ros2/original/20261128T170319Z-c1ca1b43/report.md
+@@ -11,6 +11,6 @@ O pytest interno registrou 13 aprovações nos seis cenários selecionados. Este
+ | BDD09 | 1 PASS | [JUnit](native/BDD09/inner/junit.xml) · [Observações](native/BDD09/inner/observations.jsonl) |
+ | BDD15 | 3 PASS | [JUnit](native/BDD15/inner/junit.xml) · [Consultas de grafo](native/BDD15/inner/observations.jsonl) |
+ 
+-Em BDD03 houve capturas de ECG e DBP que terminaram antes dos 12 s nominais. O resultado JUnit continua sendo PASS pelos critérios originais. Os registros `csv_capture` preservam a duração por subprocesso, as linhas usadas e stderr. Em BDD05 e BDD09, `hub_exit` confirma a morte do hub, e `csv_capture` registra respectivamente 11 leituras do oxímetro e 4 do termômetro, com zero linhas aceitas da saída do hub nos dois casos. Em BDD08 houve 63 estados capturados, 22 distintos após interpretação numérica. A distinção foi calculada da lista original `assertion_input.topic_data["/target_system_data"].patient_status`.
++Em BDD03 houve capturas de ECG e DBP que terminaram antes dos 12 s nominais. O resultado JUnit é PASS pelos critérios originais e a interpretação dessas duas janelas é inconclusiva. Os registros `csv_capture` preservam a duração por subprocesso, as linhas usadas e stderr. Em BDD05 e BDD09, `hub_exit` confirma a morte do hub, e `csv_capture` registra respectivamente 11 leituras do oxímetro e 4 do termômetro, com zero linhas aceitas da saída do hub nos dois casos. Em BDD08 houve 63 estados capturados, 22 distintos após interpretação numérica. A distinção foi calculada da lista original `assertion_input.topic_data["/target_system_data"].patient_status`.
+ 
+ O log registra `TypeError` em `SystemMonitor.check_heartbeats`, apesar de o grafo ainda anunciar o nó. BDD15 confirma as inscrições nos três canais no grafo da montagem. A associação entre o erro e a ausência de registros exige evidência adicional de entrega. [Falha registrada no executor](native/BDD03/launch.log#L707) · [Resultado topológico](native/BDD15/inner/junit.xml)
+diff --git a/tools/behavioral_validation/coverage_evidence.py b/tools/behavioral_validation/coverage_evidence.py
+index 8328638..f2dba0a 100644
+--- a/tools/behavioral_validation/coverage_evidence.py
++++ b/tools/behavioral_validation/coverage_evidence.py
+@@ -12,7 +12,7 @@ NODE_EXECUTABLES = (
+     "param_adapter", "enactor", "data_access", "reli_engine",
+ )
+ OMIT = ("*/test_components/*", "*/*_tests.py")
+-STARTED = re.compile(r"^\[INFO\] \[([^\]]+)\]: process started with pid \[(\d+)\]", re.MULTILINE)
++STARTED = re.compile(r"\[INFO\] \[([^\]]+)\]: process started with pid \[(\d+)\]")
+ DIED = re.compile(r"^\[ERROR\] \[([^\]]+)\]: process has died .*?exit code (-?\d+)", re.MULTILINE)
+ NODE_NAME = re.compile(r"^\[([^\]]+)\].*?\[\d+\.\d+\] \[([^\]]+)\]:", re.MULTILINE)
+ 
+@@ -41,23 +41,26 @@ def environment(env, output, config, packages=False):
+                 BSN_COVERAGE_ENTRYPOINTS=os.pathsep.join(entrypoints))
+ 
+ 
++def launched_processes(log):
++    errors = {name: int(code) for name, code in DIED.findall(log)}
++    logger_names = {}
++    for executable, name in NODE_NAME.findall(log):
++        logger_names.setdefault(executable, set()).add(name)
++    return {
++        int(pid): {"process": name, "exit_code_if_error": errors.get(name),
++                   "ros_loggers": sorted(logger_names.get(name, ()))}
++        for name, pid in STARTED.findall(log)
++    }
++
++
+ def inventory(root, output):
+     """Read native databases through CoverageData and join process IDs to launch logs."""
+     from coverage import CoverageData
+ 
+-    processes = {}
+     launch_log = output.parent / "launch.log"
+-    if launch_log.exists():
+-        log = launch_log.read_text(errors="replace")
+-        errors = {name: int(code) for name, code in DIED.findall(log)}
+-        logger_names = {}
+-        for executable, name in NODE_NAME.findall(log):
+-            logger_names.setdefault(executable, set()).add(name)
+-        processes = {
+-            int(pid): {"process": name, "exit_code_if_error": errors.get(name),
+-                       "ros_loggers": sorted(logger_names.get(name, ())), "profiles": []}
+-            for name, pid in STARTED.findall(log)
+-        }
++    processes = launched_processes(launch_log.read_text(errors="replace")) if launch_log.exists() else {}
++    for process in processes.values():
++        process["profiles"] = []
+     profiles = []
+     for file in sorted((output / "raw").glob("coverage.sqlite.*")):
+         # coverage's suffix ends in .<pid>.<random>, with arbitrary hostname.
+diff --git a/tools/behavioral_validation/run_ros2.py b/tools/behavioral_validation/run_ros2.py
+index 1e0898d..facd8c7 100644
+--- a/tools/behavioral_validation/run_ros2.py
++++ b/tools/behavioral_validation/run_ros2.py
+@@ -84,6 +84,13 @@ def collect_nodeids(log):
+ 
+ 
+ def groups(sample, chosen, explicit, individual, all_nodeids):
++    if all_nodeids is not None and explicit:
++        planned = []
++        for index, nodeid in enumerate(explicit, start=1):
++            steps = nodeid.split("::", 1)[0]
++            label = Path(steps).stem.removeprefix("test_")
++            planned.append((f"{label}-case-{index:02d}", steps, [nodeid], [nodeid]))
++        return planned
+     if not chosen and not explicit and all_nodeids is not None:
+         suites = sorted({nodeid.split("::", 1)[0] for nodeid in all_nodeids})
+         planned = []
+@@ -141,8 +148,10 @@ def run(args):
+         raise RuntimeError("Source ROS 2 Jazzy and the colcon overlay before invoking this runner")
+     sample = json.loads(SAMPLE_PATH.read_text())
+     wanted = {nodeid for entry in sample.values() for nodeid in entry["cases"]}
+-    if set(args.nodeid) - wanted or (args.nodeid and args.scenario):
+-        raise ValueError("--nodeid requires exact sample node IDs and cannot be mixed with --scenario")
++    if args.nodeid and args.scenario:
++        raise ValueError("--nodeid cannot be mixed with --scenario")
++    if len(set(args.nodeid)) != len(args.nodeid):
++        raise ValueError("--nodeid accepts distinct pytest node IDs")
+ 
+     status = git("status", "--porcelain=v1", "--untracked-files=all")
+     run_id = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ") + "-" + uuid4().hex[:8]
+@@ -206,6 +215,9 @@ def run(args):
+             all_nodeids = collect_nodeids(native / "collect.log")
+             if missing := wanted - set(all_nodeids):
+                 raise RuntimeError(f"Sample cases absent from native collection: {sorted(missing)}")
++            supported = set(all_nodeids) if args.scope == "bdd" else wanted
++            if invalid := set(args.nodeid) - supported:
++                raise ValueError(f"Node IDs outside the requested scope: {sorted(invalid)}")
+             manifest.update(native_collected=len(all_nodeids), sample_collected=len(wanted))
+             write_json(path / "derived" / "selection.json", {
+                 "sample": sample, "other_nodeids": [nodeid for nodeid in all_nodeids if nodeid not in wanted],
+@@ -312,8 +324,10 @@ def main():
+     args = parser.parse_args()
+     if not shutil.which("ros2"):
+         parser.error("ros2 is unavailable")
+-    if args.scope != "sample" and (args.scenario or args.nodeid or args.individual):
+-        parser.error("Case selection requires --scope sample")
++    if args.scope != "sample" and (args.scenario or args.individual):
++        parser.error("Scenario and individual sample selection require --scope sample")
++    if args.nodeid and args.scope not in ("sample", "bdd"):
++        parser.error("Node ID selection requires --scope sample or --scope bdd")
+     if args.coverage and args.scope == "collect":
+         parser.error("Coverage requires running tests")
+     return run(args)
+diff --git a/tools/behavioral_validation/summarize_junit.py b/tools/behavioral_validation/summarize_junit.py
+index 3afdbf7..5be4262 100644
+--- a/tools/behavioral_validation/summarize_junit.py
++++ b/tools/behavioral_validation/summarize_junit.py
+@@ -9,7 +9,7 @@ from xml.etree import ElementTree
+ from run_ros2 import sha256, utcnow, write_json
+ 
+ 
+-FIELDS = ("run", "launch", "bdd", "contract", "nodeid", "case", "outcome",
++FIELDS = ("run", "launch", "bdd", "contract", "nodeid", "case", "native_outcome", "outcome",
+           "category", "duration_s", "junit", "observations", "message")
+ 
+ 
+@@ -66,6 +66,12 @@ def classify(outcome, events, log, timed_out, has_inner):
+         return ("TIMEOUT" if outcome in ("FAIL", "ERROR") else outcome), "timeout"
+     if error_type == "MissingObservation":
+         return ("INCONCLUSIVE" if outcome in ("FAIL", "ERROR") else outcome), "capture"
++    if outcome == "PASS" and any(
++        row["kind"] == "csv_capture" and row.get("topic") != "/persist"
++        and row["duration_s"] < row["requested_s"]
++        for row in events
++    ):
++        return "INCONCLUSIVE", "capture"
+     if outcome in ("FAIL", "ERROR", "XFAIL"):
+         if step_type == "then" and error_type == "AssertionError":
+             return outcome, "behavior"
+@@ -118,13 +124,15 @@ def results(run):
+             terminal = next((row for row in events if row["kind"] == "pytest_report"
+                              and row["phase"] == "call"), None)
+             outcome, message = native_outcome(cases, terminal) if cases else ("NOT_RUN", "")
++            recorded = outcome
+             if outcome == "PASS" and status.get("returncode") is None:
+                 outcome, message = "NOT_RUN", "JUnit emitted before confirmed subprocess completion"
+             outcome, category = classify(outcome, events, log, timed_out, inner.is_dir())
+             bdd, contract = sample.get(nodeid, ("", ""))
+             rows.append({
+                 "run": manifest["id"], "launch": label, "bdd": bdd, "contract": contract,
+-                "nodeid": nodeid, "case": identity[1], "outcome": outcome, "category": category,
++                "nodeid": nodeid, "case": identity[1], "native_outcome": recorded,
++                "outcome": outcome, "category": category,
+                 "duration_s": sum(float(case.get("time", 0)) for case in cases) if cases else None,
+                 "junit": junit.relative_to(run).as_posix() if cases else "",
+                 "observations": observations.relative_to(run).as_posix() if events else "",
+@@ -135,7 +143,7 @@ def results(run):
+ 
+ def write_rows(output, rows):
+     with (output / "cases.csv").open("x", encoding="utf-8", newline="") as stream:
+-        writer = csv.DictWriter(stream, fieldnames=FIELDS)
++        writer = csv.DictWriter(stream, fieldnames=FIELDS, lineterminator="\n")
+         writer.writeheader()
+         writer.writerows(rows)
+     write_json(output / "cases.json", rows)
+diff --git a/tools/behavioral_validation/test_evidence.py b/tools/behavioral_validation/test_evidence.py
+index ccc361e..35f5bd4 100644
+--- a/tools/behavioral_validation/test_evidence.py
++++ b/tools/behavioral_validation/test_evidence.py
+@@ -74,3 +74,17 @@ def test_native_coverage_combines_complementary_branches_and_retains_profiles(tm
+     assert totals["covered_lines"] == totals["num_statements"] == 4
+     assert totals["covered_branches"] == totals["num_branches"] == 2
+     assert len(list(raw.glob("coverage.sqlite.*"))) == 2
++
++
++def test_launch_process_record_may_share_the_unittest_status_line():
++    log = ("test_bdd_scenarios ... [INFO] [patient-1]: process started with pid [124]\n"
++           "[patient-1] [WARN] [1795886597.85] [patient_node]: Warning text\n")
++    assert coverage_evidence.launched_processes(log)[124]["ros_loggers"] == ["patient_node"]
++
++
++def test_native_pass_with_a_shortened_capture_is_inconclusive():
++    capture = {"kind": "csv_capture", "topic": "/target_system_data",
++               "duration_s": 8.83, "requested_s": 12}
++    assert classify("PASS", [capture], "", False, True) == ("INCONCLUSIVE", "capture")
++    capture["topic"] = "/persist"
++    assert classify("PASS", [capture], "", False, True) == ("PASS", "oracle")

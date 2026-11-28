@@ -1,0 +1,244 @@
+[
+  {
+    "argv": [
+      "/usr/bin/python3",
+      "-m",
+      "pytest",
+      "--collect-only",
+      "-q",
+      "steps"
+    ],
+    "cwd": "/home/gabri/projetos/bdd/bsn2/features",
+    "log": "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/rechecks/20261128T175909Z-6a843aff/native/collect.log",
+    "started_at": "2026-11-28T17:59:09.195889+00:00",
+    "timeout_s": 60,
+    "returncode": 0,
+    "ended_at": "2026-11-28T17:59:10.012562+00:00",
+    "duration_s": 0.816639151002164
+  },
+  {
+    "argv": [
+      "/usr/bin/python3",
+      "-c",
+      "import socket; s=socket.socket(socket.AF_INET,socket.SOCK_DGRAM); s.bind(('127.0.0.1',0)); print(s.getsockname())"
+    ],
+    "cwd": "/home/gabri/projetos/bdd/bsn2",
+    "log": "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/rechecks/20261128T175909Z-6a843aff/native/dds-preflight.log",
+    "started_at": "2026-11-28T17:59:10.023271+00:00",
+    "timeout_s": 60,
+    "returncode": 0,
+    "ended_at": "2026-11-28T17:59:10.055556+00:00",
+    "duration_s": 0.03232606499659596
+  },
+  {
+    "argv": [
+      "ros2",
+      "node",
+      "list",
+      "--no-daemon",
+      "--spin-time",
+      "1"
+    ],
+    "cwd": "/home/gabri/projetos/bdd/bsn2",
+    "log": "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/rechecks/20261128T175909Z-6a843aff/native/BDD08/initial-graph.log",
+    "started_at": "2026-11-28T17:59:10.058285+00:00",
+    "timeout_s": 10,
+    "returncode": 0,
+    "ended_at": "2026-11-28T17:59:11.626574+00:00",
+    "duration_s": 1.5682491309999023
+  },
+  {
+    "argv": [
+      "/usr/bin/python3",
+      "-m",
+      "pytest",
+      "-s",
+      "-vv",
+      "-rA",
+      "-o",
+      "junit_logging=all",
+      "--junitxml",
+      "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/rechecks/20261128T175909Z-6a843aff/native/BDD08/junit.xml",
+      "test/test_health_status_bdd.py"
+    ],
+    "cwd": "/home/gabri/projetos/bdd/bsn2/features",
+    "log": "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/rechecks/20261128T175909Z-6a843aff/native/BDD08/launch.log",
+    "started_at": "2026-11-28T17:59:11.628408+00:00",
+    "timeout_s": 660,
+    "returncode": 0,
+    "ended_at": "2026-11-28T18:00:17.263828+00:00",
+    "duration_s": 64.23823984099727
+  },
+  {
+    "argv": [
+      "ros2",
+      "daemon",
+      "stop"
+    ],
+    "cwd": "/home/gabri/projetos/bdd/bsn2",
+    "log": "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/rechecks/20261128T175909Z-6a843aff/native/BDD08/daemon-stop.log",
+    "started_at": "2026-11-28T18:00:17.265853+00:00",
+    "timeout_s": 60,
+    "returncode": 0,
+    "ended_at": "2026-11-28T18:00:17.680996+00:00",
+    "duration_s": 0.41512372099532513
+  },
+  {
+    "argv": [
+      "/usr/bin/python3",
+      "-m",
+      "coverage",
+      "combine",
+      "--rcfile=/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/rechecks/20261128T175909Z-6a843aff/coverage.ini",
+      "--data-file=/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/rechecks/20261128T175909Z-6a843aff/native/BDD08/coverage/combined.sqlite",
+      "--keep",
+      "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/rechecks/20261128T175909Z-6a843aff/native/BDD08/coverage/raw/coverage.sqlite.gabripc.93876.XGqCovQx",
+      "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/rechecks/20261128T175909Z-6a843aff/native/BDD08/coverage/raw/coverage.sqlite.gabripc.93877.XqiZTaWx",
+      "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/rechecks/20261128T175909Z-6a843aff/native/BDD08/coverage/raw/coverage.sqlite.gabripc.93878.XTvaQeKx",
+      "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/rechecks/20261128T175909Z-6a843aff/native/BDD08/coverage/raw/coverage.sqlite.gabripc.93879.XRypJfxx",
+      "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/rechecks/20261128T175909Z-6a843aff/native/BDD08/coverage/raw/coverage.sqlite.gabripc.93880.XfYYhaOx",
+      "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/rechecks/20261128T175909Z-6a843aff/native/BDD08/coverage/raw/coverage.sqlite.gabripc.93881.XiYxsCwx",
+      "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/rechecks/20261128T175909Z-6a843aff/native/BDD08/coverage/raw/coverage.sqlite.gabripc.93882.XhBDQOmx",
+      "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/rechecks/20261128T175909Z-6a843aff/native/BDD08/coverage/raw/coverage.sqlite.gabripc.93883.XltQDdOx",
+      "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/rechecks/20261128T175909Z-6a843aff/native/BDD08/coverage/raw/coverage.sqlite.gabripc.93884.XyBEJMSx",
+      "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/rechecks/20261128T175909Z-6a843aff/native/BDD08/coverage/raw/coverage.sqlite.gabripc.93885.XvaNYYcx",
+      "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/rechecks/20261128T175909Z-6a843aff/native/BDD08/coverage/raw/coverage.sqlite.gabripc.93886.XweNnBCx",
+      "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/rechecks/20261128T175909Z-6a843aff/native/BDD08/coverage/raw/coverage.sqlite.gabripc.93887.XDQoeEEx",
+      "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/rechecks/20261128T175909Z-6a843aff/native/BDD08/coverage/raw/coverage.sqlite.gabripc.93888.XqkDGegx"
+    ],
+    "cwd": "/home/gabri/projetos/bdd/bsn2",
+    "log": "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/rechecks/20261128T175909Z-6a843aff/native/BDD08/coverage/combine.log",
+    "started_at": "2026-11-28T18:00:17.905900+00:00",
+    "timeout_s": 120,
+    "returncode": 0,
+    "ended_at": "2026-11-28T18:00:18.019985+00:00",
+    "duration_s": 0.11407979000068735
+  },
+  {
+    "argv": [
+      "/usr/bin/python3",
+      "-m",
+      "coverage",
+      "json",
+      "--rcfile=/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/rechecks/20261128T175909Z-6a843aff/coverage.ini",
+      "--data-file=/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/rechecks/20261128T175909Z-6a843aff/native/BDD08/coverage/combined.sqlite",
+      "--pretty-print",
+      "-o",
+      "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/rechecks/20261128T175909Z-6a843aff/native/BDD08/coverage/report.json"
+    ],
+    "cwd": "/home/gabri/projetos/bdd/bsn2",
+    "log": "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/rechecks/20261128T175909Z-6a843aff/native/BDD08/coverage/json.log",
+    "started_at": "2026-11-28T18:00:18.020845+00:00",
+    "timeout_s": 120,
+    "returncode": 0,
+    "ended_at": "2026-11-28T18:00:18.435718+00:00",
+    "duration_s": 0.414867839004728
+  },
+  {
+    "argv": [
+      "/usr/bin/python3",
+      "-m",
+      "coverage",
+      "combine",
+      "--rcfile=/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/rechecks/20261128T175909Z-6a843aff/coverage.ini",
+      "--data-file=/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/rechecks/20261128T175909Z-6a843aff/native/coverage/combined.sqlite",
+      "--keep",
+      "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/rechecks/20261128T175909Z-6a843aff/native/BDD08/coverage/raw/coverage.sqlite.gabripc.93876.XGqCovQx",
+      "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/rechecks/20261128T175909Z-6a843aff/native/BDD08/coverage/raw/coverage.sqlite.gabripc.93877.XqiZTaWx",
+      "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/rechecks/20261128T175909Z-6a843aff/native/BDD08/coverage/raw/coverage.sqlite.gabripc.93878.XTvaQeKx",
+      "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/rechecks/20261128T175909Z-6a843aff/native/BDD08/coverage/raw/coverage.sqlite.gabripc.93879.XRypJfxx",
+      "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/rechecks/20261128T175909Z-6a843aff/native/BDD08/coverage/raw/coverage.sqlite.gabripc.93880.XfYYhaOx",
+      "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/rechecks/20261128T175909Z-6a843aff/native/BDD08/coverage/raw/coverage.sqlite.gabripc.93881.XiYxsCwx",
+      "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/rechecks/20261128T175909Z-6a843aff/native/BDD08/coverage/raw/coverage.sqlite.gabripc.93882.XhBDQOmx",
+      "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/rechecks/20261128T175909Z-6a843aff/native/BDD08/coverage/raw/coverage.sqlite.gabripc.93883.XltQDdOx",
+      "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/rechecks/20261128T175909Z-6a843aff/native/BDD08/coverage/raw/coverage.sqlite.gabripc.93884.XyBEJMSx",
+      "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/rechecks/20261128T175909Z-6a843aff/native/BDD08/coverage/raw/coverage.sqlite.gabripc.93885.XvaNYYcx",
+      "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/rechecks/20261128T175909Z-6a843aff/native/BDD08/coverage/raw/coverage.sqlite.gabripc.93886.XweNnBCx",
+      "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/rechecks/20261128T175909Z-6a843aff/native/BDD08/coverage/raw/coverage.sqlite.gabripc.93887.XDQoeEEx",
+      "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/rechecks/20261128T175909Z-6a843aff/native/BDD08/coverage/raw/coverage.sqlite.gabripc.93888.XqkDGegx"
+    ],
+    "cwd": "/home/gabri/projetos/bdd/bsn2",
+    "log": "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/rechecks/20261128T175909Z-6a843aff/native/coverage/combine.log",
+    "started_at": "2026-11-28T18:00:18.437369+00:00",
+    "timeout_s": 120,
+    "returncode": 0,
+    "ended_at": "2026-11-28T18:00:18.601853+00:00",
+    "duration_s": 0.16449386599560967
+  },
+  {
+    "argv": [
+      "/usr/bin/python3",
+      "-m",
+      "coverage",
+      "json",
+      "--rcfile=/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/rechecks/20261128T175909Z-6a843aff/coverage.ini",
+      "--data-file=/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/rechecks/20261128T175909Z-6a843aff/native/coverage/combined.sqlite",
+      "--pretty-print",
+      "-o",
+      "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/rechecks/20261128T175909Z-6a843aff/native/coverage/report.json"
+    ],
+    "cwd": "/home/gabri/projetos/bdd/bsn2",
+    "log": "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/rechecks/20261128T175909Z-6a843aff/native/coverage/json.log",
+    "started_at": "2026-11-28T18:00:18.602892+00:00",
+    "timeout_s": 120,
+    "returncode": 0,
+    "ended_at": "2026-11-28T18:00:18.917595+00:00",
+    "duration_s": 0.31469805000233464
+  },
+  {
+    "argv": [
+      "/usr/bin/python3",
+      "-m",
+      "coverage",
+      "xml",
+      "--rcfile=/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/rechecks/20261128T175909Z-6a843aff/coverage.ini",
+      "--data-file=/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/rechecks/20261128T175909Z-6a843aff/native/coverage/combined.sqlite",
+      "-o",
+      "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/rechecks/20261128T175909Z-6a843aff/native/coverage/report.xml"
+    ],
+    "cwd": "/home/gabri/projetos/bdd/bsn2",
+    "log": "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/rechecks/20261128T175909Z-6a843aff/native/coverage/xml.log",
+    "started_at": "2026-11-28T18:00:18.918932+00:00",
+    "timeout_s": 120,
+    "returncode": 0,
+    "ended_at": "2026-11-28T18:00:19.285378+00:00",
+    "duration_s": 0.36640073399757966
+  },
+  {
+    "argv": [
+      "/usr/bin/python3",
+      "-m",
+      "coverage",
+      "html",
+      "--rcfile=/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/rechecks/20261128T175909Z-6a843aff/coverage.ini",
+      "--data-file=/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/rechecks/20261128T175909Z-6a843aff/native/coverage/combined.sqlite",
+      "-d",
+      "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/rechecks/20261128T175909Z-6a843aff/native/coverage/html"
+    ],
+    "cwd": "/home/gabri/projetos/bdd/bsn2",
+    "log": "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/rechecks/20261128T175909Z-6a843aff/native/coverage/html.log",
+    "started_at": "2026-11-28T18:00:19.286467+00:00",
+    "timeout_s": 120,
+    "returncode": 0,
+    "ended_at": "2026-11-28T18:00:20.002970+00:00",
+    "duration_s": 0.7164491540024756
+  },
+  {
+    "argv": [
+      "/usr/bin/python3",
+      "-m",
+      "coverage",
+      "report",
+      "--rcfile=/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/rechecks/20261128T175909Z-6a843aff/coverage.ini",
+      "--data-file=/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/rechecks/20261128T175909Z-6a843aff/native/coverage/combined.sqlite",
+      "-m"
+    ],
+    "cwd": "/home/gabri/projetos/bdd/bsn2",
+    "log": "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/rechecks/20261128T175909Z-6a843aff/native/coverage/report.log",
+    "started_at": "2026-11-28T18:00:20.003730+00:00",
+    "timeout_s": 120,
+    "returncode": 0,
+    "ended_at": "2026-11-28T18:00:20.369141+00:00",
+    "duration_s": 0.365409723999619
+  }
+]

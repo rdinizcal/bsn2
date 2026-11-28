@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites><testsuite name="pytest" errors="0" failures="0" skipped="0" tests="1" time="831.087" timestamp="2026-11-28T14:34:00.080405" hostname="gabripc"><testcase classname="steps.test_health_status" name="test_a_patient_health_status_is_available_after_a_sensor_reports_a_reading_bsnp10" time="26.055"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase></testsuite></testsuites>

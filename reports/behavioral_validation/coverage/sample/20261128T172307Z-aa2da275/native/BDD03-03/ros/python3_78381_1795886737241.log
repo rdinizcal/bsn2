@@ -1,0 +1,126 @@
+[INFO] [1795886737.365814093] [abps_node]: Initialized sensor: abps, vital sign: abps, frequency: 1.0Hz
+[INFO] [1795886737.369728899] [abps_node]: Lifecycle Manager initialized
+[INFO] [1795886737.373626310] [abps_node]: PublisherManagerBase initialized successfully
+[INFO] [1795886737.627467955] [abps_node]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886737.628035390] [abps_node]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886737.629900638] [abps_node]: Starting individual lifecycle management...
+[INFO] [1795886737.631274553] [abps_node]: Lifecycle auto-management started
+[INFO] [1795886737.711555608] [abps_node]: Successfully registered with ParamAdapter
+[INFO] [1795886739.630456427] [abps_node]: Auto-configuring node...
+[INFO] [1795886739.630766725] [abps_node]: Triggering node configuration...
+[INFO] [1795886739.631101197] [abps_node]: Configuring abps sensor...
+[INFO] [1795886739.634855318] [abps_node]: Risk ranges configured for abps: HR0=(-1.0, -1.0), MR0=(-1.0, -1.0), LR=(0.0, 120.0), MR1=(120.0, 140.0), HR1=(140.0, 300.0)
+[INFO] [1795886739.635279087] [abps_node]: Node configuration successful
+[INFO] [1795886741.072343877] [abps_node]: Triggering node activation...
+[INFO] [1795886741.072830802] [abps_node]: Activating abps sensor...
+[INFO] [1795886741.073719729] [abps_node]: Node activation successful
+[INFO] [1795886744.004929801] [abps_node]: Insufficient data for moving average. Current window size: 1
+[INFO] [1795886744.631681714] [abps_node]: Insufficient data for moving average. Current window size: 2
+[INFO] [1795886745.631608772] [abps_node]: Insufficient data for moving average. Current window size: 3
+[INFO] [1795886746.633596950] [abps_node]: Insufficient data for moving average. Current window size: 4
+[INFO] [1795886747.632955626] [abps_node]: ++Transfer++
+ Value: 25.727817100585042, Risk: 11.42%, Level: low, Battery: 99.6%
+[INFO] [1795886748.631932905] [abps_node]: ++Transfer++
+ Value: 36.516130201508425, Risk: 7.83%, Level: low, Battery: 99.4%
+[INFO] [1795886749.631869742] [abps_node]: ++Transfer++
+ Value: 38.2100771222415, Risk: 7.26%, Level: low, Battery: 99.3%
+[INFO] [1795886750.632226086] [abps_node]: ++Transfer++
+ Value: 27.982740238883036, Risk: 10.67%, Level: low, Battery: 99.2%
+[INFO] [1795886751.632509200] [abps_node]: ++Transfer++
+ Value: 34.029481617700746, Risk: 8.66%, Level: low, Battery: 99.1%
+[INFO] [1795886752.631807387] [abps_node]: ++Transfer++
+ Value: 46.14861245445657, Risk: 4.62%, Level: low, Battery: 98.9%
+[INFO] [1795886753.632157827] [abps_node]: ++Transfer++
+ Value: 45.07465658192795, Risk: 4.98%, Level: low, Battery: 98.8%
+[INFO] [1795886754.631763908] [abps_node]: ++Transfer++
+ Value: 53.611852077561196, Risk: 2.13%, Level: low, Battery: 98.7%
+[INFO] [1795886755.632308252] [abps_node]: ++Transfer++
+ Value: 66.86931481911716, Risk: 2.29%, Level: low, Battery: 98.6%
+[INFO] [1795886756.631736886] [abps_node]: ++Transfer++
+ Value: 62.982577037334295, Risk: 0.99%, Level: low, Battery: 98.4%
+[INFO] [1795886757.632497833] [abps_node]: ++Transfer++
+ Value: 65.89800127333076, Risk: 1.97%, Level: low, Battery: 98.3%
+[INFO] [1795886758.632517825] [abps_node]: ++Transfer++
+ Value: 58.8883103084615, Risk: 0.37%, Level: low, Battery: 98.2%
+[INFO] [1795886759.631913739] [abps_node]: ++Transfer++
+ Value: 49.488245057854286, Risk: 3.50%, Level: low, Battery: 98.1%
+[INFO] [1795886760.632076606] [abps_node]: ++Transfer++
+ Value: 44.25365857361527, Risk: 5.25%, Level: low, Battery: 97.9%
+[INFO] [1795886761.631995897] [abps_node]: ++Transfer++
+ Value: 49.72093893845391, Risk: 3.43%, Level: low, Battery: 97.8%
+[INFO] [1795886762.632048231] [abps_node]: ++Transfer++
+ Value: 43.750153743427724, Risk: 5.42%, Level: low, Battery: 97.7%
+[INFO] [1795886763.632608121] [abps_node]: ++Transfer++
+ Value: 46.41259427397974, Risk: 4.53%, Level: low, Battery: 97.6%
+[INFO] [1795886764.631841228] [abps_node]: ++Transfer++
+ Value: 44.528290078089064, Risk: 5.16%, Level: low, Battery: 97.4%
+[INFO] [1795886765.632376041] [abps_node]: ++Transfer++
+ Value: 35.3666380501288, Risk: 8.21%, Level: low, Battery: 97.3%
+[INFO] [1795886766.631844130] [abps_node]: ++Transfer++
+ Value: 29.413201923139212, Risk: 10.20%, Level: low, Battery: 97.2%
+[INFO] [1795886767.632091883] [abps_node]: ++Transfer++
+ Value: 21.713197805708468, Risk: 12.76%, Level: low, Battery: 97.1%
+[INFO] [1795886768.631882883] [abps_node]: ++Transfer++
+ Value: 25.273242920849082, Risk: 11.58%, Level: low, Battery: 96.9%
+[INFO] [1795886769.632244051] [abps_node]: ++Transfer++
+ Value: 39.75968948742424, Risk: 6.75%, Level: low, Battery: 96.8%
+[INFO] [1795886770.631763189] [abps_node]: ++Transfer++
+ Value: 44.99161702337758, Risk: 5.00%, Level: low, Battery: 96.7%
+[INFO] [1795886771.632432973] [abps_node]: ++Transfer++
+ Value: 50.44105879809619, Risk: 3.19%, Level: low, Battery: 96.6%
+[INFO] [1795886772.632484991] [abps_node]: ++Transfer++
+ Value: 53.02480468398473, Risk: 2.33%, Level: low, Battery: 96.4%
+[INFO] [1795886773.632025483] [abps_node]: ++Transfer++
+ Value: 53.928676989295504, Risk: 2.02%, Level: low, Battery: 96.3%
+[INFO] [1795886777.258048627] [abps_node]: ++Transfer++
+ Value: 41.71519215505185, Risk: 6.09%, Level: low, Battery: 96.2%
+[INFO] [1795886777.632017423] [abps_node]: ++Transfer++
+ Value: 46.70927937453284, Risk: 4.43%, Level: low, Battery: 96.1%
+[INFO] [1795886778.632377294] [abps_node]: ++Transfer++
+ Value: 52.16560497764364, Risk: 2.61%, Level: low, Battery: 95.9%
+[INFO] [1795886779.632565768] [abps_node]: ++Transfer++
+ Value: 53.67180875145804, Risk: 2.11%, Level: low, Battery: 95.8%
+[INFO] [1795886780.734515929] [abps_node]: ++Transfer++
+ Value: 65.5510605505684, Risk: 1.85%, Level: low, Battery: 95.7%
+[INFO] [1795886781.631962138] [abps_node]: ++Transfer++
+ Value: 76.22300508957485, Risk: 5.41%, Level: low, Battery: 95.6%
+[INFO] [1795886782.632501873] [abps_node]: ++Transfer++
+ Value: 79.66992209842574, Risk: 6.56%, Level: low, Battery: 95.4%
+[INFO] [1795886783.632191325] [abps_node]: ++Transfer++
+ Value: 75.06001592168269, Risk: 5.02%, Level: low, Battery: 95.3%
+[INFO] [1795886784.632587232] [abps_node]: ++Transfer++
+ Value: 75.50638258036382, Risk: 5.17%, Level: low, Battery: 95.2%
+[INFO] [1795886785.631972111] [abps_node]: ++Transfer++
+ Value: 55.36377694222371, Risk: 1.55%, Level: low, Battery: 95.1%
+[INFO] [1795886786.631973389] [abps_node]: ++Transfer++
+ Value: 56.266961366332396, Risk: 1.24%, Level: low, Battery: 94.9%
+[INFO] [1795886787.632136447] [abps_node]: ++Transfer++
+ Value: 56.50947709684421, Risk: 1.16%, Level: low, Battery: 94.8%
+[INFO] [1795886788.632067345] [abps_node]: ++Transfer++
+ Value: 67.34066119422468, Risk: 2.45%, Level: low, Battery: 94.7%
+[INFO] [1795886789.632162549] [abps_node]: ++Transfer++
+ Value: 69.95499307150274, Risk: 3.32%, Level: low, Battery: 94.6%
+[INFO] [1795886790.632037794] [abps_node]: ++Transfer++
+ Value: 79.88881210683881, Risk: 6.63%, Level: low, Battery: 94.4%
+[INFO] [1795886791.632171756] [abps_node]: ++Transfer++
+ Value: 76.95514828314867, Risk: 5.65%, Level: low, Battery: 94.3%
+[INFO] [1795886792.632105170] [abps_node]: ++Transfer++
+ Value: 78.19777777306874, Risk: 6.07%, Level: low, Battery: 94.2%
+[INFO] [1795886793.632174765] [abps_node]: ++Transfer++
+ Value: 58.63484712251168, Risk: 0.46%, Level: low, Battery: 94.1%
+[INFO] [1795886794.631816887] [abps_node]: ++Transfer++
+ Value: 68.60038073702576, Risk: 2.87%, Level: low, Battery: 93.9%
+[INFO] [1795886795.632098451] [abps_node]: ++Transfer++
+ Value: 72.06076679427738, Risk: 4.02%, Level: low, Battery: 93.8%
+[INFO] [1795886796.632071698] [abps_node]: ++Transfer++
+ Value: 73.44960539212401, Risk: 4.48%, Level: low, Battery: 93.7%
+[INFO] [1795886797.632481446] [abps_node]: ++Transfer++
+ Value: 72.30837039503939, Risk: 4.10%, Level: low, Battery: 93.6%
+[INFO] [1795886798.632259985] [abps_node]: ++Transfer++
+ Value: 79.21635137313393, Risk: 6.41%, Level: low, Battery: 93.4%
+[INFO] [1795886799.632595608] [abps_node]: ++Transfer++
+ Value: 78.43319969396369, Risk: 6.14%, Level: low, Battery: 93.3%
+[INFO] [1795886800.631946958] [abps_node]: ++Transfer++
+ Value: 62.272114801301825, Risk: 0.76%, Level: low, Battery: 93.2%
+[INFO] [1795886801.632219444] [abps_node]: ++Transfer++
+ Value: 56.30037067184819, Risk: 1.23%, Level: low, Battery: 93.1%

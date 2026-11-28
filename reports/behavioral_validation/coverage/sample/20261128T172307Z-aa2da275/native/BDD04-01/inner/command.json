@@ -1,0 +1,17 @@
+{
+  "argv": [
+    "/usr/bin/python3",
+    "-m",
+    "pytest",
+    "-vv",
+    "steps/test_check_bsn.py::test_the_central_hub_classifies_a_vital_sign_reading_outside_the_normal_range_as_high_risk_bsnp08",
+    "-rA",
+    "--show-capture=all",
+    "-o",
+    "junit_logging=all",
+    "--junitxml",
+    "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/sample/20261128T172307Z-aa2da275/native/BDD04-01/inner/junit.xml"
+  ],
+  "cwd": "/home/gabri/projetos/bdd/bsn2/features",
+  "hub_pid": "82100"
+}

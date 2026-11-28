@@ -1,0 +1,40 @@
+[INFO] [1795886498.246327661] [thermometer_node]: Initialized sensor: thermometer, vital sign: temperature, frequency: 1.0Hz
+[INFO] [1795886498.247484604] [thermometer_node]: Lifecycle Manager initialized
+[INFO] [1795886498.248487769] [thermometer_node]: PublisherManagerBase initialized successfully
+[INFO] [1795886498.249642385] [thermometer_node]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886498.249921006] [thermometer_node]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886498.252077020] [thermometer_node]: Configuring thermometer sensor...
+[INFO] [1795886498.253624603] [mock_effector_register_provider]: Mock EffectorRegister called for thermometer_node
+[INFO] [1795886498.254685901] [thermometer_node]: Risk ranges configured for thermometer: HR0=(0.0, 31.99), MR0=(32.0, 35.99), LR=(36.0, 37.99), MR1=(38.0, 40.99), HR1=(41.0, 50.0)
+[ERROR] [1795886498.256295540] [thermometer_node]: Configuration failed with result TransitionCallbackReturnType.SUCCESS
+[INFO] [1795886498.256794604] [thermometer_node]: Successfully registered with ParamAdapter
+[INFO] [1795886498.758607323] [mock_service_provider]: Mock service called for temperature
+[DEBUG] [1795886498.760126549] [thermometer_node]: ++Collect++
+ new data from temperature collected: [37.0]
+[INFO] [1795886498.760706240] [mock_service_provider]: Mock service called for temperature
+[DEBUG] [1795886498.762329080] [thermometer_node]: ++Collect++
+ new data from temperature collected: [37.0]
+[INFO] [1795886498.763262291] [mock_service_provider]: Mock service called for temperature
+[DEBUG] [1795886498.765069612] [thermometer_node]: ++Collect++
+ new data from temperature collected: [37.0]
+[INFO] [1795886498.766130766] [mock_service_provider]: Mock service called for temperature
+[DEBUG] [1795886498.768065067] [thermometer_node]: ++Collect++
+ new data from temperature collected: [37.0]
+[DEBUG] [1795886498.769862447] [thermometer_node]: Moving average for thermometer: 37.0
+[INFO] [1795886498.771111532] [thermometer_node]: ++Transfer++
+ Value: 37.0, Risk: 0.10%, Level: low, Battery: 99.7%
+[DEBUG] [1795886498.771535454] [thermometer_node]: Energy status: energy:99.73:cost:5.50
+[DEBUG] [1795886498.772809038] [thermometer_node]: Moving average for thermometer: 37.0
+[INFO] [1795886498.774566756] [thermometer_node]: Insufficient data for moving average. Current window size: 2
+[INFO] [1795886498.779614380] [thermometer_node]: ++Transfer++
+ Value: 37.0, Risk: 0.10%, Level: low, Battery: 99.6%
+[DEBUG] [1795886498.780185534] [thermometer_node]: Energy status: energy:99.62:cost:2.00
+[DEBUG] [1795886498.784796561] [thermometer_node]: Moving average for thermometer: 37.0
+[INFO] [1795886498.786363269] [thermometer_node]: ++Transfer++
+ Value: 37.0, Risk: 0.10%, Level: low, Battery: 99.5%
+[DEBUG] [1795886498.787053323] [thermometer_node]: Energy status: energy:99.55:cost:1.50
+[INFO] [1795886498.797395155] [thermometer_node]: Lifecycle auto-management stopped
+[INFO] [1795886498.797793550] [thermometer_node]: Triggering node shutdown...
+[INFO] [1795886498.798300160] [thermometer_node]: Shutting down thermometer sensor...
+[INFO] [1795886498.798759348] [thermometer_node]: Lifecycle auto-management stopped
+[INFO] [1795886498.799294308] [thermometer_node]: Node shutdown successful

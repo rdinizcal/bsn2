@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites><testsuite name="pytest" errors="0" failures="0" skipped="0" tests="1" time="30.303" timestamp="2026-11-28T14:50:21.283297" hostname="gabripc"><testcase classname="steps.test_managing_system" name="test_no_adaptation_is_triggered_while_sensor_reliability_stays_above_the_threshold_g4g5" time="29.054"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase></testsuite></testsuites>

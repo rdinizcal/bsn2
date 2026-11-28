@@ -1,0 +1,4 @@
+[INFO] [1795886498.201807219] [central_hub_node]: Received data from thermometer: 37.0 with risk: low
+[INFO] [1795886498.986524477] [core_cov_sensor_1795886498962]: Successfully registered with ParamAdapter
+[INFO] [1795886499.194948243] [core_cov_sensor_1795886499167]: Successfully registered with ParamAdapter
+[INFO] [1795886499.476586719] [core_cov_sensor_1795886499446]: Successfully registered with ParamAdapter

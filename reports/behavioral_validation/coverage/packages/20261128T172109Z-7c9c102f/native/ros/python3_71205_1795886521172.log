@@ -1,0 +1,411 @@
+[INFO] [1795886521.181821446] [central_hub_node]: Initialized Central Hub with frequency: 6.0Hz
+[INFO] [1795886521.182500887] [central_hub_node]: Lifecycle Manager initialized
+[INFO] [1795886521.183322672] [central_hub_node]: PublisherManagerBase initialized successfully
+[INFO] [1795886521.183606955] [central_hub_node]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=False
+[INFO] [1795886521.183883177] [central_hub_node]: Battery thresholds updated: low=2.0%, recovery=15.0%
+[INFO] [1795886521.184927514] [central_hub_node]: Configuring central hub node...
+[INFO] [1795886521.185304241] [central_hub_node]: Configuring Central Hub...
+[INFO] [1795886521.687769557] [central_hub_node]: Activating central hub...
+[INFO] [1795886521.688174038] [central_hub_node]: Activating Central Hub...
+[DEBUG] [1795886522.182980340] [central_hub_node]: Battery level: 500.0%
+[DEBUG] [1795886522.183426859] [central_hub_node]: Energy status: energy:500.00:cost:0.00
+[INFO] [1795886522.394475691] [central_hub_node]: Received data from thermometer: 36.0 with risk: normal
+[INFO] [1795886523.049060756] [central_hub_node]: Received data from thermometer: 37.0 with risk: normal
+[DEBUG] [1795886523.184458151] [central_hub_node]: Battery level: 500.0%
+[DEBUG] [1795886523.185273273] [central_hub_node]: Energy status: energy:500.00:cost:0.00
+[INFO] [1795886523.464427085] [central_hub_node]: Received data from ecg: 301.0 with risk: unknown
+[INFO] [1795886523.871343242] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 10.0%
+
+[INFO] [1795886523.871731132] [central_hub_node]: [Emergency Detection]
+ System Status: LOW RISK - 30.0%
+
+[WARN] [1795886523.871993413] [central_hub_node]: [Emergency Detection]
+ SYSTEM WARNING: MODERATE RISK - Patient Status: 50.0%
+
+[FATAL] [1795886523.872281881] [central_hub_node]: [Emergency Detection]
+ SYSTEM ALERT: CRITICAL RISK - Patient Status: 70.0%
+
+[FATAL] [1795886523.872616245] [central_hub_node]: [Emergency Detection]
+ SYSTEM ALERT: VERY CRITICAL RISK - Patient Status: 90.0%
+
+[DEBUG] [1795886525.171920638] [central_hub_node]: null value received:  with 37.0
+[FATAL] [1795886525.793294778] [central_hub_node]: [Emergency Detection]
+ SYSTEM ALERT: VERY CRITICAL RISK - Patient Status: 100.0%
+
+[INFO] [1795886525.998888826] [central_hub_node]: Deactivating Central Hub...
+[WARN] [1795886525.999188303] [central_hub_node]: activation state is False
+[INFO] [1795886526.200553912] [central_hub_node]: Activating Central Hub...
+[INFO] [1795886526.610005627] [central_hub_node]: Received data from invalid_sensor_type: 37.0 with risk: normal
+[WARN] [1795886526.610704563] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795886526.611264635] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
++-----------------+-----------------+-----------------------------+
+[INFO] [1795886526.611803535] [central_hub_node]: [Emergency Detection]
+ System Status: LOW RISK - 32.2%
+
+[INFO] [1795886526.612500243] [central_hub_node]: Published TargetSystemData
+[DEBUG] [1795886526.613045324] [central_hub_node]: Energy status: energy:500.00:cost:0.02
+[INFO] [1795886526.613405811] [central_hub_node]: Received data from thermometer: inf with risk: normal
+[WARN] [1795886526.613695811] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795886526.614071086] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| thermometer     |     inf °C      | Risk: normal                |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795886526.614349075] [central_hub_node]: [Emergency Detection]
+ System Status: LOW RISK - 30.0%
+
+[INFO] [1795886526.614980617] [central_hub_node]: Published TargetSystemData
+[DEBUG] [1795886526.615636866] [central_hub_node]: Energy status: energy:500.00:cost:0.01
+[DEBUG] [1795886527.030538787] [central_hub_node]: Heartbeat published: running
+[INFO] [1795886527.031069220] [central_hub_node]: Published TargetSystemData
+[INFO] [1795886527.031669040] [central_hub_node]: Cleaning up central hub node...
+[INFO] [1795886527.031974757] [central_hub_node]: Deactivating Central Hub...
+[WARN] [1795886527.032246218] [central_hub_node]: activation state is False
+[INFO] [1795886527.133651815] [central_hub_node]: Cleaning up Central Hub...
+[WARN] [1795886527.277585787] [rcl.logging_rosout]: Publisher already registered for node name: 'central_hub_node'. If this is due to multiple nodes with the same name then all logs for the logger named 'central_hub_node' will go out over the existing publisher. As soon as any node with that name is destructed it will unregister the publisher, preventing any further logs for that name from being published on the rosout topic.
+[INFO] [1795886527.309951790] [central_hub_node]: Initialized Central Hub with frequency: 6.0Hz
+[INFO] [1795886527.315642706] [central_hub_node]: Lifecycle Manager initialized
+[INFO] [1795886527.319102940] [central_hub_node]: PublisherManagerBase initialized successfully
+[INFO] [1795886527.319735934] [central_hub_node]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=False
+[INFO] [1795886527.320220640] [central_hub_node]: Battery thresholds updated: low=2.0%, recovery=15.0%
+[INFO] [1795886527.322782482] [central_hub_node]: Configuring central hub node...
+[INFO] [1795886527.323412516] [central_hub_node]: Configuring Central Hub...
+[INFO] [1795886527.834797924] [central_hub_node]: Activating central hub...
+[INFO] [1795886527.835277897] [central_hub_node]: Activating Central Hub...
+[DEBUG] [1795886528.315281393] [central_hub_node]: Battery level: 500.0%
+[DEBUG] [1795886528.316055126] [central_hub_node]: Energy status: energy:500.00:cost:0.00
+[INFO] [1795886528.545571505] [central_hub_node]: Received data from thermometer: 37.2 with risk: normal
+[DEBUG] [1795886529.531897633] [central_hub_node]: Battery level: 500.0%
+[DEBUG] [1795886529.532652665] [central_hub_node]: Energy status: energy:500.00:cost:0.00
+[INFO] [1795886529.586927770] [central_hub_node]: Received data from thermometer: 38.0 with risk: normal
+[DEBUG] [1795886529.841436377] [central_hub_node]: Heartbeat published: running
+[INFO] [1795886530.047219365] [central_hub_node]: Received data from ecg: 91.0 with risk: normal
+[DEBUG] [1795886530.316070017] [central_hub_node]: Battery level: 500.0%
+[DEBUG] [1795886530.316925472] [central_hub_node]: Energy status: energy:500.00:cost:0.00
+[INFO] [1795886530.677449604] [central_hub_node]: Received data from oximeter: 98.0 with risk: normal
+[DEBUG] [1795886531.348918041] [central_hub_node]: Battery level: 500.0%
+[DEBUG] [1795886531.353927436] [central_hub_node]: Energy status: energy:500.00:cost:0.00
+[INFO] [1795886531.407911232] [central_hub_node]: Received data from abps: 111.0 with risk: normal
+[DEBUG] [1795886531.836664467] [central_hub_node]: Heartbeat published: running
+[INFO] [1795886531.888556901] [central_hub_node]: Received data from abpd: 76.0 with risk: normal
+[DEBUG] [1795886532.314996820] [central_hub_node]: Battery level: 500.0%
+[DEBUG] [1795886532.315412303] [central_hub_node]: Energy status: energy:500.00:cost:0.00
+[INFO] [1795886532.517744287] [central_hub_node]: Received data from glucosemeter: 81.0 with risk: normal
+[WARN] [1795886533.173899383] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795886533.174652449] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   76.00 mmHg    | Risk: normal                |
+| abps            |  111.00 mmHg    | Risk: normal                |
+| ecg             |   91.00 bpm     | Risk: normal                |
+| glucosemeter    |   81.00 mg/dL   | Risk: normal                |
+| oximeter        |   98.00 % SpO2  | Risk: normal                |
+| thermometer     |   38.00 °C      | Risk: normal                |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795886533.175590465] [central_hub_node]: Published TargetSystemData
+[DEBUG] [1795886533.176229356] [central_hub_node]: Energy status: energy:500.00:cost:0.01
+[DEBUG] [1795886533.577691466] [central_hub_node]: Battery level: 500.0%
+[DEBUG] [1795886533.578625812] [central_hub_node]: Energy status: energy:500.00:cost:0.00
+[DEBUG] [1795886533.579160871] [central_hub_node]: Test received TargetSystemData message: bsn_interfaces.msg.TargetSystemData(header=std_msgs.msg.Header(stamp=builtin_interfaces.msg.Time(sec=1795886533, nanosec=174836822), frame_id='central_hub'), trm_batt=0.0, ecg_batt=0.0, oxi_batt=0.0, abps_batt=0.0, abpd_batt=0.0, glc_batt=0.0, trm_risk=0.0, ecg_risk=0.0, oxi_risk=0.0, abps_risk=0.0, abpd_risk=0.0, glc_risk=0.0, trm_data=38.0, ecg_data=91.0, oxi_data=98.0, abps_data=111.0, abpd_data=76.0, glc_data=81.0, patient_status=0.0)
+[DEBUG] [1795886533.836298597] [central_hub_node]: Heartbeat published: running
+[DEBUG] [1795886534.315161593] [central_hub_node]: Battery level: 500.0%
+[DEBUG] [1795886534.315679104] [central_hub_node]: Energy status: energy:500.00:cost:0.00
+[INFO] [1795886534.523182897] [central_hub_node]: Received data from thermometer: 38.0 with risk: low
+[INFO] [1795886535.178440859] [central_hub_node]: Received data from ecg: 91.0 with risk: low
+[DEBUG] [1795886535.315062788] [central_hub_node]: Battery level: 500.0%
+[DEBUG] [1795886535.315598405] [central_hub_node]: Energy status: energy:500.00:cost:0.00
+[INFO] [1795886535.819627340] [central_hub_node]: Received data from oximeter: 98.0 with risk: low
+[DEBUG] [1795886535.873168557] [central_hub_node]: Heartbeat published: running
+[DEBUG] [1795886536.315980479] [central_hub_node]: Battery level: 500.0%
+[DEBUG] [1795886536.316691778] [central_hub_node]: Energy status: energy:500.00:cost:0.00
+[INFO] [1795886536.368991354] [central_hub_node]: Received data from abps: 111.0 with risk: low
+[INFO] [1795886537.025600255] [central_hub_node]: Received data from abpd: 76.0 with risk: low
+[DEBUG] [1795886537.315702418] [central_hub_node]: Battery level: 500.0%
+[DEBUG] [1795886537.316257370] [central_hub_node]: Energy status: energy:500.00:cost:0.00
+[INFO] [1795886537.669230994] [central_hub_node]: Received data from glucosemeter: 81.0 with risk: low
+[DEBUG] [1795886537.872083102] [central_hub_node]: Heartbeat published: running
+[WARN] [1795886538.225330368] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795886538.226675336] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   76.00 mmHg    | Risk: low                   |
+| abps            |  111.00 mmHg    | Risk: low                   |
+| ecg             |   91.00 bpm     | Risk: low                   |
+| glucosemeter    |   81.00 mg/dL   | Risk: low                   |
+| oximeter        |   98.00 % SpO2  | Risk: low                   |
+| thermometer     |   38.00 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795886538.227559096] [central_hub_node]: [Emergency Detection]
+ System Status: LOW RISK - 25.0%
+
+[INFO] [1795886538.229019023] [central_hub_node]: Published TargetSystemData
+[DEBUG] [1795886538.230534382] [central_hub_node]: Energy status: energy:500.00:cost:0.01
+[DEBUG] [1795886538.633100358] [central_hub_node]: Battery level: 500.0%
+[DEBUG] [1795886538.634229177] [central_hub_node]: Energy status: energy:500.00:cost:0.00
+[DEBUG] [1795886538.635307356] [central_hub_node]: Test received TargetSystemData message: bsn_interfaces.msg.TargetSystemData(header=std_msgs.msg.Header(stamp=builtin_interfaces.msg.Time(sec=1795886538, nanosec=227773704), frame_id='central_hub'), trm_batt=0.0, ecg_batt=0.0, oxi_batt=0.0, abps_batt=0.0, abpd_batt=0.0, glc_batt=0.0, trm_risk=30.0, ecg_risk=30.0, oxi_risk=30.0, abps_risk=30.0, abpd_risk=30.0, glc_risk=30.0, trm_data=38.0, ecg_data=91.0, oxi_data=98.0, abps_data=111.0, abpd_data=76.0, glc_data=81.0, patient_status=25.0)
+[DEBUG] [1795886539.315019962] [central_hub_node]: Battery level: 500.0%
+[DEBUG] [1795886539.315443054] [central_hub_node]: Energy status: energy:500.00:cost:0.00
+[INFO] [1795886539.622414405] [central_hub_node]: Received data from thermometer: 38.0 with risk: moderate
+[DEBUG] [1795886539.836856870] [central_hub_node]: Heartbeat published: running
+[INFO] [1795886540.190435484] [central_hub_node]: Received data from ecg: 91.0 with risk: moderate
+[DEBUG] [1795886541.020889851] [central_hub_node]: Battery level: 500.0%
+[DEBUG] [1795886541.021449536] [central_hub_node]: Energy status: energy:500.00:cost:0.00
+[DEBUG] [1795886543.943211444] [central_hub_node]: Battery level: 500.0%
+[DEBUG] [1795886543.943662581] [central_hub_node]: Energy status: energy:500.00:cost:0.00
+[DEBUG] [1795886543.995090948] [central_hub_node]: Heartbeat published: running
+[INFO] [1795886544.046701380] [central_hub_node]: Received data from oximeter: 98.0 with risk: moderate
+[DEBUG] [1795886544.315218948] [central_hub_node]: Battery level: 500.0%
+[DEBUG] [1795886544.315732690] [central_hub_node]: Energy status: energy:500.00:cost:0.00
+[INFO] [1795886544.670227838] [central_hub_node]: Received data from abps: 111.0 with risk: moderate
+[DEBUG] [1795886545.325208699] [central_hub_node]: Battery level: 500.0%
+[DEBUG] [1795886545.325694407] [central_hub_node]: Energy status: energy:500.00:cost:0.00
+[INFO] [1795886545.377270572] [central_hub_node]: Received data from abpd: 76.0 with risk: moderate
+[DEBUG] [1795886545.880987294] [central_hub_node]: Heartbeat published: running
+[INFO] [1795886545.931839834] [central_hub_node]: Received data from glucosemeter: 81.0 with risk: moderate
+[DEBUG] [1795886546.315095355] [central_hub_node]: Battery level: 500.0%
+[DEBUG] [1795886546.315524769] [central_hub_node]: Energy status: energy:500.00:cost:0.00
+[WARN] [1795886546.366112948] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795886546.366538439] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   76.00 mmHg    | Risk: moderate              |
+| abps            |  111.00 mmHg    | Risk: moderate              |
+| ecg             |   91.00 bpm     | Risk: moderate              |
+| glucosemeter    |   81.00 mg/dL   | Risk: moderate              |
+| oximeter        |   98.00 % SpO2  | Risk: moderate              |
+| thermometer     |   38.00 °C      | Risk: moderate              |
++-----------------+-----------------+-----------------------------+
+[WARN] [1795886546.366845139] [central_hub_node]: [Emergency Detection]
+ SYSTEM WARNING: MODERATE RISK - Patient Status: 41.7%
+
+[INFO] [1795886546.367395454] [central_hub_node]: Published TargetSystemData
+[DEBUG] [1795886546.367735021] [central_hub_node]: Energy status: energy:500.00:cost:0.01
+[DEBUG] [1795886546.770443339] [central_hub_node]: Test received TargetSystemData message: bsn_interfaces.msg.TargetSystemData(header=std_msgs.msg.Header(stamp=builtin_interfaces.msg.Time(sec=1795886546, nanosec=366920116), frame_id='central_hub'), trm_batt=0.0, ecg_batt=0.0, oxi_batt=0.0, abps_batt=0.0, abpd_batt=0.0, glc_batt=0.0, trm_risk=50.0, ecg_risk=50.0, oxi_risk=50.0, abps_risk=50.0, abpd_risk=50.0, glc_risk=50.0, trm_data=38.0, ecg_data=91.0, oxi_data=98.0, abps_data=111.0, abpd_data=76.0, glc_data=81.0, patient_status=41.666666666666664)
+[DEBUG] [1795886547.315047172] [central_hub_node]: Battery level: 500.0%
+[DEBUG] [1795886547.315486108] [central_hub_node]: Energy status: energy:500.00:cost:0.00
+[INFO] [1795886547.827124857] [central_hub_node]: Received data from thermometer: 38.0 with risk: high
+[DEBUG] [1795886547.878941738] [central_hub_node]: Heartbeat published: running
+[DEBUG] [1795886548.316241048] [central_hub_node]: Battery level: 500.0%
+[DEBUG] [1795886548.317144889] [central_hub_node]: Energy status: energy:500.00:cost:0.00
+[INFO] [1795886548.369961419] [central_hub_node]: Received data from ecg: 91.0 with risk: high
+[INFO] [1795886549.026410518] [central_hub_node]: Received data from oximeter: 98.0 with risk: high
+[DEBUG] [1795886549.315228041] [central_hub_node]: Battery level: 500.0%
+[DEBUG] [1795886549.315657311] [central_hub_node]: Energy status: energy:500.00:cost:0.00
+[INFO] [1795886549.668769898] [central_hub_node]: Received data from abps: 111.0 with risk: high
+[DEBUG] [1795886549.871498445] [central_hub_node]: Heartbeat published: running
+[INFO] [1795886550.227823115] [central_hub_node]: Received data from abpd: 76.0 with risk: high
+[DEBUG] [1795886550.315096745] [central_hub_node]: Battery level: 500.0%
+[DEBUG] [1795886550.315616699] [central_hub_node]: Energy status: energy:500.00:cost:0.00
+[INFO] [1795886550.820558008] [central_hub_node]: Received data from glucosemeter: 81.0 with risk: high
+[DEBUG] [1795886551.324814787] [central_hub_node]: Battery level: 500.0%
+[DEBUG] [1795886551.325289936] [central_hub_node]: Energy status: energy:500.00:cost:0.00
+[WARN] [1795886551.375837699] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795886551.376936328] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   76.00 mmHg    | Risk: high                  |
+| abps            |  111.00 mmHg    | Risk: high                  |
+| ecg             |   91.00 bpm     | Risk: high                  |
+| glucosemeter    |   81.00 mg/dL   | Risk: high                  |
+| oximeter        |   98.00 % SpO2  | Risk: high                  |
+| thermometer     |   38.00 °C      | Risk: high                  |
++-----------------+-----------------+-----------------------------+
+[FATAL] [1795886551.377500882] [central_hub_node]: [Emergency Detection]
+ SYSTEM ALERT: CRITICAL RISK - Patient Status: 70.8%
+
+[INFO] [1795886551.378385075] [central_hub_node]: Published TargetSystemData
+[DEBUG] [1795886551.378867004] [central_hub_node]: Energy status: energy:500.00:cost:0.01
+[DEBUG] [1795886551.780676641] [central_hub_node]: Test received TargetSystemData message: bsn_interfaces.msg.TargetSystemData(header=std_msgs.msg.Header(stamp=builtin_interfaces.msg.Time(sec=1795886551, nanosec=377863470), frame_id='central_hub'), trm_batt=0.0, ecg_batt=0.0, oxi_batt=0.0, abps_batt=0.0, abpd_batt=0.0, glc_batt=0.0, trm_risk=85.0, ecg_risk=85.0, oxi_risk=85.0, abps_risk=85.0, abpd_risk=85.0, glc_risk=85.0, trm_data=38.0, ecg_data=91.0, oxi_data=98.0, abps_data=111.0, abpd_data=76.0, glc_data=81.0, patient_status=70.83333333333333)
+[DEBUG] [1795886551.836627691] [central_hub_node]: Heartbeat published: running
+[DEBUG] [1795886552.315646002] [central_hub_node]: Battery level: 500.0%
+[DEBUG] [1795886552.316113090] [central_hub_node]: Energy status: energy:500.00:cost:0.00
+[INFO] [1795886552.823234399] [central_hub_node]: Received data from thermometer: 38.0 with risk: high
+[DEBUG] [1795886553.327525065] [central_hub_node]: Battery level: 500.0%
+[DEBUG] [1795886553.327999447] [central_hub_node]: Energy status: energy:500.00:cost:0.00
+[INFO] [1795886553.379776654] [central_hub_node]: Received data from ecg: 91.0 with risk: high
+[DEBUG] [1795886553.884726296] [central_hub_node]: Heartbeat published: running
+[INFO] [1795886553.937003528] [central_hub_node]: Received data from oximeter: 98.0 with risk: high
+[DEBUG] [1795886554.315142443] [central_hub_node]: Battery level: 500.0%
+[DEBUG] [1795886554.315570901] [central_hub_node]: Energy status: energy:500.00:cost:0.00
+[INFO] [1795886554.518224557] [central_hub_node]: Received data from abps: 111.0 with risk: high
+[INFO] [1795886555.173819817] [central_hub_node]: Received data from abpd: 76.0 with risk: high
+[DEBUG] [1795886555.316023811] [central_hub_node]: Battery level: 500.0%
+[DEBUG] [1795886555.316716615] [central_hub_node]: Energy status: energy:500.00:cost:0.00
+[INFO] [1795886555.821122087] [central_hub_node]: Received data from glucosemeter: 81.0 with risk: high
+[DEBUG] [1795886555.872747659] [central_hub_node]: Heartbeat published: running
+[DEBUG] [1795886556.315153107] [central_hub_node]: Battery level: 500.0%
+[DEBUG] [1795886556.315641970] [central_hub_node]: Energy status: energy:500.00:cost:0.00
+[WARN] [1795886556.366266506] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795886556.366676578] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   76.00 mmHg    | Risk: high                  |
+| abps            |  111.00 mmHg    | Risk: high                  |
+| ecg             |   91.00 bpm     | Risk: high                  |
+| glucosemeter    |   81.00 mg/dL   | Risk: high                  |
+| oximeter        |   98.00 % SpO2  | Risk: high                  |
+| thermometer     |   38.00 °C      | Risk: high                  |
++-----------------+-----------------+-----------------------------+
+[FATAL] [1795886556.366979661] [central_hub_node]: [Emergency Detection]
+ SYSTEM ALERT: VERY CRITICAL RISK - Patient Status: 83.3%
+
+[INFO] [1795886556.367487813] [central_hub_node]: Published TargetSystemData
+[DEBUG] [1795886556.367846640] [central_hub_node]: Energy status: energy:500.00:cost:0.01
+[DEBUG] [1795886556.769463384] [central_hub_node]: Test received TargetSystemData message: bsn_interfaces.msg.TargetSystemData(header=std_msgs.msg.Header(stamp=builtin_interfaces.msg.Time(sec=1795886556, nanosec=367094251), frame_id='central_hub'), trm_batt=0.0, ecg_batt=0.0, oxi_batt=0.0, abps_batt=0.0, abpd_batt=0.0, glc_batt=0.0, trm_risk=100.0, ecg_risk=100.0, oxi_risk=100.0, abps_risk=100.0, abpd_risk=100.0, glc_risk=100.0, trm_data=38.0, ecg_data=91.0, oxi_data=98.0, abps_data=111.0, abpd_data=76.0, glc_data=81.0, patient_status=83.33333333333333)
+[DEBUG] [1795886557.315183871] [central_hub_node]: Battery level: 500.0%
+[DEBUG] [1795886557.315649218] [central_hub_node]: Energy status: energy:500.00:cost:0.00
+[INFO] [1795886557.824644307] [central_hub_node]: Received data from thermometer: 36.8 with risk: low
+[DEBUG] [1795886557.876446390] [central_hub_node]: Heartbeat published: running
+[DEBUG] [1795886558.315331189] [central_hub_node]: Battery level: 500.0%
+[DEBUG] [1795886558.316477573] [central_hub_node]: Energy status: energy:500.00:cost:0.00
+[INFO] [1795886558.368344524] [central_hub_node]: Received data from ecg: 110.0 with risk: moderate
+[INFO] [1795886559.024212169] [central_hub_node]: Received data from oximeter: 88.0 with risk: high
+[DEBUG] [1795886559.315637764] [central_hub_node]: Battery level: 500.0%
+[DEBUG] [1795886559.316215194] [central_hub_node]: Energy status: energy:500.00:cost:0.00
+[INFO] [1795886559.670635692] [central_hub_node]: Received data from abps: 115.0 with risk: low
+[DEBUG] [1795886559.873532880] [central_hub_node]: Heartbeat published: running
+[INFO] [1795886560.228218313] [central_hub_node]: Received data from abpd: 95.0 with risk: moderate
+[DEBUG] [1795886560.315352809] [central_hub_node]: Battery level: 500.0%
+[DEBUG] [1795886560.315837309] [central_hub_node]: Energy status: energy:500.00:cost:0.00
+[INFO] [1795886560.821524833] [central_hub_node]: Received data from glucosemeter: 120.0 with risk: moderate
+[DEBUG] [1795886561.327382574] [central_hub_node]: Battery level: 500.0%
+[DEBUG] [1795886561.328071474] [central_hub_node]: Energy status: energy:500.00:cost:0.00
+[WARN] [1795886561.379707346] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795886561.380597256] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   95.00 mmHg    | Risk: moderate              |
+| abps            |  115.00 mmHg    | Risk: low                   |
+| ecg             |  110.00 bpm     | Risk: moderate              |
+| glucosemeter    |  120.00 mg/dL   | Risk: moderate              |
+| oximeter        |   88.00 % SpO2  | Risk: high                  |
+| thermometer     |   36.80 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[WARN] [1795886561.381395425] [central_hub_node]: [Emergency Detection]
+ SYSTEM WARNING: MODERATE RISK - Patient Status: 58.7%
+
+[INFO] [1795886561.382321683] [central_hub_node]: Published TargetSystemData
+[DEBUG] [1795886561.382776209] [central_hub_node]: Energy status: energy:500.00:cost:0.01
+[DEBUG] [1795886561.785142403] [central_hub_node]: Test received TargetSystemData message: bsn_interfaces.msg.TargetSystemData(header=std_msgs.msg.Header(stamp=builtin_interfaces.msg.Time(sec=1795886561, nanosec=381699212), frame_id='central_hub'), trm_batt=0.0, ecg_batt=0.0, oxi_batt=0.0, abps_batt=0.0, abpd_batt=0.0, glc_batt=0.0, trm_risk=10.0, ecg_risk=50.0, oxi_risk=80.0, abps_risk=15.0, abpd_risk=45.0, glc_risk=30.0, trm_data=36.8, ecg_data=110.0, oxi_data=88.0, abps_data=115.0, abpd_data=95.0, glc_data=120.0, patient_status=58.666666666666664)
+[DEBUG] [1795886561.836647633] [central_hub_node]: Heartbeat published: running
+[DEBUG] [1795886562.315660441] [central_hub_node]: Battery level: 500.0%
+[DEBUG] [1795886562.316342804] [central_hub_node]: Energy status: energy:500.00:cost:0.00
+[INFO] [1795886562.825059202] [central_hub_node]: Received data from thermometer: 36.9 with risk: normal
+[DEBUG] [1795886563.331372284] [central_hub_node]: Battery level: 500.0%
+[DEBUG] [1795886563.332194980] [central_hub_node]: Energy status: energy:500.00:cost:0.00
+[INFO] [1795886563.384536066] [central_hub_node]: Received data from ecg: 88.0 with risk: normal
+[DEBUG] [1795886563.837483852] [central_hub_node]: Heartbeat published: running
+[INFO] [1795886564.043007736] [central_hub_node]: Received data from oximeter: 97.0 with risk: normal
+[DEBUG] [1795886564.315326838] [central_hub_node]: Battery level: 500.0%
+[DEBUG] [1795886564.315900968] [central_hub_node]: Energy status: energy:500.00:cost:0.00
+[INFO] [1795886564.671380589] [central_hub_node]: Received data from abps: 112.0 with risk: normal
+[DEBUG] [1795886565.327756341] [central_hub_node]: Battery level: 500.0%
+[DEBUG] [1795886565.328222229] [central_hub_node]: Energy status: energy:500.00:cost:0.00
+[INFO] [1795886565.379330553] [central_hub_node]: Received data from abpd: 74.0 with risk: normal
+[DEBUG] [1795886565.885365689] [central_hub_node]: Heartbeat published: running
+[INFO] [1795886565.936225455] [central_hub_node]: Received data from glucosemeter: 82.0 with risk: normal
+[DEBUG] [1795886566.315176188] [central_hub_node]: Battery level: 500.0%
+[DEBUG] [1795886566.315687242] [central_hub_node]: Energy status: energy:500.00:cost:0.00
+[WARN] [1795886566.366375682] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795886566.366837927] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   74.00 mmHg    | Risk: normal                |
+| abps            |  112.00 mmHg    | Risk: normal                |
+| ecg             |   88.00 bpm     | Risk: normal                |
+| glucosemeter    |   82.00 mg/dL   | Risk: normal                |
+| oximeter        |   97.00 % SpO2  | Risk: normal                |
+| thermometer     |   36.90 °C      | Risk: normal                |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795886566.367109641] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 8.3%
+
+[INFO] [1795886566.367586286] [central_hub_node]: Published TargetSystemData
+[DEBUG] [1795886566.367907702] [central_hub_node]: Energy status: energy:500.00:cost:0.01
+[DEBUG] [1795886566.769832163] [central_hub_node]: Test received TargetSystemData message: bsn_interfaces.msg.TargetSystemData(header=std_msgs.msg.Header(stamp=builtin_interfaces.msg.Time(sec=1795886566, nanosec=367204636), frame_id='central_hub'), trm_batt=0.0, ecg_batt=0.0, oxi_batt=0.0, abps_batt=0.0, abpd_batt=0.0, glc_batt=0.0, trm_risk=10.0, ecg_risk=10.0, oxi_risk=10.0, abps_risk=10.0, abpd_risk=10.0, glc_risk=10.0, trm_data=36.9, ecg_data=88.0, oxi_data=97.0, abps_data=112.0, abpd_data=74.0, glc_data=82.0, patient_status=8.333333333333334)
+[DEBUG] [1795886567.315194012] [central_hub_node]: Battery level: 500.0%
+[DEBUG] [1795886567.315637015] [central_hub_node]: Energy status: energy:500.00:cost:0.00
+[INFO] [1795886567.825846791] [central_hub_node]: Received data from thermometer: 38.0 with risk: normal
+[DEBUG] [1795886567.877739308] [central_hub_node]: Heartbeat published: running
+[DEBUG] [1795886568.315884829] [central_hub_node]: Battery level: 500.0%
+[DEBUG] [1795886568.316454667] [central_hub_node]: Energy status: energy:500.00:cost:0.00
+[INFO] [1795886568.368488327] [central_hub_node]: Received data from ecg: 91.0 with risk: normal
+[INFO] [1795886569.026400772] [central_hub_node]: Received data from oximeter: 98.0 with risk: normal
+[DEBUG] [1795886569.315340947] [central_hub_node]: Battery level: 500.0%
+[DEBUG] [1795886569.315792886] [central_hub_node]: Energy status: energy:500.00:cost:0.00
+[INFO] [1795886569.669722915] [central_hub_node]: Received data from abps: 111.0 with risk: normal
+[DEBUG] [1795886569.872838398] [central_hub_node]: Heartbeat published: running
+[INFO] [1795886570.228049598] [central_hub_node]: Received data from abpd: 76.0 with risk: normal
+[DEBUG] [1795886570.315221702] [central_hub_node]: Battery level: 500.0%
+[DEBUG] [1795886570.315650061] [central_hub_node]: Energy status: energy:500.00:cost:0.00
+[INFO] [1795886570.820766182] [central_hub_node]: Received data from glucosemeter: 81.0 with risk: normal
+[DEBUG] [1795886571.325344719] [central_hub_node]: Battery level: 500.0%
+[DEBUG] [1795886571.325762501] [central_hub_node]: Energy status: energy:500.00:cost:0.00
+[INFO] [1795886571.582780807] [central_hub_node]: Received data from thermometer: 38.0 with risk: high
+[DEBUG] [1795886571.836522609] [central_hub_node]: Heartbeat published: running
+[INFO] [1795886572.190451132] [central_hub_node]: Received data from ecg: 91.0 with risk: high
+[DEBUG] [1795886572.315312292] [central_hub_node]: Battery level: 500.0%
+[DEBUG] [1795886572.315788766] [central_hub_node]: Energy status: energy:500.00:cost:0.00
+[INFO] [1795886572.821051502] [central_hub_node]: Received data from oximeter: 98.0 with risk: high
+[DEBUG] [1795886573.326197661] [central_hub_node]: Battery level: 500.0%
+[DEBUG] [1795886573.326696632] [central_hub_node]: Energy status: energy:500.00:cost:0.00
+[INFO] [1795886573.378817265] [central_hub_node]: Received data from abps: 111.0 with risk: high
+[DEBUG] [1795886574.388323336] [central_hub_node]: Battery level: 500.0%
+[DEBUG] [1795886574.388829260] [central_hub_node]: Energy status: energy:500.00:cost:0.00
+[DEBUG] [1795886574.439611315] [central_hub_node]: Heartbeat published: running
+[DEBUG] [1795886577.177653134] [central_hub_node]: Battery level: 500.0%
+[DEBUG] [1795886577.178486047] [central_hub_node]: Energy status: energy:500.00:cost:0.00
+[DEBUG] [1795886577.229510953] [central_hub_node]: Heartbeat published: running
+[INFO] [1795886577.280437046] [central_hub_node]: Received data from abpd: 76.0 with risk: high
+[DEBUG] [1795886577.332469240] [central_hub_node]: Battery level: 500.0%
+[DEBUG] [1795886577.332990097] [central_hub_node]: Energy status: energy:500.00:cost:0.00
+[INFO] [1795886577.536704689] [central_hub_node]: Received data from glucosemeter: 81.0 with risk: high
+[DEBUG] [1795886577.836647351] [central_hub_node]: Heartbeat published: running
+[DEBUG] [1795886578.397909222] [central_hub_node]: Battery level: 5.0%
+[DEBUG] [1795886578.398380954] [central_hub_node]: Energy status: energy:5.00:cost:0.00
+[INFO] [1795886578.449246681] [central_hub_node]: Received data from thermometer: 38.0 with risk: moderate
+[DEBUG] [1795886578.955426263] [central_hub_node]: Battery level: 5.0%
+[WARN] [1795886578.956319437] [central_hub_node]: Battery low (5.0%), entering recharge mode
+[INFO] [1795886579.189653887] [central_hub_node]: Received data from thermometer: 36.1 with risk: normal
+[DEBUG] [1795886579.316801714] [central_hub_node]: Battery level: 500.0%
+[INFO] [1795886579.317243193] [central_hub_node]: Battery charged enough (500.0%), exiting recharge mode
+[INFO] [1795886579.317713147] [central_hub_node]: Exited recharge mode - resuming normal processing 500.0%
+[DEBUG] [1795886579.318132354] [central_hub_node]: Energy status: energy:500.00:cost:0.00
+[INFO] [1795886579.825687743] [central_hub_node]: Received data from thermometer: 36.8 with risk: normal
+[DEBUG] [1795886579.877878165] [central_hub_node]: Heartbeat published: running
+[DEBUG] [1795886580.315869098] [central_hub_node]: Battery level: 500.0%
+[DEBUG] [1795886580.316349314] [central_hub_node]: Energy status: energy:500.00:cost:0.00
+[INFO] [1795886580.368909276] [central_hub_node]: Received data from thermometer: 37.4 with risk: moderate
+[INFO] [1795886581.231513393] [central_hub_node]: Received data from oximeter: 85.5 with risk: normal
+[DEBUG] [1795886581.315558483] [central_hub_node]: Battery level: 500.0%
+[DEBUG] [1795886581.316049321] [central_hub_node]: Energy status: energy:500.00:cost:0.00
+[INFO] [1795886582.021496638] [central_hub_node]: Cleaning up central hub node...
+[INFO] [1795886582.021882932] [central_hub_node]: Deactivating Central Hub...
+[WARN] [1795886582.022227504] [central_hub_node]: activation state is False
+[INFO] [1795886582.122868388] [central_hub_node]: Cleaning up Central Hub...
+[WARN] [1795886582.239255682] [rcl.logging_rosout]: Publisher already registered for node name: 'central_hub_node'. If this is due to multiple nodes with the same name then all logs for the logger named 'central_hub_node' will go out over the existing publisher. As soon as any node with that name is destructed it will unregister the publisher, preventing any further logs for that name from being published on the rosout topic.
+[INFO] [1795886582.245821163] [central_hub_node]: Initialized Central Hub with frequency: 6.0Hz
+[INFO] [1795886582.246786176] [central_hub_node]: Lifecycle Manager initialized
+[INFO] [1795886582.247977186] [central_hub_node]: PublisherManagerBase initialized successfully
+[INFO] [1795886582.248349846] [central_hub_node]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=False
+[INFO] [1795886582.248636383] [central_hub_node]: Battery thresholds updated: low=2.0%, recovery=15.0%
+[INFO] [1795886582.248856113] [central_hub_node]: Direct test: Creating Central Hub node
+[INFO] [1795886582.250362722] [central_hub_node]: Configuring Central Hub...
+[INFO] [1795886582.453034379] [central_hub_node]: Activating Central Hub...
+[INFO] [1795886582.653847893] [central_hub_node]: Deactivating Central Hub...
+[WARN] [1795886582.654188217] [central_hub_node]: activation state is False
+[INFO] [1795886582.856200814] [central_hub_node]: Direct test: Cleaning up Central Hub node
+[INFO] [1795886582.856677586] [central_hub_node]: Cleaning up node
+[INFO] [1795886582.857102752] [central_hub_node]: Cleaning up Central Hub...

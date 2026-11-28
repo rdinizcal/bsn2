@@ -1,0 +1,27 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-7.4.4, pluggy-1.4.0 -- /usr/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/gabri/projetos/bdd/bsn2/features
+configfile: pytest.ini
+plugins: ament-lint-0.17.5, launch-testing-3.4.12, ament-pep257-0.17.5, launch-testing-ros-0.26.13, ament-copyright-0.17.5, ament-xmllint-0.17.5, ament-flake8-0.17.5, cov-4.1.0, colcon-core-0.21.3, bdd-5.0.0
+collecting ... collected 7 items
+
+steps/test_injector.py::test_injector_wired_to_each_body_sensor[the oximeter] <- ../../../../../../usr/lib/python3/dist-packages/pytest_bdd/scenario.py XFAIL [ 14%]
+steps/test_injector.py::test_injector_wired_to_each_body_sensor[the ECG sensor] <- ../../../../../../usr/lib/python3/dist-packages/pytest_bdd/scenario.py XFAIL [ 28%]
+steps/test_injector.py::test_injector_wired_to_each_body_sensor[the thermometer] <- ../../../../../../usr/lib/python3/dist-packages/pytest_bdd/scenario.py XFAIL [ 42%]
+steps/test_injector.py::test_injector_wired_to_each_body_sensor[the SBP sensor] <- ../../../../../../usr/lib/python3/dist-packages/pytest_bdd/scenario.py XFAIL [ 57%]
+steps/test_injector.py::test_injector_wired_to_each_body_sensor[the DBP sensor] <- ../../../../../../usr/lib/python3/dist-packages/pytest_bdd/scenario.py XFAIL [ 71%]
+steps/test_injector.py::test_injector_wired_to_each_body_sensor[the glucometer] <- ../../../../../../usr/lib/python3/dist-packages/pytest_bdd/scenario.py XFAIL [ 85%]
+steps/test_injector.py::test_injector_wired_to_system_log <- ../../../../../../usr/lib/python3/dist-packages/pytest_bdd/scenario.py XFAILin
+this ROS2 port - see ../INJECTOR_GAPS.md)                                [100%]
+
+- generated xml file: /home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/bdd/20261128T172308Z-e6e705d3/native/injector/inner/junit.xml -
+=========================== short test summary info ============================
+XFAIL steps/test_injector.py::test_injector_wired_to_each_body_sensor[the oximeter] - no uncertainty-injector node (nor a log_uncertainty publisher) exists in this ROS2 port - see ../INJECTOR_GAPS.md
+XFAIL steps/test_injector.py::test_injector_wired_to_each_body_sensor[the ECG sensor] - no uncertainty-injector node (nor a log_uncertainty publisher) exists in this ROS2 port - see ../INJECTOR_GAPS.md
+XFAIL steps/test_injector.py::test_injector_wired_to_each_body_sensor[the thermometer] - no uncertainty-injector node (nor a log_uncertainty publisher) exists in this ROS2 port - see ../INJECTOR_GAPS.md
+XFAIL steps/test_injector.py::test_injector_wired_to_each_body_sensor[the SBP sensor] - no uncertainty-injector node (nor a log_uncertainty publisher) exists in this ROS2 port - see ../INJECTOR_GAPS.md
+XFAIL steps/test_injector.py::test_injector_wired_to_each_body_sensor[the DBP sensor] - no uncertainty-injector node (nor a log_uncertainty publisher) exists in this ROS2 port - see ../INJECTOR_GAPS.md
+XFAIL steps/test_injector.py::test_injector_wired_to_each_body_sensor[the glucometer] - no uncertainty-injector node (nor a log_uncertainty publisher) exists in this ROS2 port - see ../INJECTOR_GAPS.md
+XFAIL steps/test_injector.py::test_injector_wired_to_system_log - no uncertainty-injector node (nor a log_uncertainty publisher) exists in this ROS2 port - see ../INJECTOR_GAPS.md
+============================= 7 xfailed in 20.01s ==============================

@@ -1,0 +1,1415 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-7.4.4, pluggy-1.4.0
+cachedir: /home/gabri/projetos/bdd/bsn2/build/sensor/.pytest_cache
+rootdir: /home/gabri/projetos/bdd/bsn2/sensor
+configfile: pytest.ini
+testpaths: test
+plugins: ament-lint-0.17.5, launch-testing-3.4.12, ament-pep257-0.17.5, launch-testing-ros-0.26.13, ament-copyright-0.17.5, ament-xmllint-0.17.5, ament-flake8-0.17.5, cov-4.1.0, colcon-core-0.21.3, bdd-5.0.0
+collected 108 items
+
+test/test_copyright.py s                                                 [  0%]
+test/test_sensor_bdd.py .                                                [  1%]
+test/test_sensor_charac.py ...................                           [ 19%]
+test/test_sensor_core_coverage.py ........................               [ 41%]
+test/test_sensor_lifecycle.py .......                                    [ 48%]
+test/test_sensor_ros2.py ........................................F...... [ 91%]
+.........                                                                [100%]
+
+=================================== FAILURES ===================================
+__________ test_battery_recharge_mode_entry_and_exit[sensor_fixture0] __________
+test/test_sensor_ros2.py:398: in test_battery_recharge_mode_entry_and_exit
+    battery_manager.check_battery_status()
+../build/shared_components/shared_components/battery_manager.py:128: in check_battery_status
+    self.enter_recharge_mode()
+../build/shared_components/shared_components/battery_manager.py:158: in enter_recharge_mode
+    if self.node.last_event != EventType.RECHARGE:
+E   AttributeError: 'Sensor' object has no attribute 'last_event'
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886536.334935019] [sensor_test_node_3318]: Initialized sensor: thermometer, vital sign: temperature, frequency: 1.0Hz
+[INFO] [1795886536.335873612] [sensor_test_node_3318]: Lifecycle Manager initialized
+[INFO] [1795886536.337725109] [sensor_test_node_3318]: PublisherManagerBase initialized successfully
+[INFO] [1795886536.341752592] [sensor_test_node_3318]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886536.342111699] [sensor_test_node_3318]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886536.352595827] [sensor_test_node_3318]: Configuring thermometer sensor...
+[INFO] [1795886536.358014176] [mock_effector_register_provider]: Mock EffectorRegister called for sensor_test_node_3318
+[INFO] [1795886536.359362285] [sensor_test_node_3318]: Risk ranges configured for thermometer: HR0=(0.0, 31.99), MR0=(32.0, 35.99), LR=(36.0, 37.99), MR1=(38.0, 40.99), HR1=(41.0, 50.0)
+[INFO] [1795886536.360489742] [sensor_test_node_3318]: Activating thermometer sensor...
+[INFO] [1795886536.360728865] [sensor_test_node_3318]: Successfully registered with ParamAdapter
+----------------------------- Captured stderr call -----------------------------
+[WARN] [1795886536.861712243] [sensor_test_node_3318]: Battery low (4.0%), entering recharge mode
+--------------------------- Captured stderr teardown ---------------------------
+[INFO] [1795886536.887987567] [sensor_test_node_3318]: Deactivating thermometer sensor...
+[INFO] [1795886536.888395592] [sensor_test_node_3318]: Cleaning up thermometer sensor...
+==================================== PASSES ====================================
+________________ test_sensor_collects_and_publishes_valid_data _________________
+----------------------------- Captured stdout call -----------------------------
+Effector register service setup complete.
+----------------------------- Captured stderr call -----------------------------
+[INFO] [1795886497.357726516] [thermometer_node]: Initialized sensor: thermometer, vital sign: temperature, frequency: 1.0Hz
+[INFO] [1795886497.360335393] [thermometer_node]: Lifecycle Manager initialized
+[INFO] [1795886497.362128319] [thermometer_node]: PublisherManagerBase initialized successfully
+[INFO] [1795886497.363524946] [thermometer_node]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886497.363787750] [thermometer_node]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886497.373208623] [central_hub_node]: Initialized Central Hub with frequency: 6.0Hz
+[INFO] [1795886497.374039615] [central_hub_node]: Lifecycle Manager initialized
+[INFO] [1795886497.375661346] [central_hub_node]: PublisherManagerBase initialized successfully
+[INFO] [1795886497.376613790] [central_hub_node]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=False
+[INFO] [1795886497.376940129] [central_hub_node]: Battery thresholds updated: low=2.0%, recovery=15.0%
+[INFO] [1795886497.378335476] [mock_effector_register_provider]: Mock EffectorRegister called for thermometer_node
+[INFO] [1795886497.379253230] [mock_effector_register_provider]: Mock EffectorRegister called for central_hub_node
+[INFO] [1795886497.379709407] [thermometer_node]: Successfully registered with ParamAdapter
+[INFO] [1795886497.381170010] [central_hub_node]: Successfully registered with ParamAdapter
+[INFO] [1795886497.478457982] [thermometer_node]: Configuring thermometer sensor...
+[INFO] [1795886497.481141752] [thermometer_node]: Risk ranges configured for thermometer: HR0=(0.0, 31.99), MR0=(32.0, 35.99), LR=(36.0, 37.99), MR1=(38.0, 40.99), HR1=(41.0, 50.0)
+[INFO] [1795886497.481729813] [central_hub_node]: Configuring Central Hub...
+[INFO] [1795886497.685551536] [thermometer_node]: Activating thermometer sensor...
+[INFO] [1795886497.686890456] [central_hub_node]: Activating Central Hub...
+[INFO] [1795886498.188369286] [mock_service_provider]: Mock service called for temperature
+[INFO] [1795886498.193495507] [thermometer_node]: ++Transfer++
+ Value: 37.0, Risk: 0.10%, Level: low, Battery: 99.9%
+[INFO] [1795886498.194208744] [central_hub_node]: Received data from thermometer: 37.0 with risk: low
+[INFO] [1795886498.195706438] [thermometer_node]: ++Transfer++
+ Value: 37.0, Risk: 0.10%, Level: low, Battery: 99.8%
+[INFO] [1795886498.196280124] [central_hub_node]: Received data from thermometer: 37.0 with risk: low
+[INFO] [1795886498.197499934] [mock_service_provider]: Mock service called for temperature
+[INFO] [1795886498.201351845] [thermometer_node]: ++Transfer++
+ Value: 37.0, Risk: 0.10%, Level: low, Battery: 99.7%
+--------------------------- Captured stderr teardown ---------------------------
+[INFO] [1795886498.204141423] [thermometer_node]: Lifecycle auto-management stopped
+[INFO] [1795886498.204565625] [thermometer_node]: Triggering node shutdown...
+[INFO] [1795886498.204891739] [thermometer_node]: Shutting down thermometer sensor...
+[INFO] [1795886498.205198285] [thermometer_node]: Lifecycle auto-management stopped
+[INFO] [1795886498.205559103] [thermometer_node]: Node shutdown successful
+[INFO] [1795886498.206293756] [central_hub_node]: Lifecycle auto-management stopped
+[INFO] [1795886498.206553422] [central_hub_node]: Triggering node shutdown...
+[INFO] [1795886498.206823043] [central_hub_node]: Shutting down Central Hub...
+[INFO] [1795886498.207088381] [central_hub_node]: Node shutdown successful
+______________ TestSensorBehavior.test_collect_with_mock_service _______________
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886498.246327661] [thermometer_node]: Initialized sensor: thermometer, vital sign: temperature, frequency: 1.0Hz
+[INFO] [1795886498.247484604] [thermometer_node]: Lifecycle Manager initialized
+[INFO] [1795886498.248487769] [thermometer_node]: PublisherManagerBase initialized successfully
+[INFO] [1795886498.249642385] [thermometer_node]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886498.249921006] [thermometer_node]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886498.252077020] [thermometer_node]: Configuring thermometer sensor...
+[INFO] [1795886498.253624603] [mock_effector_register_provider]: Mock EffectorRegister called for thermometer_node
+[INFO] [1795886498.254685901] [thermometer_node]: Risk ranges configured for thermometer: HR0=(0.0, 31.99), MR0=(32.0, 35.99), LR=(36.0, 37.99), MR1=(38.0, 40.99), HR1=(41.0, 50.0)
+[ERROR] [1795886498.256295540] [thermometer_node]: Configuration failed with result TransitionCallbackReturnType.SUCCESS
+[INFO] [1795886498.256794604] [thermometer_node]: Successfully registered with ParamAdapter
+----------------------------- Captured stderr call -----------------------------
+[INFO] [1795886498.758607323] [mock_service_provider]: Mock service called for temperature
+[DEBUG] [1795886498.760126549] [thermometer_node]: ++Collect++
+ new data from temperature collected: [37.0]
+[INFO] [1795886498.760706240] [mock_service_provider]: Mock service called for temperature
+[DEBUG] [1795886498.762329080] [thermometer_node]: ++Collect++
+ new data from temperature collected: [37.0]
+[INFO] [1795886498.763262291] [mock_service_provider]: Mock service called for temperature
+[DEBUG] [1795886498.765069612] [thermometer_node]: ++Collect++
+ new data from temperature collected: [37.0]
+[INFO] [1795886498.766130766] [mock_service_provider]: Mock service called for temperature
+[DEBUG] [1795886498.768065067] [thermometer_node]: ++Collect++
+ new data from temperature collected: [37.0]
+_____________________ TestSensorBehavior.test_sensor_cycle _____________________
+----------------------------- Captured stderr call -----------------------------
+[DEBUG] [1795886498.769862447] [thermometer_node]: Moving average for thermometer: 37.0
+[INFO] [1795886498.771111532] [thermometer_node]: ++Transfer++
+ Value: 37.0, Risk: 0.10%, Level: low, Battery: 99.7%
+[DEBUG] [1795886498.771535454] [thermometer_node]: Energy status: energy:99.73:cost:5.50
+______________ TestSensorBehavior.test_process_with_filled_window ______________
+----------------------------- Captured stderr call -----------------------------
+[DEBUG] [1795886498.772809038] [thermometer_node]: Moving average for thermometer: 37.0
+____________ TestSensorBehavior.test_process_with_incomplete_window ____________
+----------------------------- Captured stderr call -----------------------------
+[INFO] [1795886498.774566756] [thermometer_node]: Insufficient data for moving average. Current window size: 2
+_____________ TestSensorBehavior.test_transfer_message_publication _____________
+----------------------------- Captured stderr call -----------------------------
+[INFO] [1795886498.779614380] [thermometer_node]: ++Transfer++
+ Value: 37.0, Risk: 0.10%, Level: low, Battery: 99.6%
+[DEBUG] [1795886498.780185534] [thermometer_node]: Energy status: energy:99.62:cost:2.00
+_________ TestSensorBehavior.test_integrated_collect_process_transfer __________
+----------------------------- Captured stderr call -----------------------------
+[DEBUG] [1795886498.784796561] [thermometer_node]: Moving average for thermometer: 37.0
+[INFO] [1795886498.786363269] [thermometer_node]: ++Transfer++
+ Value: 37.0, Risk: 0.10%, Level: low, Battery: 99.5%
+[DEBUG] [1795886498.787053323] [thermometer_node]: Energy status: energy:99.55:cost:1.50
+--------------------------- Captured stderr teardown ---------------------------
+[INFO] [1795886498.797395155] [thermometer_node]: Lifecycle auto-management stopped
+[INFO] [1795886498.797793550] [thermometer_node]: Triggering node shutdown...
+[INFO] [1795886498.798300160] [thermometer_node]: Shutting down thermometer sensor...
+[INFO] [1795886498.798759348] [thermometer_node]: Lifecycle auto-management stopped
+[INFO] [1795886498.799294308] [thermometer_node]: Node shutdown successful
+_____________ test_is_active_reflects_internal_state[False-False] ______________
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886498.834902657] [core_cov_sensor_1795886498810]: Initialized sensor: thermometer, vital sign: temperature, frequency: 1.0Hz
+[INFO] [1795886498.836688338] [core_cov_sensor_1795886498810]: Lifecycle Manager initialized
+[INFO] [1795886498.838815163] [core_cov_sensor_1795886498810]: PublisherManagerBase initialized successfully
+[INFO] [1795886498.840191177] [core_cov_sensor_1795886498810]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886498.840503603] [core_cov_sensor_1795886498810]: Battery thresholds updated: low=5.0%, recovery=15.0%
+--------------------------- Captured stderr teardown ---------------------------
+[INFO] [1795886498.843235568] [mock_effector_register_provider]: Mock EffectorRegister called for core_cov_sensor_1795886498810
+______________ test_is_active_reflects_internal_state[True-True] _______________
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886498.869471559] [core_cov_sensor_1795886498853]: Initialized sensor: thermometer, vital sign: temperature, frequency: 1.0Hz
+[INFO] [1795886498.870316825] [core_cov_sensor_1795886498853]: Lifecycle Manager initialized
+[INFO] [1795886498.871534697] [core_cov_sensor_1795886498853]: PublisherManagerBase initialized successfully
+[INFO] [1795886498.873064490] [core_cov_sensor_1795886498853]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886498.873496266] [core_cov_sensor_1795886498853]: Battery thresholds updated: low=5.0%, recovery=15.0%
+--------------------------- Captured stderr teardown ---------------------------
+[INFO] [1795886498.875917158] [mock_effector_register_provider]: Mock EffectorRegister called for core_cov_sensor_1795886498853
+_________________________ test_on_configure_error_path _________________________
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886498.899581130] [core_cov_sensor_1795886498885]: Initialized sensor: thermometer, vital sign: temperature, frequency: 1.0Hz
+[INFO] [1795886498.900277144] [core_cov_sensor_1795886498885]: Lifecycle Manager initialized
+[INFO] [1795886498.901342933] [core_cov_sensor_1795886498885]: PublisherManagerBase initialized successfully
+[INFO] [1795886498.902581517] [core_cov_sensor_1795886498885]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886498.902840444] [core_cov_sensor_1795886498885]: Battery thresholds updated: low=5.0%, recovery=15.0%
+----------------------------- Captured stderr call -----------------------------
+[INFO] [1795886498.905647395] [mock_effector_register_provider]: Mock EffectorRegister called for core_cov_sensor_1795886498885
+[INFO] [1795886498.907179496] [core_cov_sensor_1795886498885]: Configuring thermometer sensor...
+[INFO] [1795886498.908717576] [core_cov_sensor_1795886498885]: Successfully registered with ParamAdapter
+[ERROR] [1795886498.910102399] [core_cov_sensor_1795886498885]: Error during configuration: boom
+________ test_on_activate_state_and_result[result_name-SUCCESS-equals] _________
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886498.934658427] [core_cov_sensor_1795886498920]: Initialized sensor: thermometer, vital sign: temperature, frequency: 1.0Hz
+[INFO] [1795886498.935534026] [core_cov_sensor_1795886498920]: Lifecycle Manager initialized
+[INFO] [1795886498.936574441] [core_cov_sensor_1795886498920]: PublisherManagerBase initialized successfully
+[INFO] [1795886498.937919536] [core_cov_sensor_1795886498920]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886498.938233079] [core_cov_sensor_1795886498920]: Battery thresholds updated: low=5.0%, recovery=15.0%
+----------------------------- Captured stderr call -----------------------------
+[INFO] [1795886498.941109986] [core_cov_sensor_1795886498920]: Configuring thermometer sensor...
+[INFO] [1795886498.943012799] [mock_effector_register_provider]: Mock EffectorRegister called for core_cov_sensor_1795886498920
+[INFO] [1795886498.947998614] [core_cov_sensor_1795886498920]: Risk ranges configured for thermometer: HR0=(0.0, 31.99), MR0=(32.0, 35.99), LR=(36.0, 37.99), MR1=(38.0, 40.99), HR1=(41.0, 50.0)
+[INFO] [1795886498.948662780] [core_cov_sensor_1795886498920]: Successfully registered with ParamAdapter
+[INFO] [1795886498.950234312] [core_cov_sensor_1795886498920]: Activating thermometer sensor...
+____________ test_on_activate_state_and_result[active-True-equals] _____________
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886498.974846201] [core_cov_sensor_1795886498962]: Initialized sensor: thermometer, vital sign: temperature, frequency: 1.0Hz
+[INFO] [1795886498.975489465] [core_cov_sensor_1795886498962]: Lifecycle Manager initialized
+[INFO] [1795886498.976524794] [core_cov_sensor_1795886498962]: PublisherManagerBase initialized successfully
+[INFO] [1795886498.977794280] [core_cov_sensor_1795886498962]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886498.978082404] [core_cov_sensor_1795886498962]: Battery thresholds updated: low=5.0%, recovery=15.0%
+----------------------------- Captured stderr call -----------------------------
+[INFO] [1795886498.981641245] [core_cov_sensor_1795886498962]: Configuring thermometer sensor...
+[INFO] [1795886498.982968373] [mock_effector_register_provider]: Mock EffectorRegister called for core_cov_sensor_1795886498962
+[INFO] [1795886498.984857110] [core_cov_sensor_1795886498962]: Risk ranges configured for thermometer: HR0=(0.0, 31.99), MR0=(32.0, 35.99), LR=(36.0, 37.99), MR1=(38.0, 40.99), HR1=(41.0, 50.0)
+[INFO] [1795886498.986150807] [core_cov_sensor_1795886498962]: Activating thermometer sensor...
+______ test_on_activate_state_and_result[_heartbeat_timer-None-not_none] _______
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886499.013056311] [core_cov_sensor_1795886498999]: Initialized sensor: thermometer, vital sign: temperature, frequency: 1.0Hz
+[INFO] [1795886499.013991022] [core_cov_sensor_1795886498999]: Lifecycle Manager initialized
+[INFO] [1795886499.015490733] [core_cov_sensor_1795886498999]: PublisherManagerBase initialized successfully
+[INFO] [1795886499.019927230] [core_cov_sensor_1795886498999]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886499.020206066] [core_cov_sensor_1795886498999]: Battery thresholds updated: low=5.0%, recovery=15.0%
+----------------------------- Captured stderr call -----------------------------
+[INFO] [1795886499.023058302] [mock_effector_register_provider]: Mock EffectorRegister called for core_cov_sensor_1795886498999
+[INFO] [1795886499.023711575] [core_cov_sensor_1795886498999]: Configuring thermometer sensor...
+[INFO] [1795886499.026112576] [core_cov_sensor_1795886498999]: Risk ranges configured for thermometer: HR0=(0.0, 31.99), MR0=(32.0, 35.99), LR=(36.0, 37.99), MR1=(38.0, 40.99), HR1=(41.0, 50.0)
+[INFO] [1795886499.026762053] [core_cov_sensor_1795886498999]: Successfully registered with ParamAdapter
+[INFO] [1795886499.028401574] [core_cov_sensor_1795886498999]: Activating thermometer sensor...
+__________________ test_on_activate_second_call_resets_timer ___________________
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886499.061692209] [core_cov_sensor_1795886499045]: Initialized sensor: thermometer, vital sign: temperature, frequency: 1.0Hz
+[INFO] [1795886499.063019918] [core_cov_sensor_1795886499045]: Lifecycle Manager initialized
+[INFO] [1795886499.065248979] [core_cov_sensor_1795886499045]: PublisherManagerBase initialized successfully
+[INFO] [1795886499.067369556] [core_cov_sensor_1795886499045]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886499.067701008] [core_cov_sensor_1795886499045]: Battery thresholds updated: low=5.0%, recovery=15.0%
+----------------------------- Captured stderr call -----------------------------
+[INFO] [1795886499.070165870] [mock_effector_register_provider]: Mock EffectorRegister called for core_cov_sensor_1795886499045
+[INFO] [1795886499.071842829] [core_cov_sensor_1795886499045]: Configuring thermometer sensor...
+[INFO] [1795886499.073253345] [core_cov_sensor_1795886499045]: Successfully registered with ParamAdapter
+[INFO] [1795886499.075067508] [core_cov_sensor_1795886499045]: Risk ranges configured for thermometer: HR0=(0.0, 31.99), MR0=(32.0, 35.99), LR=(36.0, 37.99), MR1=(38.0, 40.99), HR1=(41.0, 50.0)
+[INFO] [1795886499.075899545] [core_cov_sensor_1795886499045]: Activating thermometer sensor...
+[INFO] [1795886499.077241691] [core_cov_sensor_1795886499045]: Activating thermometer sensor...
+_____________ test_on_cleanup_without_reset_method_still_succeeds ______________
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886499.112311847] [core_cov_sensor_1795886499094]: Initialized sensor: thermometer, vital sign: temperature, frequency: 1.0Hz
+[INFO] [1795886499.114300485] [core_cov_sensor_1795886499094]: Lifecycle Manager initialized
+[INFO] [1795886499.115774470] [core_cov_sensor_1795886499094]: PublisherManagerBase initialized successfully
+[INFO] [1795886499.117559421] [core_cov_sensor_1795886499094]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886499.117899565] [core_cov_sensor_1795886499094]: Battery thresholds updated: low=5.0%, recovery=15.0%
+----------------------------- Captured stderr call -----------------------------
+[INFO] [1795886499.120475623] [mock_effector_register_provider]: Mock EffectorRegister called for core_cov_sensor_1795886499094
+[INFO] [1795886499.121411737] [core_cov_sensor_1795886499094]: Configuring thermometer sensor...
+[INFO] [1795886499.124373134] [core_cov_sensor_1795886499094]: Successfully registered with ParamAdapter
+[INFO] [1795886499.150081903] [core_cov_sensor_1795886499094]: Risk ranges configured for thermometer: HR0=(0.0, 31.99), MR0=(32.0, 35.99), LR=(36.0, 37.99), MR1=(38.0, 40.99), HR1=(41.0, 50.0)
+[INFO] [1795886499.150507629] [core_cov_sensor_1795886499094]: Activating thermometer sensor...
+[INFO] [1795886499.151310153] [core_cov_sensor_1795886499094]: Cleaning up thermometer sensor...
+________________________ test_on_shutdown_failure_path _________________________
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886499.184295134] [core_cov_sensor_1795886499167]: Initialized sensor: thermometer, vital sign: temperature, frequency: 1.0Hz
+[INFO] [1795886499.186037866] [core_cov_sensor_1795886499167]: Lifecycle Manager initialized
+[INFO] [1795886499.187365684] [core_cov_sensor_1795886499167]: PublisherManagerBase initialized successfully
+[INFO] [1795886499.188954231] [core_cov_sensor_1795886499167]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886499.189317586] [core_cov_sensor_1795886499167]: Battery thresholds updated: low=5.0%, recovery=15.0%
+----------------------------- Captured stderr call -----------------------------
+[INFO] [1795886499.192166278] [core_cov_sensor_1795886499167]: Shutting down thermometer sensor...
+[INFO] [1795886499.192422581] [mock_effector_register_provider]: Mock EffectorRegister called for core_cov_sensor_1795886499167
+[ERROR] [1795886499.194524609] [core_cov_sensor_1795886499167]: Error during shutdown: shutdown_fail
+____________ test_on_shutdown_state_and_result[result_name-SUCCESS] ____________
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886499.230819616] [core_cov_sensor_1795886499211]: Initialized sensor: thermometer, vital sign: temperature, frequency: 1.0Hz
+[INFO] [1795886499.232326694] [core_cov_sensor_1795886499211]: Lifecycle Manager initialized
+[INFO] [1795886499.234128695] [core_cov_sensor_1795886499211]: PublisherManagerBase initialized successfully
+[INFO] [1795886499.235508831] [core_cov_sensor_1795886499211]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886499.235774322] [core_cov_sensor_1795886499211]: Battery thresholds updated: low=5.0%, recovery=15.0%
+----------------------------- Captured stderr call -----------------------------
+[INFO] [1795886499.238717045] [mock_effector_register_provider]: Mock EffectorRegister called for core_cov_sensor_1795886499211
+[INFO] [1795886499.239743726] [core_cov_sensor_1795886499211]: Configuring thermometer sensor...
+[INFO] [1795886499.242133793] [core_cov_sensor_1795886499211]: Risk ranges configured for thermometer: HR0=(0.0, 31.99), MR0=(32.0, 35.99), LR=(36.0, 37.99), MR1=(38.0, 40.99), HR1=(41.0, 50.0)
+[INFO] [1795886499.243178180] [core_cov_sensor_1795886499211]: Successfully registered with ParamAdapter
+[INFO] [1795886499.244475845] [core_cov_sensor_1795886499211]: Activating thermometer sensor...
+[INFO] [1795886499.245509965] [core_cov_sensor_1795886499211]: Shutting down thermometer sensor...
+[INFO] [1795886499.245789091] [core_cov_sensor_1795886499211]: Lifecycle auto-management stopped
+_______________ test_on_shutdown_state_and_result[active-False] ________________
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886499.274714145] [core_cov_sensor_1795886499261]: Initialized sensor: thermometer, vital sign: temperature, frequency: 1.0Hz
+[INFO] [1795886499.275382161] [core_cov_sensor_1795886499261]: Lifecycle Manager initialized
+[INFO] [1795886499.276487030] [core_cov_sensor_1795886499261]: PublisherManagerBase initialized successfully
+[INFO] [1795886499.277658499] [core_cov_sensor_1795886499261]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886499.277928021] [core_cov_sensor_1795886499261]: Battery thresholds updated: low=5.0%, recovery=15.0%
+----------------------------- Captured stderr call -----------------------------
+[INFO] [1795886499.280833386] [core_cov_sensor_1795886499261]: Configuring thermometer sensor...
+[INFO] [1795886499.282025388] [mock_effector_register_provider]: Mock EffectorRegister called for core_cov_sensor_1795886499261
+[INFO] [1795886499.283850617] [core_cov_sensor_1795886499261]: Risk ranges configured for thermometer: HR0=(0.0, 31.99), MR0=(32.0, 35.99), LR=(36.0, 37.99), MR1=(38.0, 40.99), HR1=(41.0, 50.0)
+[INFO] [1795886499.284860608] [core_cov_sensor_1795886499261]: Successfully registered with ParamAdapter
+[INFO] [1795886499.285844846] [core_cov_sensor_1795886499261]: Activating thermometer sensor...
+[INFO] [1795886499.286606577] [core_cov_sensor_1795886499261]: Shutting down thermometer sensor...
+[INFO] [1795886499.286879093] [core_cov_sensor_1795886499261]: Lifecycle auto-management stopped
+______________ test_on_shutdown_state_and_result[_finalized-True] ______________
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886499.318939575] [core_cov_sensor_1795886499302]: Initialized sensor: thermometer, vital sign: temperature, frequency: 1.0Hz
+[INFO] [1795886499.319687095] [core_cov_sensor_1795886499302]: Lifecycle Manager initialized
+[INFO] [1795886499.320943109] [core_cov_sensor_1795886499302]: PublisherManagerBase initialized successfully
+[INFO] [1795886499.322213289] [core_cov_sensor_1795886499302]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886499.322481270] [core_cov_sensor_1795886499302]: Battery thresholds updated: low=5.0%, recovery=15.0%
+----------------------------- Captured stderr call -----------------------------
+[INFO] [1795886499.325266779] [mock_effector_register_provider]: Mock EffectorRegister called for core_cov_sensor_1795886499302
+[INFO] [1795886499.326638059] [core_cov_sensor_1795886499302]: Configuring thermometer sensor...
+[INFO] [1795886499.329745309] [core_cov_sensor_1795886499302]: Successfully registered with ParamAdapter
+[INFO] [1795886499.331085696] [core_cov_sensor_1795886499302]: Risk ranges configured for thermometer: HR0=(0.0, 31.99), MR0=(32.0, 35.99), LR=(36.0, 37.99), MR1=(38.0, 40.99), HR1=(41.0, 50.0)
+[INFO] [1795886499.331454957] [core_cov_sensor_1795886499302]: Activating thermometer sensor...
+[INFO] [1795886499.332149582] [core_cov_sensor_1795886499302]: Shutting down thermometer sensor...
+[INFO] [1795886499.332453793] [core_cov_sensor_1795886499302]: Lifecycle auto-management stopped
+___________ test_on_shutdown_state_and_result[_heartbeat_timer-None] ___________
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886499.366250876] [core_cov_sensor_1795886499348]: Initialized sensor: thermometer, vital sign: temperature, frequency: 1.0Hz
+[INFO] [1795886499.367019649] [core_cov_sensor_1795886499348]: Lifecycle Manager initialized
+[INFO] [1795886499.368205636] [core_cov_sensor_1795886499348]: PublisherManagerBase initialized successfully
+[INFO] [1795886499.369727277] [core_cov_sensor_1795886499348]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886499.370010523] [core_cov_sensor_1795886499348]: Battery thresholds updated: low=5.0%, recovery=15.0%
+----------------------------- Captured stderr call -----------------------------
+[INFO] [1795886499.372831614] [core_cov_sensor_1795886499348]: Configuring thermometer sensor...
+[INFO] [1795886499.374260739] [mock_effector_register_provider]: Mock EffectorRegister called for core_cov_sensor_1795886499348
+[INFO] [1795886499.376614890] [core_cov_sensor_1795886499348]: Risk ranges configured for thermometer: HR0=(0.0, 31.99), MR0=(32.0, 35.99), LR=(36.0, 37.99), MR1=(38.0, 40.99), HR1=(41.0, 50.0)
+[INFO] [1795886499.377524489] [core_cov_sensor_1795886499348]: Successfully registered with ParamAdapter
+[INFO] [1795886499.378821635] [core_cov_sensor_1795886499348]: Activating thermometer sensor...
+[INFO] [1795886499.379612677] [core_cov_sensor_1795886499348]: Shutting down thermometer sensor...
+[INFO] [1795886499.379921198] [core_cov_sensor_1795886499348]: Lifecycle auto-management stopped
+___________________ test_spin_sensor_starts_auto_management ____________________
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886499.416527631] [core_cov_sensor_1795886499398]: Initialized sensor: thermometer, vital sign: temperature, frequency: 1.0Hz
+[INFO] [1795886499.417408776] [core_cov_sensor_1795886499398]: Lifecycle Manager initialized
+[INFO] [1795886499.418573924] [core_cov_sensor_1795886499398]: PublisherManagerBase initialized successfully
+[INFO] [1795886499.419875727] [core_cov_sensor_1795886499398]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886499.420172111] [core_cov_sensor_1795886499398]: Battery thresholds updated: low=5.0%, recovery=15.0%
+----------------------------- Captured stderr call -----------------------------
+[INFO] [1795886499.423655727] [core_cov_sensor_1795886499398]: Starting individual lifecycle management...
+[INFO] [1795886499.425122913] [mock_effector_register_provider]: Mock EffectorRegister called for core_cov_sensor_1795886499398
+[INFO] [1795886499.426932146] [core_cov_sensor_1795886499398]: Node has been shut down, exiting spin loop
+--------------------------- Captured stderr teardown ---------------------------
+[INFO] [1795886499.427968584] [core_cov_sensor_1795886499398]: Successfully registered with ParamAdapter
+___________ test_spin_sensor_performs_transfer_with_processed_value ____________
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886499.465607622] [core_cov_sensor_1795886499446]: Initialized sensor: thermometer, vital sign: temperature, frequency: 1.0Hz
+[INFO] [1795886499.466404466] [core_cov_sensor_1795886499446]: Lifecycle Manager initialized
+[INFO] [1795886499.467729741] [core_cov_sensor_1795886499446]: PublisherManagerBase initialized successfully
+[INFO] [1795886499.469248091] [core_cov_sensor_1795886499446]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886499.469522401] [core_cov_sensor_1795886499446]: Battery thresholds updated: low=5.0%, recovery=15.0%
+----------------------------- Captured stderr call -----------------------------
+[INFO] [1795886499.473642104] [mock_effector_register_provider]: Mock EffectorRegister called for core_cov_sensor_1795886499446
+[INFO] [1795886499.475247490] [core_cov_sensor_1795886499446]: Starting individual lifecycle management...
+[INFO] [1795886499.476388180] [core_cov_sensor_1795886499446]: Node has been shut down, exiting spin loop
+___________________ test_spin_sensor_recharges_when_inactive ___________________
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886499.517528959] [core_cov_sensor_1795886499501]: Initialized sensor: thermometer, vital sign: temperature, frequency: 1.0Hz
+[INFO] [1795886499.518261402] [core_cov_sensor_1795886499501]: Lifecycle Manager initialized
+[INFO] [1795886499.519611005] [core_cov_sensor_1795886499501]: PublisherManagerBase initialized successfully
+[INFO] [1795886499.521291636] [core_cov_sensor_1795886499501]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886499.521573295] [core_cov_sensor_1795886499501]: Battery thresholds updated: low=5.0%, recovery=15.0%
+----------------------------- Captured stderr call -----------------------------
+[INFO] [1795886499.524250626] [mock_effector_register_provider]: Mock EffectorRegister called for core_cov_sensor_1795886499501
+[INFO] [1795886499.525141067] [core_cov_sensor_1795886499501]: Starting individual lifecycle management...
+[INFO] [1795886499.526444160] [core_cov_sensor_1795886499501]: Successfully registered with ParamAdapter
+[INFO] [1795886499.527455846] [core_cov_sensor_1795886499501]: Node has been shut down, exiting spin loop
+______ test_spin_sensor_logs_processing_exception_and_continues_to_sleep _______
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886499.564591926] [core_cov_sensor_1795886499546]: Initialized sensor: thermometer, vital sign: temperature, frequency: 1.0Hz
+[INFO] [1795886499.565459437] [core_cov_sensor_1795886499546]: Lifecycle Manager initialized
+[INFO] [1795886499.566839988] [core_cov_sensor_1795886499546]: PublisherManagerBase initialized successfully
+[INFO] [1795886499.568532999] [core_cov_sensor_1795886499546]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886499.568800357] [core_cov_sensor_1795886499546]: Battery thresholds updated: low=5.0%, recovery=15.0%
+----------------------------- Captured stderr call -----------------------------
+[INFO] [1795886499.571654297] [mock_effector_register_provider]: Mock EffectorRegister called for core_cov_sensor_1795886499546
+[INFO] [1795886499.572444382] [core_cov_sensor_1795886499546]: Starting individual lifecycle management...
+[INFO] [1795886499.574172304] [core_cov_sensor_1795886499546]: Node has been shut down, exiting spin loop
+--------------------------- Captured stderr teardown ---------------------------
+[INFO] [1795886499.574806965] [core_cov_sensor_1795886499546]: Successfully registered with ParamAdapter
+______________ test_spin_sensor_exits_immediately_when_finalized _______________
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886499.612569042] [core_cov_sensor_1795886499595]: Initialized sensor: thermometer, vital sign: temperature, frequency: 1.0Hz
+[INFO] [1795886499.613422711] [core_cov_sensor_1795886499595]: Lifecycle Manager initialized
+[INFO] [1795886499.614906651] [core_cov_sensor_1795886499595]: PublisherManagerBase initialized successfully
+[INFO] [1795886499.617428995] [core_cov_sensor_1795886499595]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886499.617713269] [core_cov_sensor_1795886499595]: Battery thresholds updated: low=5.0%, recovery=15.0%
+--------------------------- Captured stderr teardown ---------------------------
+[INFO] [1795886499.619880411] [mock_effector_register_provider]: Mock EffectorRegister called for core_cov_sensor_1795886499595
+______________________________ test_configuration ______________________________
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886499.666389401] [lifecycle_test_node_2519]: Initialized sensor: thermometer, vital sign: temperature, frequency: 1.0Hz
+[INFO] [1795886499.667002232] [lifecycle_test_node_2519]: Lifecycle Manager initialized
+[INFO] [1795886499.667847760] [lifecycle_test_node_2519]: PublisherManagerBase initialized successfully
+[INFO] [1795886499.668961564] [lifecycle_test_node_2519]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886499.669293070] [lifecycle_test_node_2519]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886499.671118093] [lifecycle_test_node_2519]: Configuring thermometer sensor...
+[INFO] [1795886499.672752015] [mock_effector_register_provider]: Mock EffectorRegister called for lifecycle_test_node_2519
+[INFO] [1795886499.673551176] [lifecycle_test_node_2519]: Risk ranges configured for thermometer: HR0=(0.0, 31.99), MR0=(32.0, 35.99), LR=(36.0, 37.99), MR1=(38.0, 40.99), HR1=(41.0, 50.0)
+[INFO] [1795886499.673882249] [lifecycle_test_node_2519]: Successfully registered with ParamAdapter
+__________________________ test_lifecycle_transitions __________________________
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886500.201462904] [lifecycle_test_node_7639]: Initialized sensor: thermometer, vital sign: temperature, frequency: 1.0Hz
+[INFO] [1795886500.202159748] [lifecycle_test_node_7639]: Lifecycle Manager initialized
+[INFO] [1795886500.203813012] [lifecycle_test_node_7639]: PublisherManagerBase initialized successfully
+[INFO] [1795886500.206051776] [lifecycle_test_node_7639]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886500.206331289] [lifecycle_test_node_7639]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886500.210905941] [mock_effector_register_provider]: Mock EffectorRegister called for lifecycle_test_node_7639
+[INFO] [1795886500.211551288] [lifecycle_test_node_7639]: Configuring thermometer sensor...
+[INFO] [1795886500.213902785] [lifecycle_test_node_7639]: Risk ranges configured for thermometer: HR0=(0.0, 31.99), MR0=(32.0, 35.99), LR=(36.0, 37.99), MR1=(38.0, 40.99), HR1=(41.0, 50.0)
+[INFO] [1795886500.214087512] [lifecycle_test_node_7639]: Successfully registered with ParamAdapter
+----------------------------- Captured stderr call -----------------------------
+[INFO] [1795886500.715024934] [lifecycle_test_node_7639]: Activating thermometer sensor...
+[INFO] [1795886500.716158253] [lifecycle_test_node_7639]: Deactivating thermometer sensor...
+[INFO] [1795886500.716509407] [lifecycle_test_node_7639]: Activating thermometer sensor...
+_____________________________ test_data_collection _____________________________
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886500.746920834] [lifecycle_test_node_6746]: Initialized sensor: thermometer, vital sign: temperature, frequency: 1.0Hz
+[INFO] [1795886500.747687939] [lifecycle_test_node_6746]: Lifecycle Manager initialized
+[INFO] [1795886500.748907479] [lifecycle_test_node_6746]: PublisherManagerBase initialized successfully
+[INFO] [1795886500.750372538] [lifecycle_test_node_6746]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886500.750667876] [lifecycle_test_node_6746]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886500.753033980] [mock_effector_register_provider]: Mock EffectorRegister called for lifecycle_test_node_6746
+[INFO] [1795886500.753669932] [lifecycle_test_node_6746]: Configuring thermometer sensor...
+[INFO] [1795886500.756153817] [lifecycle_test_node_6746]: Successfully registered with ParamAdapter
+[INFO] [1795886500.757797108] [lifecycle_test_node_6746]: Risk ranges configured for thermometer: HR0=(0.0, 31.99), MR0=(32.0, 35.99), LR=(36.0, 37.99), MR1=(38.0, 40.99), HR1=(41.0, 50.0)
+----------------------------- Captured stderr call -----------------------------
+[INFO] [1795886501.259051507] [lifecycle_test_node_6746]: Activating thermometer sensor...
+[INFO] [1795886501.361032383] [mock_service_provider_6746]: Mock service called for temperature
+_____________________________ test_data_processing _____________________________
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886501.398432933] [lifecycle_test_node_7162]: Initialized sensor: thermometer, vital sign: temperature, frequency: 1.0Hz
+[INFO] [1795886501.399349344] [lifecycle_test_node_7162]: Lifecycle Manager initialized
+[INFO] [1795886501.400955719] [lifecycle_test_node_7162]: PublisherManagerBase initialized successfully
+[INFO] [1795886501.402727391] [lifecycle_test_node_7162]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886501.403232557] [lifecycle_test_node_7162]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886501.406241191] [lifecycle_test_node_7162]: Configuring thermometer sensor...
+[INFO] [1795886501.408403301] [mock_effector_register_provider]: Mock EffectorRegister called for lifecycle_test_node_7162
+[INFO] [1795886501.460414151] [lifecycle_test_node_7162]: Risk ranges configured for thermometer: HR0=(0.0, 31.99), MR0=(32.0, 35.99), LR=(36.0, 37.99), MR1=(38.0, 40.99), HR1=(41.0, 50.0)
+[INFO] [1795886501.460788169] [lifecycle_test_node_7162]: Successfully registered with ParamAdapter
+----------------------------- Captured stderr call -----------------------------
+[INFO] [1795886501.962305495] [lifecycle_test_node_7162]: Activating thermometer sensor...
+_____________________________ test_risk_evaluation _____________________________
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886502.105992649] [lifecycle_test_node_8070]: Initialized sensor: thermometer, vital sign: temperature, frequency: 1.0Hz
+[INFO] [1795886502.106842126] [lifecycle_test_node_8070]: Lifecycle Manager initialized
+[INFO] [1795886502.107982306] [lifecycle_test_node_8070]: PublisherManagerBase initialized successfully
+[INFO] [1795886502.109369402] [lifecycle_test_node_8070]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886502.109676895] [lifecycle_test_node_8070]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886502.111617849] [lifecycle_test_node_8070]: Configuring thermometer sensor...
+[INFO] [1795886502.114158687] [mock_effector_register_provider]: Mock EffectorRegister called for lifecycle_test_node_8070
+[INFO] [1795886502.115641256] [lifecycle_test_node_8070]: Risk ranges configured for thermometer: HR0=(0.0, 31.99), MR0=(32.0, 35.99), LR=(36.0, 37.99), MR1=(38.0, 40.99), HR1=(41.0, 50.0)
+[INFO] [1795886502.116157487] [lifecycle_test_node_8070]: Successfully registered with ParamAdapter
+----------------------------- Captured stderr call -----------------------------
+[INFO] [1795886502.618116559] [lifecycle_test_node_8070]: Activating thermometer sensor...
+___________________________ test_battery_management ____________________________
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886502.795313473] [lifecycle_test_node_8969]: Initialized sensor: thermometer, vital sign: temperature, frequency: 1.0Hz
+[INFO] [1795886502.796969297] [lifecycle_test_node_8969]: Lifecycle Manager initialized
+[INFO] [1795886502.799139820] [lifecycle_test_node_8969]: PublisherManagerBase initialized successfully
+[INFO] [1795886502.800910253] [lifecycle_test_node_8969]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886502.801242886] [lifecycle_test_node_8969]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886502.803214833] [lifecycle_test_node_8969]: Configuring thermometer sensor...
+[INFO] [1795886502.804991832] [mock_effector_register_provider]: Mock EffectorRegister called for lifecycle_test_node_8969
+[INFO] [1795886502.806019458] [lifecycle_test_node_8969]: Risk ranges configured for thermometer: HR0=(0.0, 31.99), MR0=(32.0, 35.99), LR=(36.0, 37.99), MR1=(38.0, 40.99), HR1=(41.0, 50.0)
+[INFO] [1795886502.806345599] [lifecycle_test_node_8969]: Successfully registered with ParamAdapter
+----------------------------- Captured stderr call -----------------------------
+[INFO] [1795886503.307042561] [lifecycle_test_node_8969]: Activating thermometer sensor...
+___________________________ test_recharging_behavior ___________________________
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886503.734907575] [lifecycle_test_node_9732]: Initialized sensor: thermometer, vital sign: temperature, frequency: 1.0Hz
+[INFO] [1795886503.735929558] [lifecycle_test_node_9732]: Lifecycle Manager initialized
+[INFO] [1795886503.737404553] [lifecycle_test_node_9732]: PublisherManagerBase initialized successfully
+[INFO] [1795886503.739110396] [lifecycle_test_node_9732]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886503.739368169] [lifecycle_test_node_9732]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886503.741451848] [lifecycle_test_node_9732]: Configuring thermometer sensor...
+[INFO] [1795886503.742848196] [mock_effector_register_provider]: Mock EffectorRegister called for lifecycle_test_node_9732
+[INFO] [1795886503.744612262] [lifecycle_test_node_9732]: Risk ranges configured for thermometer: HR0=(0.0, 31.99), MR0=(32.0, 35.99), LR=(36.0, 37.99), MR1=(38.0, 40.99), HR1=(41.0, 50.0)
+[INFO] [1795886503.745273443] [lifecycle_test_node_9732]: Successfully registered with ParamAdapter
+______________ test_transfer_with_low_risk_data[sensor_fixture0] _______________
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886504.290084258] [sensor_test_node_6323]: Initialized sensor: thermometer, vital sign: temperature, frequency: 1.0Hz
+[INFO] [1795886504.291024501] [sensor_test_node_6323]: Lifecycle Manager initialized
+[INFO] [1795886504.292544195] [sensor_test_node_6323]: PublisherManagerBase initialized successfully
+[INFO] [1795886504.294238234] [sensor_test_node_6323]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886504.294491670] [sensor_test_node_6323]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886504.302889892] [sensor_test_node_6323]: Configuring thermometer sensor...
+[INFO] [1795886504.305046556] [mock_effector_register_provider]: Mock EffectorRegister called for sensor_test_node_6323
+[INFO] [1795886504.306052903] [sensor_test_node_6323]: Risk ranges configured for thermometer: HR0=(0.0, 31.99), MR0=(32.0, 35.99), LR=(36.0, 37.99), MR1=(38.0, 40.99), HR1=(41.0, 50.0)
+[INFO] [1795886504.307466023] [sensor_test_node_6323]: Activating thermometer sensor...
+[INFO] [1795886504.307656339] [sensor_test_node_6323]: Successfully registered with ParamAdapter
+----------------------------- Captured stderr call -----------------------------
+[INFO] [1795886504.859907505] [sensor_test_node_6323]: ++Transfer++
+ Value: 37.0, Risk: 0.10%, Level: low, Battery: 100.0%
+--------------------------- Captured stderr teardown ---------------------------
+[INFO] [1795886504.860997343] [sensor_test_node_6323]: Deactivating thermometer sensor...
+[INFO] [1795886504.861438533] [sensor_test_node_6323]: Cleaning up thermometer sensor...
+______________ test_transfer_with_low_risk_data[sensor_fixture1] _______________
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886504.914637373] [sensor_test_node_4681]: Initialized sensor: oximeter, vital sign: oxigenation, frequency: 1.0Hz
+[INFO] [1795886504.917009302] [sensor_test_node_4681]: Lifecycle Manager initialized
+[INFO] [1795886504.918610975] [sensor_test_node_4681]: PublisherManagerBase initialized successfully
+[INFO] [1795886504.920425005] [sensor_test_node_4681]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886504.920817016] [sensor_test_node_4681]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886504.929660342] [sensor_test_node_4681]: Configuring oximeter sensor...
+[INFO] [1795886504.932327144] [sensor_test_node_4681]: Risk ranges configured for oximeter: HR0=(-1.0, -1.0), MR0=(-1.0, -1.0), LR=(65.0, 100.0), MR1=(55.0, 65.0), HR1=(0.0, 55.0)
+[INFO] [1795886504.933238938] [mock_effector_register_provider]: Mock EffectorRegister called for sensor_test_node_4681
+[INFO] [1795886504.935300206] [sensor_test_node_4681]: Activating oximeter sensor...
+[INFO] [1795886504.935760169] [sensor_test_node_4681]: Successfully registered with ParamAdapter
+----------------------------- Captured stderr call -----------------------------
+[INFO] [1795886505.488493366] [sensor_test_node_4681]: ++Transfer++
+ Value: 90.0, Risk: 8.57%, Level: low, Battery: 100.0%
+--------------------------- Captured stderr teardown ---------------------------
+[INFO] [1795886505.489567901] [sensor_test_node_4681]: Deactivating oximeter sensor...
+[INFO] [1795886505.490002365] [sensor_test_node_4681]: Cleaning up oximeter sensor...
+______________ test_transfer_with_low_risk_data[sensor_fixture2] _______________
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886505.816743928] [sensor_test_node_5499]: Initialized sensor: ecg, vital sign: heart_rate, frequency: 1.0Hz
+[INFO] [1795886505.817634487] [sensor_test_node_5499]: Lifecycle Manager initialized
+[INFO] [1795886505.819443305] [sensor_test_node_5499]: PublisherManagerBase initialized successfully
+[INFO] [1795886505.822614269] [sensor_test_node_5499]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886505.822899878] [sensor_test_node_5499]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886505.833105370] [mock_effector_register_provider]: Mock EffectorRegister called for sensor_test_node_5499
+[INFO] [1795886505.834501806] [sensor_test_node_5499]: Configuring ecg sensor...
+[INFO] [1795886505.838861894] [sensor_test_node_5499]: Successfully registered with ParamAdapter
+[INFO] [1795886505.840330163] [sensor_test_node_5499]: Risk ranges configured for ecg: HR0=(0.0, 70.0), MR0=(70.0, 85.0), LR=(85.0, 97.0), MR1=(97.0, 115.0), HR1=(115.0, 300.0)
+[INFO] [1795886505.840773472] [sensor_test_node_5499]: Activating ecg sensor...
+----------------------------- Captured stderr call -----------------------------
+[INFO] [1795886506.393320132] [sensor_test_node_5499]: ++Transfer++
+ Value: 90.0, Risk: 3.33%, Level: low, Battery: 100.0%
+--------------------------- Captured stderr teardown ---------------------------
+[INFO] [1795886506.394297778] [sensor_test_node_5499]: Deactivating ecg sensor...
+[INFO] [1795886506.394636416] [sensor_test_node_5499]: Cleaning up ecg sensor...
+______________ test_transfer_with_low_risk_data[sensor_fixture3] _______________
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886506.724601604] [sensor_test_node_2730]: Initialized sensor: abps, vital sign: abps, frequency: 1.0Hz
+[INFO] [1795886506.725585932] [sensor_test_node_2730]: Lifecycle Manager initialized
+[INFO] [1795886506.727330305] [sensor_test_node_2730]: PublisherManagerBase initialized successfully
+[INFO] [1795886506.729434542] [sensor_test_node_2730]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886506.729709863] [sensor_test_node_2730]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886506.740868716] [sensor_test_node_2730]: Configuring abps sensor...
+[INFO] [1795886506.743735452] [mock_effector_register_provider]: Mock EffectorRegister called for sensor_test_node_2730
+[INFO] [1795886506.744509023] [sensor_test_node_2730]: Risk ranges configured for abps: HR0=(-1.0, -1.0), MR0=(-1.0, -1.0), LR=(0.0, 120.0), MR1=(120.0, 140.0), HR1=(140.0, 300.0)
+[INFO] [1795886506.745975623] [sensor_test_node_2730]: Activating abps sensor...
+[INFO] [1795886506.746361790] [sensor_test_node_2730]: Successfully registered with ParamAdapter
+----------------------------- Captured stderr call -----------------------------
+[INFO] [1795886510.616182757] [sensor_test_node_2730]: ++Transfer++
+ Value: 100.0, Risk: 13.33%, Level: low, Battery: 100.0%
+--------------------------- Captured stderr teardown ---------------------------
+[INFO] [1795886510.617300953] [sensor_test_node_2730]: Deactivating abps sensor...
+[INFO] [1795886510.617645227] [sensor_test_node_2730]: Cleaning up abps sensor...
+______________ test_transfer_with_low_risk_data[sensor_fixture4] _______________
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886510.684924144] [sensor_test_node_7993]: Initialized sensor: abpd, vital sign: abpd, frequency: 1.0Hz
+[INFO] [1795886510.686252854] [sensor_test_node_7993]: Lifecycle Manager initialized
+[INFO] [1795886510.688145766] [sensor_test_node_7993]: PublisherManagerBase initialized successfully
+[INFO] [1795886510.690234891] [sensor_test_node_7993]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886510.690506397] [sensor_test_node_7993]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886510.700381671] [sensor_test_node_7993]: Configuring abpd sensor...
+[INFO] [1795886510.702924750] [mock_effector_register_provider]: Mock EffectorRegister called for sensor_test_node_7993
+[INFO] [1795886510.704335738] [sensor_test_node_7993]: Risk ranges configured for abpd: HR0=(-1.0, -1.0), MR0=(-1.0, -1.0), LR=(0.0, 80.0), MR1=(80.0, 90.0), HR1=(90.0, 300.0)
+[INFO] [1795886510.705562834] [sensor_test_node_7993]: Activating abpd sensor...
+[INFO] [1795886510.705749642] [sensor_test_node_7993]: Successfully registered with ParamAdapter
+----------------------------- Captured stderr call -----------------------------
+[INFO] [1795886511.258560183] [sensor_test_node_7993]: ++Transfer++
+ Value: 70.0, Risk: 15.00%, Level: low, Battery: 100.0%
+--------------------------- Captured stderr teardown ---------------------------
+[INFO] [1795886511.259471436] [sensor_test_node_7993]: Deactivating abpd sensor...
+[INFO] [1795886511.259773798] [sensor_test_node_7993]: Cleaning up abpd sensor...
+______________ test_transfer_with_low_risk_data[sensor_fixture5] _______________
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886511.339502178] [sensor_test_node_8413]: Initialized sensor: glucosemeter, vital sign: glucose, frequency: 1.0Hz
+[INFO] [1795886511.340593413] [sensor_test_node_8413]: Lifecycle Manager initialized
+[INFO] [1795886511.342696280] [sensor_test_node_8413]: PublisherManagerBase initialized successfully
+[INFO] [1795886511.345019471] [sensor_test_node_8413]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886511.345313574] [sensor_test_node_8413]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886511.357891534] [sensor_test_node_8413]: Configuring glucosemeter sensor...
+[INFO] [1795886511.361298008] [mock_effector_register_provider]: Mock EffectorRegister called for sensor_test_node_8413
+[INFO] [1795886511.363406654] [sensor_test_node_8413]: Risk ranges configured for glucosemeter: HR0=(20.0, 39.99), MR0=(40.0, 54.99), LR=(55.0, 95.99), MR1=(96.0, 119.99), HR1=(120.0, 200.0)
+[INFO] [1795886511.363994806] [sensor_test_node_8413]: Successfully registered with ParamAdapter
+[INFO] [1795886511.365904643] [sensor_test_node_8413]: Activating glucosemeter sensor...
+----------------------------- Captured stderr call -----------------------------
+[INFO] [1795886511.918568941] [sensor_test_node_8413]: ++Transfer++
+ Value: 90.0, Risk: 14.15%, Level: low, Battery: 100.0%
+--------------------------- Captured stderr teardown ---------------------------
+[INFO] [1795886511.919586993] [sensor_test_node_8413]: Deactivating glucosemeter sensor...
+[INFO] [1795886511.919914964] [sensor_test_node_8413]: Cleaning up glucosemeter sensor...
+______________ test_transfer_with_high_risk_data[sensor_fixture0] ______________
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886512.148778330] [sensor_test_node_6008]: Initialized sensor: thermometer, vital sign: temperature, frequency: 1.0Hz
+[INFO] [1795886512.150176680] [sensor_test_node_6008]: Lifecycle Manager initialized
+[INFO] [1795886512.153312107] [sensor_test_node_6008]: PublisherManagerBase initialized successfully
+[INFO] [1795886512.156018203] [sensor_test_node_6008]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886512.156313126] [sensor_test_node_6008]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886512.168015071] [sensor_test_node_6008]: Configuring thermometer sensor...
+[INFO] [1795886512.170622275] [mock_effector_register_provider]: Mock EffectorRegister called for sensor_test_node_6008
+[INFO] [1795886512.172187360] [sensor_test_node_6008]: Risk ranges configured for thermometer: HR0=(0.0, 31.99), MR0=(32.0, 35.99), LR=(36.0, 37.99), MR1=(38.0, 40.99), HR1=(41.0, 50.0)
+[INFO] [1795886512.173303221] [sensor_test_node_6008]: Successfully registered with ParamAdapter
+[INFO] [1795886512.174712617] [sensor_test_node_6008]: Activating thermometer sensor...
+----------------------------- Captured stderr call -----------------------------
+[INFO] [1795886512.727425007] [sensor_test_node_6008]: ++Transfer++
+ Value: 45.0, Risk: 81.11%, Level: high, Battery: 100.0%
+--------------------------- Captured stderr teardown ---------------------------
+[INFO] [1795886512.728301472] [sensor_test_node_6008]: Deactivating thermometer sensor...
+[INFO] [1795886512.728601048] [sensor_test_node_6008]: Cleaning up thermometer sensor...
+______________ test_transfer_with_high_risk_data[sensor_fixture1] ______________
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886512.845809268] [sensor_test_node_4474]: Initialized sensor: oximeter, vital sign: oxigenation, frequency: 1.0Hz
+[INFO] [1795886512.848311594] [sensor_test_node_4474]: Lifecycle Manager initialized
+[INFO] [1795886512.850938906] [sensor_test_node_4474]: PublisherManagerBase initialized successfully
+[INFO] [1795886512.853859158] [sensor_test_node_4474]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886512.854189482] [sensor_test_node_4474]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886512.866367875] [sensor_test_node_4474]: Configuring oximeter sensor...
+[INFO] [1795886512.868957713] [mock_effector_register_provider]: Mock EffectorRegister called for sensor_test_node_4474
+[INFO] [1795886512.870591923] [sensor_test_node_4474]: Risk ranges configured for oximeter: HR0=(-1.0, -1.0), MR0=(-1.0, -1.0), LR=(65.0, 100.0), MR1=(55.0, 65.0), HR1=(0.0, 55.0)
+[INFO] [1795886512.871666612] [sensor_test_node_4474]: Successfully registered with ParamAdapter
+[INFO] [1795886512.873492364] [sensor_test_node_4474]: Activating oximeter sensor...
+----------------------------- Captured stderr call -----------------------------
+[INFO] [1795886513.426154370] [sensor_test_node_4474]: ++Transfer++
+ Value: 50.0, Risk: 96.91%, Level: high, Battery: 100.0%
+--------------------------- Captured stderr teardown ---------------------------
+[INFO] [1795886513.427140800] [sensor_test_node_4474]: Deactivating oximeter sensor...
+[INFO] [1795886513.427486183] [sensor_test_node_4474]: Cleaning up oximeter sensor...
+______________ test_transfer_with_high_risk_data[sensor_fixture2] ______________
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886513.502548603] [sensor_test_node_8694]: Initialized sensor: ecg, vital sign: heart_rate, frequency: 1.0Hz
+[INFO] [1795886513.503613490] [sensor_test_node_8694]: Lifecycle Manager initialized
+[INFO] [1795886513.505992831] [sensor_test_node_8694]: PublisherManagerBase initialized successfully
+[INFO] [1795886513.512174670] [sensor_test_node_8694]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886513.512468385] [sensor_test_node_8694]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886513.589541437] [sensor_test_node_8694]: Configuring ecg sensor...
+[INFO] [1795886513.592794546] [mock_effector_register_provider]: Mock EffectorRegister called for sensor_test_node_8694
+[INFO] [1795886513.594057612] [sensor_test_node_8694]: Risk ranges configured for ecg: HR0=(0.0, 70.0), MR0=(70.0, 85.0), LR=(85.0, 97.0), MR1=(97.0, 115.0), HR1=(115.0, 300.0)
+[INFO] [1795886513.595397441] [sensor_test_node_8694]: Activating ecg sensor...
+[INFO] [1795886513.595654934] [sensor_test_node_8694]: Successfully registered with ParamAdapter
+----------------------------- Captured stderr call -----------------------------
+[INFO] [1795886514.148500797] [sensor_test_node_8694]: ++Transfer++
+ Value: 120.0, Risk: 66.92%, Level: high, Battery: 100.0%
+--------------------------- Captured stderr teardown ---------------------------
+[INFO] [1795886514.149557659] [sensor_test_node_8694]: Deactivating ecg sensor...
+[INFO] [1795886514.149886947] [sensor_test_node_8694]: Cleaning up ecg sensor...
+______________ test_transfer_with_high_risk_data[sensor_fixture3] ______________
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886514.226959406] [sensor_test_node_5702]: Initialized sensor: abps, vital sign: abps, frequency: 1.0Hz
+[INFO] [1795886514.228404897] [sensor_test_node_5702]: Lifecycle Manager initialized
+[INFO] [1795886514.230602047] [sensor_test_node_5702]: PublisherManagerBase initialized successfully
+[INFO] [1795886514.233485248] [sensor_test_node_5702]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886514.233770235] [sensor_test_node_5702]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886514.247413109] [mock_effector_register_provider]: Mock EffectorRegister called for sensor_test_node_5702
+[INFO] [1795886514.248142490] [sensor_test_node_5702]: Configuring abps sensor...
+[INFO] [1795886514.252295217] [sensor_test_node_5702]: Risk ranges configured for abps: HR0=(-1.0, -1.0), MR0=(-1.0, -1.0), LR=(0.0, 120.0), MR1=(120.0, 140.0), HR1=(140.0, 300.0)
+[INFO] [1795886514.252598556] [sensor_test_node_5702]: Successfully registered with ParamAdapter
+[INFO] [1795886514.254833143] [sensor_test_node_5702]: Activating abps sensor...
+----------------------------- Captured stderr call -----------------------------
+[INFO] [1795886514.808198363] [sensor_test_node_5702]: ++Transfer++
+ Value: 250.0, Risk: 89.38%, Level: high, Battery: 100.0%
+--------------------------- Captured stderr teardown ---------------------------
+[INFO] [1795886514.809133909] [sensor_test_node_5702]: Deactivating abps sensor...
+[INFO] [1795886514.809431600] [sensor_test_node_5702]: Cleaning up abps sensor...
+______________ test_transfer_with_high_risk_data[sensor_fixture4] ______________
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886515.168780150] [sensor_test_node_8287]: Initialized sensor: abpd, vital sign: abpd, frequency: 1.0Hz
+[INFO] [1795886515.170037201] [sensor_test_node_8287]: Lifecycle Manager initialized
+[INFO] [1795886515.172554473] [sensor_test_node_8287]: PublisherManagerBase initialized successfully
+[INFO] [1795886515.175732881] [sensor_test_node_8287]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886515.176030049] [sensor_test_node_8287]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886515.191333951] [sensor_test_node_8287]: Configuring abpd sensor...
+[INFO] [1795886515.194531570] [mock_effector_register_provider]: Mock EffectorRegister called for sensor_test_node_8287
+[INFO] [1795886515.195915194] [sensor_test_node_8287]: Risk ranges configured for abpd: HR0=(-1.0, -1.0), MR0=(-1.0, -1.0), LR=(0.0, 80.0), MR1=(80.0, 90.0), HR1=(90.0, 300.0)
+[INFO] [1795886515.197309264] [sensor_test_node_8287]: Activating abpd sensor...
+[INFO] [1795886515.197611605] [sensor_test_node_8287]: Successfully registered with ParamAdapter
+----------------------------- Captured stderr call -----------------------------
+[INFO] [1795886515.749945695] [sensor_test_node_8287]: ++Transfer++
+ Value: 95.0, Risk: 66.81%, Level: high, Battery: 100.0%
+--------------------------- Captured stderr teardown ---------------------------
+[INFO] [1795886515.750965018] [sensor_test_node_8287]: Deactivating abpd sensor...
+[INFO] [1795886515.751462367] [sensor_test_node_8287]: Cleaning up abpd sensor...
+______________ test_transfer_with_high_risk_data[sensor_fixture5] ______________
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886516.004359103] [sensor_test_node_3873]: Initialized sensor: glucosemeter, vital sign: glucose, frequency: 1.0Hz
+[INFO] [1795886516.005868751] [sensor_test_node_3873]: Lifecycle Manager initialized
+[INFO] [1795886516.008250284] [sensor_test_node_3873]: PublisherManagerBase initialized successfully
+[INFO] [1795886516.010866812] [sensor_test_node_3873]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886516.011130996] [sensor_test_node_3873]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886516.030155411] [sensor_test_node_3873]: Configuring glucosemeter sensor...
+[INFO] [1795886516.040882730] [mock_effector_register_provider]: Mock EffectorRegister called for sensor_test_node_3873
+[INFO] [1795886516.043258808] [sensor_test_node_3873]: Risk ranges configured for glucosemeter: HR0=(20.0, 39.99), MR0=(40.0, 54.99), LR=(55.0, 95.99), MR1=(96.0, 119.99), HR1=(120.0, 200.0)
+[INFO] [1795886516.044071197] [sensor_test_node_3873]: Successfully registered with ParamAdapter
+[INFO] [1795886516.046015191] [sensor_test_node_3873]: Activating glucosemeter sensor...
+----------------------------- Captured stderr call -----------------------------
+[INFO] [1795886516.599480649] [sensor_test_node_3873]: ++Transfer++
+ Value: 200.0, Risk: 100.00%, Level: high, Battery: 100.0%
+--------------------------- Captured stderr teardown ---------------------------
+[INFO] [1795886516.600407025] [sensor_test_node_3873]: Deactivating glucosemeter sensor...
+[INFO] [1795886516.600856781] [sensor_test_node_3873]: Cleaning up glucosemeter sensor...
+______________ test_transfer_with_mid_risk_data[sensor_fixture0] _______________
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886516.714891957] [sensor_test_node_9639]: Initialized sensor: thermometer, vital sign: temperature, frequency: 1.0Hz
+[INFO] [1795886516.716252327] [sensor_test_node_9639]: Lifecycle Manager initialized
+[INFO] [1795886516.718918710] [sensor_test_node_9639]: PublisherManagerBase initialized successfully
+[INFO] [1795886516.722078286] [sensor_test_node_9639]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886516.722364760] [sensor_test_node_9639]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886516.737952277] [sensor_test_node_9639]: Configuring thermometer sensor...
+[INFO] [1795886516.741766894] [mock_effector_register_provider]: Mock EffectorRegister called for sensor_test_node_9639
+[INFO] [1795886516.743475516] [sensor_test_node_9639]: Risk ranges configured for thermometer: HR0=(0.0, 31.99), MR0=(32.0, 35.99), LR=(36.0, 37.99), MR1=(38.0, 40.99), HR1=(41.0, 50.0)
+[INFO] [1795886516.744513908] [sensor_test_node_9639]: Successfully registered with ParamAdapter
+[INFO] [1795886516.746391365] [sensor_test_node_9639]: Activating thermometer sensor...
+----------------------------- Captured stderr call -----------------------------
+[INFO] [1795886517.299441042] [sensor_test_node_9639]: ++Transfer++
+ Value: 40.0, Risk: 50.43%, Level: moderate, Battery: 100.0%
+--------------------------- Captured stderr teardown ---------------------------
+[INFO] [1795886517.301891718] [sensor_test_node_9639]: Deactivating thermometer sensor...
+[INFO] [1795886517.302436154] [sensor_test_node_9639]: Cleaning up thermometer sensor...
+______________ test_transfer_with_mid_risk_data[sensor_fixture1] _______________
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886517.452579648] [sensor_test_node_3477]: Initialized sensor: oximeter, vital sign: oxigenation, frequency: 1.0Hz
+[INFO] [1795886517.454231604] [sensor_test_node_3477]: Lifecycle Manager initialized
+[INFO] [1795886517.459289159] [sensor_test_node_3477]: PublisherManagerBase initialized successfully
+[INFO] [1795886517.465470710] [sensor_test_node_3477]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886517.465778997] [sensor_test_node_3477]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886517.488162122] [sensor_test_node_3477]: Configuring oximeter sensor...
+[INFO] [1795886517.556570100] [sensor_test_node_3477]: Risk ranges configured for oximeter: HR0=(-1.0, -1.0), MR0=(-1.0, -1.0), LR=(65.0, 100.0), MR1=(55.0, 65.0), HR1=(0.0, 55.0)
+[INFO] [1795886517.557284690] [mock_effector_register_provider]: Mock EffectorRegister called for sensor_test_node_3477
+[INFO] [1795886517.558905546] [sensor_test_node_3477]: Activating oximeter sensor...
+[INFO] [1795886517.559256637] [sensor_test_node_3477]: Successfully registered with ParamAdapter
+----------------------------- Captured stderr call -----------------------------
+[INFO] [1795886518.111698900] [sensor_test_node_3477]: ++Transfer++
+ Value: 60.0, Risk: 43.00%, Level: moderate, Battery: 100.0%
+--------------------------- Captured stderr teardown ---------------------------
+[INFO] [1795886518.112816213] [sensor_test_node_3477]: Deactivating oximeter sensor...
+[INFO] [1795886518.113202245] [sensor_test_node_3477]: Cleaning up oximeter sensor...
+______________ test_transfer_with_mid_risk_data[sensor_fixture2] _______________
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886518.235965300] [sensor_test_node_2185]: Initialized sensor: ecg, vital sign: heart_rate, frequency: 1.0Hz
+[INFO] [1795886518.238674867] [sensor_test_node_2185]: Lifecycle Manager initialized
+[INFO] [1795886518.242705011] [sensor_test_node_2185]: PublisherManagerBase initialized successfully
+[INFO] [1795886518.246375244] [sensor_test_node_2185]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886518.246658373] [sensor_test_node_2185]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886518.273856286] [mock_effector_register_provider]: Mock EffectorRegister called for sensor_test_node_2185
+[INFO] [1795886518.274794356] [sensor_test_node_2185]: Configuring ecg sensor...
+[INFO] [1795886518.279178161] [sensor_test_node_2185]: Successfully registered with ParamAdapter
+[INFO] [1795886518.281285411] [sensor_test_node_2185]: Risk ranges configured for ecg: HR0=(0.0, 70.0), MR0=(70.0, 85.0), LR=(85.0, 97.0), MR1=(97.0, 115.0), HR1=(115.0, 300.0)
+[INFO] [1795886518.281613697] [sensor_test_node_2185]: Activating ecg sensor...
+----------------------------- Captured stderr call -----------------------------
+[INFO] [1795886518.834350269] [sensor_test_node_2185]: ++Transfer++
+ Value: 100.0, Risk: 28.33%, Level: moderate, Battery: 100.0%
+--------------------------- Captured stderr teardown ---------------------------
+[INFO] [1795886518.835370106] [sensor_test_node_2185]: Deactivating ecg sensor...
+[INFO] [1795886518.835715282] [sensor_test_node_2185]: Cleaning up ecg sensor...
+______________ test_transfer_with_mid_risk_data[sensor_fixture3] _______________
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886518.963611971] [sensor_test_node_2567]: Initialized sensor: abps, vital sign: abps, frequency: 1.0Hz
+[INFO] [1795886518.965087687] [sensor_test_node_2567]: Lifecycle Manager initialized
+[INFO] [1795886518.967936271] [sensor_test_node_2567]: PublisherManagerBase initialized successfully
+[INFO] [1795886518.974785396] [sensor_test_node_2567]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886518.975091131] [sensor_test_node_2567]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886518.991740397] [sensor_test_node_2567]: Configuring abps sensor...
+[INFO] [1795886518.995580721] [mock_effector_register_provider]: Mock EffectorRegister called for sensor_test_node_2567
+[INFO] [1795886518.997496988] [sensor_test_node_2567]: Risk ranges configured for abps: HR0=(-1.0, -1.0), MR0=(-1.0, -1.0), LR=(0.0, 120.0), MR1=(120.0, 140.0), HR1=(140.0, 300.0)
+[INFO] [1795886518.998856140] [sensor_test_node_2567]: Successfully registered with ParamAdapter
+[INFO] [1795886519.000295851] [sensor_test_node_2567]: Activating abps sensor...
+----------------------------- Captured stderr call -----------------------------
+[INFO] [1795886519.553282193] [sensor_test_node_2567]: ++Transfer++
+ Value: 130.0, Risk: 43.00%, Level: moderate, Battery: 100.0%
+--------------------------- Captured stderr teardown ---------------------------
+[INFO] [1795886519.554401323] [sensor_test_node_2567]: Deactivating abps sensor...
+[INFO] [1795886519.554806463] [sensor_test_node_2567]: Cleaning up abps sensor...
+______________ test_transfer_with_mid_risk_data[sensor_fixture4] _______________
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886519.613519473] [sensor_test_node_1943]: Initialized sensor: abpd, vital sign: abpd, frequency: 1.0Hz
+[INFO] [1795886519.614339969] [sensor_test_node_1943]: Lifecycle Manager initialized
+[INFO] [1795886519.615742376] [sensor_test_node_1943]: PublisherManagerBase initialized successfully
+[INFO] [1795886519.618996248] [sensor_test_node_1943]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886519.619268791] [sensor_test_node_1943]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886519.628371328] [sensor_test_node_1943]: Configuring abpd sensor...
+[INFO] [1795886519.632537458] [mock_effector_register_provider]: Mock EffectorRegister called for sensor_test_node_1943
+[INFO] [1795886519.635092336] [sensor_test_node_1943]: Risk ranges configured for abpd: HR0=(-1.0, -1.0), MR0=(-1.0, -1.0), LR=(0.0, 80.0), MR1=(80.0, 90.0), HR1=(90.0, 300.0)
+[INFO] [1795886519.636010948] [sensor_test_node_1943]: Successfully registered with ParamAdapter
+[INFO] [1795886519.637547660] [sensor_test_node_1943]: Activating abpd sensor...
+----------------------------- Captured stderr call -----------------------------
+[INFO] [1795886520.190043454] [sensor_test_node_1943]: ++Transfer++
+ Value: 85.0, Risk: 43.00%, Level: moderate, Battery: 100.0%
+--------------------------- Captured stderr teardown ---------------------------
+[INFO] [1795886520.191053319] [sensor_test_node_1943]: Deactivating abpd sensor...
+[INFO] [1795886520.191574902] [sensor_test_node_1943]: Cleaning up abpd sensor...
+______________ test_transfer_with_mid_risk_data[sensor_fixture5] _______________
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886520.266321310] [sensor_test_node_1561]: Initialized sensor: glucosemeter, vital sign: glucose, frequency: 1.0Hz
+[INFO] [1795886520.267861479] [sensor_test_node_1561]: Lifecycle Manager initialized
+[INFO] [1795886520.269724616] [sensor_test_node_1561]: PublisherManagerBase initialized successfully
+[INFO] [1795886520.271686284] [sensor_test_node_1561]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886520.271936816] [sensor_test_node_1561]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886520.282073171] [sensor_test_node_1561]: Configuring glucosemeter sensor...
+[INFO] [1795886520.284146047] [mock_effector_register_provider]: Mock EffectorRegister called for sensor_test_node_1561
+[INFO] [1795886520.286263558] [sensor_test_node_1561]: Risk ranges configured for glucosemeter: HR0=(20.0, 39.99), MR0=(40.0, 54.99), LR=(55.0, 95.99), MR1=(96.0, 119.99), HR1=(120.0, 200.0)
+[INFO] [1795886520.286537147] [sensor_test_node_1561]: Successfully registered with ParamAdapter
+[INFO] [1795886520.287954541] [sensor_test_node_1561]: Activating glucosemeter sensor...
+----------------------------- Captured stderr call -----------------------------
+[INFO] [1795886520.841603606] [sensor_test_node_1561]: ++Transfer++
+ Value: 100.0, Risk: 28.34%, Level: moderate, Battery: 100.0%
+--------------------------- Captured stderr teardown ---------------------------
+[INFO] [1795886520.843955991] [sensor_test_node_1561]: Deactivating glucosemeter sensor...
+[INFO] [1795886520.844682474] [sensor_test_node_1561]: Cleaning up glucosemeter sensor...
+____________ test_transfer_with_out_of_range_data[sensor_fixture0] _____________
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886521.124073883] [sensor_test_node_7777]: Initialized sensor: thermometer, vital sign: temperature, frequency: 1.0Hz
+[INFO] [1795886521.124845623] [sensor_test_node_7777]: Lifecycle Manager initialized
+[INFO] [1795886521.126099680] [sensor_test_node_7777]: PublisherManagerBase initialized successfully
+[INFO] [1795886521.127901781] [sensor_test_node_7777]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886521.128268174] [sensor_test_node_7777]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886521.137770814] [sensor_test_node_7777]: Configuring thermometer sensor...
+[INFO] [1795886521.139210642] [mock_effector_register_provider]: Mock EffectorRegister called for sensor_test_node_7777
+[INFO] [1795886521.141401661] [sensor_test_node_7777]: Risk ranges configured for thermometer: HR0=(0.0, 31.99), MR0=(32.0, 35.99), LR=(36.0, 37.99), MR1=(38.0, 40.99), HR1=(41.0, 50.0)
+[INFO] [1795886521.143069284] [sensor_test_node_7777]: Successfully registered with ParamAdapter
+[INFO] [1795886521.145110037] [sensor_test_node_7777]: Activating thermometer sensor...
+----------------------------- Captured stderr call -----------------------------
+[INFO] [1795886521.986318744] [sensor_test_node_7777]: ++Transfer++
+ Value: 51.0, Risk: -1.00%, Level: unknown, Battery: 100.0%
+--------------------------- Captured stderr teardown ---------------------------
+[INFO] [1795886521.987184956] [sensor_test_node_7777]: Deactivating thermometer sensor...
+[INFO] [1795886521.987484605] [sensor_test_node_7777]: Cleaning up thermometer sensor...
+____________ test_transfer_with_out_of_range_data[sensor_fixture1] _____________
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886522.054791229] [sensor_test_node_1209]: Initialized sensor: oximeter, vital sign: oxigenation, frequency: 1.0Hz
+[INFO] [1795886522.055980219] [sensor_test_node_1209]: Lifecycle Manager initialized
+[INFO] [1795886522.057631887] [sensor_test_node_1209]: PublisherManagerBase initialized successfully
+[INFO] [1795886522.059546268] [sensor_test_node_1209]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886522.059802219] [sensor_test_node_1209]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886522.069964300] [mock_effector_register_provider]: Mock EffectorRegister called for sensor_test_node_1209
+[INFO] [1795886522.070797249] [sensor_test_node_1209]: Configuring oximeter sensor...
+[INFO] [1795886522.073885904] [sensor_test_node_1209]: Successfully registered with ParamAdapter
+[INFO] [1795886522.075436053] [sensor_test_node_1209]: Risk ranges configured for oximeter: HR0=(-1.0, -1.0), MR0=(-1.0, -1.0), LR=(65.0, 100.0), MR1=(55.0, 65.0), HR1=(0.0, 55.0)
+[INFO] [1795886522.075749840] [sensor_test_node_1209]: Activating oximeter sensor...
+----------------------------- Captured stderr call -----------------------------
+[INFO] [1795886522.628484542] [sensor_test_node_1209]: ++Transfer++
+ Value: 101.0, Risk: -1.00%, Level: unknown, Battery: 100.0%
+--------------------------- Captured stderr teardown ---------------------------
+[INFO] [1795886522.629533902] [sensor_test_node_1209]: Deactivating oximeter sensor...
+[INFO] [1795886522.630015200] [sensor_test_node_1209]: Cleaning up oximeter sensor...
+____________ test_transfer_with_out_of_range_data[sensor_fixture2] _____________
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886522.738863469] [sensor_test_node_1390]: Initialized sensor: ecg, vital sign: heart_rate, frequency: 1.0Hz
+[INFO] [1795886522.741601320] [sensor_test_node_1390]: Lifecycle Manager initialized
+[INFO] [1795886522.743543501] [sensor_test_node_1390]: PublisherManagerBase initialized successfully
+[INFO] [1795886522.745683140] [sensor_test_node_1390]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886522.745952798] [sensor_test_node_1390]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886522.903472481] [sensor_test_node_1390]: Configuring ecg sensor...
+[INFO] [1795886522.907256754] [mock_effector_register_provider]: Mock EffectorRegister called for sensor_test_node_1390
+[INFO] [1795886522.908535698] [sensor_test_node_1390]: Risk ranges configured for ecg: HR0=(0.0, 70.0), MR0=(70.0, 85.0), LR=(85.0, 97.0), MR1=(97.0, 115.0), HR1=(115.0, 300.0)
+[INFO] [1795886522.911003994] [sensor_test_node_1390]: Activating ecg sensor...
+[INFO] [1795886522.911282840] [sensor_test_node_1390]: Successfully registered with ParamAdapter
+----------------------------- Captured stderr call -----------------------------
+[INFO] [1795886523.465042477] [sensor_test_node_1390]: ++Transfer++
+ Value: 301.0, Risk: -1.00%, Level: unknown, Battery: 100.0%
+--------------------------- Captured stderr teardown ---------------------------
+[INFO] [1795886523.465963650] [sensor_test_node_1390]: Deactivating ecg sensor...
+[INFO] [1795886523.466268194] [sensor_test_node_1390]: Cleaning up ecg sensor...
+____________ test_transfer_with_out_of_range_data[sensor_fixture3] _____________
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886523.542764548] [sensor_test_node_2646]: Initialized sensor: abps, vital sign: abps, frequency: 1.0Hz
+[INFO] [1795886523.545756704] [sensor_test_node_2646]: Lifecycle Manager initialized
+[INFO] [1795886523.549321013] [sensor_test_node_2646]: PublisherManagerBase initialized successfully
+[INFO] [1795886523.552258773] [sensor_test_node_2646]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886523.552536744] [sensor_test_node_2646]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886523.562922666] [sensor_test_node_2646]: Configuring abps sensor...
+[INFO] [1795886523.565339897] [mock_effector_register_provider]: Mock EffectorRegister called for sensor_test_node_2646
+[INFO] [1795886523.567193324] [sensor_test_node_2646]: Risk ranges configured for abps: HR0=(-1.0, -1.0), MR0=(-1.0, -1.0), LR=(0.0, 120.0), MR1=(120.0, 140.0), HR1=(140.0, 300.0)
+[INFO] [1795886523.568705438] [sensor_test_node_2646]: Successfully registered with ParamAdapter
+[INFO] [1795886523.570286795] [sensor_test_node_2646]: Activating abps sensor...
+----------------------------- Captured stderr call -----------------------------
+[INFO] [1795886524.124350417] [sensor_test_node_2646]: ++Transfer++
+ Value: 301.0, Risk: -1.00%, Level: unknown, Battery: 100.0%
+--------------------------- Captured stderr teardown ---------------------------
+[INFO] [1795886524.125255079] [sensor_test_node_2646]: Deactivating abps sensor...
+[INFO] [1795886524.125604339] [sensor_test_node_2646]: Cleaning up abps sensor...
+____________ test_transfer_with_out_of_range_data[sensor_fixture4] _____________
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886524.184347846] [sensor_test_node_2077]: Initialized sensor: abpd, vital sign: abpd, frequency: 1.0Hz
+[INFO] [1795886524.185266944] [sensor_test_node_2077]: Lifecycle Manager initialized
+[INFO] [1795886524.186944942] [sensor_test_node_2077]: PublisherManagerBase initialized successfully
+[INFO] [1795886524.188720712] [sensor_test_node_2077]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886524.189092561] [sensor_test_node_2077]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886524.201738736] [sensor_test_node_2077]: Configuring abpd sensor...
+[INFO] [1795886524.205892243] [mock_effector_register_provider]: Mock EffectorRegister called for sensor_test_node_2077
+[INFO] [1795886524.207636805] [sensor_test_node_2077]: Risk ranges configured for abpd: HR0=(-1.0, -1.0), MR0=(-1.0, -1.0), LR=(0.0, 80.0), MR1=(80.0, 90.0), HR1=(90.0, 300.0)
+[INFO] [1795886524.208379900] [sensor_test_node_2077]: Successfully registered with ParamAdapter
+[INFO] [1795886524.210068320] [sensor_test_node_2077]: Activating abpd sensor...
+----------------------------- Captured stderr call -----------------------------
+[INFO] [1795886524.762966507] [sensor_test_node_2077]: ++Transfer++
+ Value: 305.0, Risk: -1.00%, Level: unknown, Battery: 100.0%
+--------------------------- Captured stderr teardown ---------------------------
+[INFO] [1795886524.764178229] [sensor_test_node_2077]: Deactivating abpd sensor...
+[INFO] [1795886524.764764477] [sensor_test_node_2077]: Cleaning up abpd sensor...
+____________ test_transfer_with_out_of_range_data[sensor_fixture5] _____________
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886524.833297233] [sensor_test_node_5250]: Initialized sensor: glucosemeter, vital sign: glucose, frequency: 1.0Hz
+[INFO] [1795886524.834182806] [sensor_test_node_5250]: Lifecycle Manager initialized
+[INFO] [1795886524.835783580] [sensor_test_node_5250]: PublisherManagerBase initialized successfully
+[INFO] [1795886524.837529865] [sensor_test_node_5250]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886524.837799991] [sensor_test_node_5250]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886524.848659611] [mock_effector_register_provider]: Mock EffectorRegister called for sensor_test_node_5250
+[INFO] [1795886524.850236800] [sensor_test_node_5250]: Configuring glucosemeter sensor...
+[INFO] [1795886524.853647097] [sensor_test_node_5250]: Successfully registered with ParamAdapter
+[INFO] [1795886524.855686366] [sensor_test_node_5250]: Risk ranges configured for glucosemeter: HR0=(20.0, 39.99), MR0=(40.0, 54.99), LR=(55.0, 95.99), MR1=(96.0, 119.99), HR1=(120.0, 200.0)
+[INFO] [1795886524.856089288] [sensor_test_node_5250]: Activating glucosemeter sensor...
+----------------------------- Captured stderr call -----------------------------
+[INFO] [1795886525.410033055] [sensor_test_node_5250]: ++Transfer++
+ Value: 301.0, Risk: -1.00%, Level: unknown, Battery: 100.0%
+--------------------------- Captured stderr teardown ---------------------------
+[INFO] [1795886525.411009989] [sensor_test_node_5250]: Deactivating glucosemeter sensor...
+[INFO] [1795886525.411425417] [sensor_test_node_5250]: Cleaning up glucosemeter sensor...
+_______________ test_transfer_with_unknown_data[sensor_fixture0] _______________
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886525.478865115] [sensor_test_node_8725]: Initialized sensor: thermometer, vital sign: temperature, frequency: 1.0Hz
+[INFO] [1795886525.479909173] [sensor_test_node_8725]: Lifecycle Manager initialized
+[INFO] [1795886525.481685647] [sensor_test_node_8725]: PublisherManagerBase initialized successfully
+[INFO] [1795886525.483722589] [sensor_test_node_8725]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886525.484063960] [sensor_test_node_8725]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886525.493733779] [sensor_test_node_8725]: Configuring thermometer sensor...
+[INFO] [1795886525.495471285] [mock_effector_register_provider]: Mock EffectorRegister called for sensor_test_node_8725
+[INFO] [1795886525.497522137] [sensor_test_node_8725]: Risk ranges configured for thermometer: HR0=(0.0, 31.99), MR0=(32.0, 35.99), LR=(36.0, 37.99), MR1=(38.0, 40.99), HR1=(41.0, 50.0)
+[INFO] [1795886525.498025807] [sensor_test_node_8725]: Successfully registered with ParamAdapter
+[INFO] [1795886525.501392019] [sensor_test_node_8725]: Activating thermometer sensor...
+--------------------------- Captured stderr teardown ---------------------------
+[INFO] [1795886526.055523991] [sensor_test_node_8725]: Deactivating thermometer sensor...
+[INFO] [1795886526.055895461] [sensor_test_node_8725]: Cleaning up thermometer sensor...
+_______________ test_transfer_with_unknown_data[sensor_fixture1] _______________
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886526.129739856] [sensor_test_node_7073]: Initialized sensor: oximeter, vital sign: oxigenation, frequency: 1.0Hz
+[INFO] [1795886526.131204725] [sensor_test_node_7073]: Lifecycle Manager initialized
+[INFO] [1795886526.133485455] [sensor_test_node_7073]: PublisherManagerBase initialized successfully
+[INFO] [1795886526.138263560] [sensor_test_node_7073]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886526.138883795] [sensor_test_node_7073]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886526.152367275] [mock_effector_register_provider]: Mock EffectorRegister called for sensor_test_node_7073
+[INFO] [1795886526.152991567] [sensor_test_node_7073]: Configuring oximeter sensor...
+[INFO] [1795886526.157086622] [sensor_test_node_7073]: Risk ranges configured for oximeter: HR0=(-1.0, -1.0), MR0=(-1.0, -1.0), LR=(65.0, 100.0), MR1=(55.0, 65.0), HR1=(0.0, 55.0)
+[INFO] [1795886526.157456884] [sensor_test_node_7073]: Successfully registered with ParamAdapter
+[INFO] [1795886526.159364756] [sensor_test_node_7073]: Activating oximeter sensor...
+--------------------------- Captured stderr teardown ---------------------------
+[INFO] [1795886526.715333724] [sensor_test_node_7073]: Deactivating oximeter sensor...
+[INFO] [1795886526.715692381] [sensor_test_node_7073]: Cleaning up oximeter sensor...
+_______________ test_transfer_with_unknown_data[sensor_fixture2] _______________
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886526.789129103] [sensor_test_node_9144]: Initialized sensor: ecg, vital sign: heart_rate, frequency: 1.0Hz
+[INFO] [1795886526.791055360] [sensor_test_node_9144]: Lifecycle Manager initialized
+[INFO] [1795886526.793786532] [sensor_test_node_9144]: PublisherManagerBase initialized successfully
+[INFO] [1795886526.797865061] [sensor_test_node_9144]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886526.798214277] [sensor_test_node_9144]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886526.809210572] [mock_effector_register_provider]: Mock EffectorRegister called for sensor_test_node_9144
+[INFO] [1795886526.810379451] [sensor_test_node_9144]: Configuring ecg sensor...
+[INFO] [1795886526.813247160] [sensor_test_node_9144]: Risk ranges configured for ecg: HR0=(0.0, 70.0), MR0=(70.0, 85.0), LR=(85.0, 97.0), MR1=(97.0, 115.0), HR1=(115.0, 300.0)
+[INFO] [1795886526.814250253] [sensor_test_node_9144]: Activating ecg sensor...
+[INFO] [1795886526.814577938] [sensor_test_node_9144]: Successfully registered with ParamAdapter
+--------------------------- Captured stderr teardown ---------------------------
+[INFO] [1795886527.376135357] [sensor_test_node_9144]: Deactivating ecg sensor...
+[INFO] [1795886527.377554825] [sensor_test_node_9144]: Cleaning up ecg sensor...
+_______________ test_transfer_with_unknown_data[sensor_fixture3] _______________
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886527.536191346] [sensor_test_node_8346]: Initialized sensor: abps, vital sign: abps, frequency: 1.0Hz
+[INFO] [1795886527.537713302] [sensor_test_node_8346]: Lifecycle Manager initialized
+[INFO] [1795886527.542863201] [sensor_test_node_8346]: PublisherManagerBase initialized successfully
+[INFO] [1795886527.549717664] [sensor_test_node_8346]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886527.550345743] [sensor_test_node_8346]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886527.598442695] [sensor_test_node_8346]: Configuring abps sensor...
+[INFO] [1795886527.606982901] [mock_effector_register_provider]: Mock EffectorRegister called for sensor_test_node_8346
+[INFO] [1795886527.617213774] [sensor_test_node_8346]: Risk ranges configured for abps: HR0=(-1.0, -1.0), MR0=(-1.0, -1.0), LR=(0.0, 120.0), MR1=(120.0, 140.0), HR1=(140.0, 300.0)
+[INFO] [1795886527.619608716] [sensor_test_node_8346]: Activating abps sensor...
+[INFO] [1795886527.619914351] [sensor_test_node_8346]: Successfully registered with ParamAdapter
+--------------------------- Captured stderr teardown ---------------------------
+[INFO] [1795886528.174445320] [sensor_test_node_8346]: Deactivating abps sensor...
+[INFO] [1795886528.174860586] [sensor_test_node_8346]: Cleaning up abps sensor...
+_______________ test_transfer_with_unknown_data[sensor_fixture4] _______________
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886528.329024231] [sensor_test_node_7368]: Initialized sensor: abpd, vital sign: abpd, frequency: 1.0Hz
+[INFO] [1795886528.331213239] [sensor_test_node_7368]: Lifecycle Manager initialized
+[INFO] [1795886528.338139499] [sensor_test_node_7368]: PublisherManagerBase initialized successfully
+[INFO] [1795886528.341884700] [sensor_test_node_7368]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886528.342415719] [sensor_test_node_7368]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886528.377371986] [sensor_test_node_7368]: Configuring abpd sensor...
+[INFO] [1795886528.384265826] [mock_effector_register_provider]: Mock EffectorRegister called for sensor_test_node_7368
+[INFO] [1795886528.387266817] [sensor_test_node_7368]: Risk ranges configured for abpd: HR0=(-1.0, -1.0), MR0=(-1.0, -1.0), LR=(0.0, 80.0), MR1=(80.0, 90.0), HR1=(90.0, 300.0)
+[INFO] [1795886528.388782173] [sensor_test_node_7368]: Activating abpd sensor...
+[INFO] [1795886528.389225638] [sensor_test_node_7368]: Successfully registered with ParamAdapter
+--------------------------- Captured stderr teardown ---------------------------
+[INFO] [1795886528.961984830] [sensor_test_node_7368]: Deactivating abpd sensor...
+[INFO] [1795886528.962931647] [sensor_test_node_7368]: Cleaning up abpd sensor...
+_______________ test_transfer_with_unknown_data[sensor_fixture5] _______________
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886529.175997808] [sensor_test_node_4653]: Initialized sensor: glucosemeter, vital sign: glucose, frequency: 1.0Hz
+[INFO] [1795886529.181619267] [sensor_test_node_4653]: Lifecycle Manager initialized
+[INFO] [1795886529.188441592] [sensor_test_node_4653]: PublisherManagerBase initialized successfully
+[INFO] [1795886529.196148390] [sensor_test_node_4653]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886529.197007128] [sensor_test_node_4653]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886529.230889615] [mock_effector_register_provider]: Mock EffectorRegister called for sensor_test_node_4653
+[INFO] [1795886529.233761414] [sensor_test_node_4653]: Configuring glucosemeter sensor...
+[INFO] [1795886529.242229997] [sensor_test_node_4653]: Risk ranges configured for glucosemeter: HR0=(20.0, 39.99), MR0=(40.0, 54.99), LR=(55.0, 95.99), MR1=(96.0, 119.99), HR1=(120.0, 200.0)
+[INFO] [1795886529.243504442] [sensor_test_node_4653]: Activating glucosemeter sensor...
+[INFO] [1795886529.244037338] [sensor_test_node_4653]: Successfully registered with ParamAdapter
+--------------------------- Captured stderr teardown ---------------------------
+[INFO] [1795886529.805555625] [sensor_test_node_4653]: Deactivating glucosemeter sensor...
+[INFO] [1795886529.806213343] [sensor_test_node_4653]: Cleaning up glucosemeter sensor...
+__________________ test_battery_consumption[sensor_fixture0] ___________________
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886530.014335431] [sensor_test_node_3978]: Initialized sensor: thermometer, vital sign: temperature, frequency: 1.0Hz
+[INFO] [1795886530.016887432] [sensor_test_node_3978]: Lifecycle Manager initialized
+[INFO] [1795886530.020529298] [sensor_test_node_3978]: PublisherManagerBase initialized successfully
+[INFO] [1795886530.027487251] [sensor_test_node_3978]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886530.028230705] [sensor_test_node_3978]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886530.058468398] [sensor_test_node_3978]: Configuring thermometer sensor...
+[INFO] [1795886530.064751282] [mock_effector_register_provider]: Mock EffectorRegister called for sensor_test_node_3978
+[INFO] [1795886530.066542059] [sensor_test_node_3978]: Risk ranges configured for thermometer: HR0=(0.0, 31.99), MR0=(32.0, 35.99), LR=(36.0, 37.99), MR1=(38.0, 40.99), HR1=(41.0, 50.0)
+[INFO] [1795886530.067211356] [sensor_test_node_3978]: Activating thermometer sensor...
+[INFO] [1795886530.069293103] [sensor_test_node_3978]: Successfully registered with ParamAdapter
+--------------------------- Captured stderr teardown ---------------------------
+[INFO] [1795886530.634663875] [sensor_test_node_3978]: Deactivating thermometer sensor...
+[INFO] [1795886530.635364128] [sensor_test_node_3978]: Cleaning up thermometer sensor...
+__________________ test_battery_consumption[sensor_fixture1] ___________________
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886530.850885328] [sensor_test_node_8434]: Initialized sensor: oximeter, vital sign: oxigenation, frequency: 1.0Hz
+[INFO] [1795886530.853754173] [sensor_test_node_8434]: Lifecycle Manager initialized
+[INFO] [1795886530.858883428] [sensor_test_node_8434]: PublisherManagerBase initialized successfully
+[INFO] [1795886530.873984552] [sensor_test_node_8434]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886530.874574246] [sensor_test_node_8434]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886530.911576985] [sensor_test_node_8434]: Configuring oximeter sensor...
+[INFO] [1795886530.918366452] [mock_effector_register_provider]: Mock EffectorRegister called for sensor_test_node_8434
+[INFO] [1795886530.920649202] [sensor_test_node_8434]: Risk ranges configured for oximeter: HR0=(-1.0, -1.0), MR0=(-1.0, -1.0), LR=(65.0, 100.0), MR1=(55.0, 65.0), HR1=(0.0, 55.0)
+[INFO] [1795886530.921332619] [sensor_test_node_8434]: Activating oximeter sensor...
+[INFO] [1795886530.932557441] [sensor_test_node_8434]: Successfully registered with ParamAdapter
+--------------------------- Captured stderr teardown ---------------------------
+[INFO] [1795886531.484931355] [sensor_test_node_8434]: Deactivating oximeter sensor...
+[INFO] [1795886531.485724186] [sensor_test_node_8434]: Cleaning up oximeter sensor...
+__________________ test_battery_consumption[sensor_fixture2] ___________________
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886531.607558288] [sensor_test_node_2499]: Initialized sensor: ecg, vital sign: heart_rate, frequency: 1.0Hz
+[INFO] [1795886531.609105745] [sensor_test_node_2499]: Lifecycle Manager initialized
+[INFO] [1795886531.613338567] [sensor_test_node_2499]: PublisherManagerBase initialized successfully
+[INFO] [1795886531.617129053] [sensor_test_node_2499]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886531.617431253] [sensor_test_node_2499]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886531.703459750] [mock_effector_register_provider]: Mock EffectorRegister called for sensor_test_node_2499
+[INFO] [1795886531.705706841] [sensor_test_node_2499]: Configuring ecg sensor...
+[INFO] [1795886531.711008017] [sensor_test_node_2499]: Successfully registered with ParamAdapter
+[INFO] [1795886531.712825709] [sensor_test_node_2499]: Risk ranges configured for ecg: HR0=(0.0, 70.0), MR0=(70.0, 85.0), LR=(85.0, 97.0), MR1=(97.0, 115.0), HR1=(115.0, 300.0)
+[INFO] [1795886531.713394347] [sensor_test_node_2499]: Activating ecg sensor...
+--------------------------- Captured stderr teardown ---------------------------
+[INFO] [1795886532.268385266] [sensor_test_node_2499]: Deactivating ecg sensor...
+[INFO] [1795886532.268859468] [sensor_test_node_2499]: Cleaning up ecg sensor...
+__________________ test_battery_consumption[sensor_fixture3] ___________________
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886532.353026181] [sensor_test_node_9020]: Initialized sensor: abps, vital sign: abps, frequency: 1.0Hz
+[INFO] [1795886532.355718291] [sensor_test_node_9020]: Lifecycle Manager initialized
+[INFO] [1795886532.359339183] [sensor_test_node_9020]: PublisherManagerBase initialized successfully
+[INFO] [1795886532.362258370] [sensor_test_node_9020]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886532.362555530] [sensor_test_node_9020]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886532.375041101] [sensor_test_node_9020]: Configuring abps sensor...
+[INFO] [1795886532.377193743] [mock_effector_register_provider]: Mock EffectorRegister called for sensor_test_node_9020
+[INFO] [1795886532.379900162] [sensor_test_node_9020]: Risk ranges configured for abps: HR0=(-1.0, -1.0), MR0=(-1.0, -1.0), LR=(0.0, 120.0), MR1=(120.0, 140.0), HR1=(140.0, 300.0)
+[INFO] [1795886532.380518088] [sensor_test_node_9020]: Successfully registered with ParamAdapter
+[INFO] [1795886532.382939639] [sensor_test_node_9020]: Activating abps sensor...
+--------------------------- Captured stderr teardown ---------------------------
+[INFO] [1795886532.937968274] [sensor_test_node_9020]: Deactivating abps sensor...
+[INFO] [1795886532.938309014] [sensor_test_node_9020]: Cleaning up abps sensor...
+__________________ test_battery_consumption[sensor_fixture4] ___________________
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886533.003011168] [sensor_test_node_2535]: Initialized sensor: abpd, vital sign: abpd, frequency: 1.0Hz
+[INFO] [1795886533.004164279] [sensor_test_node_2535]: Lifecycle Manager initialized
+[INFO] [1795886533.006301546] [sensor_test_node_2535]: PublisherManagerBase initialized successfully
+[INFO] [1795886533.008612799] [sensor_test_node_2535]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886533.009005414] [sensor_test_node_2535]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886533.021673618] [sensor_test_node_2535]: Configuring abpd sensor...
+[INFO] [1795886533.024412058] [mock_effector_register_provider]: Mock EffectorRegister called for sensor_test_node_2535
+[INFO] [1795886533.026481940] [sensor_test_node_2535]: Successfully registered with ParamAdapter
+[INFO] [1795886533.032401614] [sensor_test_node_2535]: Risk ranges configured for abpd: HR0=(-1.0, -1.0), MR0=(-1.0, -1.0), LR=(0.0, 80.0), MR1=(80.0, 90.0), HR1=(90.0, 300.0)
+[INFO] [1795886533.033080920] [sensor_test_node_2535]: Activating abpd sensor...
+--------------------------- Captured stderr teardown ---------------------------
+[INFO] [1795886533.588551626] [sensor_test_node_2535]: Deactivating abpd sensor...
+[INFO] [1795886533.589032330] [sensor_test_node_2535]: Cleaning up abpd sensor...
+__________________ test_battery_consumption[sensor_fixture5] ___________________
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886533.659067817] [sensor_test_node_9357]: Initialized sensor: glucosemeter, vital sign: glucose, frequency: 1.0Hz
+[INFO] [1795886533.659928421] [sensor_test_node_9357]: Lifecycle Manager initialized
+[INFO] [1795886533.661598781] [sensor_test_node_9357]: PublisherManagerBase initialized successfully
+[INFO] [1795886533.664424434] [sensor_test_node_9357]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886533.664756481] [sensor_test_node_9357]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886533.673216894] [sensor_test_node_9357]: Configuring glucosemeter sensor...
+[INFO] [1795886533.675577191] [mock_effector_register_provider]: Mock EffectorRegister called for sensor_test_node_9357
+[INFO] [1795886533.676950431] [sensor_test_node_9357]: Risk ranges configured for glucosemeter: HR0=(20.0, 39.99), MR0=(40.0, 54.99), LR=(55.0, 95.99), MR1=(96.0, 119.99), HR1=(120.0, 200.0)
+[INFO] [1795886533.678378706] [sensor_test_node_9357]: Successfully registered with ParamAdapter
+[INFO] [1795886533.679866749] [sensor_test_node_9357]: Activating glucosemeter sensor...
+--------------------------- Captured stderr teardown ---------------------------
+[INFO] [1795886534.235311376] [sensor_test_node_9357]: Deactivating glucosemeter sensor...
+[INFO] [1795886534.235689455] [sensor_test_node_9357]: Cleaning up glucosemeter sensor...
+________ test_processor_returns_negative_when_inactive[sensor_fixture0] ________
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886534.317487147] [sensor_test_node_3407]: Initialized sensor: thermometer, vital sign: temperature, frequency: 1.0Hz
+[INFO] [1795886534.319111781] [sensor_test_node_3407]: Lifecycle Manager initialized
+[INFO] [1795886534.321479950] [sensor_test_node_3407]: PublisherManagerBase initialized successfully
+[INFO] [1795886534.325582441] [sensor_test_node_3407]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886534.325969808] [sensor_test_node_3407]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886534.337055015] [sensor_test_node_3407]: Configuring thermometer sensor...
+[INFO] [1795886534.340591778] [mock_effector_register_provider]: Mock EffectorRegister called for sensor_test_node_3407
+[INFO] [1795886534.342119352] [sensor_test_node_3407]: Risk ranges configured for thermometer: HR0=(0.0, 31.99), MR0=(32.0, 35.99), LR=(36.0, 37.99), MR1=(38.0, 40.99), HR1=(41.0, 50.0)
+[INFO] [1795886534.343602128] [sensor_test_node_3407]: Successfully registered with ParamAdapter
+[INFO] [1795886534.345424736] [sensor_test_node_3407]: Activating thermometer sensor...
+--------------------------- Captured stderr teardown ---------------------------
+[INFO] [1795886534.847535551] [sensor_test_node_3407]: Deactivating thermometer sensor...
+[INFO] [1795886534.847952125] [sensor_test_node_3407]: Cleaning up thermometer sensor...
+___ test_transfer_does_not_publish_with_negative_datapoint[sensor_fixture0] ____
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886534.925912111] [sensor_test_node_7225]: Initialized sensor: thermometer, vital sign: temperature, frequency: 1.0Hz
+[INFO] [1795886534.926986808] [sensor_test_node_7225]: Lifecycle Manager initialized
+[INFO] [1795886534.929079396] [sensor_test_node_7225]: PublisherManagerBase initialized successfully
+[INFO] [1795886534.932018945] [sensor_test_node_7225]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886534.932417006] [sensor_test_node_7225]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886534.946935056] [mock_effector_register_provider]: Mock EffectorRegister called for sensor_test_node_7225
+[INFO] [1795886534.947984911] [sensor_test_node_7225]: Configuring thermometer sensor...
+[INFO] [1795886534.952412304] [sensor_test_node_7225]: Successfully registered with ParamAdapter
+[INFO] [1795886534.954114630] [sensor_test_node_7225]: Risk ranges configured for thermometer: HR0=(0.0, 31.99), MR0=(32.0, 35.99), LR=(36.0, 37.99), MR1=(38.0, 40.99), HR1=(41.0, 50.0)
+[INFO] [1795886534.954488508] [sensor_test_node_7225]: Activating thermometer sensor...
+--------------------------- Captured stderr teardown ---------------------------
+[INFO] [1795886535.657550611] [sensor_test_node_7225]: Deactivating thermometer sensor...
+[INFO] [1795886535.657953362] [sensor_test_node_7225]: Cleaning up thermometer sensor...
+_____ test_process_returns_negative_until_window_is_full[sensor_fixture0] ______
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886535.728160484] [sensor_test_node_3397]: Initialized sensor: thermometer, vital sign: temperature, frequency: 1.0Hz
+[INFO] [1795886535.729994451] [sensor_test_node_3397]: Lifecycle Manager initialized
+[INFO] [1795886535.731661691] [sensor_test_node_3397]: PublisherManagerBase initialized successfully
+[INFO] [1795886535.734022169] [sensor_test_node_3397]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886535.734380672] [sensor_test_node_3397]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886535.746814117] [sensor_test_node_3397]: Configuring thermometer sensor...
+[INFO] [1795886535.748862834] [mock_effector_register_provider]: Mock EffectorRegister called for sensor_test_node_3397
+[INFO] [1795886535.750886350] [sensor_test_node_3397]: Risk ranges configured for thermometer: HR0=(0.0, 31.99), MR0=(32.0, 35.99), LR=(36.0, 37.99), MR1=(38.0, 40.99), HR1=(41.0, 50.0)
+[INFO] [1795886535.752165386] [sensor_test_node_3397]: Successfully registered with ParamAdapter
+[INFO] [1795886535.754846848] [sensor_test_node_3397]: Activating thermometer sensor...
+----------------------------- Captured stderr call -----------------------------
+[INFO] [1795886536.256350541] [sensor_test_node_3397]: Insufficient data for moving average. Current window size: 1
+[INFO] [1795886536.256926600] [sensor_test_node_3397]: Insufficient data for moving average. Current window size: 2
+[INFO] [1795886536.257368656] [sensor_test_node_3397]: Insufficient data for moving average. Current window size: 3
+[INFO] [1795886536.257695031] [sensor_test_node_3397]: Insufficient data for moving average. Current window size: 4
+--------------------------- Captured stderr teardown ---------------------------
+[INFO] [1795886536.258459900] [sensor_test_node_3397]: Deactivating thermometer sensor...
+[INFO] [1795886536.258779160] [sensor_test_node_3397]: Cleaning up thermometer sensor...
+_______ test_battery_instant_recharge_reaches_capacity[sensor_fixture0] ________
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886536.986046222] [sensor_test_node_7236]: Initialized sensor: thermometer, vital sign: temperature, frequency: 1.0Hz
+[INFO] [1795886536.987214284] [sensor_test_node_7236]: Lifecycle Manager initialized
+[INFO] [1795886536.991271893] [sensor_test_node_7236]: PublisherManagerBase initialized successfully
+[INFO] [1795886536.993817819] [sensor_test_node_7236]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886536.994102734] [sensor_test_node_7236]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886537.009900393] [mock_effector_register_provider]: Mock EffectorRegister called for sensor_test_node_7236
+[INFO] [1795886537.010925650] [sensor_test_node_7236]: Configuring thermometer sensor...
+[INFO] [1795886537.018733385] [sensor_test_node_7236]: Risk ranges configured for thermometer: HR0=(0.0, 31.99), MR0=(32.0, 35.99), LR=(36.0, 37.99), MR1=(38.0, 40.99), HR1=(41.0, 50.0)
+[INFO] [1795886537.019167434] [sensor_test_node_7236]: Successfully registered with ParamAdapter
+[INFO] [1795886537.021261455] [sensor_test_node_7236]: Activating thermometer sensor...
+----------------------------- Captured stderr call -----------------------------
+[INFO] [1795886537.522418281] [sensor_test_node_7236]: Recharging battery: 15.0%
+--------------------------- Captured stderr teardown ---------------------------
+[INFO] [1795886537.523180535] [sensor_test_node_7236]: Deactivating thermometer sensor...
+[INFO] [1795886537.523505134] [sensor_test_node_7236]: Cleaning up thermometer sensor...
+_____________ test_send_energy_status_resets_cost[sensor_fixture0] _____________
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886537.607697755] [sensor_test_node_1870]: Initialized sensor: thermometer, vital sign: temperature, frequency: 1.0Hz
+[INFO] [1795886537.608640316] [sensor_test_node_1870]: Lifecycle Manager initialized
+[INFO] [1795886537.610443589] [sensor_test_node_1870]: PublisherManagerBase initialized successfully
+[INFO] [1795886537.614753989] [sensor_test_node_1870]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886537.615163971] [sensor_test_node_1870]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886537.626714843] [sensor_test_node_1870]: Configuring thermometer sensor...
+[INFO] [1795886537.629842426] [mock_effector_register_provider]: Mock EffectorRegister called for sensor_test_node_1870
+[INFO] [1795886537.631709135] [sensor_test_node_1870]: Risk ranges configured for thermometer: HR0=(0.0, 31.99), MR0=(32.0, 35.99), LR=(36.0, 37.99), MR1=(38.0, 40.99), HR1=(41.0, 50.0)
+[INFO] [1795886537.632228891] [sensor_test_node_1870]: Successfully registered with ParamAdapter
+[INFO] [1795886537.634009351] [sensor_test_node_1870]: Activating thermometer sensor...
+--------------------------- Captured stderr teardown ---------------------------
+[INFO] [1795886538.157599025] [sensor_test_node_1870]: Deactivating thermometer sensor...
+[INFO] [1795886538.157962804] [sensor_test_node_1870]: Cleaning up thermometer sensor...
+__ test_publish_heartbeat_reflects_recharge_and_active_state[sensor_fixture0] __
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886538.238012219] [sensor_test_node_6192]: Initialized sensor: thermometer, vital sign: temperature, frequency: 1.0Hz
+[INFO] [1795886538.239485280] [sensor_test_node_6192]: Lifecycle Manager initialized
+[INFO] [1795886538.242059716] [sensor_test_node_6192]: PublisherManagerBase initialized successfully
+[INFO] [1795886538.245093891] [sensor_test_node_6192]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886538.245392719] [sensor_test_node_6192]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886538.312914514] [sensor_test_node_6192]: Configuring thermometer sensor...
+[INFO] [1795886538.315434213] [mock_effector_register_provider]: Mock EffectorRegister called for sensor_test_node_6192
+[INFO] [1795886538.317389354] [sensor_test_node_6192]: Risk ranges configured for thermometer: HR0=(0.0, 31.99), MR0=(32.0, 35.99), LR=(36.0, 37.99), MR1=(38.0, 40.99), HR1=(41.0, 50.0)
+[INFO] [1795886538.318208561] [sensor_test_node_6192]: Successfully registered with ParamAdapter
+[INFO] [1795886538.320161904] [sensor_test_node_6192]: Activating thermometer sensor...
+--------------------------- Captured stderr teardown ---------------------------
+[INFO] [1795886538.864182250] [sensor_test_node_6192]: Deactivating thermometer sensor...
+[INFO] [1795886538.865703854] [sensor_test_node_6192]: Cleaning up thermometer sensor...
+__________ test_publish_status_without_setup_is_noop[sensor_fixture0] __________
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886538.937880054] [sensor_test_node_9570]: Initialized sensor: thermometer, vital sign: temperature, frequency: 1.0Hz
+[INFO] [1795886538.938852704] [sensor_test_node_9570]: Lifecycle Manager initialized
+[INFO] [1795886538.940606130] [sensor_test_node_9570]: PublisherManagerBase initialized successfully
+[INFO] [1795886538.942687113] [sensor_test_node_9570]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886538.943119926] [sensor_test_node_9570]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886538.952810376] [sensor_test_node_9570]: Configuring thermometer sensor...
+[INFO] [1795886538.955246534] [sensor_test_node_9570]: Risk ranges configured for thermometer: HR0=(0.0, 31.99), MR0=(32.0, 35.99), LR=(36.0, 37.99), MR1=(38.0, 40.99), HR1=(41.0, 50.0)
+[INFO] [1795886538.955501954] [mock_effector_register_provider]: Mock EffectorRegister called for sensor_test_node_9570
+[INFO] [1795886538.958041036] [sensor_test_node_9570]: Successfully registered with ParamAdapter
+[INFO] [1795886538.959748168] [sensor_test_node_9570]: Activating thermometer sensor...
+----------------------------- Captured stderr call -----------------------------
+[WARN] [1795886539.461643820] [sensor_test_node_9570]: Status publisher not available, skipping
+--------------------------- Captured stderr teardown ---------------------------
+[INFO] [1795886539.462393423] [sensor_test_node_9570]: Deactivating thermometer sensor...
+[INFO] [1795886539.462813288] [sensor_test_node_9570]: Cleaning up thermometer sensor...
+___ test_publish_sensor_data_without_data_publisher_is_noop[sensor_fixture0] ___
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886539.538540181] [sensor_test_node_7308]: Initialized sensor: thermometer, vital sign: temperature, frequency: 1.0Hz
+[INFO] [1795886539.539484338] [sensor_test_node_7308]: Lifecycle Manager initialized
+[INFO] [1795886539.541544094] [sensor_test_node_7308]: PublisherManagerBase initialized successfully
+[INFO] [1795886539.543851713] [sensor_test_node_7308]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886539.544270496] [sensor_test_node_7308]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886539.554201016] [sensor_test_node_7308]: Configuring thermometer sensor...
+[INFO] [1795886539.556887644] [sensor_test_node_7308]: Risk ranges configured for thermometer: HR0=(0.0, 31.99), MR0=(32.0, 35.99), LR=(36.0, 37.99), MR1=(38.0, 40.99), HR1=(41.0, 50.0)
+[INFO] [1795886539.557249528] [mock_effector_register_provider]: Mock EffectorRegister called for sensor_test_node_7308
+[INFO] [1795886539.559160673] [sensor_test_node_7308]: Activating thermometer sensor...
+[INFO] [1795886539.559446399] [sensor_test_node_7308]: Successfully registered with ParamAdapter
+--------------------------- Captured stderr teardown ---------------------------
+[INFO] [1795886540.061705524] [sensor_test_node_7308]: Deactivating thermometer sensor...
+[INFO] [1795886540.062121304] [sensor_test_node_7308]: Cleaning up thermometer sensor...
+___________ test_risk_label_matches_expected_bands[sensor_fixture0] ____________
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886540.128710174] [sensor_test_node_2543]: Initialized sensor: thermometer, vital sign: temperature, frequency: 1.0Hz
+[INFO] [1795886540.129615539] [sensor_test_node_2543]: Lifecycle Manager initialized
+[INFO] [1795886540.131168766] [sensor_test_node_2543]: PublisherManagerBase initialized successfully
+[INFO] [1795886540.134391480] [sensor_test_node_2543]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886540.134823436] [sensor_test_node_2543]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886540.143727321] [sensor_test_node_2543]: Configuring thermometer sensor...
+[INFO] [1795886540.146629187] [mock_effector_register_provider]: Mock EffectorRegister called for sensor_test_node_2543
+[INFO] [1795886540.148275490] [sensor_test_node_2543]: Risk ranges configured for thermometer: HR0=(0.0, 31.99), MR0=(32.0, 35.99), LR=(36.0, 37.99), MR1=(38.0, 40.99), HR1=(41.0, 50.0)
+[INFO] [1795886540.149297113] [sensor_test_node_2543]: Successfully registered with ParamAdapter
+[INFO] [1795886540.150897725] [sensor_test_node_2543]: Activating thermometer sensor...
+--------------------------- Captured stderr teardown ---------------------------
+[INFO] [1795886543.985742861] [sensor_test_node_2543]: Deactivating thermometer sensor...
+[INFO] [1795886543.986175079] [sensor_test_node_2543]: Cleaning up thermometer sensor...
+___________ test_risk_label_matches_expected_bands[sensor_fixture1] ____________
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886544.062748970] [sensor_test_node_4149]: Initialized sensor: oximeter, vital sign: oxigenation, frequency: 1.0Hz
+[INFO] [1795886544.063666742] [sensor_test_node_4149]: Lifecycle Manager initialized
+[INFO] [1795886544.065757751] [sensor_test_node_4149]: PublisherManagerBase initialized successfully
+[INFO] [1795886544.070945090] [sensor_test_node_4149]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886544.071279499] [sensor_test_node_4149]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886544.081972482] [sensor_test_node_4149]: Configuring oximeter sensor...
+[INFO] [1795886544.084402274] [mock_effector_register_provider]: Mock EffectorRegister called for sensor_test_node_4149
+[INFO] [1795886544.085878649] [sensor_test_node_4149]: Risk ranges configured for oximeter: HR0=(-1.0, -1.0), MR0=(-1.0, -1.0), LR=(65.0, 100.0), MR1=(55.0, 65.0), HR1=(0.0, 55.0)
+[INFO] [1795886544.087041534] [sensor_test_node_4149]: Activating oximeter sensor...
+[INFO] [1795886544.087254871] [sensor_test_node_4149]: Successfully registered with ParamAdapter
+--------------------------- Captured stderr teardown ---------------------------
+[INFO] [1795886544.588495632] [sensor_test_node_4149]: Deactivating oximeter sensor...
+[INFO] [1795886544.588928978] [sensor_test_node_4149]: Cleaning up oximeter sensor...
+___________ test_risk_label_matches_expected_bands[sensor_fixture2] ____________
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886544.661219120] [sensor_test_node_9938]: Initialized sensor: ecg, vital sign: heart_rate, frequency: 1.0Hz
+[INFO] [1795886544.662171906] [sensor_test_node_9938]: Lifecycle Manager initialized
+[INFO] [1795886544.663761320] [sensor_test_node_9938]: PublisherManagerBase initialized successfully
+[INFO] [1795886544.666098379] [sensor_test_node_9938]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886544.666594908] [sensor_test_node_9938]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886544.678886286] [sensor_test_node_9938]: Configuring ecg sensor...
+[INFO] [1795886544.681204446] [mock_effector_register_provider]: Mock EffectorRegister called for sensor_test_node_9938
+[INFO] [1795886544.682837746] [sensor_test_node_9938]: Risk ranges configured for ecg: HR0=(0.0, 70.0), MR0=(70.0, 85.0), LR=(85.0, 97.0), MR1=(97.0, 115.0), HR1=(115.0, 300.0)
+[INFO] [1795886544.683927412] [sensor_test_node_9938]: Activating ecg sensor...
+[INFO] [1795886544.684078287] [sensor_test_node_9938]: Successfully registered with ParamAdapter
+--------------------------- Captured stderr teardown ---------------------------
+[INFO] [1795886545.185460488] [sensor_test_node_9938]: Deactivating ecg sensor...
+[INFO] [1795886545.185873058] [sensor_test_node_9938]: Cleaning up ecg sensor...
+___________ test_risk_label_matches_expected_bands[sensor_fixture3] ____________
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886545.256176043] [sensor_test_node_5824]: Initialized sensor: abps, vital sign: abps, frequency: 1.0Hz
+[INFO] [1795886545.257618890] [sensor_test_node_5824]: Lifecycle Manager initialized
+[INFO] [1795886545.259882442] [sensor_test_node_5824]: PublisherManagerBase initialized successfully
+[INFO] [1795886545.262439385] [sensor_test_node_5824]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886545.262705868] [sensor_test_node_5824]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886545.273416471] [mock_effector_register_provider]: Mock EffectorRegister called for sensor_test_node_5824
+[INFO] [1795886545.274994216] [sensor_test_node_5824]: Successfully registered with ParamAdapter
+[INFO] [1795886545.276108075] [sensor_test_node_5824]: Configuring abps sensor...
+[INFO] [1795886545.278983819] [sensor_test_node_5824]: Risk ranges configured for abps: HR0=(-1.0, -1.0), MR0=(-1.0, -1.0), LR=(0.0, 120.0), MR1=(120.0, 140.0), HR1=(140.0, 300.0)
+[INFO] [1795886545.279414278] [sensor_test_node_5824]: Activating abps sensor...
+--------------------------- Captured stderr teardown ---------------------------
+[INFO] [1795886545.781075472] [sensor_test_node_5824]: Deactivating abps sensor...
+[INFO] [1795886545.781478817] [sensor_test_node_5824]: Cleaning up abps sensor...
+___________ test_risk_label_matches_expected_bands[sensor_fixture4] ____________
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886545.860375087] [sensor_test_node_3002]: Initialized sensor: abpd, vital sign: abpd, frequency: 1.0Hz
+[INFO] [1795886545.861302084] [sensor_test_node_3002]: Lifecycle Manager initialized
+[INFO] [1795886545.863001877] [sensor_test_node_3002]: PublisherManagerBase initialized successfully
+[INFO] [1795886545.865031723] [sensor_test_node_3002]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886545.865568733] [sensor_test_node_3002]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886545.877477905] [sensor_test_node_3002]: Configuring abpd sensor...
+[INFO] [1795886545.881063153] [sensor_test_node_3002]: Risk ranges configured for abpd: HR0=(-1.0, -1.0), MR0=(-1.0, -1.0), LR=(0.0, 80.0), MR1=(80.0, 90.0), HR1=(90.0, 300.0)
+[INFO] [1795886545.881883415] [mock_effector_register_provider]: Mock EffectorRegister called for sensor_test_node_3002
+[INFO] [1795886545.882467103] [sensor_test_node_3002]: Activating abpd sensor...
+[INFO] [1795886545.883106345] [sensor_test_node_3002]: Successfully registered with ParamAdapter
+--------------------------- Captured stderr teardown ---------------------------
+[INFO] [1795886546.385452087] [sensor_test_node_3002]: Deactivating abpd sensor...
+[INFO] [1795886546.386303882] [sensor_test_node_3002]: Cleaning up abpd sensor...
+___________ test_risk_label_matches_expected_bands[sensor_fixture5] ____________
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886546.462965661] [sensor_test_node_4870]: Initialized sensor: glucosemeter, vital sign: glucose, frequency: 1.0Hz
+[INFO] [1795886546.463939476] [sensor_test_node_4870]: Lifecycle Manager initialized
+[INFO] [1795886546.465571649] [sensor_test_node_4870]: PublisherManagerBase initialized successfully
+[INFO] [1795886546.468763108] [sensor_test_node_4870]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886546.469087049] [sensor_test_node_4870]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886546.479248418] [sensor_test_node_4870]: Configuring glucosemeter sensor...
+[INFO] [1795886546.481272709] [mock_effector_register_provider]: Mock EffectorRegister called for sensor_test_node_4870
+[INFO] [1795886546.483275170] [sensor_test_node_4870]: Risk ranges configured for glucosemeter: HR0=(20.0, 39.99), MR0=(40.0, 54.99), LR=(55.0, 95.99), MR1=(96.0, 119.99), HR1=(120.0, 200.0)
+[INFO] [1795886546.483914187] [sensor_test_node_4870]: Successfully registered with ParamAdapter
+[INFO] [1795886546.485400887] [sensor_test_node_4870]: Activating glucosemeter sensor...
+--------------------------- Captured stderr teardown ---------------------------
+[INFO] [1795886546.986951665] [sensor_test_node_4870]: Deactivating glucosemeter sensor...
+[INFO] [1795886546.987347111] [sensor_test_node_4870]: Cleaning up glucosemeter sensor...
+_______ test_lifecycle_cleanup_cancels_heartbeat_timer[sensor_fixture0] ________
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886547.063757829] [sensor_test_node_7849]: Initialized sensor: thermometer, vital sign: temperature, frequency: 1.0Hz
+[INFO] [1795886547.064733023] [sensor_test_node_7849]: Lifecycle Manager initialized
+[INFO] [1795886547.066919317] [sensor_test_node_7849]: PublisherManagerBase initialized successfully
+[INFO] [1795886547.071650894] [sensor_test_node_7849]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886547.071988369] [sensor_test_node_7849]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886547.085232650] [sensor_test_node_7849]: Configuring thermometer sensor...
+[INFO] [1795886547.088239692] [mock_effector_register_provider]: Mock EffectorRegister called for sensor_test_node_7849
+[INFO] [1795886547.089594002] [sensor_test_node_7849]: Risk ranges configured for thermometer: HR0=(0.0, 31.99), MR0=(32.0, 35.99), LR=(36.0, 37.99), MR1=(38.0, 40.99), HR1=(41.0, 50.0)
+[INFO] [1795886547.090824615] [sensor_test_node_7849]: Successfully registered with ParamAdapter
+[INFO] [1795886547.092844994] [sensor_test_node_7849]: Activating thermometer sensor...
+----------------------------- Captured stderr call -----------------------------
+[INFO] [1795886547.594191594] [sensor_test_node_7849]: Deactivating thermometer sensor...
+[INFO] [1795886547.594620521] [sensor_test_node_7849]: Cleaning up thermometer sensor...
+--------------------------- Captured stderr teardown ---------------------------
+[WARN] [1795886547.595141657] [rcl_lifecycle]: No transition matching 4 found for current state unconfigured
+[WARN] [1795886547.595313307] [rcl_lifecycle]: No transition matching 2 found for current state unconfigured
+- generated xml file: /home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/packages/20261128T172109Z-7c9c102f/native/colcon-results/sensor/pytest.xml -
+=========================== short test summary info ============================
+PASSED test/test_sensor_bdd.py::test_sensor_collects_and_publishes_valid_data
+PASSED test/test_sensor_charac.py::TestSensorBehavior::test_collect_with_mock_service
+PASSED test/test_sensor_charac.py::TestSensorBehavior::test_sensor_cycle
+PASSED test/test_sensor_charac.py::TestSensorBehavior::test_process_with_filled_window
+PASSED test/test_sensor_charac.py::TestSensorBehavior::test_process_with_incomplete_window
+PASSED test/test_sensor_charac.py::TestSensorBehavior::test_transfer_message_publication
+PASSED test/test_sensor_charac.py::TestSensorBehavior::test_risk_evaluation_low_risk
+PASSED test/test_sensor_charac.py::TestSensorBehavior::test_risk_evaluation_medium_risk
+PASSED test/test_sensor_charac.py::TestSensorBehavior::test_risk_evaluation_high_risk
+PASSED test/test_sensor_charac.py::TestSensorBehavior::test_integrated_collect_process_transfer
+PASSED test/test_sensor_charac.py::TestSensorBehavior::test_displacement_calculation_crescent
+PASSED test/test_sensor_charac.py::TestSensorBehavior::test_displacement_calculation_decrescent
+PASSED test/test_sensor_charac.py::TestSensorBehavior::test_displacement_calculation_medium
+PASSED test/test_sensor_charac.py::TestSensorBehavior::test_percentage_conversion
+PASSED test/test_sensor_charac.py::TestSensorBehavior::test_risk_evaluation_edge_cases
+PASSED test/test_sensor_charac.py::TestSensorBehavior::test_invalid_sensor_type
+PASSED test/test_sensor_charac.py::TestSensorBehavior::test_custom_risk_percentages
+PASSED test/test_sensor_charac.py::TestSensorBehavior::test_invalid_logic_parameter
+PASSED test/test_sensor_charac.py::TestSensorBehavior::test_collect_service_failure
+PASSED test/test_sensor_charac.py::TestSensorBehavior::test_assess_risk_thermometer
+PASSED test/test_sensor_core_coverage.py::test_is_active_reflects_internal_state[False-False]
+PASSED test/test_sensor_core_coverage.py::test_is_active_reflects_internal_state[True-True]
+PASSED test/test_sensor_core_coverage.py::test_on_configure_error_path
+PASSED test/test_sensor_core_coverage.py::test_on_activate_state_and_result[result_name-SUCCESS-equals]
+PASSED test/test_sensor_core_coverage.py::test_on_activate_state_and_result[active-True-equals]
+PASSED test/test_sensor_core_coverage.py::test_on_activate_state_and_result[_heartbeat_timer-None-not_none]
+PASSED test/test_sensor_core_coverage.py::test_on_activate_second_call_resets_timer
+PASSED test/test_sensor_core_coverage.py::test_on_cleanup_without_reset_method_still_succeeds
+PASSED test/test_sensor_core_coverage.py::test_on_shutdown_failure_path
+PASSED test/test_sensor_core_coverage.py::test_on_shutdown_state_and_result[result_name-SUCCESS]
+PASSED test/test_sensor_core_coverage.py::test_on_shutdown_state_and_result[active-False]
+PASSED test/test_sensor_core_coverage.py::test_on_shutdown_state_and_result[_finalized-True]
+PASSED test/test_sensor_core_coverage.py::test_on_shutdown_state_and_result[_heartbeat_timer-None]
+PASSED test/test_sensor_core_coverage.py::test_spin_sensor_starts_auto_management
+PASSED test/test_sensor_core_coverage.py::test_spin_sensor_performs_transfer_with_processed_value
+PASSED test/test_sensor_core_coverage.py::test_spin_sensor_recharges_when_inactive
+PASSED test/test_sensor_core_coverage.py::test_spin_sensor_logs_processing_exception_and_continues_to_sleep
+PASSED test/test_sensor_core_coverage.py::test_spin_sensor_exits_immediately_when_finalized
+PASSED test/test_sensor_core_coverage.py::test_main_flow_events[expected_event0]
+PASSED test/test_sensor_core_coverage.py::test_main_flow_events[expected_event1]
+PASSED test/test_sensor_core_coverage.py::test_main_flow_events[thread_started]
+PASSED test/test_sensor_core_coverage.py::test_main_flow_events[spin_sensor]
+PASSED test/test_sensor_core_coverage.py::test_main_flow_events[destroy_node]
+PASSED test/test_sensor_core_coverage.py::test_main_flow_events[rclpy.shutdown]
+PASSED test/test_sensor_lifecycle.py::test_configuration
+PASSED test/test_sensor_lifecycle.py::test_lifecycle_transitions
+PASSED test/test_sensor_lifecycle.py::test_data_collection
+PASSED test/test_sensor_lifecycle.py::test_data_processing
+PASSED test/test_sensor_lifecycle.py::test_risk_evaluation
+PASSED test/test_sensor_lifecycle.py::test_battery_management
+PASSED test/test_sensor_lifecycle.py::test_recharging_behavior
+PASSED test/test_sensor_ros2.py::test_transfer_with_low_risk_data[sensor_fixture0]
+PASSED test/test_sensor_ros2.py::test_transfer_with_low_risk_data[sensor_fixture1]
+PASSED test/test_sensor_ros2.py::test_transfer_with_low_risk_data[sensor_fixture2]
+PASSED test/test_sensor_ros2.py::test_transfer_with_low_risk_data[sensor_fixture3]
+PASSED test/test_sensor_ros2.py::test_transfer_with_low_risk_data[sensor_fixture4]
+PASSED test/test_sensor_ros2.py::test_transfer_with_low_risk_data[sensor_fixture5]
+PASSED test/test_sensor_ros2.py::test_transfer_with_high_risk_data[sensor_fixture0]
+PASSED test/test_sensor_ros2.py::test_transfer_with_high_risk_data[sensor_fixture1]
+PASSED test/test_sensor_ros2.py::test_transfer_with_high_risk_data[sensor_fixture2]
+PASSED test/test_sensor_ros2.py::test_transfer_with_high_risk_data[sensor_fixture3]
+PASSED test/test_sensor_ros2.py::test_transfer_with_high_risk_data[sensor_fixture4]
+PASSED test/test_sensor_ros2.py::test_transfer_with_high_risk_data[sensor_fixture5]
+PASSED test/test_sensor_ros2.py::test_transfer_with_mid_risk_data[sensor_fixture0]
+PASSED test/test_sensor_ros2.py::test_transfer_with_mid_risk_data[sensor_fixture1]
+PASSED test/test_sensor_ros2.py::test_transfer_with_mid_risk_data[sensor_fixture2]
+PASSED test/test_sensor_ros2.py::test_transfer_with_mid_risk_data[sensor_fixture3]
+PASSED test/test_sensor_ros2.py::test_transfer_with_mid_risk_data[sensor_fixture4]
+PASSED test/test_sensor_ros2.py::test_transfer_with_mid_risk_data[sensor_fixture5]
+PASSED test/test_sensor_ros2.py::test_transfer_with_out_of_range_data[sensor_fixture0]
+PASSED test/test_sensor_ros2.py::test_transfer_with_out_of_range_data[sensor_fixture1]
+PASSED test/test_sensor_ros2.py::test_transfer_with_out_of_range_data[sensor_fixture2]
+PASSED test/test_sensor_ros2.py::test_transfer_with_out_of_range_data[sensor_fixture3]
+PASSED test/test_sensor_ros2.py::test_transfer_with_out_of_range_data[sensor_fixture4]
+PASSED test/test_sensor_ros2.py::test_transfer_with_out_of_range_data[sensor_fixture5]
+PASSED test/test_sensor_ros2.py::test_transfer_with_unknown_data[sensor_fixture0]
+PASSED test/test_sensor_ros2.py::test_transfer_with_unknown_data[sensor_fixture1]
+PASSED test/test_sensor_ros2.py::test_transfer_with_unknown_data[sensor_fixture2]
+PASSED test/test_sensor_ros2.py::test_transfer_with_unknown_data[sensor_fixture3]
+PASSED test/test_sensor_ros2.py::test_transfer_with_unknown_data[sensor_fixture4]
+PASSED test/test_sensor_ros2.py::test_transfer_with_unknown_data[sensor_fixture5]
+PASSED test/test_sensor_ros2.py::test_ros1_accuracy_fail_scenario_requires_redesign_in_ros2
+PASSED test/test_sensor_ros2.py::test_battery_consumption[sensor_fixture0]
+PASSED test/test_sensor_ros2.py::test_battery_consumption[sensor_fixture1]
+PASSED test/test_sensor_ros2.py::test_battery_consumption[sensor_fixture2]
+PASSED test/test_sensor_ros2.py::test_battery_consumption[sensor_fixture3]
+PASSED test/test_sensor_ros2.py::test_battery_consumption[sensor_fixture4]
+PASSED test/test_sensor_ros2.py::test_battery_consumption[sensor_fixture5]
+PASSED test/test_sensor_ros2.py::test_processor_returns_negative_when_inactive[sensor_fixture0]
+PASSED test/test_sensor_ros2.py::test_transfer_does_not_publish_with_negative_datapoint[sensor_fixture0]
+PASSED test/test_sensor_ros2.py::test_process_returns_negative_until_window_is_full[sensor_fixture0]
+PASSED test/test_sensor_ros2.py::test_battery_instant_recharge_reaches_capacity[sensor_fixture0]
+PASSED test/test_sensor_ros2.py::test_send_energy_status_resets_cost[sensor_fixture0]
+PASSED test/test_sensor_ros2.py::test_publish_heartbeat_reflects_recharge_and_active_state[sensor_fixture0]
+PASSED test/test_sensor_ros2.py::test_publish_status_without_setup_is_noop[sensor_fixture0]
+PASSED test/test_sensor_ros2.py::test_publish_sensor_data_without_data_publisher_is_noop[sensor_fixture0]
+PASSED test/test_sensor_ros2.py::test_risk_label_matches_expected_bands[sensor_fixture0]
+PASSED test/test_sensor_ros2.py::test_risk_label_matches_expected_bands[sensor_fixture1]
+PASSED test/test_sensor_ros2.py::test_risk_label_matches_expected_bands[sensor_fixture2]
+PASSED test/test_sensor_ros2.py::test_risk_label_matches_expected_bands[sensor_fixture3]
+PASSED test/test_sensor_ros2.py::test_risk_label_matches_expected_bands[sensor_fixture4]
+PASSED test/test_sensor_ros2.py::test_risk_label_matches_expected_bands[sensor_fixture5]
+PASSED test/test_sensor_ros2.py::test_lifecycle_cleanup_cancels_heartbeat_timer[sensor_fixture0]
+PASSED test/test_sensor_ros2.py::test_risk_manager_parse_range_invalid_format
+PASSED test/test_sensor_ros2.py::test_risk_manager_parse_range_parameter_like_object
+PASSED test/test_sensor_ros2.py::test_publish_heartbeat_reflects_battery_manager_state_on_fake_node
+SKIPPED [1] test/test_copyright.py:20: No copyright header has been placed in the generated source file.
+FAILED test/test_sensor_ros2.py::test_battery_recharge_mode_entry_and_exit[sensor_fixture0]
+================== 1 failed, 106 passed, 1 skipped in 50.84s ===================

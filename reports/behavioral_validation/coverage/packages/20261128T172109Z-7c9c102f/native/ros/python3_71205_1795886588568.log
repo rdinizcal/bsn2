@@ -1,0 +1,19 @@
+[INFO] [1795886588.580364245] [central_hub_node]: Initialized Central Hub with frequency: 6.0Hz
+[INFO] [1795886588.581031269] [central_hub_node]: Lifecycle Manager initialized
+[INFO] [1795886588.582349340] [central_hub_node]: PublisherManagerBase initialized successfully
+[INFO] [1795886588.582968690] [central_hub_node]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=False
+[INFO] [1795886588.583653571] [central_hub_node]: Battery thresholds updated: low=2.0%, recovery=15.0%
+[INFO] [1795886588.584194472] [central_hub_node]: Direct test: Creating Central Hub node
+[INFO] [1795886588.590205109] [central_hub_node]: Configuring Central Hub...
+[INFO] [1795886588.693460257] [central_hub_node]: Activating Central Hub...
+[WARN] [1795886588.794396560] [central_hub_node]: Checking if hub is active: True
+[ERROR] [1795886588.794704260] [central_hub_node]: Error in data fusion: 'NoneType' object has no attribute 'latest_risk'
+[ERROR] [1795886588.795180401] [central_hub_node]: Error in detect(): 'NoneType' object has no attribute 'latest_data'
+[WARN] [1795886588.795595000] [central_hub_node]: Checking if hub is active: True
+[ERROR] [1795886588.795866848] [central_hub_node]: Error in detect(): 'NoneType' object has no attribute 'fuse_data'
+[INFO] [1795886588.796645405] [central_hub_node]: Direct test: Cleaning up Central Hub node
+[INFO] [1795886588.796888787] [central_hub_node]: Deactivating node
+[INFO] [1795886588.797145784] [central_hub_node]: Deactivating Central Hub...
+[WARN] [1795886588.797514729] [central_hub_node]: activation state is False
+[INFO] [1795886588.998121801] [central_hub_node]: Cleaning up node
+[INFO] [1795886588.998459457] [central_hub_node]: Cleaning up Central Hub...

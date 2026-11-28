@@ -1,0 +1,210 @@
+[0.294s] Invoking command in '/home/gabri/projetos/bdd/bsn2/system_monitor': AMENT_PREFIX_PATH=/home/gabri/projetos/bdd/bsn2/install/system_monitor:/home/gabri/projetos/bdd/bsn2/install/sensor:/home/gabri/projetos/bdd/bsn2/install/central_hub:/home/gabri/projetos/bdd/bsn2/install/shared_components:/home/gabri/projetos/bdd/bsn2/install/patient:/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces:/home/gabri/projetos/bdd/bsn2/install/bsn_bdd:/home/gabri/projetos/bdd/bsn2/install/adaptation:/opt/ros/jazzy PYTEST_ADDOPTS=--tb=short --junit-xml=/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/packages/20261128T172109Z-7c9c102f/native/colcon-results/system_monitor/pytest.xml --junit-prefix=system_monitor -o cache_dir=/home/gabri/projetos/bdd/bsn2/build/system_monitor/.pytest_cache -rA -o junit_logging=all --no-cov PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=/home/gabri/projetos/bdd/bsn2/build/system_monitor:/home/gabri/projetos/bdd/bsn2/install/system_monitor/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/tools/behavioral_validation/coverage_bootstrap:/home/gabri/projetos/bdd/bsn2/build/sensor:/home/gabri/projetos/bdd/bsn2/install/sensor/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/build/central_hub:/home/gabri/projetos/bdd/bsn2/install/central_hub/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/build/shared_components:/home/gabri/projetos/bdd/bsn2/install/shared_components/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/build/patient:/home/gabri/projetos/bdd/bsn2/install/patient/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/build/bsn_bdd:/home/gabri/projetos/bdd/bsn2/install/bsn_bdd/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/build/adaptation:/home/gabri/projetos/bdd/bsn2/install/adaptation/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/python3 -m pytest
+[1.445s] ============================= test session starts ==============================
+[1.445s] platform linux -- Python 3.12.3, pytest-7.4.4, pluggy-1.4.0
+[1.445s] cachedir: /home/gabri/projetos/bdd/bsn2/build/system_monitor/.pytest_cache
+[1.445s] rootdir: /home/gabri/projetos/bdd/bsn2/system_monitor
+[1.445s] configfile: pytest.ini
+[1.445s] testpaths: test
+[1.445s] plugins: ament-lint-0.17.5, launch-testing-3.4.12, ament-pep257-0.17.5, launch-testing-ros-0.26.13, ament-copyright-0.17.5, ament-xmllint-0.17.5, ament-flake8-0.17.5, cov-4.1.0, colcon-core-0.21.3, bdd-5.0.0
+[1.445s] collected 24 items
+[1.446s] 
+[1.460s] test/test_copyright.py s                                                 [  4%]
+[16.775s] test/test_logger.py .........                                            [ 41%]
+[16.962s] test/test_node_monitor.py .FFFFFF.                                       [ 75%]
+[22.270s] test/test_param_adapter.py x.Fx..                                        [100%]
+[22.270s] 
+[22.270s] =================================== FAILURES ===================================
+[22.270s] ___________________ TestSystemMonitor.test_status_forwarding ___________________
+[22.270s] test/test_node_monitor.py:73: in test_status_forwarding
+[22.270s]     monitor = SystemMonitor()
+[22.270s] E   TypeError: SystemMonitor.__init__() missing 1 required positional argument: 'node_name'
+[22.270s] ___________________ TestSystemMonitor.test_event_forwarding ____________________
+[22.270s] test/test_node_monitor.py:145: in test_event_forwarding
+[22.271s]     monitor = SystemMonitor()
+[22.271s] E   TypeError: SystemMonitor.__init__() missing 1 required positional argument: 'node_name'
+[22.271s] ___________________ TestSystemMonitor.test_energy_forwarding ___________________
+[22.271s] test/test_node_monitor.py:203: in test_energy_forwarding
+[22.271s]     monitor = SystemMonitor()
+[22.271s] E   TypeError: SystemMonitor.__init__() missing 1 required positional argument: 'node_name'
+[22.271s] __________________ TestSystemMonitor.test_node_state_tracking __________________
+[22.271s] test/test_node_monitor.py:265: in test_node_state_tracking
+[22.271s]     monitor = SystemMonitor()
+[22.271s] E   TypeError: SystemMonitor.__init__() missing 1 required positional argument: 'node_name'
+[22.271s] ___________________ TestSystemMonitor.test_status_publishing ___________________
+[22.271s] test/test_node_monitor.py:347: in test_status_publishing
+[22.271s]     monitor = SystemMonitor()
+[22.271s] E   TypeError: SystemMonitor.__init__() missing 1 required positional argument: 'node_name'
+[22.271s] __________________ TestSystemMonitor.test_heartbeat_checking ___________________
+[22.271s] test/test_node_monitor.py:409: in test_heartbeat_checking
+[22.271s]     monitor = SystemMonitor()
+[22.272s] E   TypeError: SystemMonitor.__init__() missing 1 required positional argument: 'node_name'
+[22.272s] ____________________ TestParamAdapter.test_command_routing _____________________
+[22.272s] test/test_param_adapter.py:211: in test_command_routing
+[22.272s]     assert len(received_commands) > 0, "No commands routed"
+[22.272s] E   AssertionError: No commands routed
+[22.272s] E   assert 0 > 0
+[22.272s] E    +  where 0 = len([])
+[22.272s] ----------------------------- Captured stderr call -----------------------------
+[22.272s] [INFO] [1795886490.641840229] [param_adapter]: Starting ParamAdapter
+[22.273s] [INFO] [1795886490.643857947] [param_adapter]: ParamAdapter initialized and ready to register components
+[22.273s] [WARN] [1795886491.648337011] [param_adapter]: Unknown target after translation: /test_target
+[22.273s] [WARN] [1795886491.648659022] [param_adapter]: Did you mean 'test_target' instead of '/test_target'?
+[22.273s] [WARN] [1795886491.849669148] [param_adapter]: Unknown target after translation: /test_target
+[22.273s] [WARN] [1795886491.850011610] [param_adapter]: Did you mean 'test_target' instead of '/test_target'?
+[22.273s] [WARN] [1795886492.061020116] [param_adapter]: Unknown target after translation: /test_target
+[22.273s] [WARN] [1795886492.061399160] [param_adapter]: Did you mean 'test_target' instead of '/test_target'?
+[22.273s] [WARN] [1795886492.270686483] [param_adapter]: Unknown target after translation: /test_target
+[22.273s] [WARN] [1795886492.271035130] [param_adapter]: Did you mean 'test_target' instead of '/test_target'?
+[22.273s] [WARN] [1795886492.450410607] [param_adapter]: Unknown target after translation: /test_target
+[22.273s] [WARN] [1795886492.450771265] [param_adapter]: Did you mean 'test_target' instead of '/test_target'?
+[22.273s] ==================================== PASSES ====================================
+[22.273s] ________________________ TestLogger.test_initialization ________________________
+[22.273s] ---------------------------- Captured stderr setup -----------------------------
+[22.273s] [INFO] [1795886471.637273255] [logger_node]: Configuring logger...
+[22.273s] [INFO] [1795886471.644681893] [logger_node]: Lifecycle publishers created
+[22.273s] [INFO] [1795886471.646795553] [logger_node]: Subscribers created
+[22.273s] [INFO] [1795886471.647042613] [logger_node]: Logger configured successfully
+[22.273s] [INFO] [1795886471.647427004] [logger_node]: Activating logger...
+[22.273s] [INFO] [1795886471.647735499] [logger_node]: Logger activated - ready to process messages
+[22.273s] [INFO] [1795886471.648031756] [logger_node]: Logger lifecycle node initialized, configured, and activated
+[22.273s] [INFO] [1795886471.648456815] [logger_node]: Logger started
+[22.273s] __________________________ TestLogger.test_now_method __________________________
+[22.273s] ---------------------------- Captured stderr setup -----------------------------
+[22.273s] [INFO] [1795886471.665237154] [logger_node]: Configuring logger...
+[22.273s] [INFO] [1795886471.668435485] [logger_node]: Lifecycle publishers created
+[22.273s] [INFO] [1795886471.671133646] [logger_node]: Subscribers created
+[22.273s] [INFO] [1795886471.671575837] [logger_node]: Logger configured successfully
+[22.274s] [INFO] [1795886471.672051211] [logger_node]: Activating logger...
+[22.274s] [INFO] [1795886471.672498970] [logger_node]: Logger activated - ready to process messages
+[22.274s] [INFO] [1795886471.672819718] [logger_node]: Logger lifecycle node initialized, configured, and activated
+[22.274s] [INFO] [1795886471.673104767] [logger_node]: Logger started
+[22.274s] ________________________ TestLogger.test_receive_status ________________________
+[22.274s] ----------------------------- Captured stderr call -----------------------------
+[22.274s] [INFO] [1795886471.711360292] [logger_node]: Configuring logger...
+[22.274s] [INFO] [1795886471.713663421] [logger_node]: Lifecycle publishers created
+[22.274s] [INFO] [1795886471.716314900] [logger_node]: Subscribers created
+[22.274s] [INFO] [1795886471.716624467] [logger_node]: Logger configured successfully
+[22.274s] [INFO] [1795886471.716905720] [logger_node]: Activating logger...
+[22.274s] [INFO] [1795886471.717136757] [logger_node]: Logger activated - ready to process messages
+[22.274s] [INFO] [1795886471.717364178] [logger_node]: Logger lifecycle node initialized, configured, and activated
+[22.274s] [INFO] [1795886474.438286054] [test_status_node]: Received persist message: test_status
+[22.274s] [INFO] [1795886477.281555399] [test_status_node]: Received persist message: test_status
+[22.274s] [INFO] [1795886477.499786832] [test_status_node]: Received persist message: test_status
+[22.274s] [INFO] [1795886477.687290337] [test_status_node]: Received persist message: test_status
+[22.274s] [INFO] [1795886477.877375252] [test_status_node]: Received persist message: test_status
+[22.274s] ________________________ TestLogger.test_receive_event _________________________
+[22.274s] ----------------------------- Captured stderr call -----------------------------
+[22.274s] [INFO] [1795886478.092781517] [logger_node]: Configuring logger...
+[22.274s] [INFO] [1795886478.094723599] [logger_node]: Lifecycle publishers created
+[22.274s] [INFO] [1795886478.096220109] [logger_node]: Subscribers created
+[22.274s] [INFO] [1795886478.096449054] [logger_node]: Logger configured successfully
+[22.274s] [INFO] [1795886478.096701443] [logger_node]: Activating logger...
+[22.275s] [INFO] [1795886478.097025284] [logger_node]: Logger activated - ready to process messages
+[22.275s] [INFO] [1795886478.097324374] [logger_node]: Logger lifecycle node initialized, configured, and activated
+[22.275s] [INFO] [1795886480.108037281] [test_event_node]: Received persist message: test_event
+[22.275s] [INFO] [1795886480.328640394] [test_event_node]: Received persist message: test_event
+[22.275s] [INFO] [1795886480.517885771] [test_event_node]: Received persist message: test_event
+[22.275s] [INFO] [1795886480.721743104] [test_event_node]: Received persist message: test_event
+[22.275s] [INFO] [1795886480.928902772] [test_event_node]: Received persist message: test_event
+[22.275s] ________________________ TestLogger.test_receive_energy ________________________
+[22.275s] ----------------------------- Captured stderr call -----------------------------
+[22.275s] [INFO] [1795886481.119837521] [logger_node]: Configuring logger...
+[22.275s] [INFO] [1795886481.121223670] [logger_node]: Lifecycle publishers created
+[22.275s] [INFO] [1795886481.122714999] [logger_node]: Subscribers created
+[22.275s] [INFO] [1795886481.122944918] [logger_node]: Logger configured successfully
+[22.275s] [INFO] [1795886481.123182853] [logger_node]: Activating logger...
+[22.275s] [INFO] [1795886481.123474977] [logger_node]: Logger activated - ready to process messages
+[22.275s] [INFO] [1795886481.123735797] [logger_node]: Logger lifecycle node initialized, configured, and activated
+[22.275s] [INFO] [1795886483.134241784] [test_energy_node]: Received persist message: energy:50.0:cost:0.1
+[22.275s] [INFO] [1795886483.356392365] [test_energy_node]: Received persist message: energy:50.0:cost:0.1
+[22.275s] [INFO] [1795886483.554685360] [test_energy_node]: Received persist message: energy:50.0:cost:0.1
+[22.275s] [INFO] [1795886483.746006663] [test_energy_node]: Received persist message: energy:50.0:cost:0.1
+[22.275s] [INFO] [1795886484.026582004] [test_energy_node]: Received persist message: energy:50.0:cost:0.1
+[22.275s] ________________________ TestLogger.test_receive_adapt _________________________
+[22.275s] ----------------------------- Captured stderr call -----------------------------
+[22.275s] [INFO] [1795886484.144215508] [logger_node]: Configuring logger...
+[22.275s] [INFO] [1795886484.145387852] [logger_node]: Lifecycle publishers created
+[22.275s] [INFO] [1795886484.146812703] [logger_node]: Subscribers created
+[22.275s] [INFO] [1795886484.147033434] [logger_node]: Logger configured successfully
+[22.275s] [INFO] [1795886484.147248573] [logger_node]: Activating logger...
+[22.275s] [INFO] [1795886484.147502631] [logger_node]: Logger activated - ready to process messages
+[22.275s] [INFO] [1795886484.147746058] [logger_node]: Logger lifecycle node initialized, configured, and activated
+[22.275s] [INFO] [1795886486.188571996] [test_adapt_node]: Received persist message: test_action
+[22.275s] [INFO] [1795886486.375868148] [test_adapt_node]: Received persist message: test_action
+[22.275s] [INFO] [1795886486.569113763] [test_adapt_node]: Received persist message: test_action
+[22.276s] [INFO] [1795886486.776331724] [test_adapt_node]: Received persist message: test_action
+[22.276s] [INFO] [1795886486.954143326] [test_adapt_node]: Received persist message: test_action
+[22.276s] _____________________ TestLogger.test_receive_uncertainty ______________________
+[22.276s] ----------------------------- Captured stderr call -----------------------------
+[22.276s] [INFO] [1795886487.173183771] [logger_node]: Configuring logger...
+[22.276s] [INFO] [1795886487.174707319] [logger_node]: Lifecycle publishers created
+[22.276s] [INFO] [1795886487.176314018] [logger_node]: Subscribers created
+[22.276s] [INFO] [1795886487.176559807] [logger_node]: Logger configured successfully
+[22.276s] [INFO] [1795886487.176850664] [logger_node]: Activating logger...
+[22.276s] [INFO] [1795886487.177138482] [logger_node]: Logger activated - ready to process messages
+[22.276s] [INFO] [1795886487.177379600] [logger_node]: Logger lifecycle node initialized, configured, and activated
+[22.276s] [INFO] [1795886489.192385736] [test_uncertainty_node]: Received persist message: test_uncertainty
+[22.276s] [INFO] [1795886489.389970053] [test_uncertainty_node]: Received persist message: test_uncertainty
+[22.276s] [INFO] [1795886489.619648636] [test_uncertainty_node]: Received persist message: test_uncertainty
+[22.276s] [INFO] [1795886489.784288947] [test_uncertainty_node]: Received persist message: test_uncertainty
+[22.276s] [INFO] [1795886489.995016997] [test_uncertainty_node]: Received persist message: test_uncertainty
+[22.276s] ______________ TestLogger.test_receive_with_different_timestamps _______________
+[22.276s] ----------------------------- Captured stderr call -----------------------------
+[22.277s] [INFO] [1795886490.202174270] [logger_node]: Configuring logger...
+[22.277s] [INFO] [1795886490.203551898] [logger_node]: Lifecycle publishers created
+[22.277s] [INFO] [1795886490.205863115] [logger_node]: Subscribers created
+[22.277s] [INFO] [1795886490.206273467] [logger_node]: Logger configured successfully
+[22.277s] [INFO] [1795886490.206661799] [logger_node]: Activating logger...
+[22.277s] [INFO] [1795886490.207022372] [logger_node]: Logger activated - ready to process messages
+[22.277s] [INFO] [1795886490.207287124] [logger_node]: Logger lifecycle node initialized, configured, and activated
+[22.277s] ____________________ TestSystemMonitor.test_initialization _____________________
+[22.277s] ---------------------------- Captured stderr setup -----------------------------
+[22.277s] [INFO] [1795886490.233026569] [node_monitor]: Starting Combined System Monitor
+[22.277s] [INFO] [1795886490.236824811] [node_monitor]: Subscribed to energy topic: collect_energy_status/thermometer
+[22.277s] [INFO] [1795886490.239927903] [node_monitor]: Subscribed to energy topic: collect_energy_status/oximeter
+[22.277s] [INFO] [1795886490.241478931] [node_monitor]: Subscribed to energy topic: collect_energy_status/glucosemeter
+[22.277s] [INFO] [1795886490.242061816] [node_monitor]: Subscribed to energy topic: collect_energy_status/abps
+[22.277s] [INFO] [1795886490.242584314] [node_monitor]: Subscribed to energy topic: collect_energy_status/ecg
+[22.277s] [INFO] [1795886490.243153470] [node_monitor]: Subscribed to energy topic: collect_energy_status/abpd
+[22.277s] [INFO] [1795886490.243690332] [node_monitor]: Subscribed to energy topic: collect_energy_status/central_hub
+[22.277s] [INFO] [1795886490.244075075] [node_monitor]: Monitoring 7 nodes: ['thermometer_node', 'oximeter_node', 'glucosemeter_node', 'abps_node', 'ecg_node', 'abpd_node', 'central_hub_node']
+[22.277s] [INFO] [1795886490.244396518] [node_monitor]: System monitor initialized and ready
+[22.277s] [INFO] [1795886490.244804056] [node_monitor]: SystemMonitor started for testing
+[22.277s] _________________ TestParamAdapter.test_component_registration _________________
+[22.277s] ----------------------------- Captured stderr call -----------------------------
+[22.278s] [INFO] [1795886490.423538127] [param_adapter]: Starting ParamAdapter
+[22.278s] [INFO] [1795886490.425661923] [param_adapter]: ParamAdapter initialized and ready to register components
+[22.278s] [INFO] [1795886490.427915493] [param_adapter]: Component registered: test_component
+[22.278s] [INFO] [1795886490.528713384] [param_adapter]: Component deregistered: test_component
+[22.278s] ____________ TestParamAdapter.test_error_handling_in_module_connect ____________
+[22.278s] ----------------------------- Captured stderr call -----------------------------
+[22.278s] [INFO] [1795886495.690310053] [param_adapter]: Starting ParamAdapter
+[22.278s] [INFO] [1795886495.693950521] [param_adapter]: ParamAdapter initialized and ready to register components
+[22.278s] - generated xml file: /home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/packages/20261128T172109Z-7c9c102f/native/colcon-results/system_monitor/pytest.xml -
+[22.278s] =========================== short test summary info ============================
+[22.278s] PASSED test/test_logger.py::TestLogger::test_initialization
+[22.278s] PASSED test/test_logger.py::TestLogger::test_now_method
+[22.278s] PASSED test/test_logger.py::TestLogger::test_receive_status
+[22.278s] PASSED test/test_logger.py::TestLogger::test_receive_event
+[22.278s] PASSED test/test_logger.py::TestLogger::test_receive_energy
+[22.278s] PASSED test/test_logger.py::TestLogger::test_receive_adapt
+[22.278s] PASSED test/test_logger.py::TestLogger::test_receive_uncertainty
+[22.278s] PASSED test/test_logger.py::TestLogger::test_main_function
+[22.278s] PASSED test/test_logger.py::TestLogger::test_receive_with_different_timestamps
+[22.278s] PASSED test/test_node_monitor.py::TestSystemMonitor::test_initialization
+[22.278s] PASSED test/test_node_monitor.py::TestSystemMonitor::test_main_function
+[22.278s] PASSED test/test_param_adapter.py::TestParamAdapter::test_component_registration
+[22.278s] PASSED test/test_param_adapter.py::TestParamAdapter::test_error_handling_in_module_connect
+[22.278s] PASSED test/test_param_adapter.py::TestParamAdapter::test_main_function
+[22.278s] SKIPPED [1] test/test_copyright.py:20: No copyright header has been placed in the generated source file.
+[22.278s] XFAIL test/test_param_adapter.py::TestParamAdapter::test_initialization - Known gap (documented, not fixed): ParamAdapter's docstring lists 'debug (bool): Whether debug logging is enabled' as an attribute, but __init__ never sets self.debug, and nothing in the class reads it either (grep confirms zero references) - the feature was documented but never implemented.
+[22.278s] XFAIL test/test_param_adapter.py::TestParamAdapter::test_check_components - Known gap (documented, not fixed): check_components() always logs through self.get_logger().debug(...), and never reads self.debug anywhere (see test_initialization) - there is no code path that would log at .info() level for this test's mock to capture, so logged_info stays empty regardless of the adapter.debug flag this test sets.
+[22.278s] FAILED test/test_node_monitor.py::TestSystemMonitor::test_status_forwarding
+[22.278s] FAILED test/test_node_monitor.py::TestSystemMonitor::test_event_forwarding - ...
+[22.279s] FAILED test/test_node_monitor.py::TestSystemMonitor::test_energy_forwarding
+[22.279s] FAILED test/test_node_monitor.py::TestSystemMonitor::test_node_state_tracking
+[22.279s] FAILED test/test_node_monitor.py::TestSystemMonitor::test_status_publishing
+[22.279s] FAILED test/test_node_monitor.py::TestSystemMonitor::test_heartbeat_checking
+[22.279s] FAILED test/test_param_adapter.py::TestParamAdapter::test_command_routing - A...
+[22.279s] ============= 7 failed, 14 passed, 1 skipped, 2 xfailed in 24.37s ==============
+[22.514s] Invoked command in '/home/gabri/projetos/bdd/bsn2/system_monitor' returned '1': AMENT_PREFIX_PATH=/home/gabri/projetos/bdd/bsn2/install/system_monitor:/home/gabri/projetos/bdd/bsn2/install/sensor:/home/gabri/projetos/bdd/bsn2/install/central_hub:/home/gabri/projetos/bdd/bsn2/install/shared_components:/home/gabri/projetos/bdd/bsn2/install/patient:/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces:/home/gabri/projetos/bdd/bsn2/install/bsn_bdd:/home/gabri/projetos/bdd/bsn2/install/adaptation:/opt/ros/jazzy PYTEST_ADDOPTS=--tb=short --junit-xml=/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/packages/20261128T172109Z-7c9c102f/native/colcon-results/system_monitor/pytest.xml --junit-prefix=system_monitor -o cache_dir=/home/gabri/projetos/bdd/bsn2/build/system_monitor/.pytest_cache -rA -o junit_logging=all --no-cov PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=/home/gabri/projetos/bdd/bsn2/build/system_monitor:/home/gabri/projetos/bdd/bsn2/install/system_monitor/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/tools/behavioral_validation/coverage_bootstrap:/home/gabri/projetos/bdd/bsn2/build/sensor:/home/gabri/projetos/bdd/bsn2/install/sensor/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/build/central_hub:/home/gabri/projetos/bdd/bsn2/install/central_hub/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/build/shared_components:/home/gabri/projetos/bdd/bsn2/install/shared_components/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/build/patient:/home/gabri/projetos/bdd/bsn2/install/patient/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/build/bsn_bdd:/home/gabri/projetos/bdd/bsn2/install/bsn_bdd/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/build/adaptation:/home/gabri/projetos/bdd/bsn2/install/adaptation/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/python3 -m pytest

@@ -1,0 +1,69 @@
+[
+  {
+    "argv": [
+      "/usr/bin/python3",
+      "-m",
+      "pytest",
+      "--collect-only",
+      "-q",
+      "steps"
+    ],
+    "cwd": "/home/gabri/projetos/bdd/bsn2/features",
+    "log": "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/ros2/revised/20261128T172108Z-e6a0cd35/native/collect.log",
+    "started_at": "2026-11-28T17:21:08.910367+00:00",
+    "timeout_s": 60,
+    "returncode": 0,
+    "ended_at": "2026-11-28T17:21:09.525295+00:00",
+    "duration_s": 0.6149122569986503
+  },
+  {
+    "argv": [
+      "/usr/bin/python3",
+      "-c",
+      "import socket; s=socket.socket(socket.AF_INET,socket.SOCK_DGRAM); s.bind(('127.0.0.1',0)); print(s.getsockname())"
+    ],
+    "cwd": "/home/gabri/projetos/bdd/bsn2",
+    "log": "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/ros2/revised/20261128T172108Z-e6a0cd35/native/dds-preflight.log",
+    "started_at": "2026-11-28T17:21:09.525930+00:00",
+    "timeout_s": 60,
+    "returncode": 0,
+    "ended_at": "2026-11-28T17:21:09.558084+00:00",
+    "duration_s": 0.03212471600272693
+  },
+  {
+    "argv": [
+      "ros2",
+      "node",
+      "list",
+      "--no-daemon",
+      "--spin-time",
+      "1",
+      "--all"
+    ],
+    "cwd": "/home/gabri/projetos/bdd/bsn2",
+    "log": "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/ros2/revised/20261128T172108Z-e6a0cd35/native/BDD05/initial-graph.log",
+    "started_at": "2026-11-28T17:21:09.559138+00:00",
+    "timeout_s": 10,
+    "returncode": 0,
+    "ended_at": "2026-11-28T17:21:11.125932+00:00",
+    "duration_s": 1.5667309679993195
+  },
+  {
+    "argv": [
+      "ros2",
+      "node",
+      "list",
+      "--no-daemon",
+      "--spin-time",
+      "1",
+      "--all"
+    ],
+    "cwd": "/home/gabri/projetos/bdd/bsn2",
+    "log": "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/ros2/revised/20261128T172108Z-e6a0cd35/native/BDD09/initial-graph.log",
+    "started_at": "2026-11-28T17:21:11.127180+00:00",
+    "timeout_s": 10,
+    "returncode": 0,
+    "ended_at": "2026-11-28T17:21:12.697895+00:00",
+    "duration_s": 1.5707001369955833
+  }
+]

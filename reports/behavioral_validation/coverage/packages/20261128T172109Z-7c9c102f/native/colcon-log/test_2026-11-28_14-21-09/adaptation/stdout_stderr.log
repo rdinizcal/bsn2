@@ -1,0 +1,338 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-7.4.4, pluggy-1.4.0
+cachedir: /home/gabri/projetos/bdd/bsn2/build/adaptation/.pytest_cache
+rootdir: /home/gabri/projetos/bdd/bsn2/adaptation
+configfile: pytest.ini
+testpaths: test
+plugins: ament-lint-0.17.5, launch-testing-3.4.12, ament-pep257-0.17.5, launch-testing-ros-0.26.13, ament-copyright-0.17.5, ament-xmllint-0.17.5, ament-flake8-0.17.5, cov-4.1.0, colcon-core-0.21.3, bdd-5.0.0
+collected 134 items
+
+test/test_base_engine.py ............                                    [  8%]
+test/test_copyright.py s                                                 [  9%]
+test/test_data_access.py ...............                                 [ 20%]
+test/test_enactor.py .................F.....                             [ 38%]
+test/test_formula.py ............................                        [ 58%]
+test/test_goalmodel.py .................................                 [ 83%]
+=============================== warnings summary ===============================
+test/test_formula.py: 254 warnings
+  Warning: ast.Num is deprecated and will be removed in Python 3.14; use ast.Constant instead
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+test/test_reli_engine.py ......................                          [100%]
+
+=================================== FAILURES ===================================
+__________________ TestEnactor.test_publish_exception_format ___________________
+test/test_enactor.py:391: in test_publish_exception_format
+    assert published_msg.content == f"{component}={value}"
+E   AssertionError: assert 'Component /g... 1 exceptions' == '/g3t1_1=1'
+E     - /g3t1_1=1
+E     + Component /g3t1_1 has 1 exceptions
+----------------------------- Captured stderr call -----------------------------
+[WARN] [1795886477.547238694] [enactor]: Published exception for /g3t1_1: 1
+==================================== PASSES ====================================
+__________________ TestBaseEngine.test_engine_initialization ___________________
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886472.074157726] [test_engine_node]: Engine test_engine_node initialized
+[INFO] [1795886472.078325714] [test_engine_node]: Created subscriptions for testing
+_____________ TestBaseEngine.test_fetch_formula_with_mock_service ______________
+----------------------------- Captured stderr call -----------------------------
+[ERROR] [1795886473.093649299] [test_engine_node]: Tried to fetch formula string, but Data Access is not responding.
+__________________ TestBaseEngine.test_setup_formula_success ___________________
+----------------------------- Captured stderr call -----------------------------
+[INFO] [1795886473.097597071] [test_engine_node]: Formula setup complete with 2 terms
+[INFO] [1795886473.097861977] [test_engine_node]: Initial QoS: 0.8
+______________ TestBaseEngine.test_receive_exception_valid_input _______________
+----------------------------- Captured stderr call -----------------------------
+[INFO] [1795886473.099996350] [test_engine_node]: Updated priority: T_G3_T1_1 = 60
+___________ TestBaseEngine.test_receive_exception_g4t1_special_case ____________
+----------------------------- Captured stderr call -----------------------------
+[INFO] [1795886473.101139280] [test_engine_node]: Updated priority: T_G4_T1 = 35
+__________________ TestBaseEngine.test_body_method_structure ___________________
+----------------------------- Captured stderr call -----------------------------
+[INFO] [1795886473.104341110] [test_engine_node]: Starting engine body loop...
+_________________ TestBaseEngine.test_integrated_engine_cycle __________________
+----------------------------- Captured stderr call -----------------------------
+[INFO] [1795886473.106234771] [test_engine_node]: Formula setup complete with 2 terms
+[INFO] [1795886473.106486962] [test_engine_node]: Initial QoS: 0.8
+______________________ TestBaseEngine.test_error_handling ______________________
+----------------------------- Captured stderr call -----------------------------
+[ERROR] [1795886473.107651624] [test_engine_node]: Error calculating QoS: 'NoneType' object has no attribute 'set_term_value_map_dict'
+[ERROR] [1795886473.108141660] [test_engine_node]: Error setting up formula: Invalid formula 
+Formula: invalid_formula
+________________ TestBaseEngine.test_component_name_conversion _________________
+----------------------------- Captured stderr call -----------------------------
+[INFO] [1795886473.109280352] [test_engine_node]: Updated priority: T_G3_T1_1 = 60
+[INFO] [1795886473.109556087] [test_engine_node]: Updated priority: T_G3_T1_2 = 60
+[INFO] [1795886473.109798593] [test_engine_node]: Updated priority: T_G4_T1 = 60
+________________ TestDataAccess.test_data_access_initialization ________________
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886473.130807247] [data_access]: Starting DataAccess component
+[INFO] [1795886473.132047769] [data_access]: Initializing component in status and events: g3t1_5
+[INFO] [1795886473.132369825] [data_access]: Initializing component in status and events: g3t1_1
+[INFO] [1795886473.132635326] [data_access]: Initializing component in status and events: g3t1_4
+[INFO] [1795886473.132883225] [data_access]: Initializing component in status and events: g4t1
+[INFO] [1795886473.133116795] [data_access]: Initializing component in status and events: g3t1_6
+[INFO] [1795886473.133368518] [data_access]: Initializing component in status and events: g3t1_2
+[INFO] [1795886473.133597174] [data_access]: Initializing component in status and events: g3t1_3
+[INFO] [1795886473.137460591] [data_access]: Loaded and parsed reliability formula: ((CTX_G3_T1_1*F_G3_T1_1*R_G3_T1_1*CTX_G3_T1_2*F_G3_T1_2*R_G3_T1_2*CTX_G3_T1_3*F_G3_T1_3*R_G3_T1_3*CTX_G3_T1_4*F_G3_T1_4*R_G3_T1_4*CTX_G3_T1_5*F_G3_T1_5*R_G3_T1_5*CTX_G3_T1_6*F_G3_T1_6*R_G3_T1_6)*CTX_G4_T1*F_G4_T1*R_G4_T1)
+[INFO] [1795886473.137928787] [data_access]: Loaded cost formula
+[INFO] [1795886473.138478733] [data_access]: Loaded goal model
+[INFO] [1795886473.138791925] [data_access]: DataAccess initialized successfully
+___________________ TestEnactor.test_enactor_initialization ____________________
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886477.513460928] [enactor]: Starting BSN Enactor
+[INFO] [1795886477.517363480] [enactor]: Enactor initialized with freq=1.0
+[INFO] [1795886477.518971369] [enactor]: Controller initialized with kp=0.5
+__________________ TestEnactor.test_abstract_methods_enforced __________________
+----------------------------- Captured stderr call -----------------------------
+[WARN] [1795886477.523627554] [rcl.logging_rosout]: Publisher already registered for node name: 'enactor'. If this is due to multiple nodes with the same name then all logs for the logger named 'enactor' will go out over the existing publisher. As soon as any node with that name is destructed it will unregister the publisher, preventing any further logs for that name from being published on the rosout topic.
+[INFO] [1795886477.526090115] [enactor]: Starting BSN Enactor
+[INFO] [1795886477.529724207] [enactor]: Enactor initialized with freq=1.0
+______________ TestEnactor.test_receive_event_activate_component _______________
+----------------------------- Captured stderr call -----------------------------
+[INFO] [1795886477.531549762] [enactor]: Component /g3t1_1 activated with freq=2.5
+_____________ TestEnactor.test_receive_event_deactivate_component ______________
+----------------------------- Captured stderr call -----------------------------
+[INFO] [1795886477.532735993] [enactor]: Component /g3t1_1 deactivated
+________________ TestEnactor.test_receive_strategy_reliability _________________
+----------------------------- Captured stderr call -----------------------------
+[INFO] [1795886477.533923161] [enactor]: Received strategy: /g3t1_1:0.85;/g3t1_2:0.92
+____________________ TestEnactor.test_receive_strategy_cost ____________________
+----------------------------- Captured stderr call -----------------------------
+[INFO] [1795886477.534933864] [enactor]: Received strategy: /g3t1_1:15.5;/g3t1_2:22.3
+_______________ TestEnactor.test_exception_management_threshold ________________
+----------------------------- Captured stderr call -----------------------------
+[INFO] [1795886477.543868885] [enactor]: Sent adaptation to /g3t1_1: freq=2.00
+_______________ TestEnactor.test_send_adaptation_command_format ________________
+----------------------------- Captured stderr call -----------------------------
+[INFO] [1795886477.546095611] [enactor]: Sent adaptation to /g3t1_1: freq=2.50
+______________________ TestEnactor.test_tear_down_cleanup ______________________
+----------------------------- Captured stderr call -----------------------------
+[INFO] [1795886477.558380848] [enactor]: Tearing down controller
+_________________ TestEnactor.test_invocations_deque_behavior __________________
+----------------------------- Captured stderr call -----------------------------
+[INFO] [1795886477.559545825] [enactor]: Component /g3t1_1 deactivated
+[INFO] [1795886477.559811641] [enactor]: Component /g3t1_1 activated with freq=1.0
+________________ TestEnactor.test_complete_workflow_integration ________________
+----------------------------- Captured stderr call -----------------------------
+[INFO] [1795886477.560867791] [enactor]: Received strategy: /g3t1_1:0.85
+[INFO] [1795886477.561404337] [enactor]: Component /g3t1_1 deactivated
+___________________ TestEnactor.test_error_handling_graceful ___________________
+----------------------------- Captured stderr call -----------------------------
+[INFO] [1795886477.562491947] [enactor]: Received strategy: invalid:format
+_________________ TestEnactor.test_g4t1_special_case_handling __________________
+----------------------------- Captured stderr call -----------------------------
+[INFO] [1795886477.564129557] [enactor]: Component /g4t1 activated with freq=1.0
+____________ TestReliabilityEngine.test_initialization_matches_bsn1 ____________
+---------------------------- Captured stderr setup -----------------------------
+[INFO] [1795886477.637419777] [reliability_engine]: Engine reliability_engine initialized
+[INFO] [1795886477.638779074] [reliability_engine]: ReliabilityEngine initialized
+_______ TestReliabilityEngine.test_request_reliability_data_matches_bsn1 _______
+----------------------------- Captured stderr call -----------------------------
+[DEBUG] [1795886478.646477695] [reliability_engine]: Updated R_G3_T1_1 = 0.67
+[DEBUG] [1795886478.646796360] [reliability_engine]: Updated R_G3_T1_2 = 0.85
+_____ TestReliabilityEngine.test_process_reliability_response_matches_bsn1 _____
+----------------------------- Captured stderr call -----------------------------
+[DEBUG] [1795886478.647904078] [reliability_engine]: Updated R_G3_T1_1 = 0.67
+[DEBUG] [1795886478.648198785] [reliability_engine]: Updated R_G3_T1_2 = 0.85
+______ TestReliabilityEngine.test_process_reliability_response_malformed _______
+----------------------------- Captured stderr call -----------------------------
+[WARN] [1795886478.650108361] [reliability_engine]: Invalid reliability value: :
+[WARN] [1795886478.650483411] [reliability_engine]: Invalid reliability value: 
+[WARN] [1795886478.650783014] [reliability_engine]: Invalid reliability value: format
+[WARN] [1795886478.651093284] [reliability_engine]: Invalid reliability value: invalid_number
+_________ TestReliabilityEngine.test_request_context_data_matches_bsn1 _________
+----------------------------- Captured stderr call -----------------------------
+[DEBUG] [1795886478.652544150] [reliability_engine]: Updated context CTX_G3_T1_1 for event: activate
+[DEBUG] [1795886478.652810498] [reliability_engine]: Updated context CTX_G3_T1_2 for event: deactivate
+_______ TestReliabilityEngine.test_process_context_response_matches_bsn1 _______
+----------------------------- Captured stderr call -----------------------------
+[DEBUG] [1795886478.654152833] [reliability_engine]: Updated context CTX_G3_T1_1 for event: activate
+[DEBUG] [1795886478.654459578] [reliability_engine]: Updated context CTX_G3_T1_2 for event: deactivate
+____ TestReliabilityEngine.test_process_context_response_g4t1_special_case _____
+----------------------------- Captured stderr call -----------------------------
+[DEBUG] [1795886478.656511240] [reliability_engine]: Updated context CTX_G4_T1 for event: activate
+[DEBUG] [1795886478.657017282] [reliability_engine]: Updated context CTX_G4_T1 for event: deactivate
+________ TestReliabilityEngine.test_monitor_reset_strategy_matches_bsn1 ________
+----------------------------- Captured stderr call -----------------------------
+[DEBUG] [1795886478.659776204] [reliability_engine]: Monitor phase started
+_______________ TestReliabilityEngine.test_analyze_matches_bsn1 ________________
+----------------------------- Captured stderr call -----------------------------
+[DEBUG] [1795886478.661546809] [reliability_engine]: Analyze phase started
+[DEBUG] [1795886478.661822598] [reliability_engine]: Current reliability: 0.89, setpoint: 0.9, error: 0.010000000000000009
+[DEBUG] [1795886478.662280650] [reliability_engine]: Analyze phase started
+[DEBUG] [1795886478.662532038] [reliability_engine]: Current reliability: 0.8, setpoint: 0.9, error: 0.09999999999999998
+[INFO] [1795886478.662818323] [reliability_engine]: Reliability error detected: 0.1000 - Planning adaptation
+_____ TestReliabilityEngine.test_analyze_actuation_frequency_matches_bsn1 ______
+----------------------------- Captured stderr call -----------------------------
+[DEBUG] [1795886478.664154978] [reliability_engine]: Analyze phase started
+[DEBUG] [1795886478.664424320] [reliability_engine]: Current reliability: 0.7, setpoint: 0.9, error: 0.20000000000000007
+[DEBUG] [1795886478.664975095] [reliability_engine]: Analyze phase started
+[DEBUG] [1795886478.665442688] [reliability_engine]: Current reliability: 0.7, setpoint: 0.9, error: 0.20000000000000007
+[INFO] [1795886478.665871001] [reliability_engine]: Reliability error detected: 0.2000 - Planning adaptation
+_______ TestReliabilityEngine.test_plan_component_filtering_matches_bsn1 _______
+----------------------------- Captured stderr call -----------------------------
+[DEBUG] [1795886478.668382173] [reliability_engine]: Plan phase started
+[DEBUG] [1795886478.668937493] [reliability_engine]: Planning: setpoint=0.9, r_curr=0.85, error=0.050000000000000044
+[INFO] [1795886478.669647736] [reliability_engine]: Did not converge :(
+________ TestReliabilityEngine.test_plan_priority_ordering_matches_bsn1 ________
+----------------------------- Captured stderr call -----------------------------
+[DEBUG] [1795886478.671885689] [reliability_engine]: Plan phase started
+[DEBUG] [1795886478.672378710] [reliability_engine]: Planning: setpoint=0.9, r_curr=0.9, error=0.0
+[INFO] [1795886478.673275833] [reliability_engine]: Found solution with reliability: 0.9000
+_______ TestReliabilityEngine.test_execute_strategy_format_matches_bsn1 ________
+----------------------------- Captured stderr call -----------------------------
+[DEBUG] [1795886478.675107158] [reliability_engine]: Execute phase started
+[INFO] [1795886478.675765652] [reliability_engine]: Published strategy: /g3t1_1:0.850000,/g3t1_2:0.900000,/g4t1:0.750000
+__ TestReliabilityEngine.test_execute_component_name_conversion_matches_bsn1 ___
+----------------------------- Captured stderr call -----------------------------
+[DEBUG] [1795886478.677437203] [reliability_engine]: Execute phase started
+[INFO] [1795886478.678055967] [reliability_engine]: Published strategy: /g3t1_1:0.850000,/g3t1_2:0.900000,/g4t1:0.750000,/g5t2_3:0.800000
+___________________ TestReliabilityEngine.test_send_strategy ___________________
+----------------------------- Captured stderr call -----------------------------
+[DEBUG] [1795886478.679868357] [reliability_engine]: Execute phase started
+[INFO] [1795886478.680344488] [reliability_engine]: Published strategy: /g3t1_1:0.850000,/g3t1_2:0.900000
+__________ TestReliabilityEngine.test_boundary_conditions_match_bsn1 ___________
+----------------------------- Captured stderr call -----------------------------
+[ERROR] [1795886478.681992621] [reliability_engine]: Error calculating QoS: 'NoneType' object has no attribute 'set_term_value_map_dict'
+____________ TestReliabilityEngine.test_error_recovery_matches_bsn1 ____________
+----------------------------- Captured stderr call -----------------------------
+[WARN] [1795886478.683357301] [reliability_engine]: DataAccess service not available for reliability data
+[WARN] [1795886478.683727472] [reliability_engine]: DataAccess service not available for context data
+- generated xml file: /home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/packages/20261128T172109Z-7c9c102f/native/colcon-results/adaptation/pytest.xml -
+=========================== short test summary info ============================
+PASSED test/test_base_engine.py::TestBaseEngine::test_engine_initialization
+PASSED test/test_base_engine.py::TestBaseEngine::test_fetch_formula_with_mock_service
+PASSED test/test_base_engine.py::TestBaseEngine::test_setup_formula_success
+PASSED test/test_base_engine.py::TestBaseEngine::test_calculate_qos_success
+PASSED test/test_base_engine.py::TestBaseEngine::test_receive_exception_valid_input
+PASSED test/test_base_engine.py::TestBaseEngine::test_receive_exception_g4t1_special_case
+PASSED test/test_base_engine.py::TestBaseEngine::test_send_adaptation_parameter
+PASSED test/test_base_engine.py::TestBaseEngine::test_abstract_methods_implemented
+PASSED test/test_base_engine.py::TestBaseEngine::test_body_method_structure
+PASSED test/test_base_engine.py::TestBaseEngine::test_integrated_engine_cycle
+PASSED test/test_base_engine.py::TestBaseEngine::test_error_handling
+PASSED test/test_base_engine.py::TestBaseEngine::test_component_name_conversion
+PASSED test/test_data_access.py::TestDataAccess::test_data_access_initialization
+PASSED test/test_data_access.py::TestDataAccess::test_goal_model_components_match_goalmodel_txt
+PASSED test/test_data_access.py::TestDataAccess::test_component_initialization_matches_engine_tests
+PASSED test/test_data_access.py::TestDataAccess::test_formula_structure_matches_engine_tests
+PASSED test/test_data_access.py::TestDataAccess::test_process_query_reliability_matches_engine_format
+PASSED test/test_data_access.py::TestDataAccess::test_process_query_context_matches_engine_format
+PASSED test/test_data_access.py::TestDataAccess::test_process_query_formula_matches_engine_expectations
+PASSED test/test_data_access.py::TestDataAccess::test_receive_persist_message_status_matches_engine_expectations
+PASSED test/test_data_access.py::TestDataAccess::test_receive_persist_message_event_matches_engine_expectations
+PASSED test/test_data_access.py::TestDataAccess::test_g4t1_special_case_matches_engine_tests
+PASSED test/test_data_access.py::TestDataAccess::test_complete_workflow_matches_engine_integration
+PASSED test/test_data_access.py::TestDataAccess::test_data_access_service_integration
+PASSED test/test_data_access.py::TestDataAccess::test_receive_persist_message_event_overwrite
+PASSED test/test_data_access.py::TestDataAccess::test_receive_persist_message_status_event_interaction
+PASSED test/test_data_access.py::TestDataAccess::test_receive_persist_message_g4t1_special_case
+PASSED test/test_enactor.py::TestEnactor::test_enactor_initialization
+PASSED test/test_enactor.py::TestEnactor::test_inheritance_structure
+PASSED test/test_enactor.py::TestEnactor::test_default_parameters
+PASSED test/test_enactor.py::TestEnactor::test_publishers_and_clients_exist
+PASSED test/test_enactor.py::TestEnactor::test_abstract_methods_enforced
+PASSED test/test_enactor.py::TestEnactor::test_receive_event_activate_component
+PASSED test/test_enactor.py::TestEnactor::test_receive_event_deactivate_component
+PASSED test/test_enactor.py::TestEnactor::test_receive_strategy_reliability
+PASSED test/test_enactor.py::TestEnactor::test_receive_strategy_cost
+PASSED test/test_enactor.py::TestEnactor::test_receive_status_data_access_query
+PASSED test/test_enactor.py::TestEnactor::test_process_status_response
+PASSED test/test_enactor.py::TestEnactor::test_apply_reli_strategy_basic
+PASSED test/test_enactor.py::TestEnactor::test_apply_cost_strategy_basic
+PASSED test/test_enactor.py::TestEnactor::test_stability_margin_behavior
+PASSED test/test_enactor.py::TestEnactor::test_exception_management_threshold
+PASSED test/test_enactor.py::TestEnactor::test_body_cycle_management
+PASSED test/test_enactor.py::TestEnactor::test_send_adaptation_command_format
+PASSED test/test_enactor.py::TestEnactor::test_tear_down_cleanup
+PASSED test/test_enactor.py::TestEnactor::test_invocations_deque_behavior
+PASSED test/test_enactor.py::TestEnactor::test_complete_workflow_integration
+PASSED test/test_enactor.py::TestEnactor::test_error_handling_graceful
+PASSED test/test_enactor.py::TestEnactor::test_g4t1_special_case_handling
+PASSED test/test_formula.py::TestFormula::test_simple_construct
+PASSED test/test_formula.py::TestFormula::test_construct_with_terms_and_values
+PASSED test/test_formula.py::TestFormula::test_invalid_formula_construction
+PASSED test/test_formula.py::TestFormula::test_set_and_get_terms_value_map
+PASSED test/test_formula.py::TestFormula::test_evaluate_one_term_formula
+PASSED test/test_formula.py::TestFormula::test_evaluate_two_term_formula
+PASSED test/test_formula.py::TestFormula::test_evaluate_nonexistent_term
+PASSED test/test_formula.py::TestFormula::test_get_terms
+PASSED test/test_formula.py::TestFormula::test_complex_formula
+PASSED test/test_formula.py::TestFormula::test_cost_formula
+PASSED test/test_formula.py::TestFormula::test_mathematical_functions
+PASSED test/test_formula.py::TestFormula::test_constants
+PASSED test/test_formula.py::TestFormulaParametrized::test_basic_operations[x+y-terms0-values0-3]
+PASSED test/test_formula.py::TestFormulaParametrized::test_basic_operations[x*y-terms1-values1-12]
+PASSED test/test_formula.py::TestFormulaParametrized::test_basic_operations[x-y-terms2-values2-7]
+PASSED test/test_formula.py::TestFormulaParametrized::test_basic_operations[x/y-terms3-values3-4]
+PASSED test/test_formula.py::TestFormulaParametrized::test_invalid_term_value_combinations[invalid_terms0-invalid_values0]
+PASSED test/test_formula.py::TestFormulaParametrized::test_invalid_term_value_combinations[invalid_terms1-invalid_values1]
+PASSED test/test_formula.py::TestFormulaParametrized::test_invalid_term_value_combinations[invalid_terms2-invalid_values2]
+PASSED test/test_formula.py::TestFormulaWithFixtures::test_formula_fixture
+PASSED test/test_formula.py::TestFormulaWithFixtures::test_modify_formula_values
+PASSED test/test_formula.py::TestFormulaErrorHandling::test_division_by_zero
+PASSED test/test_formula.py::TestFormulaErrorHandling::test_invalid_syntax
+PASSED test/test_formula.py::TestFormulaErrorHandling::test_undefined_variable
+PASSED test/test_formula.py::TestFormulaEdgeCases::test_empty_formula
+PASSED test/test_formula.py::TestFormulaEdgeCases::test_large_numbers
+PASSED test/test_formula.py::TestFormulaEdgeCases::test_very_small_numbers
+PASSED test/test_formula.py::TestFormulaEdgeCases::test_many_terms
+PASSED test/test_goalmodel.py::TestGoalModel::test_context_construction
+PASSED test/test_goalmodel.py::TestGoalModel::test_property_construction
+PASSED test/test_goalmodel.py::TestGoalModel::test_goal_construction
+PASSED test/test_goalmodel.py::TestGoalModel::test_task_construction
+PASSED test/test_goalmodel.py::TestGoalModel::test_leaf_task_construction
+PASSED test/test_goalmodel.py::TestGoalModel::test_goal_tree_construction
+PASSED test/test_goalmodel.py::TestGoalModel::test_task_cannot_contain_goals
+PASSED test/test_goalmodel.py::TestGoalModel::test_leaf_task_cannot_have_children
+PASSED test/test_goalmodel.py::TestGoalModel::test_goal_tree_single_root
+PASSED test/test_goalmodel.py::TestGoalModelWithFixtures::test_context_with_fixture
+PASSED test/test_goalmodel.py::TestGoalModelWithFixtures::test_property_with_fixture
+PASSED test/test_goalmodel.py::TestGoalModelWithFixtures::test_goal_hierarchy
+PASSED test/test_goalmodel.py::TestGoalModelWithFixtures::test_goal_tree_operations
+PASSED test/test_goalmodel.py::TestGoalModelParametrized::test_context_creation[CTX_1-First context-True]
+PASSED test/test_goalmodel.py::TestGoalModelParametrized::test_context_creation[CTX_2-Second context-False]
+PASSED test/test_goalmodel.py::TestGoalModelParametrized::test_context_creation[CTX_3-Third context-True]
+PASSED test/test_goalmodel.py::TestGoalModelParametrized::test_property_creation[COST_1-5.5]
+PASSED test/test_goalmodel.py::TestGoalModelParametrized::test_property_creation[RELIABILITY_1-0.95]
+PASSED test/test_goalmodel.py::TestGoalModelParametrized::test_property_creation[FREQUENCY_1-1.0]
+PASSED test/test_goalmodel.py::TestGoalModelParametrized::test_property_creation[COST_2-10.2]
+PASSED test/test_goalmodel.py::TestGoalModelParametrized::test_node_creation[Goal-G1-Goal 1]
+PASSED test/test_goalmodel.py::TestGoalModelParametrized::test_node_creation[Goal-G2-Goal 2]
+PASSED test/test_goalmodel.py::TestGoalModelParametrized::test_node_creation[Task-T1-Task 1]
+PASSED test/test_goalmodel.py::TestGoalModelParametrized::test_node_creation[Task-T2-Task 2]
+PASSED test/test_goalmodel.py::TestGoalModelEdgeCases::test_empty_context_construction
+PASSED test/test_goalmodel.py::TestGoalModelEdgeCases::test_empty_property_construction
+PASSED test/test_goalmodel.py::TestGoalModelEdgeCases::test_empty_goal_construction
+PASSED test/test_goalmodel.py::TestGoalModelEdgeCases::test_leaf_task_with_minimal_params
+PASSED test/test_goalmodel.py::TestGoalModelEdgeCases::test_goal_tree_get_nonexistent_node
+PASSED test/test_goalmodel.py::TestGoalModelEdgeCases::test_node_child_operations
+PASSED test/test_goalmodel.py::TestGoalModelCopyOperations::test_context_copy
+PASSED test/test_goalmodel.py::TestGoalModelCopyOperations::test_property_copy
+PASSED test/test_goalmodel.py::TestGoalModelCopyOperations::test_leaf_task_copy
+PASSED test/test_reli_engine.py::TestReliabilityEngine::test_initialization_matches_bsn1
+PASSED test/test_reli_engine.py::TestReliabilityEngine::test_get_prefix_matches_bsn1
+PASSED test/test_reli_engine.py::TestReliabilityEngine::test_initialize_strategy_matches_bsn1
+PASSED test/test_reli_engine.py::TestReliabilityEngine::test_initialize_priority_matches_bsn1
+PASSED test/test_reli_engine.py::TestReliabilityEngine::test_component_name_processing_matches_bsn1
+PASSED test/test_reli_engine.py::TestReliabilityEngine::test_request_reliability_data_matches_bsn1
+PASSED test/test_reli_engine.py::TestReliabilityEngine::test_process_reliability_response_matches_bsn1
+PASSED test/test_reli_engine.py::TestReliabilityEngine::test_process_reliability_response_empty
+PASSED test/test_reli_engine.py::TestReliabilityEngine::test_process_reliability_response_malformed
+PASSED test/test_reli_engine.py::TestReliabilityEngine::test_request_context_data_matches_bsn1
+PASSED test/test_reli_engine.py::TestReliabilityEngine::test_process_context_response_matches_bsn1
+PASSED test/test_reli_engine.py::TestReliabilityEngine::test_process_context_response_g4t1_special_case
+PASSED test/test_reli_engine.py::TestReliabilityEngine::test_monitor_reset_strategy_matches_bsn1
+PASSED test/test_reli_engine.py::TestReliabilityEngine::test_analyze_matches_bsn1
+PASSED test/test_reli_engine.py::TestReliabilityEngine::test_analyze_actuation_frequency_matches_bsn1
+PASSED test/test_reli_engine.py::TestReliabilityEngine::test_plan_component_filtering_matches_bsn1
+PASSED test/test_reli_engine.py::TestReliabilityEngine::test_plan_priority_ordering_matches_bsn1
+PASSED test/test_reli_engine.py::TestReliabilityEngine::test_execute_strategy_format_matches_bsn1
+PASSED test/test_reli_engine.py::TestReliabilityEngine::test_execute_component_name_conversion_matches_bsn1
+PASSED test/test_reli_engine.py::TestReliabilityEngine::test_send_strategy
+PASSED test/test_reli_engine.py::TestReliabilityEngine::test_boundary_conditions_match_bsn1
+PASSED test/test_reli_engine.py::TestReliabilityEngine::test_error_recovery_matches_bsn1
+SKIPPED [1] test/test_copyright.py:20: No copyright header has been placed in the generated source file.
+FAILED test/test_enactor.py::TestEnactor::test_publish_exception_format - Ass...
+============ 1 failed, 132 passed, 1 skipped, 254 warnings in 7.20s ============

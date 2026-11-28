@@ -1,0 +1,260 @@
+{
+  "kind": "derived from completed native artifacts",
+  "generated_at": "2026-11-28T17:59:08.243629+00:00",
+  "script_sha256": "5adc5c6430e7cf277d869d51f6708a92211cef09919b848ddbac8bf5755558c1",
+  "case_parser_sha256": "8212486a8b07f9d42cad67e8a4c861ea3ff2bee57bc67066f1e94dba651c0af2",
+  "runs": {
+    "original": {
+      "path": "reports/behavioral_validation/ros2/original/20261128T170319Z-c1ca1b43",
+      "id": "20261128T170319Z-c1ca1b43",
+      "manifest_sha256": "77a6f6f6344b8d9f8693cdb61fe46dc81e8ae1a7de86823292addfc3cacfdbc8"
+    },
+    "revised": {
+      "path": "reports/behavioral_validation/ros2/revised/20261128T171300Z-5378b050",
+      "id": "20261128T171300Z-5378b050",
+      "manifest_sha256": "b8d0cea93c336c93bb1bfb846415726327406666043eeea6d799a2d9a24e80ca"
+    },
+    "retry": {
+      "path": "reports/behavioral_validation/ros2/revised/20261128T172308Z-651859e2",
+      "id": "20261128T172308Z-651859e2",
+      "manifest_sha256": "267e7a3dd180518969e4d206b63dee52362bb2b3f4737d1a70dccefb50873c31"
+    },
+    "sample": {
+      "path": "reports/behavioral_validation/coverage/sample/20261128T172307Z-aa2da275",
+      "id": "20261128T172307Z-aa2da275",
+      "manifest_sha256": "904b25c2b9b66550d52f7c01a98af3dcb81cad3b14a859e26db8a58c3f408ec5"
+    },
+    "bdd": {
+      "path": "reports/behavioral_validation/coverage/bdd/20261128T172308Z-e6e705d3",
+      "id": "20261128T172308Z-e6e705d3",
+      "manifest_sha256": "7f9ce9ee0bfd6af808c6cdda159f83cee921859ca1e2bcfdb97ca70979d69fb0"
+    },
+    "packages": {
+      "path": "reports/behavioral_validation/coverage/packages/20261128T172109Z-7c9c102f",
+      "id": "20261128T172109Z-7c9c102f",
+      "manifest_sha256": "03e3459149a3e9e6732e90b3d2e483d7b307dc145d6213270b6bace0fe0a1b9b"
+    },
+    "union": {
+      "path": "reports/behavioral_validation/coverage/union/20261128T175829Z-5de748f2",
+      "id": "20261128T175829Z-5de748f2",
+      "manifest_sha256": "209b2117ecf86c9749d6749ec7bb77a62dde7f9493bf136ca9e85d9b3fdc10f8"
+    }
+  },
+  "behavior": {
+    "original": {
+      "outcomes": {
+        "INCONCLUSIVE": 2,
+        "PASS": 11
+      },
+      "per_contract": {
+        "BDD03": {
+          "INCONCLUSIVE": 2,
+          "PASS": 4
+        },
+        "BDD04": {
+          "PASS": 1
+        },
+        "BDD05": {
+          "PASS": 1
+        },
+        "BDD08": {
+          "PASS": 1
+        },
+        "BDD09": {
+          "PASS": 1
+        },
+        "BDD15": {
+          "PASS": 3
+        }
+      }
+    },
+    "revised": {
+      "outcomes": {
+        "INCONCLUSIVE": 1,
+        "PASS": 12
+      },
+      "per_contract": {
+        "BDD03": {
+          "PASS": 6
+        },
+        "BDD04": {
+          "PASS": 1
+        },
+        "BDD05": {
+          "INCONCLUSIVE": 1
+        },
+        "BDD08": {
+          "PASS": 1
+        },
+        "BDD09": {
+          "PASS": 1
+        },
+        "BDD15": {
+          "PASS": 3
+        }
+      }
+    },
+    "retry": {
+      "outcomes": {
+        "PASS": 2
+      },
+      "per_contract": {
+        "BDD03": {},
+        "BDD04": {},
+        "BDD05": {
+          "PASS": 1
+        },
+        "BDD08": {},
+        "BDD09": {
+          "PASS": 1
+        },
+        "BDD15": {}
+      }
+    },
+    "sample": {
+      "outcomes": {
+        "PASS": 13
+      },
+      "per_contract": {
+        "BDD03": {
+          "PASS": 6
+        },
+        "BDD04": {
+          "PASS": 1
+        },
+        "BDD05": {
+          "PASS": 1
+        },
+        "BDD08": {
+          "PASS": 1
+        },
+        "BDD09": {
+          "PASS": 1
+        },
+        "BDD15": {
+          "PASS": 3
+        }
+      }
+    },
+    "bdd": {
+      "outcomes": {
+        "FAIL": 3,
+        "PASS": 38,
+        "TIMEOUT": 1,
+        "XFAIL": 9
+      },
+      "per_contract": {
+        "BDD03": {
+          "PASS": 6
+        },
+        "BDD04": {
+          "PASS": 1
+        },
+        "BDD05": {
+          "PASS": 1
+        },
+        "BDD08": {
+          "PASS": 1
+        },
+        "BDD09": {
+          "PASS": 1
+        },
+        "BDD15": {
+          "PASS": 3
+        }
+      }
+    }
+  },
+  "packages": {
+    "total": 421,
+    "outcomes": {
+      "FAIL": 13,
+      "PASS": 399,
+      "SKIP": 7,
+      "XFAIL": 2
+    }
+  },
+  "coverage": [
+    {
+      "scope": "sample",
+      "run": "20261128T172307Z-aa2da275",
+      "head": "8f4ecffe6b7f568ccbce7de43b2a6fb817344523",
+      "fields": "totals.covered_lines, totals.num_statements, totals.covered_branches, totals.num_branches",
+      "tool_version": "7.4.4",
+      "files": 54,
+      "covered_lines": 2075,
+      "num_statements": 3140,
+      "covered_branches": 440,
+      "num_branches": 884,
+      "line_percent": 66.0828025477707,
+      "branch_percent": 49.7737556561086,
+      "process_profiles": 167,
+      "launch_pids": 169,
+      "missing_launch_pids": 2,
+      "runner_success": true,
+      "native_report": "reports/behavioral_validation/coverage/sample/20261128T172307Z-aa2da275/native/coverage/report.json",
+      "native_report_sha256": "a15c7ae67907139513f8dcc3268c7cb144b2e22fd8a1a7561aaaac06ae409ea3"
+    },
+    {
+      "scope": "bdd",
+      "run": "20261128T172308Z-e6e705d3",
+      "head": "8f4ecffe6b7f568ccbce7de43b2a6fb817344523",
+      "fields": "totals.covered_lines, totals.num_statements, totals.covered_branches, totals.num_branches",
+      "tool_version": "7.4.4",
+      "files": 54,
+      "covered_lines": 2217,
+      "num_statements": 3140,
+      "covered_branches": 456,
+      "num_branches": 884,
+      "line_percent": 70.60509554140127,
+      "branch_percent": 51.58371040723982,
+      "process_profiles": 164,
+      "launch_pids": 166,
+      "missing_launch_pids": 2,
+      "runner_success": false,
+      "native_report": "reports/behavioral_validation/coverage/bdd/20261128T172308Z-e6e705d3/native/coverage/report.json",
+      "native_report_sha256": "a8d9539de1d201776059845de4fcd85b75ccda9ed0baacde3f6ad4df6ced021a"
+    },
+    {
+      "scope": "packages",
+      "run": "20261128T172109Z-7c9c102f",
+      "head": "3f4bf041372811925c939aa9a8d73b5d6628a2ea",
+      "fields": "totals.covered_lines, totals.num_statements, totals.covered_branches, totals.num_branches",
+      "tool_version": "7.4.4",
+      "files": 54,
+      "covered_lines": 2485,
+      "num_statements": 3140,
+      "covered_branches": 568,
+      "num_branches": 884,
+      "line_percent": 79.14012738853503,
+      "branch_percent": 64.25339366515837,
+      "process_profiles": 6,
+      "launch_pids": null,
+      "missing_launch_pids": null,
+      "runner_success": false,
+      "native_report": "reports/behavioral_validation/coverage/packages/20261128T172109Z-7c9c102f/native/coverage/report.json",
+      "native_report_sha256": "228ab8973db7a37342d5baccfda79e0ce0c24dc40fd734c76e1066535ee24bad"
+    },
+    {
+      "scope": "union",
+      "run": "20261128T175829Z-5de748f2",
+      "head": "8f4ecffe6b7f568ccbce7de43b2a6fb817344523",
+      "fields": "totals.covered_lines, totals.num_statements, totals.covered_branches, totals.num_branches",
+      "tool_version": "7.4.4",
+      "files": 54,
+      "covered_lines": 2653,
+      "num_statements": 3140,
+      "covered_branches": 624,
+      "num_branches": 884,
+      "line_percent": 84.49044585987261,
+      "branch_percent": 70.58823529411765,
+      "process_profiles": null,
+      "launch_pids": null,
+      "missing_launch_pids": null,
+      "runner_success": true,
+      "native_report": "reports/behavioral_validation/coverage/union/20261128T175829Z-5de748f2/native/report.json",
+      "native_report_sha256": "c146015468f27076411148013fade6ae34d7f409657899a9ab5977429f7d772c"
+    }
+  ],
+  "coverage_formula": "100 times the native covered count divided by the native denominator"
+}

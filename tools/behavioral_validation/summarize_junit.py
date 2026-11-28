@@ -47,7 +47,7 @@ def native_outcome(cases, terminal):
         skipped = case.find("skipped")
         if skipped is not None:
             return ("XFAIL" if skipped.get("type") == "pytest.xfail" else "SKIP"), skipped.get("message", "")
-    if terminal and terminal.get("outcome") == "passed" and terminal.get("wasxfail"):
+    if terminal and terminal.get("outcome") == "passed" and terminal.get("wasxfail") is not None:
         return "XPASS", terminal["wasxfail"]
     return "PASS", ""
 

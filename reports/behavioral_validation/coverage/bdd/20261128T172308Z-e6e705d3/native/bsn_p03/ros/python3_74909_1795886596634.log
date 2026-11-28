@@ -1,0 +1,3 @@
+[INFO] [1795886597.632169338] [param_adapter]: Starting ParamAdapter
+[INFO] [1795886598.114182015] [param_adapter]: ParamAdapter initialized and ready to register components
+[INFO] [1795886601.255907835] [param_adapter]: Component registered: thermometer_node

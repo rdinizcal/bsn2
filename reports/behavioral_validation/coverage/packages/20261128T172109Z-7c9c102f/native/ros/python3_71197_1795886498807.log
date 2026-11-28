@@ -1,0 +1,172 @@
+[INFO] [1795886498.834902657] [core_cov_sensor_1795886498810]: Initialized sensor: thermometer, vital sign: temperature, frequency: 1.0Hz
+[INFO] [1795886498.836688338] [core_cov_sensor_1795886498810]: Lifecycle Manager initialized
+[INFO] [1795886498.838815163] [core_cov_sensor_1795886498810]: PublisherManagerBase initialized successfully
+[INFO] [1795886498.840191177] [core_cov_sensor_1795886498810]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886498.840503603] [core_cov_sensor_1795886498810]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886498.843235568] [mock_effector_register_provider]: Mock EffectorRegister called for core_cov_sensor_1795886498810
+[INFO] [1795886498.869471559] [core_cov_sensor_1795886498853]: Initialized sensor: thermometer, vital sign: temperature, frequency: 1.0Hz
+[INFO] [1795886498.870316825] [core_cov_sensor_1795886498853]: Lifecycle Manager initialized
+[INFO] [1795886498.871534697] [core_cov_sensor_1795886498853]: PublisherManagerBase initialized successfully
+[INFO] [1795886498.873064490] [core_cov_sensor_1795886498853]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886498.873496266] [core_cov_sensor_1795886498853]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886498.875917158] [mock_effector_register_provider]: Mock EffectorRegister called for core_cov_sensor_1795886498853
+[INFO] [1795886498.899581130] [core_cov_sensor_1795886498885]: Initialized sensor: thermometer, vital sign: temperature, frequency: 1.0Hz
+[INFO] [1795886498.900277144] [core_cov_sensor_1795886498885]: Lifecycle Manager initialized
+[INFO] [1795886498.901342933] [core_cov_sensor_1795886498885]: PublisherManagerBase initialized successfully
+[INFO] [1795886498.902581517] [core_cov_sensor_1795886498885]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886498.902840444] [core_cov_sensor_1795886498885]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886498.905647395] [mock_effector_register_provider]: Mock EffectorRegister called for core_cov_sensor_1795886498885
+[INFO] [1795886498.907179496] [core_cov_sensor_1795886498885]: Configuring thermometer sensor...
+[INFO] [1795886498.908717576] [core_cov_sensor_1795886498885]: Successfully registered with ParamAdapter
+[ERROR] [1795886498.910102399] [core_cov_sensor_1795886498885]: Error during configuration: boom
+[INFO] [1795886498.934658427] [core_cov_sensor_1795886498920]: Initialized sensor: thermometer, vital sign: temperature, frequency: 1.0Hz
+[INFO] [1795886498.935534026] [core_cov_sensor_1795886498920]: Lifecycle Manager initialized
+[INFO] [1795886498.936574441] [core_cov_sensor_1795886498920]: PublisherManagerBase initialized successfully
+[INFO] [1795886498.937919536] [core_cov_sensor_1795886498920]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886498.938233079] [core_cov_sensor_1795886498920]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886498.941109986] [core_cov_sensor_1795886498920]: Configuring thermometer sensor...
+[INFO] [1795886498.943012799] [mock_effector_register_provider]: Mock EffectorRegister called for core_cov_sensor_1795886498920
+[INFO] [1795886498.947998614] [core_cov_sensor_1795886498920]: Risk ranges configured for thermometer: HR0=(0.0, 31.99), MR0=(32.0, 35.99), LR=(36.0, 37.99), MR1=(38.0, 40.99), HR1=(41.0, 50.0)
+[INFO] [1795886498.948662780] [core_cov_sensor_1795886498920]: Successfully registered with ParamAdapter
+[INFO] [1795886498.950234312] [core_cov_sensor_1795886498920]: Activating thermometer sensor...
+[INFO] [1795886498.974846201] [core_cov_sensor_1795886498962]: Initialized sensor: thermometer, vital sign: temperature, frequency: 1.0Hz
+[INFO] [1795886498.975489465] [core_cov_sensor_1795886498962]: Lifecycle Manager initialized
+[INFO] [1795886498.976524794] [core_cov_sensor_1795886498962]: PublisherManagerBase initialized successfully
+[INFO] [1795886498.977794280] [core_cov_sensor_1795886498962]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886498.978082404] [core_cov_sensor_1795886498962]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886498.981641245] [core_cov_sensor_1795886498962]: Configuring thermometer sensor...
+[INFO] [1795886498.982968373] [mock_effector_register_provider]: Mock EffectorRegister called for core_cov_sensor_1795886498962
+[INFO] [1795886498.984857110] [core_cov_sensor_1795886498962]: Risk ranges configured for thermometer: HR0=(0.0, 31.99), MR0=(32.0, 35.99), LR=(36.0, 37.99), MR1=(38.0, 40.99), HR1=(41.0, 50.0)
+[INFO] [1795886498.986150807] [core_cov_sensor_1795886498962]: Activating thermometer sensor...
+[INFO] [1795886498.986524477] [core_cov_sensor_1795886498962]: Successfully registered with ParamAdapter
+[INFO] [1795886499.013056311] [core_cov_sensor_1795886498999]: Initialized sensor: thermometer, vital sign: temperature, frequency: 1.0Hz
+[INFO] [1795886499.013991022] [core_cov_sensor_1795886498999]: Lifecycle Manager initialized
+[INFO] [1795886499.015490733] [core_cov_sensor_1795886498999]: PublisherManagerBase initialized successfully
+[INFO] [1795886499.019927230] [core_cov_sensor_1795886498999]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886499.020206066] [core_cov_sensor_1795886498999]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886499.023058302] [mock_effector_register_provider]: Mock EffectorRegister called for core_cov_sensor_1795886498999
+[INFO] [1795886499.023711575] [core_cov_sensor_1795886498999]: Configuring thermometer sensor...
+[INFO] [1795886499.026112576] [core_cov_sensor_1795886498999]: Risk ranges configured for thermometer: HR0=(0.0, 31.99), MR0=(32.0, 35.99), LR=(36.0, 37.99), MR1=(38.0, 40.99), HR1=(41.0, 50.0)
+[INFO] [1795886499.026762053] [core_cov_sensor_1795886498999]: Successfully registered with ParamAdapter
+[INFO] [1795886499.028401574] [core_cov_sensor_1795886498999]: Activating thermometer sensor...
+[INFO] [1795886499.061692209] [core_cov_sensor_1795886499045]: Initialized sensor: thermometer, vital sign: temperature, frequency: 1.0Hz
+[INFO] [1795886499.063019918] [core_cov_sensor_1795886499045]: Lifecycle Manager initialized
+[INFO] [1795886499.065248979] [core_cov_sensor_1795886499045]: PublisherManagerBase initialized successfully
+[INFO] [1795886499.067369556] [core_cov_sensor_1795886499045]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886499.067701008] [core_cov_sensor_1795886499045]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886499.070165870] [mock_effector_register_provider]: Mock EffectorRegister called for core_cov_sensor_1795886499045
+[INFO] [1795886499.071842829] [core_cov_sensor_1795886499045]: Configuring thermometer sensor...
+[INFO] [1795886499.073253345] [core_cov_sensor_1795886499045]: Successfully registered with ParamAdapter
+[INFO] [1795886499.075067508] [core_cov_sensor_1795886499045]: Risk ranges configured for thermometer: HR0=(0.0, 31.99), MR0=(32.0, 35.99), LR=(36.0, 37.99), MR1=(38.0, 40.99), HR1=(41.0, 50.0)
+[INFO] [1795886499.075899545] [core_cov_sensor_1795886499045]: Activating thermometer sensor...
+[INFO] [1795886499.077241691] [core_cov_sensor_1795886499045]: Activating thermometer sensor...
+[INFO] [1795886499.112311847] [core_cov_sensor_1795886499094]: Initialized sensor: thermometer, vital sign: temperature, frequency: 1.0Hz
+[INFO] [1795886499.114300485] [core_cov_sensor_1795886499094]: Lifecycle Manager initialized
+[INFO] [1795886499.115774470] [core_cov_sensor_1795886499094]: PublisherManagerBase initialized successfully
+[INFO] [1795886499.117559421] [core_cov_sensor_1795886499094]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886499.117899565] [core_cov_sensor_1795886499094]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886499.120475623] [mock_effector_register_provider]: Mock EffectorRegister called for core_cov_sensor_1795886499094
+[INFO] [1795886499.121411737] [core_cov_sensor_1795886499094]: Configuring thermometer sensor...
+[INFO] [1795886499.124373134] [core_cov_sensor_1795886499094]: Successfully registered with ParamAdapter
+[INFO] [1795886499.150081903] [core_cov_sensor_1795886499094]: Risk ranges configured for thermometer: HR0=(0.0, 31.99), MR0=(32.0, 35.99), LR=(36.0, 37.99), MR1=(38.0, 40.99), HR1=(41.0, 50.0)
+[INFO] [1795886499.150507629] [core_cov_sensor_1795886499094]: Activating thermometer sensor...
+[INFO] [1795886499.151310153] [core_cov_sensor_1795886499094]: Cleaning up thermometer sensor...
+[INFO] [1795886499.184295134] [core_cov_sensor_1795886499167]: Initialized sensor: thermometer, vital sign: temperature, frequency: 1.0Hz
+[INFO] [1795886499.186037866] [core_cov_sensor_1795886499167]: Lifecycle Manager initialized
+[INFO] [1795886499.187365684] [core_cov_sensor_1795886499167]: PublisherManagerBase initialized successfully
+[INFO] [1795886499.188954231] [core_cov_sensor_1795886499167]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886499.189317586] [core_cov_sensor_1795886499167]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886499.192166278] [core_cov_sensor_1795886499167]: Shutting down thermometer sensor...
+[INFO] [1795886499.192422581] [mock_effector_register_provider]: Mock EffectorRegister called for core_cov_sensor_1795886499167
+[ERROR] [1795886499.194524609] [core_cov_sensor_1795886499167]: Error during shutdown: shutdown_fail
+[INFO] [1795886499.194948243] [core_cov_sensor_1795886499167]: Successfully registered with ParamAdapter
+[INFO] [1795886499.230819616] [core_cov_sensor_1795886499211]: Initialized sensor: thermometer, vital sign: temperature, frequency: 1.0Hz
+[INFO] [1795886499.232326694] [core_cov_sensor_1795886499211]: Lifecycle Manager initialized
+[INFO] [1795886499.234128695] [core_cov_sensor_1795886499211]: PublisherManagerBase initialized successfully
+[INFO] [1795886499.235508831] [core_cov_sensor_1795886499211]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886499.235774322] [core_cov_sensor_1795886499211]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886499.238717045] [mock_effector_register_provider]: Mock EffectorRegister called for core_cov_sensor_1795886499211
+[INFO] [1795886499.239743726] [core_cov_sensor_1795886499211]: Configuring thermometer sensor...
+[INFO] [1795886499.242133793] [core_cov_sensor_1795886499211]: Risk ranges configured for thermometer: HR0=(0.0, 31.99), MR0=(32.0, 35.99), LR=(36.0, 37.99), MR1=(38.0, 40.99), HR1=(41.0, 50.0)
+[INFO] [1795886499.243178180] [core_cov_sensor_1795886499211]: Successfully registered with ParamAdapter
+[INFO] [1795886499.244475845] [core_cov_sensor_1795886499211]: Activating thermometer sensor...
+[INFO] [1795886499.245509965] [core_cov_sensor_1795886499211]: Shutting down thermometer sensor...
+[INFO] [1795886499.245789091] [core_cov_sensor_1795886499211]: Lifecycle auto-management stopped
+[INFO] [1795886499.274714145] [core_cov_sensor_1795886499261]: Initialized sensor: thermometer, vital sign: temperature, frequency: 1.0Hz
+[INFO] [1795886499.275382161] [core_cov_sensor_1795886499261]: Lifecycle Manager initialized
+[INFO] [1795886499.276487030] [core_cov_sensor_1795886499261]: PublisherManagerBase initialized successfully
+[INFO] [1795886499.277658499] [core_cov_sensor_1795886499261]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886499.277928021] [core_cov_sensor_1795886499261]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886499.280833386] [core_cov_sensor_1795886499261]: Configuring thermometer sensor...
+[INFO] [1795886499.282025388] [mock_effector_register_provider]: Mock EffectorRegister called for core_cov_sensor_1795886499261
+[INFO] [1795886499.283850617] [core_cov_sensor_1795886499261]: Risk ranges configured for thermometer: HR0=(0.0, 31.99), MR0=(32.0, 35.99), LR=(36.0, 37.99), MR1=(38.0, 40.99), HR1=(41.0, 50.0)
+[INFO] [1795886499.284860608] [core_cov_sensor_1795886499261]: Successfully registered with ParamAdapter
+[INFO] [1795886499.285844846] [core_cov_sensor_1795886499261]: Activating thermometer sensor...
+[INFO] [1795886499.286606577] [core_cov_sensor_1795886499261]: Shutting down thermometer sensor...
+[INFO] [1795886499.286879093] [core_cov_sensor_1795886499261]: Lifecycle auto-management stopped
+[INFO] [1795886499.318939575] [core_cov_sensor_1795886499302]: Initialized sensor: thermometer, vital sign: temperature, frequency: 1.0Hz
+[INFO] [1795886499.319687095] [core_cov_sensor_1795886499302]: Lifecycle Manager initialized
+[INFO] [1795886499.320943109] [core_cov_sensor_1795886499302]: PublisherManagerBase initialized successfully
+[INFO] [1795886499.322213289] [core_cov_sensor_1795886499302]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886499.322481270] [core_cov_sensor_1795886499302]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886499.325266779] [mock_effector_register_provider]: Mock EffectorRegister called for core_cov_sensor_1795886499302
+[INFO] [1795886499.326638059] [core_cov_sensor_1795886499302]: Configuring thermometer sensor...
+[INFO] [1795886499.329745309] [core_cov_sensor_1795886499302]: Successfully registered with ParamAdapter
+[INFO] [1795886499.331085696] [core_cov_sensor_1795886499302]: Risk ranges configured for thermometer: HR0=(0.0, 31.99), MR0=(32.0, 35.99), LR=(36.0, 37.99), MR1=(38.0, 40.99), HR1=(41.0, 50.0)
+[INFO] [1795886499.331454957] [core_cov_sensor_1795886499302]: Activating thermometer sensor...
+[INFO] [1795886499.332149582] [core_cov_sensor_1795886499302]: Shutting down thermometer sensor...
+[INFO] [1795886499.332453793] [core_cov_sensor_1795886499302]: Lifecycle auto-management stopped
+[INFO] [1795886499.366250876] [core_cov_sensor_1795886499348]: Initialized sensor: thermometer, vital sign: temperature, frequency: 1.0Hz
+[INFO] [1795886499.367019649] [core_cov_sensor_1795886499348]: Lifecycle Manager initialized
+[INFO] [1795886499.368205636] [core_cov_sensor_1795886499348]: PublisherManagerBase initialized successfully
+[INFO] [1795886499.369727277] [core_cov_sensor_1795886499348]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886499.370010523] [core_cov_sensor_1795886499348]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886499.372831614] [core_cov_sensor_1795886499348]: Configuring thermometer sensor...
+[INFO] [1795886499.374260739] [mock_effector_register_provider]: Mock EffectorRegister called for core_cov_sensor_1795886499348
+[INFO] [1795886499.376614890] [core_cov_sensor_1795886499348]: Risk ranges configured for thermometer: HR0=(0.0, 31.99), MR0=(32.0, 35.99), LR=(36.0, 37.99), MR1=(38.0, 40.99), HR1=(41.0, 50.0)
+[INFO] [1795886499.377524489] [core_cov_sensor_1795886499348]: Successfully registered with ParamAdapter
+[INFO] [1795886499.378821635] [core_cov_sensor_1795886499348]: Activating thermometer sensor...
+[INFO] [1795886499.379612677] [core_cov_sensor_1795886499348]: Shutting down thermometer sensor...
+[INFO] [1795886499.379921198] [core_cov_sensor_1795886499348]: Lifecycle auto-management stopped
+[INFO] [1795886499.416527631] [core_cov_sensor_1795886499398]: Initialized sensor: thermometer, vital sign: temperature, frequency: 1.0Hz
+[INFO] [1795886499.417408776] [core_cov_sensor_1795886499398]: Lifecycle Manager initialized
+[INFO] [1795886499.418573924] [core_cov_sensor_1795886499398]: PublisherManagerBase initialized successfully
+[INFO] [1795886499.419875727] [core_cov_sensor_1795886499398]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886499.420172111] [core_cov_sensor_1795886499398]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886499.423655727] [core_cov_sensor_1795886499398]: Starting individual lifecycle management...
+[INFO] [1795886499.425122913] [mock_effector_register_provider]: Mock EffectorRegister called for core_cov_sensor_1795886499398
+[INFO] [1795886499.426932146] [core_cov_sensor_1795886499398]: Node has been shut down, exiting spin loop
+[INFO] [1795886499.427968584] [core_cov_sensor_1795886499398]: Successfully registered with ParamAdapter
+[INFO] [1795886499.465607622] [core_cov_sensor_1795886499446]: Initialized sensor: thermometer, vital sign: temperature, frequency: 1.0Hz
+[INFO] [1795886499.466404466] [core_cov_sensor_1795886499446]: Lifecycle Manager initialized
+[INFO] [1795886499.467729741] [core_cov_sensor_1795886499446]: PublisherManagerBase initialized successfully
+[INFO] [1795886499.469248091] [core_cov_sensor_1795886499446]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886499.469522401] [core_cov_sensor_1795886499446]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886499.473642104] [mock_effector_register_provider]: Mock EffectorRegister called for core_cov_sensor_1795886499446
+[INFO] [1795886499.475247490] [core_cov_sensor_1795886499446]: Starting individual lifecycle management...
+[INFO] [1795886499.476388180] [core_cov_sensor_1795886499446]: Node has been shut down, exiting spin loop
+[INFO] [1795886499.476586719] [core_cov_sensor_1795886499446]: Successfully registered with ParamAdapter
+[INFO] [1795886499.517528959] [core_cov_sensor_1795886499501]: Initialized sensor: thermometer, vital sign: temperature, frequency: 1.0Hz
+[INFO] [1795886499.518261402] [core_cov_sensor_1795886499501]: Lifecycle Manager initialized
+[INFO] [1795886499.519611005] [core_cov_sensor_1795886499501]: PublisherManagerBase initialized successfully
+[INFO] [1795886499.521291636] [core_cov_sensor_1795886499501]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886499.521573295] [core_cov_sensor_1795886499501]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886499.524250626] [mock_effector_register_provider]: Mock EffectorRegister called for core_cov_sensor_1795886499501
+[INFO] [1795886499.525141067] [core_cov_sensor_1795886499501]: Starting individual lifecycle management...
+[INFO] [1795886499.526444160] [core_cov_sensor_1795886499501]: Successfully registered with ParamAdapter
+[INFO] [1795886499.527455846] [core_cov_sensor_1795886499501]: Node has been shut down, exiting spin loop
+[INFO] [1795886499.564591926] [core_cov_sensor_1795886499546]: Initialized sensor: thermometer, vital sign: temperature, frequency: 1.0Hz
+[INFO] [1795886499.565459437] [core_cov_sensor_1795886499546]: Lifecycle Manager initialized
+[INFO] [1795886499.566839988] [core_cov_sensor_1795886499546]: PublisherManagerBase initialized successfully
+[INFO] [1795886499.568532999] [core_cov_sensor_1795886499546]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886499.568800357] [core_cov_sensor_1795886499546]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886499.571654297] [mock_effector_register_provider]: Mock EffectorRegister called for core_cov_sensor_1795886499546
+[INFO] [1795886499.572444382] [core_cov_sensor_1795886499546]: Starting individual lifecycle management...
+[INFO] [1795886499.574172304] [core_cov_sensor_1795886499546]: Node has been shut down, exiting spin loop
+[INFO] [1795886499.574806965] [core_cov_sensor_1795886499546]: Successfully registered with ParamAdapter
+[INFO] [1795886499.612569042] [core_cov_sensor_1795886499595]: Initialized sensor: thermometer, vital sign: temperature, frequency: 1.0Hz
+[INFO] [1795886499.613422711] [core_cov_sensor_1795886499595]: Lifecycle Manager initialized
+[INFO] [1795886499.614906651] [core_cov_sensor_1795886499595]: PublisherManagerBase initialized successfully
+[INFO] [1795886499.617428995] [core_cov_sensor_1795886499595]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886499.617713269] [core_cov_sensor_1795886499595]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886499.619880411] [mock_effector_register_provider]: Mock EffectorRegister called for core_cov_sensor_1795886499595

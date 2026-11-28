@@ -1,0 +1,267 @@
+[
+  {
+    "argv": [
+      "/usr/bin/python3",
+      "-m",
+      "pytest",
+      "--collect-only",
+      "-q",
+      "steps"
+    ],
+    "cwd": "/home/gabri/projetos/bdd/bsn2/features",
+    "log": "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/bdd/20261128T172109Z-f61f859e/native/collect.log",
+    "started_at": "2026-11-28T17:21:09.867782+00:00",
+    "timeout_s": 60,
+    "returncode": 0,
+    "ended_at": "2026-11-28T17:21:10.582846+00:00",
+    "duration_s": 0.7150404239946511
+  },
+  {
+    "argv": [
+      "/usr/bin/python3",
+      "-c",
+      "import socket; s=socket.socket(socket.AF_INET,socket.SOCK_DGRAM); s.bind(('127.0.0.1',0)); print(s.getsockname())"
+    ],
+    "cwd": "/home/gabri/projetos/bdd/bsn2",
+    "log": "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/bdd/20261128T172109Z-f61f859e/native/dds-preflight.log",
+    "started_at": "2026-11-28T17:21:10.583557+00:00",
+    "timeout_s": 60,
+    "returncode": 0,
+    "ended_at": "2026-11-28T17:21:10.615462+00:00",
+    "duration_s": 0.031878814996161964
+  },
+  {
+    "argv": [
+      "ros2",
+      "node",
+      "list",
+      "--no-daemon",
+      "--spin-time",
+      "1",
+      "--all"
+    ],
+    "cwd": "/home/gabri/projetos/bdd/bsn2",
+    "log": "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/bdd/20261128T172109Z-f61f859e/native/bsn_p03/initial-graph.log",
+    "started_at": "2026-11-28T17:21:10.616986+00:00",
+    "timeout_s": 10,
+    "returncode": 0,
+    "ended_at": "2026-11-28T17:21:12.183868+00:00",
+    "duration_s": 1.5668625050020637
+  },
+  {
+    "argv": [
+      "ros2",
+      "node",
+      "list",
+      "--no-daemon",
+      "--spin-time",
+      "1",
+      "--all"
+    ],
+    "cwd": "/home/gabri/projetos/bdd/bsn2",
+    "log": "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/bdd/20261128T172109Z-f61f859e/native/check_bsn/initial-graph.log",
+    "started_at": "2026-11-28T17:21:12.185270+00:00",
+    "timeout_s": 10,
+    "returncode": 0,
+    "ended_at": "2026-11-28T17:21:14.408395+00:00",
+    "duration_s": 1.5161793970037252
+  },
+  {
+    "argv": [
+      "ros2",
+      "node",
+      "list",
+      "--no-daemon",
+      "--spin-time",
+      "1",
+      "--all"
+    ],
+    "cwd": "/home/gabri/projetos/bdd/bsn2",
+    "log": "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/bdd/20261128T172109Z-f61f859e/native/data_persistance/initial-graph.log",
+    "started_at": "2026-11-28T17:21:14.409263+00:00",
+    "timeout_s": 10,
+    "returncode": 0,
+    "ended_at": "2026-11-28T17:21:18.521913+00:00",
+    "duration_s": 1.466608279995853
+  },
+  {
+    "argv": [
+      "ros2",
+      "node",
+      "list",
+      "--no-daemon",
+      "--spin-time",
+      "1",
+      "--all"
+    ],
+    "cwd": "/home/gabri/projetos/bdd/bsn2",
+    "log": "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/bdd/20261128T172109Z-f61f859e/native/health_status/initial-graph.log",
+    "started_at": "2026-11-28T17:21:18.523617+00:00",
+    "timeout_s": 10,
+    "returncode": 0,
+    "ended_at": "2026-11-28T17:21:20.040545+00:00",
+    "duration_s": 1.5169037629966624
+  },
+  {
+    "argv": [
+      "ros2",
+      "node",
+      "list",
+      "--no-daemon",
+      "--spin-time",
+      "1",
+      "--all"
+    ],
+    "cwd": "/home/gabri/projetos/bdd/bsn2",
+    "log": "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/bdd/20261128T172109Z-f61f859e/native/injector/initial-graph.log",
+    "started_at": "2026-11-28T17:21:20.041507+00:00",
+    "timeout_s": 10,
+    "returncode": 0,
+    "ended_at": "2026-11-28T17:21:21.507537+00:00",
+    "duration_s": 1.466014533994894
+  },
+  {
+    "argv": [
+      "ros2",
+      "node",
+      "list",
+      "--no-daemon",
+      "--spin-time",
+      "1",
+      "--all"
+    ],
+    "cwd": "/home/gabri/projetos/bdd/bsn2",
+    "log": "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/bdd/20261128T172109Z-f61f859e/native/knowledge_repo/initial-graph.log",
+    "started_at": "2026-11-28T17:21:21.508530+00:00",
+    "timeout_s": 10,
+    "returncode": 0,
+    "ended_at": "2026-11-28T17:21:22.974969+00:00",
+    "duration_s": 1.4664204729997437
+  },
+  {
+    "argv": [
+      "ros2",
+      "node",
+      "list",
+      "--no-daemon",
+      "--spin-time",
+      "1",
+      "--all"
+    ],
+    "cwd": "/home/gabri/projetos/bdd/bsn2",
+    "log": "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/bdd/20261128T172109Z-f61f859e/native/managing_system-topology/initial-graph.log",
+    "started_at": "2026-11-28T17:21:22.976099+00:00",
+    "timeout_s": 10,
+    "returncode": 0,
+    "ended_at": "2026-11-28T17:21:24.442731+00:00",
+    "duration_s": 1.466614042998117
+  },
+  {
+    "argv": [
+      "ros2",
+      "node",
+      "list",
+      "--no-daemon",
+      "--spin-time",
+      "1",
+      "--all"
+    ],
+    "cwd": "/home/gabri/projetos/bdd/bsn2",
+    "log": "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/bdd/20261128T172109Z-f61f859e/native/managing_system-behavior-1/initial-graph.log",
+    "started_at": "2026-11-28T17:21:24.443654+00:00",
+    "timeout_s": 10,
+    "returncode": 0,
+    "ended_at": "2026-11-28T17:21:25.909686+00:00",
+    "duration_s": 1.466013634999399
+  },
+  {
+    "argv": [
+      "ros2",
+      "node",
+      "list",
+      "--no-daemon",
+      "--spin-time",
+      "1",
+      "--all"
+    ],
+    "cwd": "/home/gabri/projetos/bdd/bsn2",
+    "log": "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/bdd/20261128T172109Z-f61f859e/native/managing_system-behavior-2/initial-graph.log",
+    "started_at": "2026-11-28T17:21:25.910548+00:00",
+    "timeout_s": 10,
+    "returncode": 0,
+    "ended_at": "2026-11-28T17:21:27.377240+00:00",
+    "duration_s": 1.4666764920038986
+  },
+  {
+    "argv": [
+      "ros2",
+      "node",
+      "list",
+      "--no-daemon",
+      "--spin-time",
+      "1",
+      "--all"
+    ],
+    "cwd": "/home/gabri/projetos/bdd/bsn2",
+    "log": "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/bdd/20261128T172109Z-f61f859e/native/managing_system-behavior-3/initial-graph.log",
+    "started_at": "2026-11-28T17:21:27.378393+00:00",
+    "timeout_s": 10,
+    "returncode": 0,
+    "ended_at": "2026-11-28T17:21:28.844925+00:00",
+    "duration_s": 1.4665058739992674
+  },
+  {
+    "argv": [
+      "ros2",
+      "node",
+      "list",
+      "--no-daemon",
+      "--spin-time",
+      "1",
+      "--all"
+    ],
+    "cwd": "/home/gabri/projetos/bdd/bsn2",
+    "log": "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/bdd/20261128T172109Z-f61f859e/native/managing_system-behavior-4/initial-graph.log",
+    "started_at": "2026-11-28T17:21:28.846221+00:00",
+    "timeout_s": 10,
+    "returncode": 0,
+    "ended_at": "2026-11-28T17:21:30.363617+00:00",
+    "duration_s": 1.5173621699941577
+  },
+  {
+    "argv": [
+      "ros2",
+      "node",
+      "list",
+      "--no-daemon",
+      "--spin-time",
+      "1",
+      "--all"
+    ],
+    "cwd": "/home/gabri/projetos/bdd/bsn2",
+    "log": "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/bdd/20261128T172109Z-f61f859e/native/managing_system-behavior-5/initial-graph.log",
+    "started_at": "2026-11-28T17:21:30.364528+00:00",
+    "timeout_s": 10,
+    "returncode": 0,
+    "ended_at": "2026-11-28T17:21:31.780391+00:00",
+    "duration_s": 1.4158467930028564
+  },
+  {
+    "argv": [
+      "ros2",
+      "node",
+      "list",
+      "--no-daemon",
+      "--spin-time",
+      "1",
+      "--all"
+    ],
+    "cwd": "/home/gabri/projetos/bdd/bsn2",
+    "log": "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/bdd/20261128T172109Z-f61f859e/native/target_system/initial-graph.log",
+    "started_at": "2026-11-28T17:21:31.781648+00:00",
+    "timeout_s": 10,
+    "returncode": 0,
+    "ended_at": "2026-11-28T17:21:33.198168+00:00",
+    "duration_s": 1.4165129539978807
+  }
+]

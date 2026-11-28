@@ -1,0 +1,47 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-7.4.4, pluggy-1.4.0 -- /usr/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/gabri/projetos/bdd/bsn2/features
+configfile: pytest.ini
+plugins: ament-lint-0.17.5, launch-testing-3.4.12, ament-pep257-0.17.5, launch-testing-ros-0.26.13, ament-copyright-0.17.5, ament-xmllint-0.17.5, ament-flake8-0.17.5, cov-4.1.0, colcon-core-0.21.3, bdd-5.0.0
+collecting ... collected 1 item
+
+steps/test_check_bsn.py::test_no_patient_risk_level_is_reported_while_the_central_hub_is_unavailable_bsnp08 <- ../../../../../../usr/lib/python3/dist-packages/pytest_bdd/scenario.py FAILED [100%]
+
+=================================== FAILURES ===================================
+_ test_no_patient_risk_level_is_reported_while_the_central_hub_is_unavailable_bsnp08 _
+
+request = <FixtureRequest for <Function test_no_patient_risk_level_is_reported_while_the_central_hub_is_unavailable_bsnp08>>
+_pytest_bdd_example = {}
+
+    @pytest.mark.usefixtures(*args)
+    def scenario_wrapper(request, _pytest_bdd_example):
+        scenario = templated_scenario.render(_pytest_bdd_example)
+>       _execute_scenario(feature, scenario, request)
+
+/usr/lib/python3/dist-packages/pytest_bdd/scenario.py:174: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/lib/python3/dist-packages/pytest_bdd/scenario.py:144: in _execute_scenario
+    _execute_step_function(request, scenario, step, step_func)
+/usr/lib/python3/dist-packages/pytest_bdd/scenario.py:114: in _execute_step_function
+    return_value = step_func(**kwargs)
+steps/test_check_bsn.py:38: in central_hub_unavailable
+    bdd.observer.positive_control("oximeter")
+steps/utils/typed_observation.py:59: in positive_control
+    require_readings(window, sensor_type)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+window = {'hub': [OrderedDict({'header': OrderedDict({'stamp': OrderedDict({'sec': 1795886293, 'nanosec': 927913937}), 'frame_i...pd_data': 23.297964933967336, 'glc_data': 45.82173675611618, 'patient_status': 38.75786247777025}), ...], 'sensor': []}
+sensor_type = 'oximeter'
+
+    def require_readings(window, sensor_type):
+        readings = valid_readings(window["sensor"], sensor_type)
+        if not readings:
+>           raise MissingObservation(f"No valid reading from {sensor_type} in the observation window")
+E           utils.reading_oracles.MissingObservation: No valid reading from oximeter in the observation window
+
+steps/utils/reading_oracles.py:31: MissingObservation
+- generated xml file: /home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/ros2/revised/20261128T171300Z-5378b050/native/BDD05/inner/junit.xml -
+=========================== short test summary info ============================
+FAILED steps/test_check_bsn.py::test_no_patient_risk_level_is_reported_while_the_central_hub_is_unavailable_bsnp08
+============================== 1 failed in 28.38s ==============================

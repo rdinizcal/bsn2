@@ -1,0 +1,11 @@
+[INFO] [1795886490.233026569] [node_monitor]: Starting Combined System Monitor
+[INFO] [1795886490.236824811] [node_monitor]: Subscribed to energy topic: collect_energy_status/thermometer
+[INFO] [1795886490.239927903] [node_monitor]: Subscribed to energy topic: collect_energy_status/oximeter
+[INFO] [1795886490.241478931] [node_monitor]: Subscribed to energy topic: collect_energy_status/glucosemeter
+[INFO] [1795886490.242061816] [node_monitor]: Subscribed to energy topic: collect_energy_status/abps
+[INFO] [1795886490.242584314] [node_monitor]: Subscribed to energy topic: collect_energy_status/ecg
+[INFO] [1795886490.243153470] [node_monitor]: Subscribed to energy topic: collect_energy_status/abpd
+[INFO] [1795886490.243690332] [node_monitor]: Subscribed to energy topic: collect_energy_status/central_hub
+[INFO] [1795886490.244075075] [node_monitor]: Monitoring 7 nodes: ['thermometer_node', 'oximeter_node', 'glucosemeter_node', 'abps_node', 'ecg_node', 'abpd_node', 'central_hub_node']
+[INFO] [1795886490.244396518] [node_monitor]: System monitor initialized and ready
+[INFO] [1795886490.244804056] [node_monitor]: SystemMonitor started for testing

@@ -1,0 +1,64 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-7.4.4, pluggy-1.4.0 -- /usr/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/gabri/projetos/bdd/bsn2/features
+configfile: pytest.ini
+plugins: ament-lint-0.17.5, launch-testing-3.4.12, ament-pep257-0.17.5, launch-testing-ros-0.26.13, ament-copyright-0.17.5, ament-xmllint-0.17.5, ament-flake8-0.17.5, cov-4.1.0, colcon-core-0.21.3, bdd-5.0.0
+collecting ... collected 2 items
+
+steps/test_data_persistance.py::test_reading_persisted_in_knowledge_repository <- ../../../../../../usr/lib/python3/dist-packages/pytest_bdd/scenario.py FAILED [ 50%]
+steps/test_data_persistance.py::test_persistence_failure_recorded <- ../../../../../../usr/lib/python3/dist-packages/pytest_bdd/scenario.py XFAIL only via /g4t1's unrelated 'fail' Status. See
+../DATA_PERSISTANCE_GAPS.md)                                             [100%]
+
+=================================== FAILURES ===================================
+________________ test_reading_persisted_in_knowledge_repository ________________
+
+request = <FixtureRequest for <Function test_reading_persisted_in_knowledge_repository>>
+_pytest_bdd_example = {}
+
+    @pytest.mark.usefixtures(*args)
+    def scenario_wrapper(request, _pytest_bdd_example):
+        scenario = templated_scenario.render(_pytest_bdd_example)
+>       _execute_scenario(feature, scenario, request)
+
+/usr/lib/python3/dist-packages/pytest_bdd/scenario.py:174: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/lib/python3/dist-packages/pytest_bdd/scenario.py:144: in _execute_scenario
+    _execute_step_function(request, scenario, step, step_func)
+/usr/lib/python3/dist-packages/pytest_bdd/scenario.py:114: in _execute_step_function
+    return_value = step_func(**kwargs)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+bdd = namespace(topic_data={'/sensor_data/thermometer': {'header_stamp_sec': ['1795886932', '1795886933', '1795886934', '179...er_stamp_nanosec': [], 'header_frame_id': [], 'source': [], 'target': [], 'content': [], 'type': [], 'timestamp': []}})
+
+    @then("that reading should be retrievable from the knowledge repository with the value reported")
+    def reading_retrievable_from_knowledge_repository(bdd):
+        # Asserts what ROS1's equivalent step asserted (the sensor's activity reaches /persist), not the literal
+        # "with the value reported", which no version satisfies; stricter than ROS1 in tying the record to *this* sensor.
+        sensor_data = bdd.topic_data[THERMOMETER_TOPIC]
+        persist_data = bdd.topic_data[PERSIST_TOPIC]
+    
+        assert any(sensor_data.values()), (
+            f"No thermometer reading was captured during the window, so this "
+            f"scenario proved nothing either way: {sensor_data}"
+        )
+    
+        # The shared When filters /persist to this sensor's records (source == 'thermometer_node'); the type
+        # check keeps an empty/garbled row from counting as a record.
+        persisted_types = [t for t in persist_data.get("type", []) if t]
+>       assert persisted_types, (
+            f"Nothing the thermometer reported reached the knowledge repository's "
+            f"persistence channel ({PERSIST_TOPIC}) while it was publishing "
+            f"readings. Expected records with source='{THERMOMETER_NODE}' - the "
+            f"chain is component_status -> node_monitor -> log_status -> logger -> "
+            f"{PERSIST_TOPIC}; captured instead: {persist_data}"
+        )
+E       AssertionError: Nothing the thermometer reported reached the knowledge repository's persistence channel (/persist) while it was publishing readings. Expected records with source='thermometer_node' - the chain is component_status -> node_monitor -> log_status -> logger -> /persist; captured instead: {'header_stamp_sec': [], 'header_stamp_nanosec': [], 'header_frame_id': [], 'source': [], 'target': [], 'content': [], 'type': [], 'timestamp': []}
+E       assert []
+
+steps/test_data_persistance.py:79: AssertionError
+- generated xml file: /home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/bdd/20261128T172308Z-e6e705d3/native/data_persistance/inner/junit.xml -
+=========================== short test summary info ============================
+XFAIL steps/test_data_persistance.py::test_persistence_failure_recorded - gap in both versions, not a regression: no storage-failure branch in ROS1 (DataAccess.cpp) or ROS2 (logger.py); ROS1's old 'fail' check passed only via /g4t1's unrelated 'fail' Status. See ../DATA_PERSISTANCE_GAPS.md
+FAILED steps/test_data_persistance.py::test_reading_persisted_in_knowledge_repository
+======================== 1 failed, 1 xfailed in 44.38s =========================

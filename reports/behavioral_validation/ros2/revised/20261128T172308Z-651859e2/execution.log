@@ -1,0 +1,16 @@
+2026-11-28T17:23:08.153611+00:00 /usr/bin/python3 -m pytest --collect-only -q steps
+0 (0.715 s) native/collect.log
+2026-11-28T17:23:08.869519+00:00 /usr/bin/python3 -c 'import socket; s=socket.socket(socket.AF_INET,socket.SOCK_DGRAM); s.bind(('"'"'127.0.0.1'"'"',0)); print(s.getsockname())'
+0 (0.064 s) native/dds-preflight.log
+2026-11-28T17:23:08.936955+00:00 ros2 node list --no-daemon --spin-time 1
+0 (1.569 s) native/BDD05/initial-graph.log
+2026-11-28T17:23:10.506428+00:00 /usr/bin/python3 -m pytest -s -vv -rA -o junit_logging=all --junitxml /home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/ros2/revised/20261128T172308Z-651859e2/native/BDD05/junit.xml test/test_check_bsn_bdd.py
+0 (60.707 s) native/BDD05/launch.log
+2026-11-28T17:24:17.889479+00:00 ros2 daemon stop
+0 (0.415 s) native/BDD05/daemon-stop.log
+2026-11-28T17:24:18.305986+00:00 ros2 node list --no-daemon --spin-time 1
+0 (1.469 s) native/BDD09/initial-graph.log
+2026-11-28T17:24:19.775926+00:00 /usr/bin/python3 -m pytest -s -vv -rA -o junit_logging=all --junitxml /home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/ros2/revised/20261128T172308Z-651859e2/native/BDD09/junit.xml test/test_health_status_bdd.py
+0 (49.219 s) native/BDD09/launch.log
+2026-11-28T17:25:15.655134+00:00 ros2 daemon stop
+0 (0.315 s) native/BDD09/daemon-stop.log

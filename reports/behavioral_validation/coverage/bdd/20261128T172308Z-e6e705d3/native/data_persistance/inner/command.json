@@ -1,0 +1,17 @@
+{
+  "argv": [
+    "/usr/bin/python3",
+    "-m",
+    "pytest",
+    "-vv",
+    "steps/test_data_persistance.py",
+    "-rA",
+    "--show-capture=all",
+    "-o",
+    "junit_logging=all",
+    "--junitxml",
+    "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/bdd/20261128T172308Z-e6e705d3/native/data_persistance/inner/junit.xml"
+  ],
+  "cwd": "/home/gabri/projetos/bdd/bsn2/features",
+  "hub_pid": null
+}

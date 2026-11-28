@@ -1,0 +1,109 @@
+[0.781s] Invoking command in '/home/gabri/projetos/bdd/bsn2/patient': AMENT_PREFIX_PATH=/home/gabri/projetos/bdd/bsn2/install/patient:/home/gabri/projetos/bdd/bsn2/install/sensor:/home/gabri/projetos/bdd/bsn2/install/central_hub:/home/gabri/projetos/bdd/bsn2/install/system_monitor:/home/gabri/projetos/bdd/bsn2/install/shared_components:/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces:/home/gabri/projetos/bdd/bsn2/install/bsn_bdd:/home/gabri/projetos/bdd/bsn2/install/adaptation:/opt/ros/jazzy PYTEST_ADDOPTS=--tb=short --junit-xml=/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/packages/20261128T172109Z-7c9c102f/native/colcon-results/patient/pytest.xml --junit-prefix=patient -o cache_dir=/home/gabri/projetos/bdd/bsn2/build/patient/.pytest_cache -rA -o junit_logging=all --no-cov PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=/home/gabri/projetos/bdd/bsn2/build/patient:/home/gabri/projetos/bdd/bsn2/install/patient/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/tools/behavioral_validation/coverage_bootstrap:/home/gabri/projetos/bdd/bsn2/build/sensor:/home/gabri/projetos/bdd/bsn2/install/sensor/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/build/central_hub:/home/gabri/projetos/bdd/bsn2/install/central_hub/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/build/system_monitor:/home/gabri/projetos/bdd/bsn2/install/system_monitor/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/build/shared_components:/home/gabri/projetos/bdd/bsn2/install/shared_components/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/build/bsn_bdd:/home/gabri/projetos/bdd/bsn2/install/bsn_bdd/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/build/adaptation:/home/gabri/projetos/bdd/bsn2/install/adaptation/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/python3 -m pytest
+[1.799s] ============================= test session starts ==============================
+[1.799s] platform linux -- Python 3.12.3, pytest-7.4.4, pluggy-1.4.0
+[1.799s] cachedir: /home/gabri/projetos/bdd/bsn2/build/patient/.pytest_cache
+[1.799s] rootdir: /home/gabri/projetos/bdd/bsn2/patient
+[1.799s] configfile: pytest.ini
+[1.799s] testpaths: test
+[1.799s] plugins: ament-lint-0.17.5, launch-testing-3.4.12, ament-pep257-0.17.5, launch-testing-ros-0.26.13, ament-copyright-0.17.5, ament-xmllint-0.17.5, ament-flake8-0.17.5, cov-4.1.0, colcon-core-0.21.3, bdd-5.0.0
+[1.799s] collected 23 items
+[1.799s] 
+[1.812s] test/test_copyright.py s                                                 [  4%]
+[1.923s] test/test_patient_bdd.py .                                               [  8%]
+[2.013s] test/test_patient_charac.py .....................                        [100%]
+[2.013s] 
+[2.013s] ==================================== PASSES ====================================
+[2.014s] ________________ test_sensors_and_central_hub_process_risk_data ________________
+[2.014s] ----------------------------- Captured stderr call -----------------------------
+[2.014s] [WARN] [1795886472.032705191] [patient]: State 0 for oxigenation is all zeros and will be ignored.
+[2.014s] [WARN] [1795886472.033566553] [patient]: State 1 for oxigenation is all zeros and will be ignored.
+[2.014s] [WARN] [1795886472.034141548] [patient]: oxigenation transition matrix: {0: None, 1: None, 2: [0.0, 0.0, 0.9, 0.08, 0.02], 3: [0.0, 0.0, 0.75, 0.1, 0.05], 4: [0.0, 0.0, 0.05, 0.35, 0.6]}
+[2.014s] [WARN] [1795886472.035309311] [patient]: heart_rate transition matrix: {0: [0.72, 0.21, 0.04, 0.02, 0.01], 1: [0.14, 0.61, 0.19, 0.04, 0.02], 2: [0.01, 0.17, 0.6, 0.2, 0.02], 3: [0.0, 0.02, 0.15, 0.7, 0.13], 4: [0.0, 0.01, 0.02, 0.2, 0.77]}
+[2.014s] [WARN] [1795886472.036812972] [patient]: State 4 for temperature is all zeros and will be ignored.
+[2.014s] [WARN] [1795886472.037286543] [patient]: temperature transition matrix: {0: [0.25, 0.51, 0.21, 0.03, 0.0], 1: [0.05, 0.5, 0.43, 0.02, 0.0], 2: [0.0, 0.04, 0.85, 0.11, 0.0], 3: [0.0, 0.01, 0.32, 0.67, 0.0], 4: None}
+[2.014s] [WARN] [1795886472.038665731] [patient]: State 0 for abps is all zeros and will be ignored.
+[2.014s] [WARN] [1795886472.039193071] [patient]: State 1 for abps is all zeros and will be ignored.
+[2.014s] [WARN] [1795886472.039877841] [patient]: abps transition matrix: {0: None, 1: None, 2: [0.0, 0.0, 0.79, 0.18, 0.03], 3: [0.0, 0.0, 0.23, 0.64, 0.13], 4: [0.0, 0.0, 0.05, 0.26, 0.69]}
+[2.014s] [WARN] [1795886472.040854459] [patient]: State 0 for abpd is all zeros and will be ignored.
+[2.014s] [WARN] [1795886472.041436308] [patient]: State 1 for abpd is all zeros and will be ignored.
+[2.014s] [WARN] [1795886472.042093548] [patient]: abpd transition matrix: {0: None, 1: None, 2: [0.0, 0.0, 0.94, 0.04, 0.02], 3: [0.0, 0.0, 0.5, 0.35, 0.15], 4: [0.0, 0.0, 0.31, 0.25, 0.44]}
+[2.014s] [WARN] [1795886472.043394197] [patient]: glucose transition matrix: {0: [0.2, 0.4, 0.22, 0.15, 0.03], 1: [0.1, 0.5, 0.2, 0.15, 0.05], 2: [0.04, 0.09, 0.65, 0.12, 0.1], 3: [0.0, 0.02, 0.33, 0.5, 0.15], 4: [0.0, 0.0, 0.2, 0.45, 0.35]}
+[2.014s] ___________________ TestPatientBehavior.test_initial_states ____________________
+[2.014s] ---------------------------- Captured stderr setup -----------------------------
+[2.014s] [WARN] [1795886472.066646618] [rcl.logging_rosout]: Publisher already registered for node name: 'patient'. If this is due to multiple nodes with the same name then all logs for the logger named 'patient' will go out over the existing publisher. As soon as any node with that name is destructed it will unregister the publisher, preventing any further logs for that name from being published on the rosout topic.
+[2.014s] [WARN] [1795886472.070894462] [patient]: State 0 for oxigenation is all zeros and will be ignored.
+[2.014s] [WARN] [1795886472.071326734] [patient]: State 1 for oxigenation is all zeros and will be ignored.
+[2.014s] [WARN] [1795886472.071960287] [patient]: oxigenation transition matrix: {0: None, 1: None, 2: [0.0, 0.0, 0.9, 0.08, 0.02], 3: [0.0, 0.0, 0.75, 0.1, 0.05], 4: [0.0, 0.0, 0.05, 0.35, 0.6]}
+[2.015s] [WARN] [1795886472.073666193] [patient]: heart_rate transition matrix: {0: [0.72, 0.21, 0.04, 0.02, 0.01], 1: [0.14, 0.61, 0.19, 0.04, 0.02], 2: [0.01, 0.17, 0.6, 0.2, 0.02], 3: [0.0, 0.02, 0.15, 0.7, 0.13], 4: [0.0, 0.01, 0.02, 0.2, 0.77]}
+[2.015s] [WARN] [1795886472.075909493] [patient]: State 4 for temperature is all zeros and will be ignored.
+[2.015s] [WARN] [1795886472.076360367] [patient]: temperature transition matrix: {0: [0.25, 0.51, 0.21, 0.03, 0.0], 1: [0.05, 0.5, 0.43, 0.02, 0.0], 2: [0.0, 0.04, 0.85, 0.11, 0.0], 3: [0.0, 0.01, 0.32, 0.67, 0.0], 4: None}
+[2.015s] [WARN] [1795886472.077188942] [patient]: State 0 for abps is all zeros and will be ignored.
+[2.015s] [WARN] [1795886472.077556751] [patient]: State 1 for abps is all zeros and will be ignored.
+[2.015s] [WARN] [1795886472.078031765] [patient]: abps transition matrix: {0: None, 1: None, 2: [0.0, 0.0, 0.79, 0.18, 0.03], 3: [0.0, 0.0, 0.23, 0.64, 0.13], 4: [0.0, 0.0, 0.05, 0.26, 0.69]}
+[2.015s] [WARN] [1795886472.078750791] [patient]: State 0 for abpd is all zeros and will be ignored.
+[2.015s] [WARN] [1795886472.079203361] [patient]: State 1 for abpd is all zeros and will be ignored.
+[2.015s] [WARN] [1795886472.079701386] [patient]: abpd transition matrix: {0: None, 1: None, 2: [0.0, 0.0, 0.94, 0.04, 0.02], 3: [0.0, 0.0, 0.5, 0.35, 0.15], 4: [0.0, 0.0, 0.31, 0.25, 0.44]}
+[2.015s] [WARN] [1795886472.080924379] [patient]: glucose transition matrix: {0: [0.2, 0.4, 0.22, 0.15, 0.03], 1: [0.1, 0.5, 0.2, 0.15, 0.05], 2: [0.04, 0.09, 0.65, 0.12, 0.1], 3: [0.0, 0.02, 0.33, 0.5, 0.15], 4: [0.0, 0.0, 0.2, 0.45, 0.35]}
+[2.015s] __________ TestPatientBehavior.test_calculate_datapoint_invalid_range __________
+[2.015s] ----------------------------- Captured stderr call -----------------------------
+[2.015s] [FATAL] [1795886472.084472089] [patient]: Invalid risk range for oxigenation state 2: [-1.0, -1.0]
+[2.015s] ______ TestPatientBehavior.test_gen_data_resets_frequency_on_state_change ______
+[2.015s] ----------------------------- Captured stdout call -----------------------------
+[2.015s] Before: 17.0, After: 10.0
+[2.015s] _______________ TestPatientBehavior.test_gen_sensor_state_matrix _______________
+[2.016s] ----------------------------- Captured stdout call -----------------------------
+[2.016s] State 2 probabilities sum: 1.0, values: [0.0, 0.0, 0.9, 0.08, 0.02]
+[2.016s] State 3 probabilities sum: 0.9, values: [0.0, 0.0, 0.75, 0.1, 0.05]
+[2.016s] State 4 probabilities sum: 1.0, values: [0.0, 0.0, 0.05, 0.35, 0.6]
+[2.016s] ___________ TestPatientBehavior.test_get_data_service_invalid_vital ____________
+[2.016s] ----------------------------- Captured stderr call -----------------------------
+[2.016s] [WARN] [1795886472.102313664] [patient]: Requested unknown vital sign: nonexistent_vital
+[2.016s] ___________ TestPatientBehavior.test_complete_state_transition_cycle ___________
+[2.016s] ----------------------------- Captured stdout call -----------------------------
+[2.016s] Testing with vital: oxigenation
+[2.016s] Fixing None transition matrix for oxigenation state 0
+[2.016s] Transition matrix for oxigenation state 0: [0.0, 1.0, 0.0, 0.0, 0.0]
+[2.016s] Should change check for: oxigenation
+[2.016s] Fixed transition for oxigenation with probs: [0.0, 0.0, 0.0, 0.0, 0.0]
+[2.016s] Fixed calculation for oxigenation state 1
+[2.016s] Should change check for: heart_rate
+[2.016s] Fixed calculation for heart_rate state 2
+[2.016s] Should change check for: temperature
+[2.016s] Fixed calculation for temperature state 2
+[2.016s] Should change check for: abps
+[2.016s] Fixed calculation for abps state 2
+[2.016s] Should change check for: abpd
+[2.017s] Fixed calculation for abpd state 2
+[2.017s] Should change check for: glucose
+[2.017s] Fixed calculation for glucose state 2
+[2.017s] Processed vitals: {'oxigenation'}
+[2.017s] New state: 1
+[2.017s] ----------------------------- Captured stderr call -----------------------------
+[2.017s] [INFO] [1795886472.109894266] [patient]: State transition for oxigenation: 0 -> 1
+[2.017s] - generated xml file: /home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/packages/20261128T172109Z-7c9c102f/native/colcon-results/patient/pytest.xml -
+[2.017s] =========================== short test summary info ============================
+[2.017s] PASSED test/test_patient_bdd.py::test_sensors_and_central_hub_process_risk_data
+[2.017s] PASSED test/test_patient_charac.py::TestPatientBehavior::test_initial_states
+[2.017s] PASSED test/test_patient_charac.py::TestPatientBehavior::test_calculate_datapoint_valid_range
+[2.017s] PASSED test/test_patient_charac.py::TestPatientBehavior::test_calculate_datapoint_invalid_range
+[2.017s] PASSED test/test_patient_charac.py::TestPatientBehavior::test_invalid_state_handling
+[2.017s] PASSED test/test_patient_charac.py::TestPatientBehavior::test_should_change_state_logic
+[2.017s] PASSED test/test_patient_charac.py::TestPatientBehavior::test_gen_data_increments_frequency
+[2.017s] PASSED test/test_patient_charac.py::TestPatientBehavior::test_gen_data_resets_frequency_on_state_change
+[2.018s] PASSED test/test_patient_charac.py::TestPatientBehavior::test_determine_possible_next_state
+[2.018s] PASSED test/test_patient_charac.py::TestPatientBehavior::test_gen_sensor_state_matrix
+[2.018s] PASSED test/test_patient_charac.py::TestPatientBehavior::test_set_up_sensor_risk_ranges
+[2.018s] PASSED test/test_patient_charac.py::TestPatientBehavior::test_get_data_service_valid_vital
+[2.018s] PASSED test/test_patient_charac.py::TestPatientBehavior::test_get_data_service_invalid_vital
+[2.018s] PASSED test/test_patient_charac.py::TestPatientBehavior::test_offset_delays_initial_transition
+[2.018s] PASSED test/test_patient_charac.py::TestPatientBehavior::test_frequency_parameter
+[2.018s] PASSED test/test_patient_charac.py::TestPatientBehavior::test_vital_signs_parameter
+[2.018s] PASSED test/test_patient_charac.py::TestPatientBehavior::test_datapoint_initialized_properly
+[2.018s] PASSED test/test_patient_charac.py::TestPatientBehavior::test_complete_state_transition_cycle
+[2.018s] PASSED test/test_patient_charac.py::TestPatientBehavior::test_main_function
+[2.018s] PASSED test/test_patient_charac.py::TestPatientBehavior::test_specific_vital_sign_parameter_handling
+[2.018s] PASSED test/test_patient_charac.py::TestPatientBehavior::test_calculate_datapoint_edge_cases
+[2.018s] PASSED test/test_patient_charac.py::TestPatientBehavior::test_patient_service_handler
+[2.018s] SKIPPED [1] test/test_copyright.py:20: No copyright header has been placed in the generated source file.
+[2.018s] ======================== 22 passed, 1 skipped in 0.56s =========================
+[2.222s] Invoked command in '/home/gabri/projetos/bdd/bsn2/patient' returned '0': AMENT_PREFIX_PATH=/home/gabri/projetos/bdd/bsn2/install/patient:/home/gabri/projetos/bdd/bsn2/install/sensor:/home/gabri/projetos/bdd/bsn2/install/central_hub:/home/gabri/projetos/bdd/bsn2/install/system_monitor:/home/gabri/projetos/bdd/bsn2/install/shared_components:/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces:/home/gabri/projetos/bdd/bsn2/install/bsn_bdd:/home/gabri/projetos/bdd/bsn2/install/adaptation:/opt/ros/jazzy PYTEST_ADDOPTS=--tb=short --junit-xml=/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/packages/20261128T172109Z-7c9c102f/native/colcon-results/patient/pytest.xml --junit-prefix=patient -o cache_dir=/home/gabri/projetos/bdd/bsn2/build/patient/.pytest_cache -rA -o junit_logging=all --no-cov PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=/home/gabri/projetos/bdd/bsn2/build/patient:/home/gabri/projetos/bdd/bsn2/install/patient/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/install/bsn_interfaces/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/tools/behavioral_validation/coverage_bootstrap:/home/gabri/projetos/bdd/bsn2/build/sensor:/home/gabri/projetos/bdd/bsn2/install/sensor/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/build/central_hub:/home/gabri/projetos/bdd/bsn2/install/central_hub/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/build/system_monitor:/home/gabri/projetos/bdd/bsn2/install/system_monitor/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/build/shared_components:/home/gabri/projetos/bdd/bsn2/install/shared_components/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/build/bsn_bdd:/home/gabri/projetos/bdd/bsn2/install/bsn_bdd/lib/python3.12/site-packages:/home/gabri/projetos/bdd/bsn2/build/adaptation:/home/gabri/projetos/bdd/bsn2/install/adaptation/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/python3 -m pytest

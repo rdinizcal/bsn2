@@ -1,0 +1,52 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-7.4.4, pluggy-1.4.0 -- /usr/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/gabri/projetos/bdd/bsn2/features
+configfile: pytest.ini
+plugins: ament-lint-0.17.5, launch-testing-3.4.12, ament-pep257-0.17.5, launch-testing-ros-0.26.13, ament-copyright-0.17.5, ament-xmllint-0.17.5, ament-flake8-0.17.5, cov-4.1.0, colcon-core-0.21.3, bdd-5.0.0
+collecting ... collected 1 item
+
+steps/test_managing_system.py::test_an_adaptation_command_is_issued_within_10_seconds_after_reliability_degradation_g4g5 <- ../../../../../../usr/lib/python3/dist-packages/pytest_bdd/scenario.py FAILED [100%]
+
+=================================== FAILURES ===================================
+_ test_an_adaptation_command_is_issued_within_10_seconds_after_reliability_degradation_g4g5 _
+
+request = <FixtureRequest for <Function test_an_adaptation_command_is_issued_within_10_seconds_after_reliability_degradation_g4g5>>
+_pytest_bdd_example = {}
+
+    @pytest.mark.usefixtures(*args)
+    def scenario_wrapper(request, _pytest_bdd_example):
+        scenario = templated_scenario.render(_pytest_bdd_example)
+>       _execute_scenario(feature, scenario, request)
+
+/usr/lib/python3/dist-packages/pytest_bdd/scenario.py:174: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/lib/python3/dist-packages/pytest_bdd/scenario.py:144: in _execute_scenario
+    _execute_step_function(request, scenario, step, step_func)
+/usr/lib/python3/dist-packages/pytest_bdd/scenario.py:114: in _execute_step_function
+    return_value = step_func(**kwargs)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+bdd = namespace(topic_data={}, since_index=0, persist_since_index=0, degradation_start_time=1795888180.9919279, fail_stream=<test_managing_system._FailStatusStream object at 0x7aad17fd5a60>)
+sensor = 'the oximeter', time_limit = '10'
+adaptation_log = <test_managing_system._AdaptationCommandLog object at 0x7aad17fd68a0>
+
+    @then(parsers.parse("an adaptation command for {sensor} should be issued within {time_limit} seconds"))
+    def adaptation_command_within_time_limit(bdd, sensor, time_limit, adaptation_log):
+        timeout_s = float(time_limit)
+        freq = adaptation_log.wait_for_any(bdd.since_index, timeout=timeout_s)
+        elapsed = time.time() - bdd.degradation_start_time
+        bdd.fail_stream.stop()
+>       assert freq is not None, (
+            f"No AdaptationCommand ever arrived on {reconfigure_topic(sensor)} "
+            f"within {time_limit}s - see ../MANAGING_SYSTEM_GAPS.md's "
+            f"runtime-breakage section"
+        )
+E       AssertionError: No AdaptationCommand ever arrived on /reconfigure_oximeter_node within 10s - see ../MANAGING_SYSTEM_GAPS.md's runtime-breakage section
+E       assert None is not None
+
+steps/test_managing_system.py:460: AssertionError
+- generated xml file: /home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/bdd/20261128T172308Z-e6e705d3/native/managing_system-behavior-3/inner/junit.xml -
+=========================== short test summary info ============================
+FAILED steps/test_managing_system.py::test_an_adaptation_command_is_issued_within_10_seconds_after_reliability_degradation_g4g5
+============================== 1 failed in 31.10s ==============================

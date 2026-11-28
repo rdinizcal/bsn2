@@ -1,0 +1,29 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-7.4.4, pluggy-1.4.0 -- /usr/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/gabri/projetos/bdd/bsn2/features
+configfile: pytest.ini
+plugins: ament-lint-0.17.5, launch-testing-3.4.12, ament-pep257-0.17.5, launch-testing-ros-0.26.13, ament-copyright-0.17.5, ament-xmllint-0.17.5, ament-flake8-0.17.5, cov-4.1.0, colcon-core-0.21.3, bdd-5.0.0
+collecting ... collected 8 items
+
+steps/test_check_bsn.py::test_the_central_hub_receives_the_vital_sign_reading_reported_by_a_body_sensor_bsnp08[the oximeter] <- ../../../../../../usr/lib/python3/dist-packages/pytest_bdd/scenario.py PASSED [ 12%]
+steps/test_check_bsn.py::test_the_central_hub_receives_the_vital_sign_reading_reported_by_a_body_sensor_bsnp08[the ECG sensor] <- ../../../../../../usr/lib/python3/dist-packages/pytest_bdd/scenario.py PASSED [ 25%]
+steps/test_check_bsn.py::test_the_central_hub_receives_the_vital_sign_reading_reported_by_a_body_sensor_bsnp08[the thermometer] <- ../../../../../../usr/lib/python3/dist-packages/pytest_bdd/scenario.py PASSED [ 37%]
+steps/test_check_bsn.py::test_the_central_hub_receives_the_vital_sign_reading_reported_by_a_body_sensor_bsnp08[the SBP sensor] <- ../../../../../../usr/lib/python3/dist-packages/pytest_bdd/scenario.py PASSED [ 50%]
+steps/test_check_bsn.py::test_the_central_hub_receives_the_vital_sign_reading_reported_by_a_body_sensor_bsnp08[the DBP sensor] <- ../../../../../../usr/lib/python3/dist-packages/pytest_bdd/scenario.py PASSED [ 62%]
+steps/test_check_bsn.py::test_the_central_hub_receives_the_vital_sign_reading_reported_by_a_body_sensor_bsnp08[the glucometer] <- ../../../../../../usr/lib/python3/dist-packages/pytest_bdd/scenario.py PASSED [ 75%]
+steps/test_check_bsn.py::test_the_central_hub_classifies_a_vital_sign_reading_outside_the_normal_range_as_high_risk_bsnp08 <- ../../../../../../usr/lib/python3/dist-packages/pytest_bdd/scenario.py PASSED [ 87%]
+steps/test_check_bsn.py::test_no_patient_risk_level_is_reported_while_the_central_hub_is_unavailable_bsnp08 <- ../../../../../../usr/lib/python3/dist-packages/pytest_bdd/scenario.py PASSED [100%]
+
+==================================== PASSES ====================================
+- generated xml file: /home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/bdd/20261128T172308Z-e6e705d3/native/check_bsn/inner/junit.xml -
+=========================== short test summary info ============================
+PASSED steps/test_check_bsn.py::test_the_central_hub_receives_the_vital_sign_reading_reported_by_a_body_sensor_bsnp08[the oximeter]
+PASSED steps/test_check_bsn.py::test_the_central_hub_receives_the_vital_sign_reading_reported_by_a_body_sensor_bsnp08[the ECG sensor]
+PASSED steps/test_check_bsn.py::test_the_central_hub_receives_the_vital_sign_reading_reported_by_a_body_sensor_bsnp08[the thermometer]
+PASSED steps/test_check_bsn.py::test_the_central_hub_receives_the_vital_sign_reading_reported_by_a_body_sensor_bsnp08[the SBP sensor]
+PASSED steps/test_check_bsn.py::test_the_central_hub_receives_the_vital_sign_reading_reported_by_a_body_sensor_bsnp08[the DBP sensor]
+PASSED steps/test_check_bsn.py::test_the_central_hub_receives_the_vital_sign_reading_reported_by_a_body_sensor_bsnp08[the glucometer]
+PASSED steps/test_check_bsn.py::test_the_central_hub_classifies_a_vital_sign_reading_outside_the_normal_range_as_high_risk_bsnp08
+PASSED steps/test_check_bsn.py::test_no_patient_risk_level_is_reported_while_the_central_hub_is_unavailable_bsnp08
+======================== 8 passed in 220.00s (0:03:39) =========================

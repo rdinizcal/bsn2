@@ -1,0 +1,30 @@
+{
+  "repository": "https://github.com/rdinizcal/bsn2",
+  "branch": "metrics-bdd",
+  "integrated_base": "4efc19bf1f8ba2c331e0457e469bb1f54af4b36b",
+  "evidence": "static interpretation with native Git references",
+  "recorded_at": "2026-11-28T18:05:40.707033+00:00",
+  "commands": [
+    "git show --no-patch --format=fuller 4efc19bf1f8ba2c331e0457e469bb1f54af4b36b",
+    "git merge-base metrics richard/unit_tests",
+    "git log --format=\"%H %P %aI %aN <%aE> %s\" metrics..richard/unit_tests",
+    "git branch -avv --no-abbrev",
+    "git remote -v",
+    "git diff --name-status --find-renames metrics 4efc19bf1f8ba2c331e0457e469bb1f54af4b36b",
+    "git diff --stat metrics 4efc19bf1f8ba2c331e0457e469bb1f54af4b36b",
+    "git diff --exit-code metrics 4efc19bf1f8ba2c331e0457e469bb1f54af4b36b -- tools reports",
+    "git diff --binary metrics 4efc19bf1f8ba2c331e0457e469bb1f54af4b36b"
+  ],
+  "source_version_file": "../ros2/original/20261128T170319Z-c1ca1b43/environment.txt",
+  "native_sha256": {
+    "native/branches.txt": "c3de4ea126e53000b0441fffac11a2935683c9490a621f1705a819d389859ea4",
+    "native/changed-files.txt": "17a7f30718082b74c8a1baebb20082e60f614c48707eeb5c65ba791de88a118c",
+    "native/diff-stat.txt": "3ca79d87c6d0625c2ec87e6d9ebbd68c979a5bd26ed4bf7d3df26035a224e600",
+    "native/incoming-commits.txt": "f3be4d6b379416b05bf34e4b846a4f61ea0e360cc813e087ce924c149182db4a",
+    "native/integration.patch": "9f273e49c33f46df5af3da5e15fa65a97f96af674645883867f074d623e693f4",
+    "native/merge-base.txt": "8ada2c220bbfaf99aa6405d54ac1fbd967ac024ca3256dac2ee7ba99316c719e",
+    "native/merge.txt": "b39443bb970974dd0b595ea2326527f7f58869b1c327b1122b4a19dc82b92b29",
+    "native/metrics-artifacts.diff": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "native/remotes.txt": "2d9dd0ed4c34feb9ea55afcf8f656250f29a81f31cd435a2aa95ae7f63399fe2"
+  }
+}

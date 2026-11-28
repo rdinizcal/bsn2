@@ -1,0 +1,23 @@
+[INFO] [1795886591.858881331] [reli_engine]: Engine reliability_engine initialized
+[INFO] [1795886591.865394314] [reli_engine]: ReliabilityEngine initialized
+[INFO] [1795886593.035886583] [reli_engine]: Formula setup complete with 21 terms
+[INFO] [1795886593.036550595] [reli_engine]: Initial QoS: 1.0
+[INFO] [1795886593.037211433] [reli_engine]: Engine setup complete - QoS: reliability
+[INFO] [1795886593.041937672] [reli_engine]: ReliabilityEngine setup - setpoint: 0.9, tolerance: 0.02
+[INFO] [1795886593.042862857] [reli_engine]: Starting ReliabilityEngine...
+[INFO] [1795886593.044483849] [reli_engine]: Starting engine body loop...
+[INFO] [1795886602.398829544] [reli_engine]: Formula setup complete with 21 terms
+[INFO] [1795886602.400502348] [reli_engine]: Initial QoS: 1.0
+[INFO] [1795886615.802359441] [reli_engine]: Formula setup complete with 21 terms
+[INFO] [1795886615.802738440] [reli_engine]: Initial QoS: 1.0
+[INFO] [1795886625.832351883] [reli_engine]: Formula setup complete with 21 terms
+[INFO] [1795886625.832737681] [reli_engine]: Initial QoS: 1.0
+[INFO] [1795886636.186848536] [reli_engine]: Formula setup complete with 21 terms
+[INFO] [1795886636.187438518] [reli_engine]: Initial QoS: 1.0
+[INFO] [1795886649.617222222] [reli_engine]: Formula setup complete with 21 terms
+[INFO] [1795886649.617581816] [reli_engine]: Initial QoS: 1.0
+[INFO] [1795886649.619515414] [reli_engine]: Reliability error detected: 0.9000 - Planning adaptation
+[INFO] [1795886649.625079858] [reli_engine]: Did not converge :(
+[INFO] [1795886659.646683716] [reli_engine]: Formula setup complete with 21 terms
+[INFO] [1795886659.647032129] [reli_engine]: Initial QoS: 1.0
+[INFO] [1795886665.080532361] [reli_engine]: Engine body loop interrupted

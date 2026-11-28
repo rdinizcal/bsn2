@@ -1,0 +1,12 @@
+[INFO] [1795886487.173183771] [logger_node]: Configuring logger...
+[INFO] [1795886487.174707319] [logger_node]: Lifecycle publishers created
+[INFO] [1795886487.176314018] [logger_node]: Subscribers created
+[INFO] [1795886487.176559807] [logger_node]: Logger configured successfully
+[INFO] [1795886487.176850664] [logger_node]: Activating logger...
+[INFO] [1795886487.177138482] [logger_node]: Logger activated - ready to process messages
+[INFO] [1795886487.177379600] [logger_node]: Logger lifecycle node initialized, configured, and activated
+[INFO] [1795886489.192385736] [test_uncertainty_node]: Received persist message: test_uncertainty
+[INFO] [1795886489.389970053] [test_uncertainty_node]: Received persist message: test_uncertainty
+[INFO] [1795886489.619648636] [test_uncertainty_node]: Received persist message: test_uncertainty
+[INFO] [1795886489.784288947] [test_uncertainty_node]: Received persist message: test_uncertainty
+[INFO] [1795886489.995016997] [test_uncertainty_node]: Received persist message: test_uncertainty

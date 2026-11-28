@@ -1,0 +1,30 @@
+2026-11-28T17:21:09.867782+00:00 /usr/bin/python3 -m pytest --collect-only -q steps
+0 (0.715 s) native/collect.log
+2026-11-28T17:21:10.583557+00:00 /usr/bin/python3 -c 'import socket; s=socket.socket(socket.AF_INET,socket.SOCK_DGRAM); s.bind(('"'"'127.0.0.1'"'"',0)); print(s.getsockname())'
+0 (0.032 s) native/dds-preflight.log
+2026-11-28T17:21:10.616986+00:00 ros2 node list --no-daemon --spin-time 1 --all
+0 (1.567 s) native/bsn_p03/initial-graph.log
+2026-11-28T17:21:12.185270+00:00 ros2 node list --no-daemon --spin-time 1 --all
+0 (1.516 s) native/check_bsn/initial-graph.log
+2026-11-28T17:21:14.409263+00:00 ros2 node list --no-daemon --spin-time 1 --all
+0 (1.467 s) native/data_persistance/initial-graph.log
+2026-11-28T17:21:18.523617+00:00 ros2 node list --no-daemon --spin-time 1 --all
+0 (1.517 s) native/health_status/initial-graph.log
+2026-11-28T17:21:20.041507+00:00 ros2 node list --no-daemon --spin-time 1 --all
+0 (1.466 s) native/injector/initial-graph.log
+2026-11-28T17:21:21.508530+00:00 ros2 node list --no-daemon --spin-time 1 --all
+0 (1.466 s) native/knowledge_repo/initial-graph.log
+2026-11-28T17:21:22.976099+00:00 ros2 node list --no-daemon --spin-time 1 --all
+0 (1.467 s) native/managing_system-topology/initial-graph.log
+2026-11-28T17:21:24.443654+00:00 ros2 node list --no-daemon --spin-time 1 --all
+0 (1.466 s) native/managing_system-behavior-1/initial-graph.log
+2026-11-28T17:21:25.910548+00:00 ros2 node list --no-daemon --spin-time 1 --all
+0 (1.467 s) native/managing_system-behavior-2/initial-graph.log
+2026-11-28T17:21:27.378393+00:00 ros2 node list --no-daemon --spin-time 1 --all
+0 (1.467 s) native/managing_system-behavior-3/initial-graph.log
+2026-11-28T17:21:28.846221+00:00 ros2 node list --no-daemon --spin-time 1 --all
+0 (1.517 s) native/managing_system-behavior-4/initial-graph.log
+2026-11-28T17:21:30.364528+00:00 ros2 node list --no-daemon --spin-time 1 --all
+0 (1.416 s) native/managing_system-behavior-5/initial-graph.log
+2026-11-28T17:21:31.781648+00:00 ros2 node list --no-daemon --spin-time 1 --all
+0 (1.417 s) native/target_system/initial-graph.log

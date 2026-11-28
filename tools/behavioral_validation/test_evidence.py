@@ -31,9 +31,10 @@ def test_native_outcomes(child, outcome):
     assert native_outcome([case], None)[0] == outcome
 
 
-def test_nonstrict_xpass_uses_pytest_phase():
+@pytest.mark.parametrize("reason", ["known", ""])
+def test_nonstrict_xpass_uses_pytest_phase(reason):
     case = ElementTree.fromstring("<testcase/>")
-    assert native_outcome([case], {"outcome": "passed", "wasxfail": "known"}) == ("XPASS", "known")
+    assert native_outcome([case], {"outcome": "passed", "wasxfail": reason}) == ("XPASS", reason)
 
 
 def test_timeout_and_missing_setup_are_not_behavior_passes():

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="1" time="52.754" timestamp="2026-11-28T14:17:24.581657" hostname="gabripc"><testcase classname="test.test_check_bsn_bdd" name="test_check_bsn_bdd" time="49.404"><failure message="test_check_bsn_bdd.TestCheckBsn.test_bdd_scenarios failed">
+=================================================================================================================================================================================================================================================================================================================================================================================================================================
+FAIL: test_check_bsn_bdd.TestCheckBsn.test_bdd_scenarios
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/gabri/projetos/bdd/bsn2/features/test/test_check_bsn_bdd.py", line 46, in test_bdd_scenarios
+    assert result.returncode == 0, (
+AssertionError: steps/test_check_bsn.py failed - see the pytest output above for which scenario and why
+assert 1 == 0
+ +  where 1 = CompletedProcess(args=['/usr/bin/python3', '-m', 'pytest', '-vv', 'steps/test_check_bsn.py::test_no_patient_risk_level_is_reported_while_the_central_hub_is_unavailable_bsnp08', '-rA', '--show-capture=all', '-o', 'junit_logging=all', '--junitxml', '/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/ros2/revised/20261128T171300Z-5378b050/native/BDD05/inner/junit.xml'], returncode=1).returncode
+</failure><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase></testsuite></testsuites>

@@ -1,0 +1,68 @@
+[INFO] [1795886497.420721283] [central_hub_node]: Initialized Central Hub with frequency: 6.0Hz
+[INFO] [1795886497.423907396] [central_hub_node]: Lifecycle Manager initialized
+[INFO] [1795886497.425174916] [central_hub_node]: PublisherManagerBase initialized successfully
+[INFO] [1795886497.425481878] [central_hub_node]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=False
+[INFO] [1795886497.425805340] [central_hub_node]: Battery thresholds updated: low=2.0%, recovery=15.0%
+[INFO] [1795886497.426113996] [central_hub_node]: Activating Central Hub...
+[WARN] [1795886497.440739242] [rcl.logging_rosout]: Publisher already registered for node name: 'central_hub_node'. If this is due to multiple nodes with the same name then all logs for the logger named 'central_hub_node' will go out over the existing publisher. As soon as any node with that name is destructed it will unregister the publisher, preventing any further logs for that name from being published on the rosout topic.
+[INFO] [1795886497.447408249] [central_hub_node]: Initialized Central Hub with frequency: 6.0Hz
+[INFO] [1795886497.448009168] [central_hub_node]: Lifecycle Manager initialized
+[INFO] [1795886497.448990602] [central_hub_node]: PublisherManagerBase initialized successfully
+[INFO] [1795886497.449299015] [central_hub_node]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=False
+[INFO] [1795886497.449582514] [central_hub_node]: Battery thresholds updated: low=2.0%, recovery=15.0%
+[INFO] [1795886497.449818221] [central_hub_node]: Shutting down Central Hub...
+[WARN] [1795886497.453053288] [rcl.logging_rosout]: Publisher already registered for node name: 'central_hub_node'. If this is due to multiple nodes with the same name then all logs for the logger named 'central_hub_node' will go out over the existing publisher. As soon as any node with that name is destructed it will unregister the publisher, preventing any further logs for that name from being published on the rosout topic.
+[INFO] [1795886497.460126010] [central_hub_node]: Initialized Central Hub with frequency: 6.0Hz
+[INFO] [1795886497.460921104] [central_hub_node]: Lifecycle Manager initialized
+[INFO] [1795886497.461923061] [central_hub_node]: PublisherManagerBase initialized successfully
+[INFO] [1795886497.462209364] [central_hub_node]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=False
+[INFO] [1795886497.462518985] [central_hub_node]: Battery thresholds updated: low=2.0%, recovery=15.0%
+[INFO] [1795886497.462752177] [central_hub_node]: Configuring Central Hub...
+[ERROR] [1795886497.463034359] [central_hub_node]: Error during configuration: setup failed
+[WARN] [1795886497.468776991] [rcl.logging_rosout]: Publisher already registered for node name: 'central_hub_node'. If this is due to multiple nodes with the same name then all logs for the logger named 'central_hub_node' will go out over the existing publisher. As soon as any node with that name is destructed it will unregister the publisher, preventing any further logs for that name from being published on the rosout topic.
+[INFO] [1795886497.481027845] [central_hub_node]: Initialized Central Hub with frequency: 6.0Hz
+[INFO] [1795886497.481805952] [central_hub_node]: Lifecycle Manager initialized
+[INFO] [1795886497.482940758] [central_hub_node]: PublisherManagerBase initialized successfully
+[INFO] [1795886497.483297548] [central_hub_node]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=False
+[INFO] [1795886497.483606330] [central_hub_node]: Battery thresholds updated: low=2.0%, recovery=15.0%
+[INFO] [1795886497.483859477] [central_hub_node]: Activating Central Hub...
+[ERROR] [1795886497.484198999] [central_hub_node]: Error during activation: event failed
+[INFO] [1795886497.497260493] [central_hub_node]: Initialized Central Hub with frequency: 6.0Hz
+[INFO] [1795886497.497968077] [central_hub_node]: Lifecycle Manager initialized
+[INFO] [1795886497.499000096] [central_hub_node]: PublisherManagerBase initialized successfully
+[INFO] [1795886497.499286165] [central_hub_node]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=False
+[INFO] [1795886497.499533045] [central_hub_node]: Battery thresholds updated: low=2.0%, recovery=15.0%
+[INFO] [1795886497.499794704] [central_hub_node]: Deactivating Central Hub...
+[WARN] [1795886497.500062612] [central_hub_node]: activation state is False
+[ERROR] [1795886497.500294514] [central_hub_node]: Error during deactivation: event failed
+[WARN] [1795886497.506616317] [rcl.logging_rosout]: Publisher already registered for node name: 'central_hub_node'. If this is due to multiple nodes with the same name then all logs for the logger named 'central_hub_node' will go out over the existing publisher. As soon as any node with that name is destructed it will unregister the publisher, preventing any further logs for that name from being published on the rosout topic.
+[INFO] [1795886497.512273439] [central_hub_node]: Initialized Central Hub with frequency: 6.0Hz
+[INFO] [1795886497.512892375] [central_hub_node]: Lifecycle Manager initialized
+[INFO] [1795886497.514177605] [central_hub_node]: PublisherManagerBase initialized successfully
+[INFO] [1795886497.514826586] [central_hub_node]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=False
+[INFO] [1795886497.515110211] [central_hub_node]: Battery thresholds updated: low=2.0%, recovery=15.0%
+[INFO] [1795886497.515347812] [central_hub_node]: Cleaning up Central Hub...
+[ERROR] [1795886497.515576586] [central_hub_node]: Error during cleanup: cleanup failed
+[WARN] [1795886497.521355420] [rcl.logging_rosout]: Publisher already registered for node name: 'central_hub_node'. If this is due to multiple nodes with the same name then all logs for the logger named 'central_hub_node' will go out over the existing publisher. As soon as any node with that name is destructed it will unregister the publisher, preventing any further logs for that name from being published on the rosout topic.
+[INFO] [1795886497.531024509] [central_hub_node]: Initialized Central Hub with frequency: 6.0Hz
+[INFO] [1795886497.531797358] [central_hub_node]: Lifecycle Manager initialized
+[INFO] [1795886497.532888593] [central_hub_node]: PublisherManagerBase initialized successfully
+[INFO] [1795886497.533249567] [central_hub_node]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=False
+[INFO] [1795886497.533509693] [central_hub_node]: Battery thresholds updated: low=2.0%, recovery=15.0%
+[INFO] [1795886497.533736916] [central_hub_node]: Shutting down Central Hub...
+[ERROR] [1795886497.533963138] [central_hub_node]: Error during shutdown: cancel failed
+[INFO] [1795886497.549297130] [central_hub_node]: Initialized Central Hub with frequency: 6.0Hz
+[INFO] [1795886497.550735795] [central_hub_node]: Lifecycle Manager initialized
+[INFO] [1795886497.553018022] [central_hub_node]: PublisherManagerBase initialized successfully
+[INFO] [1795886497.553394532] [central_hub_node]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=False
+[INFO] [1795886497.553714983] [central_hub_node]: Battery thresholds updated: low=2.0%, recovery=15.0%
+[INFO] [1795886497.554061151] [central_hub_node]: Direct test: Creating Central Hub node
+[INFO] [1795886497.555711718] [central_hub_node]: Configuring Central Hub...
+[INFO] [1795886497.559888447] [central_hub_node]: Activating Central Hub...
+[INFO] [1795886497.561284080] [central_hub_node]: Received data from thermometer: 37.0 with risk: normal
+[INFO] [1795886497.562353359] [central_hub_node]: Direct test: Cleaning up Central Hub node
+[INFO] [1795886497.562879337] [central_hub_node]: Deactivating node
+[INFO] [1795886497.563775904] [central_hub_node]: Deactivating Central Hub...
+[WARN] [1795886497.564356330] [central_hub_node]: activation state is False
+[INFO] [1795886497.765218981] [central_hub_node]: Cleaning up node
+[INFO] [1795886497.765614616] [central_hub_node]: Cleaning up Central Hub...

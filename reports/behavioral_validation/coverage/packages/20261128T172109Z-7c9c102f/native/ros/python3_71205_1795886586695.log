@@ -1,0 +1,17 @@
+[INFO] [1795886586.704096820] [central_hub_node]: Initialized Central Hub with frequency: 6.0Hz
+[INFO] [1795886586.704640336] [central_hub_node]: Lifecycle Manager initialized
+[INFO] [1795886586.705443637] [central_hub_node]: PublisherManagerBase initialized successfully
+[INFO] [1795886586.705749831] [central_hub_node]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=False
+[INFO] [1795886586.706019290] [central_hub_node]: Battery thresholds updated: low=2.0%, recovery=15.0%
+[INFO] [1795886586.706231382] [central_hub_node]: Direct test: Creating Central Hub node
+[INFO] [1795886586.707416757] [central_hub_node]: Configuring Central Hub...
+[INFO] [1795886586.809781993] [central_hub_node]: Activating Central Hub...
+[WARN] [1795886586.910537728] [central_hub_node]: Checking if hub is active: True
+[ERROR] [1795886586.910998918] [central_hub_node]: Error in data fusion: Test exception
+[ERROR] [1795886586.911326799] [central_hub_node]: Error in detect(): Test exception
+[INFO] [1795886586.912091208] [central_hub_node]: Direct test: Cleaning up Central Hub node
+[INFO] [1795886586.912324130] [central_hub_node]: Deactivating node
+[INFO] [1795886586.912561668] [central_hub_node]: Deactivating Central Hub...
+[WARN] [1795886586.912806221] [central_hub_node]: activation state is False
+[INFO] [1795886587.113389125] [central_hub_node]: Cleaning up node
+[INFO] [1795886587.113710171] [central_hub_node]: Cleaning up Central Hub...

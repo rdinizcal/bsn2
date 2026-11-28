@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="1" time="31.107" timestamp="2026-11-28T14:49:21.962163" hostname="gabripc"><testcase classname="steps.test_managing_system" name="test_an_adaptation_command_is_issued_within_10_seconds_after_reliability_degradation_g4g5" time="29.247"><failure message="AssertionError: No AdaptationCommand ever arrived on /reconfigure_oximeter_node within 10s - see ../MANAGING_SYSTEM_GAPS.md's runtime-breakage section&#10;assert None is not None">request = &lt;FixtureRequest for &lt;Function test_an_adaptation_command_is_issued_within_10_seconds_after_reliability_degradation_g4g5&gt;&gt;
+_pytest_bdd_example = {}
+
+    @pytest.mark.usefixtures(*args)
+    def scenario_wrapper(request, _pytest_bdd_example):
+        scenario = templated_scenario.render(_pytest_bdd_example)
+&gt;       _execute_scenario(feature, scenario, request)
+
+/usr/lib/python3/dist-packages/pytest_bdd/scenario.py:174: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/lib/python3/dist-packages/pytest_bdd/scenario.py:144: in _execute_scenario
+    _execute_step_function(request, scenario, step, step_func)
+/usr/lib/python3/dist-packages/pytest_bdd/scenario.py:114: in _execute_step_function
+    return_value = step_func(**kwargs)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+bdd = namespace(topic_data={}, since_index=0, persist_since_index=0, degradation_start_time=1795888180.9919279, fail_stream=&lt;test_managing_system._FailStatusStream object at 0x7aad17fd5a60&gt;)
+sensor = 'the oximeter', time_limit = '10'
+adaptation_log = &lt;test_managing_system._AdaptationCommandLog object at 0x7aad17fd68a0&gt;
+
+    @then(parsers.parse("an adaptation command for {sensor} should be issued within {time_limit} seconds"))
+    def adaptation_command_within_time_limit(bdd, sensor, time_limit, adaptation_log):
+        timeout_s = float(time_limit)
+        freq = adaptation_log.wait_for_any(bdd.since_index, timeout=timeout_s)
+        elapsed = time.time() - bdd.degradation_start_time
+        bdd.fail_stream.stop()
+&gt;       assert freq is not None, (
+            f"No AdaptationCommand ever arrived on {reconfigure_topic(sensor)} "
+            f"within {time_limit}s - see ../MANAGING_SYSTEM_GAPS.md's "
+            f"runtime-breakage section"
+        )
+E       AssertionError: No AdaptationCommand ever arrived on /reconfigure_oximeter_node within 10s - see ../MANAGING_SYSTEM_GAPS.md's runtime-breakage section
+E       assert None is not None
+
+steps/test_managing_system.py:460: AssertionError</failure><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase></testsuite></testsuites>

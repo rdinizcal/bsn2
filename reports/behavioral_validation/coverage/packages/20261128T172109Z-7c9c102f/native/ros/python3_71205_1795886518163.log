@@ -1,0 +1,30 @@
+[INFO] [1795886518.179849673] [central_hub_node]: Initialized Central Hub with frequency: 6.0Hz
+[INFO] [1795886518.181204939] [central_hub_node]: Lifecycle Manager initialized
+[INFO] [1795886518.183100800] [central_hub_node]: PublisherManagerBase initialized successfully
+[INFO] [1795886518.183412577] [central_hub_node]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=False
+[INFO] [1795886518.183663857] [central_hub_node]: Battery thresholds updated: low=2.0%, recovery=15.0%
+[INFO] [1795886518.183888140] [central_hub_node]: Direct test: Creating Central Hub node
+[INFO] [1795886518.185532648] [central_hub_node]: Configuring Central Hub...
+[INFO] [1795886518.290455328] [central_hub_node]: Activating Central Hub...
+[WARN] [1795886518.391218460] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795886518.391657405] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            | waiting data      |                           |
+| abps            | waiting data      |                           |
+| ecg             |   95.00 bpm     | Risk: unknown               |
+| glucosemeter    | waiting data      |                           |
+| oximeter        |   94.00 % SpO2  | Risk: unknown               |
+| thermometer     |   38.50 °C      | Risk: unknown               |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795886518.391928811] [central_hub_node]: [Emergency Detection]
+ System Status: LOW RISK - 34.5%
+
+[INFO] [1795886518.393439316] [central_hub_node]: Published TargetSystemData
+[INFO] [1795886518.394858864] [central_hub_node]: Direct test: Cleaning up Central Hub node
+[INFO] [1795886518.395121885] [central_hub_node]: Deactivating node
+[INFO] [1795886518.395371533] [central_hub_node]: Deactivating Central Hub...
+[WARN] [1795886518.395626141] [central_hub_node]: activation state is False
+[INFO] [1795886518.596211837] [central_hub_node]: Cleaning up node
+[INFO] [1795886518.596553893] [central_hub_node]: Cleaning up Central Hub...

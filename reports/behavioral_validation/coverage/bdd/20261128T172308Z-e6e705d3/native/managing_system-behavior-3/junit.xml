@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="1" time="57.456" timestamp="2026-11-28T14:48:56.128062" hostname="gabripc"><testcase classname="test.test_managing_system_bdd" name="test_managing_system_bdd" time="53.065"><failure message="test_managing_system_bdd.TestManagingSystem.test_bdd_scenarios failed">
+===================================================================================================================================================================================================================================================================================================================================================================================================================================================================
+FAIL: test_managing_system_bdd.TestManagingSystem.test_bdd_scenarios
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/gabri/projetos/bdd/bsn2/features/test/test_managing_system_bdd.py", line 55, in test_bdd_scenarios
+    assert result.returncode == 0, (
+AssertionError: steps/test_managing_system.py failed - see the pytest output above for which scenario and why
+assert 1 == 0
+ +  where 1 = CompletedProcess(args=['/usr/bin/python3', '-m', 'pytest', '-vv', 'steps/test_managing_system.py::test_an_adaptation_command_is_issued_within_10_seconds_after_reliability_degradation_g4g5', '-rA', '--show-capture=all', '-o', 'junit_logging=all', '--junitxml', '/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/bdd/20261128T172308Z-e6e705d3/native/managing_system-behavior-3/inner/junit.xml'], returncode=1).returncode
+</failure><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase></testsuite></testsuites>

@@ -1,0 +1,39 @@
+[INFO] [1795886497.357726516] [thermometer_node]: Initialized sensor: thermometer, vital sign: temperature, frequency: 1.0Hz
+[INFO] [1795886497.360335393] [thermometer_node]: Lifecycle Manager initialized
+[INFO] [1795886497.362128319] [thermometer_node]: PublisherManagerBase initialized successfully
+[INFO] [1795886497.363524946] [thermometer_node]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886497.363787750] [thermometer_node]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886497.373208623] [central_hub_node]: Initialized Central Hub with frequency: 6.0Hz
+[INFO] [1795886497.374039615] [central_hub_node]: Lifecycle Manager initialized
+[INFO] [1795886497.375661346] [central_hub_node]: PublisherManagerBase initialized successfully
+[INFO] [1795886497.376613790] [central_hub_node]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=False
+[INFO] [1795886497.376940129] [central_hub_node]: Battery thresholds updated: low=2.0%, recovery=15.0%
+[INFO] [1795886497.378335476] [mock_effector_register_provider]: Mock EffectorRegister called for thermometer_node
+[INFO] [1795886497.379253230] [mock_effector_register_provider]: Mock EffectorRegister called for central_hub_node
+[INFO] [1795886497.379709407] [thermometer_node]: Successfully registered with ParamAdapter
+[INFO] [1795886497.381170010] [central_hub_node]: Successfully registered with ParamAdapter
+[INFO] [1795886497.478457982] [thermometer_node]: Configuring thermometer sensor...
+[INFO] [1795886497.481141752] [thermometer_node]: Risk ranges configured for thermometer: HR0=(0.0, 31.99), MR0=(32.0, 35.99), LR=(36.0, 37.99), MR1=(38.0, 40.99), HR1=(41.0, 50.0)
+[INFO] [1795886497.481729813] [central_hub_node]: Configuring Central Hub...
+[INFO] [1795886497.685551536] [thermometer_node]: Activating thermometer sensor...
+[INFO] [1795886497.686890456] [central_hub_node]: Activating Central Hub...
+[INFO] [1795886498.188369286] [mock_service_provider]: Mock service called for temperature
+[INFO] [1795886498.193495507] [thermometer_node]: ++Transfer++
+ Value: 37.0, Risk: 0.10%, Level: low, Battery: 99.9%
+[INFO] [1795886498.194208744] [central_hub_node]: Received data from thermometer: 37.0 with risk: low
+[INFO] [1795886498.195706438] [thermometer_node]: ++Transfer++
+ Value: 37.0, Risk: 0.10%, Level: low, Battery: 99.8%
+[INFO] [1795886498.196280124] [central_hub_node]: Received data from thermometer: 37.0 with risk: low
+[INFO] [1795886498.197499934] [mock_service_provider]: Mock service called for temperature
+[INFO] [1795886498.201351845] [thermometer_node]: ++Transfer++
+ Value: 37.0, Risk: 0.10%, Level: low, Battery: 99.7%
+[INFO] [1795886498.201807219] [central_hub_node]: Received data from thermometer: 37.0 with risk: low
+[INFO] [1795886498.204141423] [thermometer_node]: Lifecycle auto-management stopped
+[INFO] [1795886498.204565625] [thermometer_node]: Triggering node shutdown...
+[INFO] [1795886498.204891739] [thermometer_node]: Shutting down thermometer sensor...
+[INFO] [1795886498.205198285] [thermometer_node]: Lifecycle auto-management stopped
+[INFO] [1795886498.205559103] [thermometer_node]: Node shutdown successful
+[INFO] [1795886498.206293756] [central_hub_node]: Lifecycle auto-management stopped
+[INFO] [1795886498.206553422] [central_hub_node]: Triggering node shutdown...
+[INFO] [1795886498.206823043] [central_hub_node]: Shutting down Central Hub...
+[INFO] [1795886498.207088381] [central_hub_node]: Node shutdown successful

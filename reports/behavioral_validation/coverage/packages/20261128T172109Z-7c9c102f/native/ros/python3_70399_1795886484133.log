@@ -1,0 +1,12 @@
+[INFO] [1795886484.144215508] [logger_node]: Configuring logger...
+[INFO] [1795886484.145387852] [logger_node]: Lifecycle publishers created
+[INFO] [1795886484.146812703] [logger_node]: Subscribers created
+[INFO] [1795886484.147033434] [logger_node]: Logger configured successfully
+[INFO] [1795886484.147248573] [logger_node]: Activating logger...
+[INFO] [1795886484.147502631] [logger_node]: Logger activated - ready to process messages
+[INFO] [1795886484.147746058] [logger_node]: Logger lifecycle node initialized, configured, and activated
+[INFO] [1795886486.188571996] [test_adapt_node]: Received persist message: test_action
+[INFO] [1795886486.375868148] [test_adapt_node]: Received persist message: test_action
+[INFO] [1795886486.569113763] [test_adapt_node]: Received persist message: test_action
+[INFO] [1795886486.776331724] [test_adapt_node]: Received persist message: test_action
+[INFO] [1795886486.954143326] [test_adapt_node]: Received persist message: test_action

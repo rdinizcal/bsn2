@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites><testsuite name="pytest" errors="0" failures="0" skipped="1" tests="23" time="0.556" timestamp="2026-11-28T14:21:11.574706" hostname="gabripc"><testcase classname="patient.test.test_copyright" name="test_copyright" time="0.001"><skipped type="pytest.skip" message="No copyright header has been placed in the generated source file.">/home/gabri/projetos/bdd/bsn2/patient/test/test_copyright.py:20: No copyright header has been placed in the generated source file.</skipped><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="patient.test.test_patient_bdd" name="test_sensors_and_central_hub_process_risk_data" time="0.110"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+[WARN] [1795886472.032705191] [patient]: State 0 for oxigenation is all zeros and will be ignored.
+[WARN] [1795886472.033566553] [patient]: State 1 for oxigenation is all zeros and will be ignored.
+[WARN] [1795886472.034141548] [patient]: oxigenation transition matrix: {0: None, 1: None, 2: [0.0, 0.0, 0.9, 0.08, 0.02], 3: [0.0, 0.0, 0.75, 0.1, 0.05], 4: [0.0, 0.0, 0.05, 0.35, 0.6]}
+[WARN] [1795886472.035309311] [patient]: heart_rate transition matrix: {0: [0.72, 0.21, 0.04, 0.02, 0.01], 1: [0.14, 0.61, 0.19, 0.04, 0.02], 2: [0.01, 0.17, 0.6, 0.2, 0.02], 3: [0.0, 0.02, 0.15, 0.7, 0.13], 4: [0.0, 0.01, 0.02, 0.2, 0.77]}
+[WARN] [1795886472.036812972] [patient]: State 4 for temperature is all zeros and will be ignored.
+[WARN] [1795886472.037286543] [patient]: temperature transition matrix: {0: [0.25, 0.51, 0.21, 0.03, 0.0], 1: [0.05, 0.5, 0.43, 0.02, 0.0], 2: [0.0, 0.04, 0.85, 0.11, 0.0], 3: [0.0, 0.01, 0.32, 0.67, 0.0], 4: None}
+[WARN] [1795886472.038665731] [patient]: State 0 for abps is all zeros and will be ignored.
+[WARN] [1795886472.039193071] [patient]: State 1 for abps is all zeros and will be ignored.
+[WARN] [1795886472.039877841] [patient]: abps transition matrix: {0: None, 1: None, 2: [0.0, 0.0, 0.79, 0.18, 0.03], 3: [0.0, 0.0, 0.23, 0.64, 0.13], 4: [0.0, 0.0, 0.05, 0.26, 0.69]}
+[WARN] [1795886472.040854459] [patient]: State 0 for abpd is all zeros and will be ignored.
+[WARN] [1795886472.041436308] [patient]: State 1 for abpd is all zeros and will be ignored.
+[WARN] [1795886472.042093548] [patient]: abpd transition matrix: {0: None, 1: None, 2: [0.0, 0.0, 0.94, 0.04, 0.02], 3: [0.0, 0.0, 0.5, 0.35, 0.15], 4: [0.0, 0.0, 0.31, 0.25, 0.44]}
+[WARN] [1795886472.043394197] [patient]: glucose transition matrix: {0: [0.2, 0.4, 0.22, 0.15, 0.03], 1: [0.1, 0.5, 0.2, 0.15, 0.05], 2: [0.04, 0.09, 0.65, 0.12, 0.1], 3: [0.0, 0.02, 0.33, 0.5, 0.15], 4: [0.0, 0.0, 0.2, 0.45, 0.35]}
+
+</system-err></testcase><testcase classname="patient.test.test_patient_charac.TestPatientBehavior" name="test_initial_states" time="0.035"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+[WARN] [1795886472.066646618] [rcl.logging_rosout]: Publisher already registered for node name: 'patient'. If this is due to multiple nodes with the same name then all logs for the logger named 'patient' will go out over the existing publisher. As soon as any node with that name is destructed it will unregister the publisher, preventing any further logs for that name from being published on the rosout topic.
+[WARN] [1795886472.070894462] [patient]: State 0 for oxigenation is all zeros and will be ignored.
+[WARN] [1795886472.071326734] [patient]: State 1 for oxigenation is all zeros and will be ignored.
+[WARN] [1795886472.071960287] [patient]: oxigenation transition matrix: {0: None, 1: None, 2: [0.0, 0.0, 0.9, 0.08, 0.02], 3: [0.0, 0.0, 0.75, 0.1, 0.05], 4: [0.0, 0.0, 0.05, 0.35, 0.6]}
+[WARN] [1795886472.073666193] [patient]: heart_rate transition matrix: {0: [0.72, 0.21, 0.04, 0.02, 0.01], 1: [0.14, 0.61, 0.19, 0.04, 0.02], 2: [0.01, 0.17, 0.6, 0.2, 0.02], 3: [0.0, 0.02, 0.15, 0.7, 0.13], 4: [0.0, 0.01, 0.02, 0.2, 0.77]}
+[WARN] [1795886472.075909493] [patient]: State 4 for temperature is all zeros and will be ignored.
+[WARN] [1795886472.076360367] [patient]: temperature transition matrix: {0: [0.25, 0.51, 0.21, 0.03, 0.0], 1: [0.05, 0.5, 0.43, 0.02, 0.0], 2: [0.0, 0.04, 0.85, 0.11, 0.0], 3: [0.0, 0.01, 0.32, 0.67, 0.0], 4: None}
+[WARN] [1795886472.077188942] [patient]: State 0 for abps is all zeros and will be ignored.
+[WARN] [1795886472.077556751] [patient]: State 1 for abps is all zeros and will be ignored.
+[WARN] [1795886472.078031765] [patient]: abps transition matrix: {0: None, 1: None, 2: [0.0, 0.0, 0.79, 0.18, 0.03], 3: [0.0, 0.0, 0.23, 0.64, 0.13], 4: [0.0, 0.0, 0.05, 0.26, 0.69]}
+[WARN] [1795886472.078750791] [patient]: State 0 for abpd is all zeros and will be ignored.
+[WARN] [1795886472.079203361] [patient]: State 1 for abpd is all zeros and will be ignored.
+[WARN] [1795886472.079701386] [patient]: abpd transition matrix: {0: None, 1: None, 2: [0.0, 0.0, 0.94, 0.04, 0.02], 3: [0.0, 0.0, 0.5, 0.35, 0.15], 4: [0.0, 0.0, 0.31, 0.25, 0.44]}
+[WARN] [1795886472.080924379] [patient]: glucose transition matrix: {0: [0.2, 0.4, 0.22, 0.15, 0.03], 1: [0.1, 0.5, 0.2, 0.15, 0.05], 2: [0.04, 0.09, 0.65, 0.12, 0.1], 3: [0.0, 0.02, 0.33, 0.5, 0.15], 4: [0.0, 0.0, 0.2, 0.45, 0.35]}
+
+</system-err></testcase><testcase classname="patient.test.test_patient_charac.TestPatientBehavior" name="test_calculate_datapoint_valid_range" time="0.000"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="patient.test.test_patient_charac.TestPatientBehavior" name="test_calculate_datapoint_invalid_range" time="0.001"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+[FATAL] [1795886472.084472089] [patient]: Invalid risk range for oxigenation state 2: [-1.0, -1.0]
+
+</system-err></testcase><testcase classname="patient.test.test_patient_charac.TestPatientBehavior" name="test_invalid_state_handling" time="0.001"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="patient.test.test_patient_charac.TestPatientBehavior" name="test_should_change_state_logic" time="0.000"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="patient.test.test_patient_charac.TestPatientBehavior" name="test_gen_data_increments_frequency" time="0.000"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="patient.test.test_patient_charac.TestPatientBehavior" name="test_gen_data_resets_frequency_on_state_change" time="0.002"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Before: 17.0, After: 10.0
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="patient.test.test_patient_charac.TestPatientBehavior" name="test_determine_possible_next_state" time="0.000"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="patient.test.test_patient_charac.TestPatientBehavior" name="test_gen_sensor_state_matrix" time="0.001"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+State 2 probabilities sum: 1.0, values: [0.0, 0.0, 0.9, 0.08, 0.02]
+State 3 probabilities sum: 0.9, values: [0.0, 0.0, 0.75, 0.1, 0.05]
+State 4 probabilities sum: 1.0, values: [0.0, 0.0, 0.05, 0.35, 0.6]
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="patient.test.test_patient_charac.TestPatientBehavior" name="test_set_up_sensor_risk_ranges" time="0.000"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="patient.test.test_patient_charac.TestPatientBehavior" name="test_get_data_service_valid_vital" time="0.007"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="patient.test.test_patient_charac.TestPatientBehavior" name="test_get_data_service_invalid_vital" time="0.001"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+[WARN] [1795886472.102313664] [patient]: Requested unknown vital sign: nonexistent_vital
+
+</system-err></testcase><testcase classname="patient.test.test_patient_charac.TestPatientBehavior" name="test_offset_delays_initial_transition" time="0.002"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="patient.test.test_patient_charac.TestPatientBehavior" name="test_frequency_parameter" time="0.001"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="patient.test.test_patient_charac.TestPatientBehavior" name="test_vital_signs_parameter" time="0.000"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="patient.test.test_patient_charac.TestPatientBehavior" name="test_datapoint_initialized_properly" time="0.001"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="patient.test.test_patient_charac.TestPatientBehavior" name="test_complete_state_transition_cycle" time="0.001"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Testing with vital: oxigenation
+Fixing None transition matrix for oxigenation state 0
+Transition matrix for oxigenation state 0: [0.0, 1.0, 0.0, 0.0, 0.0]
+Should change check for: oxigenation
+Fixed transition for oxigenation with probs: [0.0, 0.0, 0.0, 0.0, 0.0]
+Fixed calculation for oxigenation state 1
+Should change check for: heart_rate
+Fixed calculation for heart_rate state 2
+Should change check for: temperature
+Fixed calculation for temperature state 2
+Should change check for: abps
+Fixed calculation for abps state 2
+Should change check for: abpd
+Fixed calculation for abpd state 2
+Should change check for: glucose
+Fixed calculation for glucose state 2
+Processed vitals: {'oxigenation'}
+New state: 1
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+[INFO] [1795886472.109894266] [patient]: State transition for oxigenation: 0 -&gt; 1
+
+</system-err></testcase><testcase classname="patient.test.test_patient_charac.TestPatientBehavior" name="test_main_function" time="0.003"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="patient.test.test_patient_charac.TestPatientBehavior" name="test_specific_vital_sign_parameter_handling" time="0.001"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="patient.test.test_patient_charac.TestPatientBehavior" name="test_calculate_datapoint_edge_cases" time="0.002"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="patient.test.test_patient_charac.TestPatientBehavior" name="test_patient_service_handler" time="0.011"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase></testsuite></testsuites>

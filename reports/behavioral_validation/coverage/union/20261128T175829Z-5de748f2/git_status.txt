@@ -1,0 +1,14 @@
+ M reports/behavioral_validation/preparation/report.md
+ M reports/behavioral_validation/ros2/original/20261128T170319Z-c1ca1b43/report.md
+ M tools/behavioral_validation/coverage_evidence.py
+ M tools/behavioral_validation/run_ros2.py
+ M tools/behavioral_validation/summarize_junit.py
+ M tools/behavioral_validation/test_evidence.py
+?? reports/behavioral_validation/README.md
+?? reports/behavioral_validation/coverage/
+?? reports/behavioral_validation/preparation/native/colcon-build-p03/
+?? reports/behavioral_validation/preparation/native/validation-current/
+?? reports/behavioral_validation/ros2/original/20261128T170319Z-c1ca1b43/derived/interpretation/
+?? reports/behavioral_validation/ros2/revised/
+?? tools/behavioral_validation/README.md
+?? tools/behavioral_validation/consolidate.py

@@ -1,0 +1,58 @@
+Name                                                                 Stmts   Miss Branch BrPart  Cover   Missing
+----------------------------------------------------------------------------------------------------------------
+adaptation/adaptation/__init__.py                                        0      0      0      0   100%
+adaptation/adaptation/data_access/__init__.py                            0      0      0      0   100%
+adaptation/adaptation/data_access/data_access.py                       400    148    138     22    59%   78, 89, 100, 168->exit, 171->exit, 288->303, 298-302, 304, 307->314, 319-322, 346->339, 362-366, 378->385, 386-387, 390->exit, 405-455, 462-481, 485-498, 502-511, 546, 574-577, 591-597, 608-612, 616-633, 641-647, 663-666, 672-673, 679-680, 687-700, 704-717, 721-734, 738-751, 755-771, 780-799, 803
+adaptation/adaptation/enactor/__init__.py                                0      0      0      0   100%
+adaptation/adaptation/enactor/controller.py                            132     32     50     15    71%   68-69, 79->exit, 102, 118->132, 127, 136-137, 140->exit, 146, 156, 166, 175-178, 182-183, 185-186, 189->exit, 228-248, 252
+adaptation/adaptation/enactor/enactor.py                               160     52     38     10    65%   47, 136, 139, 143-152, 162, 176, 183-192, 205, 213, 218-219, 226-227, 240, 244, 267-281, 285-296
+adaptation/adaptation/engines/__init__.py                                0      0      0      0   100%
+adaptation/adaptation/engines/base_engine.py                           148     47     38      6    66%   53-71, 76-90, 109-112, 122-125, 132-134, 169->exit, 176->179, 181->exit, 190-191, 200-203, 226-229, 239-242, 249, 254, 259, 264, 269, 274, 279
+adaptation/adaptation/engines/reli_engine.py                           270     54    114     16    79%   43-54, 89->84, 123-126, 152->137, 166-167, 190-195, 221->240, 227->230, 235->240, 244-245, 339, 349->344, 352-358, 369-375, 377-383, 419->413, 428->432, 442, 447-469, 473
+adaptation/adaptation/goal_model/__init__.py                             8      0      0      0   100%
+adaptation/adaptation/goal_model/context.py                             27      6      2      0    72%   37-39, 44, 52, 60
+adaptation/adaptation/goal_model/goal.py                                 6      0      0      0   100%
+adaptation/adaptation/goal_model/goaltree.py                            53     11     12      0    80%   28-30, 34-36, 40-42, 47, 56
+adaptation/adaptation/goal_model/leaftask.py                            36      5      0      0    86%   51, 56, 65, 74, 83
+adaptation/adaptation/goal_model/node.py                                55     14     10      1    74%   30, 34-36, 40-42, 46-48, 52, 56, 61, 69, 107->106
+adaptation/adaptation/goal_model/property.py                            22      5      2      0    71%   35-37, 42, 50
+adaptation/adaptation/goal_model/task.py                                11      1      0      0    91%   26
+adaptation/adaptation/model/__init__.py                                  0      0      0      0   100%
+adaptation/adaptation/model/formula.py                                 111     24     44      8    74%   102->105, 114-116, 120, 125, 173, 178-183, 189-190, 197-199, 203, 207-211, 226, 231, 252
+central_hub/central_hub/__init__.py                                      0      0      0      0   100%
+central_hub/central_hub/central_hub.py                                 126      3     18      4    95%   74-75, 183->185, 198->208, 237
+central_hub/central_hub/components/__init__.py                           0      0      0      0   100%
+central_hub/central_hub/components/config_manager.py                    14      4      2      1    69%   26-28, 40
+central_hub/central_hub/components/data_fusion.py                       66      3     30      3    94%   63, 141, 174
+central_hub/central_hub/components/publishers.py                        46      6      2      1    85%   71-73, 91-93
+central_hub/central_hub/components/sensor_data_handler.py               36      0      4      0   100%
+central_hub/central_hub/utils/__init__.py                                0      0      0      0   100%
+central_hub/central_hub/utils/risk_analyzer.py                          30      4     16      1    89%   34, 47-49
+central_hub/central_hub/utils/visualization.py                          43     10     20      2    75%   77, 92->95, 117-122, 134-140
+patient/patient/__init__.py                                              0      0      0      0   100%
+patient/patient/patient.py                                             115      8     38      4    91%   148, 245, 250, 383-386, 426
+sensor/sensor/__init__.py                                                0      0      0      0   100%
+sensor/sensor/components/__init__.py                                     0      0      0      0   100%
+sensor/sensor/components/config_manager.py                              30      0      0      0   100%
+sensor/sensor/components/data_processor.py                              70     13     14      3    81%   74, 115-119, 151-154, 183-188, 224-226
+sensor/sensor/components/publishers.py                                  29      3      2      0    90%   69-71
+sensor/sensor/components/risk_manager.py                                48      5      8      2    88%   121, 140, 173, 185, 197
+sensor/sensor/sensor.py                                                126     19     20      5    84%   102->exit, 113->123, 145, 186-189, 214-217, 235->239, 246-249, 300-304, 333
+sensor/sensor/utils/__init__.py                                          0      0      0      0   100%
+sensor/sensor/utils/risk_evaluator.py                                   64      1     26      2    97%   72->exit, 270
+shared_components/shared_components/__init__.py                          0      0      0      0   100%
+shared_components/shared_components/adaptation_handler.py               41      2     12      4    89%   14, 103, 178->177, 183->exit
+shared_components/shared_components/battery.py                          22      0     10      0   100%
+shared_components/shared_components/battery_manager.py                  61      3     14      2    93%   159-161
+shared_components/shared_components/core/__init__.py                     0      0      0      0   100%
+shared_components/shared_components/core/config_manager_base.py         35      5      6      2    83%   33, 37-38, 40-41
+shared_components/shared_components/core/publisher_manager_base.py      82     19     18      5    76%   31, 37, 47-49, 53, 66-67, 80-81, 91-92, 104->exit, 108-110, 120-121, 138-139
+shared_components/shared_components/core/ros_component.py               35      4      8      0    91%   75, 90, 106, 109
+shared_components/shared_components/enums.py                            24      0      0      0   100%
+shared_components/shared_components/lifecycle_manager.py               176     21     64     15    85%   143, 149->156, 156->162, 203-204, 210->exit, 251->254, 279-280, 359-361, 397-399, 426->428, 433-435, 467-469, 494->500, 496, 501, 506, 511, 540->543, 580->583, 589->592
+system_monitor/system_monitor/__init__.py                                0      0      0      0   100%
+system_monitor/system_monitor/logger.py                                164     45     38      6    62%   116->118, 118->120, 120->122, 122->125, 130-143, 147-181, 185-186, 390, 397
+system_monitor/system_monitor/node_monitor.py                          133     66     44      2    42%   135-136, 161-200, 215-241, 256-260, 263, 273-284, 290-303, 329-331, 339
+system_monitor/system_monitor/param_adapter.py                          85     12     22      6    83%   169-170, 184-185, 207-213, 223->222, 278-280, 288
+----------------------------------------------------------------------------------------------------------------
+TOTAL                                                                 3140    655    884    148    76%

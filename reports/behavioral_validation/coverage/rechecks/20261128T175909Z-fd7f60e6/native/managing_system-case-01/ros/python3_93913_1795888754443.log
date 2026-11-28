@@ -1,0 +1,23 @@
+[WARN] [1795888754.771706775] [patient_node]: State 0 for oxigenation is all zeros and will be ignored.
+[WARN] [1795888754.773858238] [patient_node]: State 1 for oxigenation is all zeros and will be ignored.
+[WARN] [1795888754.779657976] [patient_node]: oxigenation transition matrix: {0: None, 1: None, 2: [0.0, 0.0, 0.9, 0.08, 0.02], 3: [0.0, 0.0, 0.75, 0.1, 0.05], 4: [0.0, 0.0, 0.05, 0.35, 0.6]}
+[WARN] [1795888754.785057477] [patient_node]: heart_rate transition matrix: {0: [0.72, 0.21, 0.04, 0.02, 0.01], 1: [0.14, 0.61, 0.19, 0.04, 0.02], 2: [0.01, 0.17, 0.6, 0.2, 0.02], 3: [0.0, 0.02, 0.15, 0.7, 0.13], 4: [0.0, 0.01, 0.02, 0.2, 0.77]}
+[WARN] [1795888754.796632899] [patient_node]: State 4 for temperature is all zeros and will be ignored.
+[WARN] [1795888754.800928137] [patient_node]: temperature transition matrix: {0: [0.25, 0.51, 0.21, 0.03, 0.0], 1: [0.05, 0.5, 0.43, 0.02, 0.0], 2: [0.0, 0.04, 0.85, 0.11, 0.0], 3: [0.0, 0.01, 0.32, 0.67, 0.0], 4: None}
+[WARN] [1795888754.807185021] [patient_node]: State 0 for abps is all zeros and will be ignored.
+[WARN] [1795888754.809769811] [patient_node]: State 1 for abps is all zeros and will be ignored.
+[WARN] [1795888754.815024003] [patient_node]: abps transition matrix: {0: None, 1: None, 2: [0.0, 0.0, 0.79, 0.18, 0.03], 3: [0.0, 0.0, 0.23, 0.64, 0.13], 4: [0.0, 0.0, 0.05, 0.26, 0.69]}
+[WARN] [1795888754.827106739] [patient_node]: State 0 for abpd is all zeros and will be ignored.
+[WARN] [1795888754.828179453] [patient_node]: State 1 for abpd is all zeros and will be ignored.
+[WARN] [1795888754.832870377] [patient_node]: abpd transition matrix: {0: None, 1: None, 2: [0.0, 0.0, 0.94, 0.04, 0.02], 3: [0.0, 0.0, 0.5, 0.35, 0.15], 4: [0.0, 0.0, 0.31, 0.25, 0.44]}
+[WARN] [1795888754.842339135] [patient_node]: glucose transition matrix: {0: [0.2, 0.4, 0.22, 0.15, 0.03], 1: [0.1, 0.5, 0.2, 0.15, 0.05], 2: [0.04, 0.09, 0.65, 0.12, 0.1], 3: [0.0, 0.02, 0.33, 0.5, 0.15], 4: [0.0, 0.0, 0.2, 0.45, 0.35]}
+[INFO] [1795888775.477795839] [patient_node]: State transition for heart_rate: 2 -> 3
+[INFO] [1795888775.478596932] [patient_node]: State transition for abps: 2 -> 3
+[INFO] [1795888775.479127473] [patient_node]: State transition for glucose: 2 -> 4
+[INFO] [1795888785.678092188] [patient_node]: State transition for glucose: 4 -> 2
+[INFO] [1795888796.478115472] [patient_node]: State transition for glucose: 2 -> 1
+[INFO] [1795888802.277649375] [patient_node]: State transition for oxigenation: 2 -> 3
+[INFO] [1795888807.478317825] [patient_node]: State transition for oxigenation: 3 -> 2
+[INFO] [1795888816.877919743] [patient_node]: State transition for abps: 3 -> 2
+[INFO] [1795888816.878431524] [patient_node]: State transition for glucose: 1 -> 2
+[INFO] [1795888827.478398604] [patient_node]: State transition for temperature: 2 -> 3

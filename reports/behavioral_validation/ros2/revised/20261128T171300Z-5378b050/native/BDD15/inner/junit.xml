@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites><testsuite name="pytest" errors="0" failures="0" skipped="0" tests="3" time="26.792" timestamp="2026-11-28T14:20:38.131805" hostname="gabripc"><testcase classname="steps.test_managing_system" name="test_the_system_log_receives_each_topic_collected_by_the_log_collector[sensor event]" time="21.296"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="steps.test_managing_system" name="test_the_system_log_receives_each_topic_collected_by_the_log_collector[sensor status]" time="0.903"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="steps.test_managing_system" name="test_the_system_log_receives_each_topic_collected_by_the_log_collector[sensor energy status]" time="1.022"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase></testsuite></testsuites>

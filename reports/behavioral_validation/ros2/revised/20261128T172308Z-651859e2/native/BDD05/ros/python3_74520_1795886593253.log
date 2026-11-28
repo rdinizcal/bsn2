@@ -1,0 +1,122 @@
+[INFO] [1795886594.148280476] [thermometer_node]: Initialized sensor: thermometer, vital sign: temperature, frequency: 1.0Hz
+[INFO] [1795886594.162546290] [thermometer_node]: Lifecycle Manager initialized
+[INFO] [1795886594.194649945] [thermometer_node]: PublisherManagerBase initialized successfully
+[INFO] [1795886594.219651938] [thermometer_node]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886594.219994418] [thermometer_node]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886594.232545604] [thermometer_node]: Starting individual lifecycle management...
+[INFO] [1795886594.232987858] [thermometer_node]: Lifecycle auto-management started
+[INFO] [1795886594.240362347] [thermometer_node]: Successfully registered with ParamAdapter
+[INFO] [1795886596.234402730] [thermometer_node]: Auto-configuring node...
+[INFO] [1795886596.234906386] [thermometer_node]: Triggering node configuration...
+[INFO] [1795886596.235504064] [thermometer_node]: Configuring thermometer sensor...
+[INFO] [1795886596.258830714] [thermometer_node]: Risk ranges configured for thermometer: HR0=(0.0, 31.99), MR0=(32.0, 35.99), LR=(36.0, 37.99), MR1=(38.0, 40.99), HR1=(41.0, 50.0)
+[INFO] [1795886596.263174753] [thermometer_node]: Node configuration successful
+[INFO] [1795886597.321775925] [thermometer_node]: Triggering node activation...
+[INFO] [1795886597.322508855] [thermometer_node]: Activating thermometer sensor...
+[INFO] [1795886597.330743292] [thermometer_node]: Node activation successful
+[INFO] [1795886598.287319478] [thermometer_node]: Insufficient data for moving average. Current window size: 1
+[INFO] [1795886599.245243831] [thermometer_node]: Insufficient data for moving average. Current window size: 2
+[INFO] [1795886600.234273896] [thermometer_node]: Insufficient data for moving average. Current window size: 3
+[INFO] [1795886601.234542148] [thermometer_node]: Insufficient data for moving average. Current window size: 4
+[INFO] [1795886602.238163320] [thermometer_node]: ++Transfer++
+ Value: 36.59685529094041, Risk: 8.00%, Level: low, Battery: 99.6%
+[INFO] [1795886603.234805396] [thermometer_node]: ++Transfer++
+ Value: 36.68935393168343, Risk: 6.14%, Level: low, Battery: 99.4%
+[INFO] [1795886604.234034288] [thermometer_node]: ++Transfer++
+ Value: 36.992205120753425, Risk: 0.06%, Level: low, Battery: 99.3%
+[INFO] [1795886605.234181736] [thermometer_node]: ++Transfer++
+ Value: 37.249803029259915, Risk: 5.12%, Level: low, Battery: 99.2%
+[INFO] [1795886606.234301109] [thermometer_node]: ++Transfer++
+ Value: 37.3556987615961, Risk: 7.25%, Level: low, Battery: 99.1%
+[INFO] [1795886607.706061320] [thermometer_node]: ++Transfer++
+ Value: 37.394116127749236, Risk: 8.02%, Level: low, Battery: 98.9%
+[INFO] [1795886610.615274765] [thermometer_node]: ++Transfer++
+ Value: 37.28929876621734, Risk: 5.92%, Level: low, Battery: 98.8%
+[INFO] [1795886611.233948533] [thermometer_node]: ++Transfer++
+ Value: 36.97322585109451, Risk: 0.44%, Level: low, Battery: 98.7%
+[INFO] [1795886612.234291318] [thermometer_node]: ++Transfer++
+ Value: 36.71301935486433, Risk: 5.67%, Level: low, Battery: 98.6%
+[INFO] [1795886613.234193616] [thermometer_node]: ++Transfer++
+ Value: 36.47345978824223, Risk: 10.48%, Level: low, Battery: 98.4%
+[INFO] [1795886614.235442957] [thermometer_node]: ++Transfer++
+ Value: 36.61216905336418, Risk: 7.70%, Level: low, Battery: 98.3%
+[INFO] [1795886615.234272549] [thermometer_node]: ++Transfer++
+ Value: 36.46406180886014, Risk: 10.67%, Level: low, Battery: 98.2%
+[INFO] [1795886616.234167932] [thermometer_node]: ++Transfer++
+ Value: 37.09268240091924, Risk: 1.96%, Level: low, Battery: 98.1%
+[INFO] [1795886617.234192935] [thermometer_node]: ++Transfer++
+ Value: 37.64083857906136, Risk: 12.98%, Level: low, Battery: 97.9%
+[INFO] [1795886618.235040224] [thermometer_node]: ++Transfer++
+ Value: 38.250229092710526, Risk: 24.68%, Level: moderate, Battery: 97.8%
+[INFO] [1795886619.234925917] [thermometer_node]: ++Transfer++
+ Value: 38.71317537446992, Risk: 31.49%, Level: moderate, Battery: 97.7%
+[INFO] [1795886620.235259676] [thermometer_node]: ++Transfer++
+ Value: 39.551064571467144, Risk: 43.83%, Level: moderate, Battery: 97.6%
+[INFO] [1795886621.234824560] [thermometer_node]: ++Transfer++
+ Value: 39.78706613625455, Risk: 47.30%, Level: moderate, Battery: 97.4%
+[INFO] [1795886622.234798713] [thermometer_node]: ++Transfer++
+ Value: 39.86497875708314, Risk: 48.44%, Level: moderate, Battery: 97.3%
+[INFO] [1795886623.234265926] [thermometer_node]: ++Transfer++
+ Value: 39.64604878220959, Risk: 45.22%, Level: moderate, Battery: 97.2%
+[INFO] [1795886624.234302284] [thermometer_node]: ++Transfer++
+ Value: 39.78898979738867, Risk: 47.33%, Level: moderate, Battery: 97.1%
+[INFO] [1795886625.234348267] [thermometer_node]: ++Transfer++
+ Value: 39.69984039891257, Risk: 46.01%, Level: moderate, Battery: 96.9%
+[INFO] [1795886626.234083666] [thermometer_node]: ++Transfer++
+ Value: 39.4557205604059, Risk: 42.42%, Level: moderate, Battery: 96.8%
+[INFO] [1795886627.234168976] [thermometer_node]: ++Transfer++
+ Value: 39.350406038435345, Risk: 40.87%, Level: moderate, Battery: 96.7%
+[INFO] [1795886628.234352912] [thermometer_node]: ++Transfer++
+ Value: 39.68112314708708, Risk: 45.74%, Level: moderate, Battery: 96.6%
+[INFO] [1795886629.245853891] [thermometer_node]: ++Transfer++
+ Value: 39.738262582306085, Risk: 46.58%, Level: moderate, Battery: 96.4%
+[INFO] [1795886630.235788672] [thermometer_node]: ++Transfer++
+ Value: 39.864373283079814, Risk: 48.44%, Level: moderate, Battery: 96.3%
+[INFO] [1795886631.234562067] [thermometer_node]: ++Transfer++
+ Value: 40.10891922784525, Risk: 52.03%, Level: moderate, Battery: 96.2%
+[INFO] [1795886632.234306192] [thermometer_node]: ++Transfer++
+ Value: 40.1457839389269, Risk: 52.58%, Level: moderate, Battery: 96.1%
+[INFO] [1795886633.234271057] [thermometer_node]: ++Transfer++
+ Value: 40.25930691413313, Risk: 54.25%, Level: moderate, Battery: 95.9%
+[INFO] [1795886634.234076941] [thermometer_node]: ++Transfer++
+ Value: 40.117755174170576, Risk: 52.16%, Level: moderate, Battery: 95.8%
+[INFO] [1795886635.234371775] [thermometer_node]: ++Transfer++
+ Value: 40.20432528091392, Risk: 53.44%, Level: moderate, Battery: 95.7%
+[INFO] [1795886636.233987636] [thermometer_node]: ++Transfer++
+ Value: 40.24279303496583, Risk: 54.00%, Level: moderate, Battery: 95.6%
+[INFO] [1795886637.234327559] [thermometer_node]: ++Transfer++
+ Value: 40.133425145774474, Risk: 52.39%, Level: moderate, Battery: 95.4%
+[INFO] [1795886638.238808374] [thermometer_node]: ++Transfer++
+ Value: 40.13423556763608, Risk: 52.41%, Level: moderate, Battery: 95.3%
+[INFO] [1795886639.234166855] [thermometer_node]: ++Transfer++
+ Value: 40.30303990041442, Risk: 54.89%, Level: moderate, Battery: 95.2%
+[INFO] [1795886640.234180629] [thermometer_node]: ++Transfer++
+ Value: 40.29593585143233, Risk: 54.79%, Level: moderate, Battery: 95.1%
+[INFO] [1795886643.874943648] [thermometer_node]: ++Transfer++
+ Value: 40.2719465784072, Risk: 54.43%, Level: moderate, Battery: 94.9%
+[INFO] [1795886644.234117277] [thermometer_node]: ++Transfer++
+ Value: 40.730089644210494, Risk: 61.18%, Level: moderate, Battery: 94.8%
+[INFO] [1795886645.234232605] [thermometer_node]: ++Transfer++
+ Value: 40.5652191664811, Risk: 58.75%, Level: moderate, Battery: 94.7%
+[INFO] [1795886646.233929703] [thermometer_node]: ++Transfer++
+ Value: 40.49790424507417, Risk: 57.76%, Level: moderate, Battery: 94.6%
+[INFO] [1795886647.234446154] [thermometer_node]: ++Transfer++
+ Value: 40.442062615216074, Risk: 56.94%, Level: moderate, Battery: 94.4%
+[INFO] [1795886648.234346488] [thermometer_node]: ++Transfer++
+ Value: 40.345413122933685, Risk: 55.51%, Level: moderate, Battery: 94.3%
+[INFO] [1795886649.234723915] [thermometer_node]: ++Transfer++
+ Value: 40.219837672326435, Risk: 53.67%, Level: moderate, Battery: 94.2%
+[INFO] [1795886650.234096340] [thermometer_node]: ++Transfer++
+ Value: 39.63814292716372, Risk: 45.11%, Level: moderate, Battery: 94.1%
+[INFO] [1795886651.234139985] [thermometer_node]: ++Transfer++
+ Value: 39.06765399617689, Risk: 36.71%, Level: moderate, Battery: 93.9%
+[INFO] [1795886652.234408162] [thermometer_node]: ++Transfer++
+ Value: 38.40391014735085, Risk: 26.94%, Level: moderate, Battery: 93.8%
+[INFO] [1795886653.234281278] [thermometer_node]: ++Transfer++
+ Value: 37.63358517375694, Risk: 12.84%, Level: low, Battery: 93.7%
+[INFO] [1795886654.234264997] [thermometer_node]: ++Transfer++
+ Value: 37.10779399827216, Risk: 2.27%, Level: low, Battery: 93.6%
+[INFO] [1795886655.234439856] [thermometer_node]: ++Transfer++
+ Value: 37.37932640509848, Risk: 7.73%, Level: low, Battery: 93.4%
+[INFO] [1795886656.234064617] [thermometer_node]: ++Transfer++
+ Value: 37.261028488779516, Risk: 5.35%, Level: low, Battery: 93.3%

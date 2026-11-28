@@ -1,0 +1,4 @@
+[INFO] [1795886490.423538127] [param_adapter]: Starting ParamAdapter
+[INFO] [1795886490.425661923] [param_adapter]: ParamAdapter initialized and ready to register components
+[INFO] [1795886490.427915493] [param_adapter]: Component registered: test_component
+[INFO] [1795886490.528713384] [param_adapter]: Component deregistered: test_component

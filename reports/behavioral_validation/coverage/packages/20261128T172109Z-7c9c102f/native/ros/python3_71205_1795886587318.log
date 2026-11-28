@@ -1,0 +1,10 @@
+[INFO] [1795886587.328502542] [central_hub_node]: Initialized Central Hub with frequency: 6.0Hz
+[INFO] [1795886587.329087348] [central_hub_node]: Lifecycle Manager initialized
+[INFO] [1795886587.329862839] [central_hub_node]: PublisherManagerBase initialized successfully
+[INFO] [1795886587.330143155] [central_hub_node]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=False
+[INFO] [1795886587.330383678] [central_hub_node]: Battery thresholds updated: low=2.0%, recovery=15.0%
+[INFO] [1795886587.330600152] [central_hub_node]: Direct test: Creating Central Hub node
+[INFO] [1795886587.335186175] [central_hub_node]: Direct test: Cleaning up Central Hub node
+[INFO] [1795886587.335498159] [central_hub_node]: Cleaning up node
+[WARN] [1795886587.335517194] [rcl_lifecycle]: No transition matching 2 found for current state unconfigured
+[ERROR] [1795886587.335850710] [central_hub_node]: Error in lifecycle transitions: Failed to trigger lifecycle state machine transition: Transition is not registered., at ./src/rcl_lifecycle.c:355

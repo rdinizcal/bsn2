@@ -1,0 +1,5 @@
+=============================== warnings summary ===============================
+test/test_formula.py: 254 warnings
+  Warning: ast.Num is deprecated and will be removed in Python 3.14; use ast.Constant instead
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html

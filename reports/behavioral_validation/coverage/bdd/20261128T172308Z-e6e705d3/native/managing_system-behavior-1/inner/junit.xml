@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="1" time="834.069" timestamp="2026-11-28T14:33:39.923715" hostname="gabripc"><testcase classname="steps.test_managing_system" name="test_sampling_rate_increases_when_sensor_reliability_falls_below_the_threshold_g4g5" time="28.918"><failure message="AssertionError: No AdaptationCommand with freq &gt; 1.0Hz arrived on /reconfigure_oximeter_node in 30.0s after the oximeter repeatedly reported 'fail' - see ../MANAGING_SYSTEM_GAPS.md's runtime-breakage section&#10;assert None is not None">request = &lt;FixtureRequest for &lt;Function test_sampling_rate_increases_when_sensor_reliability_falls_below_the_threshold_g4g5&gt;&gt;
+_pytest_bdd_example = {}
+
+    @pytest.mark.usefixtures(*args)
+    def scenario_wrapper(request, _pytest_bdd_example):
+        scenario = templated_scenario.render(_pytest_bdd_example)
+&gt;       _execute_scenario(feature, scenario, request)
+
+/usr/lib/python3/dist-packages/pytest_bdd/scenario.py:174: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/lib/python3/dist-packages/pytest_bdd/scenario.py:144: in _execute_scenario
+    _execute_step_function(request, scenario, step, step_func)
+/usr/lib/python3/dist-packages/pytest_bdd/scenario.py:114: in _execute_step_function
+    return_value = step_func(**kwargs)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+bdd = namespace(topic_data={}, since_index=0, persist_since_index=0, degradation_start_time=1795887237.8537858, fail_stream=&lt;test_managing_system._FailStatusStream object at 0x7e9bf9da8830&gt;)
+sensor = 'the oximeter'
+adaptation_log = &lt;test_managing_system._AdaptationCommandLog object at 0x7e9bf9e76750&gt;
+persist_log = &lt;test_managing_system._PersistLog object at 0x7e9bfabdaf60&gt;
+
+    @then(parsers.parse("an adaptation command increasing the sampling rate of {sensor} should be issued"))
+    def adaptation_command_increasing_rate_issued(bdd, sensor, adaptation_log, persist_log):
+        # Waits specifically for freq &gt; baseline - discards any reduce-command
+        # still in flight from a prior scenario's recovery - mirroring ROS1's
+        # _wait_for_adaptation_command_above.
+        freq = adaptation_log.wait_for_above(BASELINE_FREQUENCY_HZ, bdd.since_index)
+        bdd.fail_stream.stop()
+&gt;       assert freq is not None, (
+            f"No AdaptationCommand with freq &gt; {BASELINE_FREQUENCY_HZ}Hz arrived "
+            f"on {reconfigure_topic(sensor)} in {ADAPTATION_WAIT_S}s after "
+            f"{sensor} repeatedly reported 'fail' - see "
+            f"../MANAGING_SYSTEM_GAPS.md's runtime-breakage section"
+        )
+E       AssertionError: No AdaptationCommand with freq &gt; 1.0Hz arrived on /reconfigure_oximeter_node in 30.0s after the oximeter repeatedly reported 'fail' - see ../MANAGING_SYSTEM_GAPS.md's runtime-breakage section
+E       assert None is not None
+
+steps/test_managing_system.py:445: AssertionError</failure><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase></testsuite></testsuites>

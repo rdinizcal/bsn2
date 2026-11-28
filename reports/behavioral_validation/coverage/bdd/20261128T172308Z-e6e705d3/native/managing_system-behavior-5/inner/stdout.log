@@ -1,0 +1,59 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-7.4.4, pluggy-1.4.0 -- /usr/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/gabri/projetos/bdd/bsn2/features
+configfile: pytest.ini
+plugins: ament-lint-0.17.5, launch-testing-3.4.12, ament-pep257-0.17.5, launch-testing-ros-0.26.13, ament-copyright-0.17.5, ament-xmllint-0.17.5, ament-flake8-0.17.5, cov-4.1.0, colcon-core-0.21.3, bdd-5.0.0
+collecting ... collected 1 item
+
+steps/test_managing_system.py::test_a_failed_adaptation_attempt_is_recorded_in_the_system_log_g4g5 <- ../../../../../../usr/lib/python3/dist-packages/pytest_bdd/scenario.py FAILED [100%]
+
+=================================== FAILURES ===================================
+_____ test_a_failed_adaptation_attempt_is_recorded_in_the_system_log_g4g5 ______
+
+request = <FixtureRequest for <Function test_a_failed_adaptation_attempt_is_recorded_in_the_system_log_g4g5>>
+_pytest_bdd_example = {}
+
+    @pytest.mark.usefixtures(*args)
+    def scenario_wrapper(request, _pytest_bdd_example):
+        scenario = templated_scenario.render(_pytest_bdd_example)
+>       _execute_scenario(feature, scenario, request)
+
+/usr/lib/python3/dist-packages/pytest_bdd/scenario.py:174: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/lib/python3/dist-packages/pytest_bdd/scenario.py:144: in _execute_scenario
+    _execute_step_function(request, scenario, step, step_func)
+/usr/lib/python3/dist-packages/pytest_bdd/scenario.py:114: in _execute_step_function
+    return_value = step_func(**kwargs)
+steps/test_managing_system.py:573: in adaptation_command_issued_for_sensor
+    subprocess.run(
+/usr/lib/python3.12/subprocess.py:550: in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+/usr/lib/python3.12/subprocess.py:1209: in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+/usr/lib/python3.12/subprocess.py:2116: in _communicate
+    self._check_timeout(endtime, orig_timeout, stdout, stderr)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <Popen: returncode: -9 args: ['ros2', 'topic', 'pub', '--once', '/log_adapt'...>
+endtime = 39555.565960927, orig_timeout = 5
+stdout_seq = [b'Waiting for at least 1 matching subscription(s)...\n', b'Waiting for at least 1 matching subscription(s)...\n', b'W....\n', b'Waiting for at least 1 matching subscription(s)...\n', b'Waiting for at least 1 matching subscription(s)...\n']
+stderr_seq = [], skip_check_and_raise = False
+
+    def _check_timeout(self, endtime, orig_timeout, stdout_seq, stderr_seq,
+                       skip_check_and_raise=False):
+        """Convenience for checking if a timeout has expired."""
+        if endtime is None:
+            return
+        if skip_check_and_raise or _time() > endtime:
+>           raise TimeoutExpired(
+                    self.args, orig_timeout,
+                    output=b''.join(stdout_seq) if stdout_seq else None,
+                    stderr=b''.join(stderr_seq) if stderr_seq else None)
+E           subprocess.TimeoutExpired: Command '['ros2', 'topic', 'pub', '--once', '/log_adapt', 'bsn_interfaces/msg/AdaptationCommand', "{source: '/enactor', target: '/g3t1_1', action: 'freq=5.0'}"]' timed out after 5 seconds
+
+/usr/lib/python3.12/subprocess.py:1253: TimeoutExpired
+- generated xml file: /home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/bdd/20261128T172308Z-e6e705d3/native/managing_system-behavior-5/inner/junit.xml -
+=========================== short test summary info ============================
+FAILED steps/test_managing_system.py::test_a_failed_adaptation_attempt_is_recorded_in_the_system_log_g4g5
+============================== 1 failed in 30.67s ==============================

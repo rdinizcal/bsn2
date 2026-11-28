@@ -1,0 +1,30 @@
+2026-11-28T17:21:09.661686+00:00 /usr/bin/python3 -m pytest --collect-only -q steps
+0 (0.671 s) native/collect.log
+2026-11-28T17:21:10.332978+00:00 /usr/bin/python3 -c 'import socket; s=socket.socket(socket.AF_INET,socket.SOCK_DGRAM); s.bind(('"'"'127.0.0.1'"'"',0)); print(s.getsockname())'
+0 (0.032 s) native/dds-preflight.log
+2026-11-28T17:21:10.366515+00:00 ros2 node list --no-daemon --spin-time 1 --all
+0 (1.617 s) native/BDD03-01/initial-graph.log
+2026-11-28T17:21:11.984660+00:00 ros2 node list --no-daemon --spin-time 1 --all
+0 (1.516 s) native/BDD03-02/initial-graph.log
+2026-11-28T17:21:13.503497+00:00 ros2 node list --no-daemon --spin-time 1 --all
+0 (1.466 s) native/BDD03-03/initial-graph.log
+2026-11-28T17:21:18.323698+00:00 ros2 node list --no-daemon --spin-time 1 --all
+0 (1.466 s) native/BDD03-04/initial-graph.log
+2026-11-28T17:21:19.791011+00:00 ros2 node list --no-daemon --spin-time 1 --all
+0 (1.467 s) native/BDD03-05/initial-graph.log
+2026-11-28T17:21:21.258443+00:00 ros2 node list --no-daemon --spin-time 1 --all
+0 (1.466 s) native/BDD03-06/initial-graph.log
+2026-11-28T17:21:22.726820+00:00 ros2 node list --no-daemon --spin-time 1 --all
+0 (1.467 s) native/BDD04-01/initial-graph.log
+2026-11-28T17:21:24.194355+00:00 ros2 node list --no-daemon --spin-time 1 --all
+0 (1.466 s) native/BDD05-01/initial-graph.log
+2026-11-28T17:21:25.661745+00:00 ros2 node list --no-daemon --spin-time 1 --all
+0 (1.466 s) native/BDD08-01/initial-graph.log
+2026-11-28T17:21:27.129309+00:00 ros2 node list --no-daemon --spin-time 1 --all
+0 (1.466 s) native/BDD09-01/initial-graph.log
+2026-11-28T17:21:28.596882+00:00 ros2 node list --no-daemon --spin-time 1 --all
+0 (1.466 s) native/BDD15-01/initial-graph.log
+2026-11-28T17:21:30.064290+00:00 ros2 node list --no-daemon --spin-time 1 --all
+0 (1.466 s) native/BDD15-02/initial-graph.log
+2026-11-28T17:21:31.531612+00:00 ros2 node list --no-daemon --spin-time 1 --all
+0 (1.466 s) native/BDD15-03/initial-graph.log

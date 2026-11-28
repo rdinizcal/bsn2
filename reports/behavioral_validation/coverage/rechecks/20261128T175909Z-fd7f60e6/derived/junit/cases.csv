@@ -1,0 +1,3 @@
+run,launch,bdd,contract,nodeid,case,native_outcome,outcome,category,duration_s,junit,observations,message
+20261128T175909Z-fd7f60e6,managing_system-case-01,,,steps/test_managing_system.py::test_sampling_rate_increases_when_sensor_reliability_falls_below_the_threshold_g4g5,test_sampling_rate_increases_when_sensor_reliability_falls_below_the_threshold_g4g5,FAIL,FAIL,behavior,51.985,native/managing_system-case-01/inner/junit.xml,native/managing_system-case-01/inner/observations.jsonl,"AssertionError: No AdaptationCommand with freq > 1.0Hz arrived on /reconfigure_oximeter_node in 30.0s after the oximeter repeatedly reported 'fail' - see ../MANAGING_SYSTEM_GAPS.md's runtime-breakage section
+assert None is not None"

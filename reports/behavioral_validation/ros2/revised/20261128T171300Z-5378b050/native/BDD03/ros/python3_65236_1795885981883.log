@@ -1,0 +1,16 @@
+[INFO] [1795885982.011347462] [node_monitor]: Starting Combined System Monitor
+[INFO] [1795885982.056261467] [node_monitor]: Subscribed to energy topic: collect_energy_status/thermometer
+[INFO] [1795885982.057465904] [node_monitor]: Subscribed to energy topic: collect_energy_status/oximeter
+[INFO] [1795885982.059084659] [node_monitor]: Subscribed to energy topic: collect_energy_status/glucosemeter
+[INFO] [1795885982.061685506] [node_monitor]: Subscribed to energy topic: collect_energy_status/abps
+[INFO] [1795885982.063978680] [node_monitor]: Subscribed to energy topic: collect_energy_status/ecg
+[INFO] [1795885982.065901091] [node_monitor]: Subscribed to energy topic: collect_energy_status/abpd
+[INFO] [1795885982.067622966] [node_monitor]: Subscribed to energy topic: collect_energy_status/central_hub
+[INFO] [1795885982.068012173] [node_monitor]: Monitoring 7 nodes: ['thermometer_node', 'oximeter_node', 'glucosemeter_node', 'abps_node', 'ecg_node', 'abpd_node', 'central_hub_node']
+[INFO] [1795885982.068412082] [node_monitor]: System monitor initialized and ready
+[INFO] [1795885982.070786514] [node_monitor]: Node glucosemeter_node event: deactivate
+[INFO] [1795885982.117034541] [node_monitor]: Node ecg_node event: deactivate
+[INFO] [1795885982.137190462] [node_monitor]: Node oximeter_node event: deactivate
+[INFO] [1795885982.195251461] [node_monitor]: Node abpd_node event: deactivate
+[INFO] [1795885982.218084994] [node_monitor]: Node abps_node event: deactivate
+[INFO] [1795885982.236347819] [node_monitor]: Node thermometer_node event: deactivate

@@ -1,0 +1,179 @@
+[
+  {
+    "argv": [
+      "/usr/bin/python3",
+      "-c",
+      "import socket; s=socket.socket(socket.AF_INET,socket.SOCK_DGRAM); s.bind(('127.0.0.1',0)); print(s.getsockname())"
+    ],
+    "cwd": "/home/gabri/projetos/bdd/bsn2",
+    "log": "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/packages/20261128T172109Z-7c9c102f/native/dds-preflight.log",
+    "started_at": "2026-11-28T17:21:09.586263+00:00",
+    "timeout_s": 60,
+    "returncode": 0,
+    "ended_at": "2026-11-28T17:21:09.618133+00:00",
+    "duration_s": 0.031846432997554075
+  },
+  {
+    "argv": [
+      "colcon",
+      "--log-base",
+      "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/packages/20261128T172109Z-7c9c102f/native/colcon-log",
+      "test",
+      "--packages-select",
+      "adaptation",
+      "central_hub",
+      "patient",
+      "sensor",
+      "shared_components",
+      "system_monitor",
+      "--test-result-base",
+      "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/packages/20261128T172109Z-7c9c102f/native/colcon-results",
+      "--return-code-on-test-failure",
+      "--event-handlers",
+      "console_cohesion+",
+      "--pytest-args",
+      " -rA",
+      " -o",
+      " junit_logging=all",
+      " --no-cov"
+    ],
+    "cwd": "/home/gabri/projetos/bdd/bsn2",
+    "log": "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/packages/20261128T172109Z-7c9c102f/native/colcon-test.log",
+    "started_at": "2026-11-28T17:21:09.619439+00:00",
+    "timeout_s": 1200,
+    "returncode": 1,
+    "ended_at": "2026-11-28T17:23:09.765413+00:00",
+    "duration_s": 106.80265596700337
+  },
+  {
+    "argv": [
+      "colcon",
+      "test-result",
+      "--all",
+      "--verbose",
+      "--test-result-base",
+      "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/packages/20261128T172109Z-7c9c102f/native/colcon-results"
+    ],
+    "cwd": "/home/gabri/projetos/bdd/bsn2",
+    "log": "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/packages/20261128T172109Z-7c9c102f/native/colcon-test-result.log",
+    "started_at": "2026-11-28T17:23:09.765995+00:00",
+    "timeout_s": 60,
+    "returncode": 1,
+    "ended_at": "2026-11-28T17:23:09.980312+00:00",
+    "duration_s": 0.2143060649977997
+  },
+  {
+    "argv": [
+      "ros2",
+      "daemon",
+      "stop"
+    ],
+    "cwd": "/home/gabri/projetos/bdd/bsn2",
+    "log": "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/packages/20261128T172109Z-7c9c102f/native/daemon-stop.log",
+    "started_at": "2026-11-28T17:23:09.980822+00:00",
+    "timeout_s": 60,
+    "returncode": 0,
+    "ended_at": "2026-11-28T17:23:10.346378+00:00",
+    "duration_s": 0.36554144699766766
+  },
+  {
+    "argv": [
+      "/usr/bin/python3",
+      "-m",
+      "coverage",
+      "combine",
+      "--rcfile=/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/packages/20261128T172109Z-7c9c102f/coverage.ini",
+      "--data-file=/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/packages/20261128T172109Z-7c9c102f/native/coverage/combined.sqlite",
+      "--keep",
+      "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/packages/20261128T172109Z-7c9c102f/native/coverage/raw/coverage.sqlite.gabripc.70399.XqPCcqDx",
+      "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/packages/20261128T172109Z-7c9c102f/native/coverage/raw/coverage.sqlite.gabripc.70409.XECWtkrx",
+      "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/packages/20261128T172109Z-7c9c102f/native/coverage/raw/coverage.sqlite.gabripc.70426.XfoemFAx",
+      "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/packages/20261128T172109Z-7c9c102f/native/coverage/raw/coverage.sqlite.gabripc.70428.XUBOxMWx",
+      "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/packages/20261128T172109Z-7c9c102f/native/coverage/raw/coverage.sqlite.gabripc.71197.XBoKkPSx",
+      "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/packages/20261128T172109Z-7c9c102f/native/coverage/raw/coverage.sqlite.gabripc.71205.XYHudEux"
+    ],
+    "cwd": "/home/gabri/projetos/bdd/bsn2",
+    "log": "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/packages/20261128T172109Z-7c9c102f/native/coverage/combine.log",
+    "started_at": "2026-11-28T17:23:10.443868+00:00",
+    "timeout_s": 120,
+    "returncode": 0,
+    "ended_at": "2026-11-28T17:23:10.558348+00:00",
+    "duration_s": 0.11442828899453161
+  },
+  {
+    "argv": [
+      "/usr/bin/python3",
+      "-m",
+      "coverage",
+      "json",
+      "--rcfile=/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/packages/20261128T172109Z-7c9c102f/coverage.ini",
+      "--data-file=/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/packages/20261128T172109Z-7c9c102f/native/coverage/combined.sqlite",
+      "--pretty-print",
+      "-o",
+      "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/packages/20261128T172109Z-7c9c102f/native/coverage/report.json"
+    ],
+    "cwd": "/home/gabri/projetos/bdd/bsn2",
+    "log": "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/packages/20261128T172109Z-7c9c102f/native/coverage/json.log",
+    "started_at": "2026-11-28T17:23:10.558933+00:00",
+    "timeout_s": 120,
+    "returncode": 0,
+    "ended_at": "2026-11-28T17:23:11.037145+00:00",
+    "duration_s": 0.47819266300211893
+  },
+  {
+    "argv": [
+      "/usr/bin/python3",
+      "-m",
+      "coverage",
+      "xml",
+      "--rcfile=/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/packages/20261128T172109Z-7c9c102f/coverage.ini",
+      "--data-file=/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/packages/20261128T172109Z-7c9c102f/native/coverage/combined.sqlite",
+      "-o",
+      "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/packages/20261128T172109Z-7c9c102f/native/coverage/report.xml"
+    ],
+    "cwd": "/home/gabri/projetos/bdd/bsn2",
+    "log": "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/packages/20261128T172109Z-7c9c102f/native/coverage/xml.log",
+    "started_at": "2026-11-28T17:23:11.037729+00:00",
+    "timeout_s": 120,
+    "returncode": 0,
+    "ended_at": "2026-11-28T17:23:12.122799+00:00",
+    "duration_s": 1.0850574279975262
+  },
+  {
+    "argv": [
+      "/usr/bin/python3",
+      "-m",
+      "coverage",
+      "html",
+      "--rcfile=/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/packages/20261128T172109Z-7c9c102f/coverage.ini",
+      "--data-file=/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/packages/20261128T172109Z-7c9c102f/native/coverage/combined.sqlite",
+      "-d",
+      "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/packages/20261128T172109Z-7c9c102f/native/coverage/html"
+    ],
+    "cwd": "/home/gabri/projetos/bdd/bsn2",
+    "log": "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/packages/20261128T172109Z-7c9c102f/native/coverage/html.log",
+    "started_at": "2026-11-28T17:23:12.124653+00:00",
+    "timeout_s": 120,
+    "returncode": 0,
+    "ended_at": "2026-11-28T17:23:16.408290+00:00",
+    "duration_s": 4.283673656005703
+  },
+  {
+    "argv": [
+      "/usr/bin/python3",
+      "-m",
+      "coverage",
+      "report",
+      "--rcfile=/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/packages/20261128T172109Z-7c9c102f/coverage.ini",
+      "--data-file=/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/packages/20261128T172109Z-7c9c102f/native/coverage/combined.sqlite",
+      "-m"
+    ],
+    "cwd": "/home/gabri/projetos/bdd/bsn2",
+    "log": "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/packages/20261128T172109Z-7c9c102f/native/coverage/report.log",
+    "started_at": "2026-11-28T17:23:16.415358+00:00",
+    "timeout_s": 120,
+    "returncode": 0,
+    "ended_at": "2026-11-28T17:23:19.044956+00:00",
+    "duration_s": 2.6014100499960477
+  }
+]

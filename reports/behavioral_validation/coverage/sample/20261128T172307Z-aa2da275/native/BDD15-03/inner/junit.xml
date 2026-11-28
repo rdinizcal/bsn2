@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites><testsuite name="pytest" errors="0" failures="0" skipped="0" tests="1" time="22.855" timestamp="2026-11-28T14:51:05.478857" hostname="gabripc"><testcase classname="steps.test_managing_system" name="test_the_system_log_receives_each_topic_collected_by_the_log_collector[sensor energy status]" time="21.509"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase></testsuite></testsuites>

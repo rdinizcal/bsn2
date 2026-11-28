@@ -1,0 +1,14 @@
+[INFO] [1795888197.396499009] [enactor]: Starting BSN Enactor
+[INFO] [1795888197.657055529] [enactor]: Enactor initialized with freq=1.0
+[INFO] [1795888197.659418152] [enactor]: Controller initialized with kp=150.0
+[INFO] [1795888197.659873878] [enactor]: Controller node started
+[INFO] [1795888197.735328342] [enactor]: Component /g3t1_6 deactivated
+[INFO] [1795888198.192967660] [enactor]: Component /g3t1_2 deactivated
+[INFO] [1795888198.273860407] [enactor]: Component /g3t1_5 deactivated
+[INFO] [1795888198.333664185] [enactor]: Component /g3t1_4 deactivated
+[INFO] [1795888198.373348655] [enactor]: Component /g3t1_3 deactivated
+[INFO] [1795888198.383179449] [enactor]: Component /g3t1_1 deactivated
+[INFO] [1795888198.556198195] [enactor]: Adaptation parameter set to: reliability
+[INFO] [1795888198.707524363] [enactor]: Component /g3t1_6 deactivated
+[INFO] [1795888249.477665413] [enactor]: Received strategy: /g3t1_4:1.000000,/g4t1:0.891000,/g3t1_3:1.000000,/g3t1_2:1.000000,/g3t1_1:1.000000,/g3t1_6:1.000000,/g3t1_5:1.000000
+[INFO] [1795888251.777617568] [enactor]: Tearing down controller

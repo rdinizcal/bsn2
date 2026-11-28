@@ -1,0 +1,140 @@
+[INFO] [1795886952.354428600] [oximeter_node]: Initialized sensor: oximeter, vital sign: oxigenation, frequency: 1.0Hz
+[INFO] [1795886952.361405298] [oximeter_node]: Lifecycle Manager initialized
+[INFO] [1795886952.366378579] [oximeter_node]: PublisherManagerBase initialized successfully
+[INFO] [1795886952.621234328] [oximeter_node]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795886952.621834923] [oximeter_node]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795886952.623977775] [oximeter_node]: Starting individual lifecycle management...
+[INFO] [1795886952.625164896] [oximeter_node]: Lifecycle auto-management started
+[INFO] [1795886952.756745759] [oximeter_node]: Successfully registered with ParamAdapter
+[INFO] [1795886954.624708417] [oximeter_node]: Auto-configuring node...
+[INFO] [1795886954.625164395] [oximeter_node]: Triggering node configuration...
+[INFO] [1795886954.625552113] [oximeter_node]: Configuring oximeter sensor...
+[INFO] [1795886954.629813447] [oximeter_node]: Risk ranges configured for oximeter: HR0=(-1.0, -1.0), MR0=(-1.0, -1.0), LR=(65.0, 100.0), MR1=(55.0, 65.0), HR1=(0.0, 55.0)
+[INFO] [1795886954.630428533] [oximeter_node]: Node configuration successful
+[INFO] [1795886955.631053390] [oximeter_node]: Triggering node activation...
+[INFO] [1795886955.631399477] [oximeter_node]: Activating oximeter sensor...
+[INFO] [1795886955.631909756] [oximeter_node]: Node activation successful
+[INFO] [1795886956.627028366] [oximeter_node]: Insufficient data for moving average. Current window size: 1
+[INFO] [1795886957.625706383] [oximeter_node]: Insufficient data for moving average. Current window size: 2
+[INFO] [1795886958.625460299] [oximeter_node]: Insufficient data for moving average. Current window size: 3
+[INFO] [1795886959.626060066] [oximeter_node]: Insufficient data for moving average. Current window size: 4
+[INFO] [1795886960.627301268] [oximeter_node]: ++Transfer++
+ Value: 80.92362607586435, Risk: 1.80%, Level: low, Battery: 99.6%
+[INFO] [1795886961.625855764] [oximeter_node]: ++Transfer++
+ Value: 84.78693276325863, Risk: 2.61%, Level: low, Battery: 99.4%
+[INFO] [1795886962.626007056] [oximeter_node]: ++Transfer++
+ Value: 85.65866948266164, Risk: 3.61%, Level: low, Battery: 99.3%
+[INFO] [1795886963.626010598] [oximeter_node]: ++Transfer++
+ Value: 84.89549265152809, Risk: 2.74%, Level: low, Battery: 99.2%
+[INFO] [1795886964.626021657] [oximeter_node]: ++Transfer++
+ Value: 86.71889564792056, Risk: 4.82%, Level: low, Battery: 99.1%
+[INFO] [1795886965.626029754] [oximeter_node]: ++Transfer++
+ Value: 86.25770596544751, Risk: 4.29%, Level: low, Battery: 98.9%
+[INFO] [1795886966.626071429] [oximeter_node]: ++Transfer++
+ Value: 83.12206693577762, Risk: 0.71%, Level: low, Battery: 98.8%
+[INFO] [1795886967.626267663] [oximeter_node]: ++Transfer++
+ Value: 80.98450497423542, Risk: 1.73%, Level: low, Battery: 98.7%
+[INFO] [1795886968.625959926] [oximeter_node]: ++Transfer++
+ Value: 75.47158551523334, Risk: 8.03%, Level: low, Battery: 98.6%
+[INFO] [1795886969.625938927] [oximeter_node]: ++Transfer++
+ Value: 71.84904929169456, Risk: 12.17%, Level: low, Battery: 98.4%
+[INFO] [1795886970.627128523] [oximeter_node]: ++Transfer++
+ Value: 64.28975099272266, Risk: 61.87%, Level: moderate, Battery: 98.3%
+[INFO] [1795886971.626019393] [oximeter_node]: ++Transfer++
+ Value: 60.364708244999385, Risk: 44.60%, Level: moderate, Battery: 98.2%
+[INFO] [1795886972.625904307] [oximeter_node]: ++Transfer++
+ Value: 59.132230399336116, Risk: 39.18%, Level: moderate, Battery: 98.1%
+[INFO] [1795886973.625958061] [oximeter_node]: ++Transfer++
+ Value: 66.12596732990941, Risk: 18.71%, Level: low, Battery: 97.9%
+[INFO] [1795886977.261156866] [oximeter_node]: ++Transfer++
+ Value: 72.91630737072849, Risk: 10.95%, Level: low, Battery: 97.8%
+[INFO] [1795886977.626124004] [oximeter_node]: ++Transfer++
+ Value: 78.63856543954786, Risk: 4.41%, Level: low, Battery: 97.7%
+[INFO] [1795886978.625822909] [oximeter_node]: ++Transfer++
+ Value: 80.76734126274282, Risk: 1.98%, Level: low, Battery: 97.6%
+[INFO] [1795886979.626107407] [oximeter_node]: ++Transfer++
+ Value: 88.61435943371222, Risk: 6.99%, Level: low, Battery: 97.4%
+[INFO] [1795886980.626053968] [oximeter_node]: ++Transfer++
+ Value: 83.27498076163349, Risk: 0.89%, Level: low, Battery: 97.3%
+[INFO] [1795886981.625669824] [oximeter_node]: ++Transfer++
+ Value: 84.06133590113774, Risk: 1.78%, Level: low, Battery: 97.2%
+[INFO] [1795886982.625864051] [oximeter_node]: ++Transfer++
+ Value: 84.47270009764347, Risk: 2.25%, Level: low, Battery: 97.1%
+[INFO] [1795886983.626596493] [oximeter_node]: ++Transfer++
+ Value: 85.94055708675576, Risk: 3.93%, Level: low, Battery: 96.9%
+[INFO] [1795886984.626026699] [oximeter_node]: ++Transfer++
+ Value: 80.45265530886175, Risk: 2.34%, Level: low, Battery: 96.8%
+[INFO] [1795886985.625691358] [oximeter_node]: ++Transfer++
+ Value: 80.04084444304804, Risk: 2.81%, Level: low, Battery: 96.7%
+[INFO] [1795886986.625590207] [oximeter_node]: ++Transfer++
+ Value: 75.15072740922382, Risk: 8.40%, Level: low, Battery: 96.6%
+[INFO] [1795886987.626758181] [oximeter_node]: ++Transfer++
+ Value: 76.66569980136568, Risk: 6.67%, Level: low, Battery: 96.4%
+[INFO] [1795886988.626047462] [oximeter_node]: ++Transfer++
+ Value: 74.0047451313, Risk: 9.71%, Level: low, Battery: 96.3%
+[INFO] [1795886989.625577294] [oximeter_node]: ++Transfer++
+ Value: 74.03821590331427, Risk: 9.67%, Level: low, Battery: 96.2%
+[INFO] [1795886990.626087857] [oximeter_node]: ++Transfer++
+ Value: 78.98156942910221, Risk: 4.02%, Level: low, Battery: 96.1%
+[INFO] [1795886991.625993373] [oximeter_node]: ++Transfer++
+ Value: 75.73036485888677, Risk: 7.74%, Level: low, Battery: 95.9%
+[INFO] [1795886992.626383270] [oximeter_node]: ++Transfer++
+ Value: 69.15680220415945, Risk: 15.25%, Level: low, Battery: 95.8%
+[INFO] [1795886993.625758999] [oximeter_node]: ++Transfer++
+ Value: 67.53483571266881, Risk: 17.10%, Level: low, Battery: 95.7%
+[INFO] [1795886994.626235112] [oximeter_node]: ++Transfer++
+ Value: 65.5449446709054, Risk: 19.38%, Level: low, Battery: 95.6%
+[INFO] [1795886995.626155330] [oximeter_node]: ++Transfer++
+ Value: 60.2446670024725, Risk: 44.08%, Level: moderate, Battery: 95.4%
+[INFO] [1795886996.625915719] [oximeter_node]: ++Transfer++
+ Value: 66.12074442300641, Risk: 18.72%, Level: low, Battery: 95.3%
+[INFO] [1795886997.627213525] [oximeter_node]: ++Transfer++
+ Value: 69.59391428985202, Risk: 14.75%, Level: low, Battery: 95.2%
+[INFO] [1795886998.626210319] [oximeter_node]: ++Transfer++
+ Value: 72.94494843578333, Risk: 10.92%, Level: low, Battery: 95.1%
+[INFO] [1795886999.625851407] [oximeter_node]: ++Transfer++
+ Value: 81.34640057392123, Risk: 1.32%, Level: low, Battery: 94.9%
+[INFO] [1795887000.625692754] [oximeter_node]: ++Transfer++
+ Value: 82.22927839415559, Risk: 0.31%, Level: low, Battery: 94.8%
+[INFO] [1795887001.625891640] [oximeter_node]: ++Transfer++
+ Value: 81.37644539382032, Risk: 1.28%, Level: low, Battery: 94.7%
+[INFO] [1795887002.625882998] [oximeter_node]: ++Transfer++
+ Value: 83.1643585731571, Risk: 0.76%, Level: low, Battery: 94.6%
+[INFO] [1795887003.625777913] [oximeter_node]: ++Transfer++
+ Value: 85.61428187721138, Risk: 3.56%, Level: low, Battery: 94.4%
+[INFO] [1795887004.627206723] [oximeter_node]: ++Transfer++
+ Value: 83.81044220978306, Risk: 1.50%, Level: low, Battery: 94.3%
+[INFO] [1795887005.625721029] [oximeter_node]: ++Transfer++
+ Value: 86.43892277742606, Risk: 4.50%, Level: low, Battery: 94.2%
+[INFO] [1795887006.625798104] [oximeter_node]: ++Transfer++
+ Value: 89.62224935723901, Risk: 8.14%, Level: low, Battery: 94.1%
+[INFO] [1795887010.668827458] [oximeter_node]: ++Transfer++
+ Value: 83.31423458411325, Risk: 0.93%, Level: low, Battery: 93.9%
+[INFO] [1795887011.626055687] [oximeter_node]: ++Transfer++
+ Value: 77.91370615838082, Risk: 5.24%, Level: low, Battery: 93.8%
+[INFO] [1795887012.625859587] [oximeter_node]: ++Transfer++
+ Value: 71.19808956551569, Risk: 12.92%, Level: low, Battery: 93.7%
+[INFO] [1795887013.640007733] [oximeter_node]: ++Transfer++
+ Value: 67.5525707667928, Risk: 17.08%, Level: low, Battery: 93.6%
+[INFO] [1795887014.626019846] [oximeter_node]: ++Transfer++
+ Value: 60.64775830284391, Risk: 45.85%, Level: moderate, Battery: 93.4%
+[INFO] [1795887015.625904500] [oximeter_node]: ++Transfer++
+ Value: 63.139533308292656, Risk: 56.81%, Level: moderate, Battery: 93.3%
+[INFO] [1795887016.820168226] [oximeter_node]: ++Transfer++
+ Value: 68.575787953878, Risk: 15.91%, Level: low, Battery: 93.2%
+[INFO] [1795887017.626207870] [oximeter_node]: ++Transfer++
+ Value: 72.79541863268338, Risk: 11.09%, Level: low, Battery: 93.1%
+[INFO] [1795887018.625742533] [oximeter_node]: ++Transfer++
+ Value: 77.56575238770685, Risk: 5.64%, Level: low, Battery: 92.9%
+[INFO] [1795887019.625625194] [oximeter_node]: ++Transfer++
+ Value: 80.11812820226204, Risk: 2.72%, Level: low, Battery: 92.8%
+[INFO] [1795887020.625995605] [oximeter_node]: ++Transfer++
+ Value: 85.46405667021608, Risk: 3.39%, Level: low, Battery: 92.7%
+[INFO] [1795887021.626214119] [oximeter_node]: ++Transfer++
+ Value: 81.48954233094517, Risk: 1.15%, Level: low, Battery: 92.6%
+[INFO] [1795887022.626607454] [oximeter_node]: ++Transfer++
+ Value: 81.59257047341723, Risk: 1.04%, Level: low, Battery: 92.4%
+[INFO] [1795887023.625974593] [oximeter_node]: ++Transfer++
+ Value: 79.76669484187103, Risk: 3.12%, Level: low, Battery: 92.3%
+[INFO] [1795887024.625968990] [oximeter_node]: ++Transfer++
+ Value: 78.20975976382337, Risk: 4.90%, Level: low, Battery: 92.2%

@@ -1,0 +1,17 @@
+{
+  "argv": [
+    "/usr/bin/python3",
+    "-m",
+    "pytest",
+    "-vv",
+    "steps/test_health_status.py::test_no_patient_health_status_is_produced_when_the_central_hub_cannot_process_a_reading_bsnp10",
+    "-rA",
+    "--show-capture=all",
+    "-o",
+    "junit_logging=all",
+    "--junitxml",
+    "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/ros2/revised/20261128T171300Z-5378b050/native/BDD09/inner/junit.xml"
+  ],
+  "cwd": "/home/gabri/projetos/bdd/bsn2/features",
+  "hub_pid": "68891"
+}

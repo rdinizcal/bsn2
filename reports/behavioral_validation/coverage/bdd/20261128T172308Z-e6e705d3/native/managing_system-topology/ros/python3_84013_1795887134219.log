@@ -1,0 +1,10 @@
+[INFO] [1795887134.333775822] [enactor]: Starting BSN Enactor
+[INFO] [1795887134.595363699] [enactor]: Enactor initialized with freq=1.0
+[INFO] [1795887134.597397107] [enactor]: Controller initialized with kp=150.0
+[INFO] [1795887134.598059993] [enactor]: Controller node started
+[INFO] [1795887134.679264937] [enactor]: Adaptation parameter set to: reliability
+[INFO] [1795887135.528296817] [enactor]: Component /g3t1_2 deactivated
+[INFO] [1795887135.529540869] [enactor]: Component /g3t1_1 deactivated
+[INFO] [1795887135.530574241] [enactor]: Component /g3t1_5 deactivated
+[INFO] [1795887135.588222729] [enactor]: Component /g3t1_4 deactivated
+[INFO] [1795887189.963281114] [enactor]: Tearing down controller

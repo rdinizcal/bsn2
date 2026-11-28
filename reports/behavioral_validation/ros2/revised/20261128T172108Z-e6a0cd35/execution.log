@@ -1,0 +1,8 @@
+2026-11-28T17:21:08.910367+00:00 /usr/bin/python3 -m pytest --collect-only -q steps
+0 (0.615 s) native/collect.log
+2026-11-28T17:21:09.525930+00:00 /usr/bin/python3 -c 'import socket; s=socket.socket(socket.AF_INET,socket.SOCK_DGRAM); s.bind(('"'"'127.0.0.1'"'"',0)); print(s.getsockname())'
+0 (0.032 s) native/dds-preflight.log
+2026-11-28T17:21:09.559138+00:00 ros2 node list --no-daemon --spin-time 1 --all
+0 (1.567 s) native/BDD05/initial-graph.log
+2026-11-28T17:21:11.127180+00:00 ros2 node list --no-daemon --spin-time 1 --all
+0 (1.571 s) native/BDD09/initial-graph.log

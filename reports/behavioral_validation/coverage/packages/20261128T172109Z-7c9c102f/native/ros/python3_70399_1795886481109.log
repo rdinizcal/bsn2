@@ -1,0 +1,12 @@
+[INFO] [1795886481.119837521] [logger_node]: Configuring logger...
+[INFO] [1795886481.121223670] [logger_node]: Lifecycle publishers created
+[INFO] [1795886481.122714999] [logger_node]: Subscribers created
+[INFO] [1795886481.122944918] [logger_node]: Logger configured successfully
+[INFO] [1795886481.123182853] [logger_node]: Activating logger...
+[INFO] [1795886481.123474977] [logger_node]: Logger activated - ready to process messages
+[INFO] [1795886481.123735797] [logger_node]: Logger lifecycle node initialized, configured, and activated
+[INFO] [1795886483.134241784] [test_energy_node]: Received persist message: energy:50.0:cost:0.1
+[INFO] [1795886483.356392365] [test_energy_node]: Received persist message: energy:50.0:cost:0.1
+[INFO] [1795886483.554685360] [test_energy_node]: Received persist message: energy:50.0:cost:0.1
+[INFO] [1795886483.746006663] [test_energy_node]: Received persist message: energy:50.0:cost:0.1
+[INFO] [1795886484.026582004] [test_energy_node]: Received persist message: energy:50.0:cost:0.1

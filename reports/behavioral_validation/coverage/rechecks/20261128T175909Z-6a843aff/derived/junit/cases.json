@@ -1,0 +1,17 @@
+[
+  {
+    "run": "20261128T175909Z-6a843aff",
+    "launch": "BDD08",
+    "bdd": "BDD08",
+    "contract": "BSN-P10",
+    "nodeid": "steps/test_health_status.py::test_a_patient_health_status_is_available_after_a_sensor_reports_a_reading_bsnp10",
+    "case": "test_a_patient_health_status_is_available_after_a_sensor_reports_a_reading_bsnp10",
+    "native_outcome": "PASS",
+    "outcome": "PASS",
+    "category": "oracle",
+    "duration_s": 28.58,
+    "junit": "native/BDD08/inner/junit.xml",
+    "observations": "native/BDD08/inner/observations.jsonl",
+    "message": ""
+  }
+]

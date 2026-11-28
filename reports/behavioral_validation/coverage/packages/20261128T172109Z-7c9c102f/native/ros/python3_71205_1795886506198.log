@@ -1,0 +1,50 @@
+[INFO] [1795886506.209944084] [central_hub_node]: Initialized Central Hub with frequency: 6.0Hz
+[INFO] [1795886506.210630714] [central_hub_node]: Lifecycle Manager initialized
+[INFO] [1795886506.211598613] [central_hub_node]: PublisherManagerBase initialized successfully
+[INFO] [1795886506.211891814] [central_hub_node]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=False
+[INFO] [1795886506.212212524] [central_hub_node]: Battery thresholds updated: low=2.0%, recovery=15.0%
+[INFO] [1795886506.212458584] [central_hub_node]: Direct test: Creating Central Hub node
+[INFO] [1795886506.218050711] [central_hub_node]: Configuring Central Hub...
+[INFO] [1795886506.322250677] [central_hub_node]: Activating Central Hub...
+[WARN] [1795886506.422968799] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795886506.423348331] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| thermometer     |   37.00 °C      | Risk: unknown               |
+| ecg             |   80.00 bpm     | Risk: unknown               |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795886506.423588980] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 17.9%
+
+[INFO] [1795886506.423978439] [central_hub_node]: Published TargetSystemData
+[WARN] [1795886506.524628529] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795886506.525039503] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| thermometer     |   37.00 °C      | Risk: unknown               |
+| ecg             |   80.00 bpm     | Risk: unknown               |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795886506.525349647] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 17.9%
+
+[INFO] [1795886506.525806780] [central_hub_node]: Published TargetSystemData
+[WARN] [1795886506.626958744] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795886506.627491900] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| thermometer     |   37.00 °C      | Risk: unknown               |
+| ecg             |   80.00 bpm     | Risk: unknown               |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795886506.627801810] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 17.9%
+
+[INFO] [1795886506.628215940] [central_hub_node]: Published TargetSystemData
+[INFO] [1795886506.729363325] [central_hub_node]: Direct test: Cleaning up Central Hub node
+[INFO] [1795886506.729675588] [central_hub_node]: Deactivating node
+[INFO] [1795886506.729999087] [central_hub_node]: Deactivating Central Hub...
+[WARN] [1795886506.730263289] [central_hub_node]: activation state is False
+[INFO] [1795886506.930927368] [central_hub_node]: Cleaning up node
+[INFO] [1795886506.931264086] [central_hub_node]: Cleaning up Central Hub...

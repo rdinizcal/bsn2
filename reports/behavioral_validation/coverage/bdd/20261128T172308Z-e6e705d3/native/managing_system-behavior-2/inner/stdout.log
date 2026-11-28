@@ -1,0 +1,16 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-7.4.4, pluggy-1.4.0 -- /usr/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/gabri/projetos/bdd/bsn2/features
+configfile: pytest.ini
+plugins: ament-lint-0.17.5, launch-testing-3.4.12, ament-pep257-0.17.5, launch-testing-ros-0.26.13, ament-copyright-0.17.5, ament-xmllint-0.17.5, ament-flake8-0.17.5, cov-4.1.0, colcon-core-0.21.3, bdd-5.0.0
+collecting ... collected 1 item
+
+steps/test_managing_system.py::test_sampling_rate_decreases_after_sensor_reliability_recovers_g4g5 <- ../../../../../../usr/lib/python3/dist-packages/pytest_bdd/scenario.py XFAILd frequency keeps climbing after
+reliability recovers; the _publish_exception format fix works but was
+not enough)                                                              [100%]
+
+- generated xml file: /home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/bdd/20261128T172308Z-e6e705d3/native/managing_system-behavior-2/inner/junit.xml -
+=========================== short test summary info ============================
+XFAIL steps/test_managing_system.py::test_sampling_rate_decreases_after_sensor_reliability_recovers_g4g5 - confirmed regression, root cause not yet identified (see MANAGING_SYSTEM_GAPS.md): ROS1 passes this scenario, but here the oximeter's commanded frequency keeps climbing after reliability recovers; the _publish_exception format fix works but was not enough
+============================= 1 xfailed in 44.32s ==============================

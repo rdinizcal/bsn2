@@ -1,0 +1,32 @@
+[
+  {
+    "run": "20261128T172108Z-e6a0cd35",
+    "launch": "BDD05",
+    "bdd": "BDD05",
+    "contract": "BSN-C02",
+    "nodeid": "steps/test_check_bsn.py::test_no_patient_risk_level_is_reported_while_the_central_hub_is_unavailable_bsnp08",
+    "case": "test_no_patient_risk_level_is_reported_while_the_central_hub_is_unavailable_bsnp08",
+    "native_outcome": "NOT_RUN",
+    "outcome": "NOT_RUN",
+    "category": "infrastructure",
+    "duration_s": null,
+    "junit": "",
+    "observations": "",
+    "message": ""
+  },
+  {
+    "run": "20261128T172108Z-e6a0cd35",
+    "launch": "BDD09",
+    "bdd": "BDD09",
+    "contract": "BSN-C04",
+    "nodeid": "steps/test_health_status.py::test_no_patient_health_status_is_produced_when_the_central_hub_cannot_process_a_reading_bsnp10",
+    "case": "test_no_patient_health_status_is_produced_when_the_central_hub_cannot_process_a_reading_bsnp10",
+    "native_outcome": "NOT_RUN",
+    "outcome": "NOT_RUN",
+    "category": "infrastructure",
+    "duration_s": null,
+    "junit": "",
+    "observations": "",
+    "message": ""
+  }
+]

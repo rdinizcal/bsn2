@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites><testsuite name="pytest" errors="0" failures="0" skipped="0" tests="18" time="39.846" timestamp="2026-11-28T14:52:19.760414" hostname="gabripc"><testcase classname="steps.test_target_system" name="test_each_body_sensor_sends_its_readings_to_the_central_hub[the oximeter]" time="15.449"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="steps.test_target_system" name="test_each_body_sensor_sends_its_readings_to_the_central_hub[the ECG sensor]" time="0.821"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="steps.test_target_system" name="test_each_body_sensor_sends_its_readings_to_the_central_hub[the thermometer]" time="0.823"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="steps.test_target_system" name="test_each_body_sensor_sends_its_readings_to_the_central_hub[the SBP sensor]" time="0.778"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="steps.test_target_system" name="test_each_body_sensor_sends_its_readings_to_the_central_hub[the DBP sensor]" time="0.779"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="steps.test_target_system" name="test_each_body_sensor_sends_its_readings_to_the_central_hub[the glucometer]" time="0.818"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="steps.test_target_system" name="test_the_parameter_adapter_forwards_reconfiguration_commands_to_each_target[the oximeter]" time="0.870"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="steps.test_target_system" name="test_the_parameter_adapter_forwards_reconfiguration_commands_to_each_target[the ECG sensor]" time="0.890"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="steps.test_target_system" name="test_the_parameter_adapter_forwards_reconfiguration_commands_to_each_target[the thermometer]" time="0.862"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="steps.test_target_system" name="test_the_parameter_adapter_forwards_reconfiguration_commands_to_each_target[the SBP sensor]" time="0.849"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="steps.test_target_system" name="test_the_parameter_adapter_forwards_reconfiguration_commands_to_each_target[the DBP sensor]" time="0.817"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="steps.test_target_system" name="test_the_parameter_adapter_forwards_reconfiguration_commands_to_each_target[the glucometer]" time="0.790"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="steps.test_target_system" name="test_the_parameter_adapter_forwards_reconfiguration_commands_to_each_target[the central hub]" time="0.797"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="steps.test_target_system" name="test_the_patient_simulator_returns_a_current_value_for_each_monitored_vital_sign[blood oxygenation]" time="2.935"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="steps.test_target_system" name="test_the_patient_simulator_returns_a_current_value_for_each_monitored_vital_sign[heart rate]" time="1.710"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="steps.test_target_system" name="test_the_patient_simulator_returns_a_current_value_for_each_monitored_vital_sign[systolic blood pressure]" time="3.643"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="steps.test_target_system" name="test_the_patient_simulator_returns_a_current_value_for_each_monitored_vital_sign[diastolic blood pressure]" time="2.182"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="steps.test_target_system" name="test_the_patient_simulator_returns_a_current_value_for_each_monitored_vital_sign[blood glucose]" time="2.980"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase></testsuite></testsuites>
