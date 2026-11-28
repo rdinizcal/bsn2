@@ -26,6 +26,12 @@ VERSIONS = ("pytest", "pytest-bdd", "pytest-cov", "coverage", "colcon-core", "co
             "launch", "launch-ros", "launch-testing", "launch-testing-ros",
             "rclpy", "ros2cli", "numpy", "lark", "PyYAML", "setuptools")
 PYTEST = [sys.executable, "-m", "pytest"]
+MANAGING_FILE = "steps/test_managing_system.py"
+MANAGING_BEHAVIOR = (
+    "test_sampling_rate_increases_", "test_sampling_rate_decreases_",
+    "test_an_adaptation_command_is_issued_", "test_no_adaptation_is_triggered_",
+    "test_a_failed_adaptation_attempt_",
+)
 
 
 def utcnow():
@@ -80,9 +86,21 @@ def collect_nodeids(log):
 def groups(sample, chosen, explicit, individual, all_nodeids):
     if not chosen and not explicit and all_nodeids is not None:
         suites = sorted({nodeid.split("::", 1)[0] for nodeid in all_nodeids})
-        return [(Path(suite).stem.removeprefix("test_"), suite, [],
-                 [nodeid for nodeid in all_nodeids if nodeid.split("::", 1)[0] == suite])
-                for suite in suites]
+        planned = []
+        for suite in suites:
+            name = Path(suite).stem.removeprefix("test_")
+            expected = [nodeid for nodeid in all_nodeids if nodeid.split("::", 1)[0] == suite]
+            if suite == MANAGING_FILE:
+                # Each adaptation scenario can alter live state. Give it a fresh stack.
+                behavior = [nodeid for nodeid in expected
+                            if nodeid.split("::", 1)[1].startswith(MANAGING_BEHAVIOR)]
+                topology = [nodeid for nodeid in expected if nodeid not in behavior]
+                planned.append((name + "-topology", suite, topology, topology))
+                planned.extend((f"{name}-behavior-{index}", suite, [nodeid], [nodeid])
+                               for index, nodeid in enumerate(behavior, start=1))
+            else:
+                planned.append((name, suite, [], expected))
+        return planned
 
     planned = []
     for tag in chosen or sample:
@@ -148,7 +166,8 @@ def run(args):
     commands = []
     env = os.environ.copy()
     for variable in ("PYTEST_ADDOPTS", "COVERAGE_PROCESS_START", "COVERAGE_FILE", "COVERAGE_RCFILE",
-                     "BSN_BDD_NODEIDS", "BSN_BDD_ARTIFACTS", "BSN_BDD_OBSERVATIONS"):
+                     "BSN_BDD_NODEIDS", "BSN_BDD_ARTIFACTS", "BSN_BDD_OBSERVATIONS",
+                     "BSN_BDD_HUB_PID", "BSN_BDD_MANAGING_ENACTOR"):
         env.pop(variable, None)
     env.update(ROS_DOMAIN_ID=str(args.domain), ROS_AUTOMATIC_DISCOVERY_RANGE="LOCALHOST",
                RMW_IMPLEMENTATION="rmw_fastrtps_cpp", ROS_LOG_DIR=str(native / "ros"))
@@ -224,7 +243,8 @@ def run(args):
             launches = groups(sample, args.scenario, args.nodeid, args.individual,
                               all_nodeids if args.scope == "bdd" else None)
             manifest["launch_plan"] = [
-                {"id": key, "steps": steps, "selected": selected, "expected": expected}
+                {"id": key, "steps": steps, "selected": selected, "expected": expected,
+                 "enactor": args.scope == "bdd" and steps == MANAGING_FILE}
                 for key, steps, selected, expected in launches
             ]
             write_json(path / "manifest.json", manifest)
@@ -235,6 +255,8 @@ def run(args):
                 output.mkdir()
                 test_env = dict(env, BSN_BDD_ARTIFACTS=str(output),
                                 ROS_LOG_DIR=str(output / "ros"), BSN_BDD_NODEIDS=json.dumps(selected))
+                if args.scope == "bdd" and steps == MANAGING_FILE:
+                    test_env["BSN_BDD_MANAGING_ENACTOR"] = "1"
                 if config:
                     test_env = coverage_evidence.environment(test_env, output / "coverage", config)
                 result = execute([
