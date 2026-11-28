@@ -324,10 +324,13 @@ class Logger(LifecycleNode):
         
         # Publish to persist (for DataAccess)
         self.persist_pub.publish(persist_msg)
-        
-        # CRITICAL: Republish to 'reconfigure' topic (for ParamAdapter)
+
+        # Relay to 'reconfigure' (for ParamAdapter). This is the delivery
+        # path, as in ROS1's Logger.cpp:39-47: the enactor publishes only to
+        # log_adapt, so the system log is what sends reconfiguration
+        # requests to the parameter adapter.
         self.reconfigure_pub.publish(msg)
-        
+
         self.get_logger().debug(
             f"Logged and routed adaptation: {msg.source} -> {msg.target}: {msg.action}")
     
