@@ -161,7 +161,7 @@ def run(args):
             "remote", "get-url", "origin").strip(),
         "evidence": "produced in this investigation", "version": args.version, "scope": args.scope,
         "test_sources": source_inventory(), "sample_sha256": sha256(SAMPLE_PATH),
-        "launch_plan": [], "domain": args.domain,
+        "launch_plan": [], "first_domain": args.domain,
     }
     commands = []
     env = os.environ.copy()
@@ -244,17 +244,24 @@ def run(args):
                               all_nodeids if args.scope == "bdd" else None)
             manifest["launch_plan"] = [
                 {"id": key, "steps": steps, "selected": selected, "expected": expected,
-                 "enactor": args.scope == "bdd" and steps == MANAGING_FILE}
-                for key, steps, selected, expected in launches
+                 "enactor": args.scope == "bdd" and steps == MANAGING_FILE, "domain": domain}
+                for domain, (key, steps, selected, expected) in enumerate(launches, start=args.domain)
             ]
             write_json(path / "manifest.json", manifest)
             success = bool(launches)
-            for key, steps, selected, _ in launches:
+            for domain, (key, steps, selected, _) in enumerate(launches, start=args.domain):
                 outer = f"test/{Path(steps).stem}_bdd.py"
                 output = native / key
                 output.mkdir()
-                test_env = dict(env, BSN_BDD_ARTIFACTS=str(output),
-                                ROS_LOG_DIR=str(output / "ros"), BSN_BDD_NODEIDS=json.dumps(selected))
+                launch_env = dict(env, ROS_DOMAIN_ID=str(domain), ROS_LOG_DIR=str(output / "ros"))
+                graph_log = output / "initial-graph.log"
+                graph_ok = execute(["ros2", "node", "list", "--no-daemon", "--spin-time", "1", "--all"],
+                                   graph_log, command_env=launch_env, timeout=10)
+                if not graph_ok or any(line.startswith("/") for line in graph_log.read_text().splitlines()):
+                    success = False
+                    continue
+                test_env = dict(launch_env, BSN_BDD_ARTIFACTS=str(output),
+                                BSN_BDD_NODEIDS=json.dumps(selected))
                 if args.scope == "bdd" and steps == MANAGING_FILE:
                     test_env["BSN_BDD_MANAGING_ENACTOR"] = "1"
                 if config:
@@ -264,7 +271,7 @@ def run(args):
                     "--junitxml", str(output / "junit.xml"), outer,
                 ], output / "launch.log", cwd=FEATURES, command_env=test_env, timeout=660)
                 success = result and success
-                execute(["ros2", "daemon", "stop"], output / "daemon-stop.log")
+                execute(["ros2", "daemon", "stop"], output / "daemon-stop.log", command_env=launch_env)
                 if config:
                     coverage_output = output / "coverage"
                     evidence = coverage_evidence.inventory(ROOT, coverage_output)

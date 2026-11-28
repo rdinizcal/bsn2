@@ -42,7 +42,9 @@ def central_hub_unavailable(bdd, reading_observers):
 @when(parsers.parse("{sensor} reports a new vital sign reading"))
 def observe_reading(bdd, sensor):
     if hasattr(bdd, "observer"):
-        bdd.reading_window = bdd.observer.capture(SENSOR_READING_CAPTURE_S, "after_hub_loss")
+        bdd.reading_window = bdd.observer.capture(
+            SENSOR_READING_CAPTURE_S, "after_hub_loss", require_hub=False,
+        )
     else:
         with reading_observer(_sensor_topic(sensor)) as observer:
             bdd.reading_window = observer.capture(SENSOR_READING_CAPTURE_S, "reading_propagation")

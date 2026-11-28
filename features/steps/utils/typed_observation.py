@@ -20,9 +20,9 @@ class ReadingObserver:
         self.node = node
         self.executor = executor
         self.sensor_topic = sensor_topic
-        self.rows = None
-        node.create_subscription(SensorData, sensor_topic, self._receive_sensor, 10)
-        node.create_subscription(TargetSystemData, TARGET_SYSTEM_TOPIC, self._receive_hub, 10)
+        self.rows = {"sensor": [], "hub": []}
+        self.sensor = node.create_subscription(SensorData, sensor_topic, self._receive_sensor, 10)
+        self.hub = node.create_subscription(TargetSystemData, TARGET_SYSTEM_TOPIC, self._receive_hub, 10)
 
     def _receive_sensor(self, message):
         self.rows["sensor"].append(message_to_ordereddict(message))
@@ -30,8 +30,29 @@ class ReadingObserver:
     def _receive_hub(self, message):
         self.rows["hub"].append(message_to_ordereddict(message))
 
-    def capture(self, duration_s, purpose):
+    def wait_for_matches(self, purpose, require_hub):
+        subscriptions = {"sensor": self.sensor}
+        if require_hub:
+            subscriptions["hub"] = self.hub
+        started = time.monotonic()
+        deadline = started + 8.0
+        matched = {name: sub.get_publisher_count() for name, sub in subscriptions.items()}
+        while not all(matched.values()) and (remaining := deadline - time.monotonic()) > 0:
+            self.executor.spin_once(timeout_sec=min(remaining, 0.1))
+            matched = {name: sub.get_publisher_count() for name, sub in subscriptions.items()}
+        publishers = {
+            topic: [f"{info.node_namespace.rstrip('/')}/{info.node_name}"
+                    for info in self.node.get_publishers_info_by_topic(topic)]
+            for topic in (self.sensor_topic, TARGET_SYSTEM_TOPIC)
+        }
+        observe("discovery", purpose=purpose, matched=matched, publishers=publishers,
+                duration_s=time.monotonic() - started)
+        if not all(matched.values()):
+            raise MissingObservation(f"ROS discovery did not match the required publishers: {matched}")
+
+    def capture(self, duration_s, purpose, *, require_hub=True):
         """Use a shared monotonic deadline and preserve both typed message streams."""
+        self.wait_for_matches(purpose, require_hub)
         started = time.monotonic()
         ros_start_ns = self.node.get_clock().now().nanoseconds
         self.rows = {"sensor": [], "hub": []}

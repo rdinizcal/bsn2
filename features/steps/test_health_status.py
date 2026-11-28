@@ -43,7 +43,7 @@ def thermometer_reports_reading_with_hub(bdd):
 
 @when("the thermometer reports a reading")
 def thermometer_reports_reading_bounded(bdd):
-    bdd.reading_window = bdd.observer.capture(5.0, "after_hub_loss")
+    bdd.reading_window = bdd.observer.capture(5.0, "after_hub_loss", require_hub=False)
 
 
 @then("a patient health status derived from that reading should be available")
