@@ -84,6 +84,13 @@ def collect_nodeids(log):
 
 
 def groups(sample, chosen, explicit, individual, all_nodeids):
+    if all_nodeids is not None and explicit:
+        planned = []
+        for index, nodeid in enumerate(explicit, start=1):
+            steps = nodeid.split("::", 1)[0]
+            label = Path(steps).stem.removeprefix("test_")
+            planned.append((f"{label}-case-{index:02d}", steps, [nodeid], [nodeid]))
+        return planned
     if not chosen and not explicit and all_nodeids is not None:
         suites = sorted({nodeid.split("::", 1)[0] for nodeid in all_nodeids})
         planned = []
@@ -141,8 +148,10 @@ def run(args):
         raise RuntimeError("Source ROS 2 Jazzy and the colcon overlay before invoking this runner")
     sample = json.loads(SAMPLE_PATH.read_text())
     wanted = {nodeid for entry in sample.values() for nodeid in entry["cases"]}
-    if set(args.nodeid) - wanted or (args.nodeid and args.scenario):
-        raise ValueError("--nodeid requires exact sample node IDs and cannot be mixed with --scenario")
+    if args.nodeid and args.scenario:
+        raise ValueError("--nodeid cannot be mixed with --scenario")
+    if len(set(args.nodeid)) != len(args.nodeid):
+        raise ValueError("--nodeid accepts distinct pytest node IDs")
 
     status = git("status", "--porcelain=v1", "--untracked-files=all")
     run_id = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ") + "-" + uuid4().hex[:8]
@@ -206,6 +215,9 @@ def run(args):
             all_nodeids = collect_nodeids(native / "collect.log")
             if missing := wanted - set(all_nodeids):
                 raise RuntimeError(f"Sample cases absent from native collection: {sorted(missing)}")
+            supported = set(all_nodeids) if args.scope == "bdd" else wanted
+            if invalid := set(args.nodeid) - supported:
+                raise ValueError(f"Node IDs outside the requested scope: {sorted(invalid)}")
             manifest.update(native_collected=len(all_nodeids), sample_collected=len(wanted))
             write_json(path / "derived" / "selection.json", {
                 "sample": sample, "other_nodeids": [nodeid for nodeid in all_nodeids if nodeid not in wanted],
@@ -312,8 +324,10 @@ def main():
     args = parser.parse_args()
     if not shutil.which("ros2"):
         parser.error("ros2 is unavailable")
-    if args.scope != "sample" and (args.scenario or args.nodeid or args.individual):
-        parser.error("Case selection requires --scope sample")
+    if args.scope != "sample" and (args.scenario or args.individual):
+        parser.error("Scenario and individual sample selection require --scope sample")
+    if args.nodeid and args.scope not in ("sample", "bdd"):
+        parser.error("Node ID selection requires --scope sample or --scope bdd")
     if args.coverage and args.scope == "collect":
         parser.error("Coverage requires running tests")
     return run(args)

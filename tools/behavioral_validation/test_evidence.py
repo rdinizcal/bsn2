@@ -74,3 +74,17 @@ def test_native_coverage_combines_complementary_branches_and_retains_profiles(tm
     assert totals["covered_lines"] == totals["num_statements"] == 4
     assert totals["covered_branches"] == totals["num_branches"] == 2
     assert len(list(raw.glob("coverage.sqlite.*"))) == 2
+
+
+def test_launch_process_record_may_share_the_unittest_status_line():
+    log = ("test_bdd_scenarios ... [INFO] [patient-1]: process started with pid [124]\n"
+           "[patient-1] [WARN] [1795886597.85] [patient_node]: Warning text\n")
+    assert coverage_evidence.launched_processes(log)[124]["ros_loggers"] == ["patient_node"]
+
+
+def test_native_pass_with_a_shortened_capture_is_inconclusive():
+    capture = {"kind": "csv_capture", "topic": "/target_system_data",
+               "duration_s": 8.83, "requested_s": 12}
+    assert classify("PASS", [capture], "", False, True) == ("INCONCLUSIVE", "capture")
+    capture["topic"] = "/persist"
+    assert classify("PASS", [capture], "", False, True) == ("PASS", "oracle")

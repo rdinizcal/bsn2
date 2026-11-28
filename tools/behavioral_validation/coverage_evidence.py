@@ -12,7 +12,7 @@ NODE_EXECUTABLES = (
     "param_adapter", "enactor", "data_access", "reli_engine",
 )
 OMIT = ("*/test_components/*", "*/*_tests.py")
-STARTED = re.compile(r"^\[INFO\] \[([^\]]+)\]: process started with pid \[(\d+)\]", re.MULTILINE)
+STARTED = re.compile(r"\[INFO\] \[([^\]]+)\]: process started with pid \[(\d+)\]")
 DIED = re.compile(r"^\[ERROR\] \[([^\]]+)\]: process has died .*?exit code (-?\d+)", re.MULTILINE)
 NODE_NAME = re.compile(r"^\[([^\]]+)\].*?\[\d+\.\d+\] \[([^\]]+)\]:", re.MULTILINE)
 
@@ -41,23 +41,26 @@ def environment(env, output, config, packages=False):
                 BSN_COVERAGE_ENTRYPOINTS=os.pathsep.join(entrypoints))
 
 
+def launched_processes(log):
+    errors = {name: int(code) for name, code in DIED.findall(log)}
+    logger_names = {}
+    for executable, name in NODE_NAME.findall(log):
+        logger_names.setdefault(executable, set()).add(name)
+    return {
+        int(pid): {"process": name, "exit_code_if_error": errors.get(name),
+                   "ros_loggers": sorted(logger_names.get(name, ()))}
+        for name, pid in STARTED.findall(log)
+    }
+
+
 def inventory(root, output):
     """Read native databases through CoverageData and join process IDs to launch logs."""
     from coverage import CoverageData
 
-    processes = {}
     launch_log = output.parent / "launch.log"
-    if launch_log.exists():
-        log = launch_log.read_text(errors="replace")
-        errors = {name: int(code) for name, code in DIED.findall(log)}
-        logger_names = {}
-        for executable, name in NODE_NAME.findall(log):
-            logger_names.setdefault(executable, set()).add(name)
-        processes = {
-            int(pid): {"process": name, "exit_code_if_error": errors.get(name),
-                       "ros_loggers": sorted(logger_names.get(name, ())), "profiles": []}
-            for name, pid in STARTED.findall(log)
-        }
+    processes = launched_processes(launch_log.read_text(errors="replace")) if launch_log.exists() else {}
+    for process in processes.values():
+        process["profiles"] = []
     profiles = []
     for file in sorted((output / "raw").glob("coverage.sqlite.*")):
         # coverage's suffix ends in .<pid>.<random>, with arbitrary hostname.

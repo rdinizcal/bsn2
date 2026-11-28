@@ -9,7 +9,7 @@ from xml.etree import ElementTree
 from run_ros2 import sha256, utcnow, write_json
 
 
-FIELDS = ("run", "launch", "bdd", "contract", "nodeid", "case", "outcome",
+FIELDS = ("run", "launch", "bdd", "contract", "nodeid", "case", "native_outcome", "outcome",
           "category", "duration_s", "junit", "observations", "message")
 
 
@@ -66,6 +66,12 @@ def classify(outcome, events, log, timed_out, has_inner):
         return ("TIMEOUT" if outcome in ("FAIL", "ERROR") else outcome), "timeout"
     if error_type == "MissingObservation":
         return ("INCONCLUSIVE" if outcome in ("FAIL", "ERROR") else outcome), "capture"
+    if outcome == "PASS" and any(
+        row["kind"] == "csv_capture" and row.get("topic") != "/persist"
+        and row["duration_s"] < row["requested_s"]
+        for row in events
+    ):
+        return "INCONCLUSIVE", "capture"
     if outcome in ("FAIL", "ERROR", "XFAIL"):
         if step_type == "then" and error_type == "AssertionError":
             return outcome, "behavior"
@@ -118,13 +124,15 @@ def results(run):
             terminal = next((row for row in events if row["kind"] == "pytest_report"
                              and row["phase"] == "call"), None)
             outcome, message = native_outcome(cases, terminal) if cases else ("NOT_RUN", "")
+            recorded = outcome
             if outcome == "PASS" and status.get("returncode") is None:
                 outcome, message = "NOT_RUN", "JUnit emitted before confirmed subprocess completion"
             outcome, category = classify(outcome, events, log, timed_out, inner.is_dir())
             bdd, contract = sample.get(nodeid, ("", ""))
             rows.append({
                 "run": manifest["id"], "launch": label, "bdd": bdd, "contract": contract,
-                "nodeid": nodeid, "case": identity[1], "outcome": outcome, "category": category,
+                "nodeid": nodeid, "case": identity[1], "native_outcome": recorded,
+                "outcome": outcome, "category": category,
                 "duration_s": sum(float(case.get("time", 0)) for case in cases) if cases else None,
                 "junit": junit.relative_to(run).as_posix() if cases else "",
                 "observations": observations.relative_to(run).as_posix() if events else "",
@@ -135,7 +143,7 @@ def results(run):
 
 def write_rows(output, rows):
     with (output / "cases.csv").open("x", encoding="utf-8", newline="") as stream:
-        writer = csv.DictWriter(stream, fieldnames=FIELDS)
+        writer = csv.DictWriter(stream, fieldnames=FIELDS, lineterminator="\n")
         writer.writeheader()
         writer.writerows(rows)
     write_json(output / "cases.json", rows)
