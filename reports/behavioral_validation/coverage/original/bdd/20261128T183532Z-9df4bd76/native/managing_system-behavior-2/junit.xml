@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="1" time="23.786" timestamp="2026-11-28T15:44:34.264980" hostname="gabripc"><testcase classname="test.test_managing_system_bdd" name="test_managing_system_bdd" time="23.774"><failure message="test_managing_system_bdd.TestManagingSystem.test_bdd_scenarios failed">
+================================================================================================================
+FAIL: test_managing_system_bdd.TestManagingSystem.test_bdd_scenarios
+----------------------------------------------------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/gabri/projetos/bdd/bsn2/features/test/test_managing_system_bdd.py", line 46, in test_bdd_scenarios
+    assert not missing, f"Nodes never came online: {missing}"
+AssertionError: Nodes never came online: ['enactor']
+assert not ['enactor']
+</failure><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase></testsuite></testsuites>

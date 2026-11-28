@@ -1,0 +1,70 @@
+{
+  "behavior": {
+    "reference": {
+      "native": {
+        "PASS": 13
+      },
+      "interpretation": {
+        "PASS": 11,
+        "INCONCLUSIVE": 2
+      }
+    },
+    "recheck": {
+      "native": {
+        "PASS": 2
+      },
+      "interpretation": {
+        "PASS": 2
+      }
+    },
+    "sample": {
+      "native": {
+        "PASS": 13
+      },
+      "interpretation": {
+        "PASS": 13
+      }
+    },
+    "bdd": {
+      "native": {
+        "PASS": 31,
+        "FAIL": 1,
+        "XFAIL": 8,
+        "NOT_RUN": 11
+      },
+      "interpretation": {
+        "PASS": 31,
+        "FAIL": 1,
+        "XFAIL": 8,
+        "NOT_RUN": 11
+      }
+    }
+  },
+  "packages": {
+    "cases": 421,
+    "native": {
+      "PASS": 399,
+      "SKIP": 7,
+      "FAIL": 13,
+      "XFAIL": 2
+    }
+  },
+  "run_hash_verification": {
+    "20261128T170319Z-c1ca1b43": 291,
+    "20261128T183645Z-bdbb8e9c": 100,
+    "20261128T183533Z-88e1683f": 906,
+    "20261128T183532Z-9df4bd76": 808,
+    "20261128T172109Z-7c9c102f": 231,
+    "20261128T184836Z-8d847860": 76,
+    "20261128T183644Z-b7b2224a": 9
+  },
+  "commands_timed_out": {
+    "20261128T170319Z-c1ca1b43": [],
+    "20261128T183645Z-bdbb8e9c": [],
+    "20261128T183533Z-88e1683f": [],
+    "20261128T183532Z-9df4bd76": [],
+    "20261128T172109Z-7c9c102f": [],
+    "20261128T184836Z-8d847860": [],
+    "20261128T183644Z-b7b2224a": []
+  }
+}

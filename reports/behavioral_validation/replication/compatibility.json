@@ -1,0 +1,66 @@
+{
+  "coverage_py": "7.4.4",
+  "inputs": [
+    {
+      "run": "20261128T183532Z-9df4bd76",
+      "commit": "6dc0b4eaa9eae05efef04734ff92f0ea86a4c54f",
+      "database": "reports/behavioral_validation/coverage/original/bdd/20261128T183532Z-9df4bd76/native/coverage/combined.sqlite",
+      "database_sha256": "40f669acc183e612d092ba73e44736484992446c1bece99e6904b8ff336ef349",
+      "config_sha256": "5c2d62bf765403edd76fa748713e8c6423df2e563b4f16be45cc6ef1323e9622",
+      "manifest_sha256": "3a32125d5f6e09ff5f8329d28f3f049fa01bc3fecf90542428f695dedca39eba",
+      "measured_absolute_file_count": 54,
+      "native_report": "reports/behavioral_validation/coverage/original/bdd/20261128T183532Z-9df4bd76/native/coverage/report.json",
+      "native_report_sha256": "4e387ea196dba551d486afd0971cd7be858bd7db8328893eb4b7e0770073e09f",
+      "hashes_verified": 808,
+      "tests_and_reports_success": false
+    },
+    {
+      "run": "20261128T172109Z-7c9c102f",
+      "commit": "3f4bf041372811925c939aa9a8d73b5d6628a2ea",
+      "database": "reports/behavioral_validation/coverage/packages/20261128T172109Z-7c9c102f/native/coverage/combined.sqlite",
+      "database_sha256": "fe7a7be3886cbb0bdf7a199b5158b373d5c922a9e4d8c1d73019c839de8d1148",
+      "config_sha256": "5c2d62bf765403edd76fa748713e8c6423df2e563b4f16be45cc6ef1323e9622",
+      "manifest_sha256": "03e3459149a3e9e6732e90b3d2e483d7b307dc145d6213270b6bace0fe0a1b9b",
+      "measured_absolute_file_count": 54,
+      "native_report": "reports/behavioral_validation/coverage/packages/20261128T172109Z-7c9c102f/native/coverage/report.json",
+      "native_report_sha256": "228ab8973db7a37342d5baccfda79e0ce0c24dc40fd734c76e1066535ee24bad",
+      "hashes_verified": 231,
+      "tests_and_reports_success": false
+    }
+  ],
+  "configuration_identical_bytes": true,
+  "branch": true,
+  "parallel": true,
+  "sigterm": true,
+  "show_missing": true,
+  "fail_under": 0,
+  "canonical_checkout": "/home/gabri/projetos/bdd/bsn2",
+  "production_source": [
+    "adaptation/adaptation",
+    "central_hub/central_hub",
+    "patient/patient",
+    "sensor/sensor",
+    "shared_components/shared_components",
+    "system_monitor/system_monitor"
+  ],
+  "omit": [
+    "*/test_components/*",
+    "*/*_tests.py"
+  ],
+  "matching_source_manifest_entries": 63,
+  "startup_sha256": "a07437bfa6d8cb47a5549f0b30aa9383cfea857da49827aab71291a76b42d8c6",
+  "reported_file_count": 54,
+  "file_denominators_match": true,
+  "denominators": {
+    "statements": 3140,
+    "branches": 884
+  },
+  "verification": [
+    "read_run validates archived SHA-256 inventories",
+    "compatible_source compares roots, exclusions, version and source hashes",
+    "check campaign source hashes against local source",
+    "compare coverage.ini bytes and bootstrap hash",
+    "read SQLite using CoverageData, verify arcs and canonical absolute paths",
+    "compare native JSON file sets and per-file statement and branch totals"
+  ]
+}

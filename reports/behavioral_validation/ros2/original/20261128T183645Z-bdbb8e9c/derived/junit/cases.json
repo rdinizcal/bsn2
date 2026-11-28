@@ -1,0 +1,32 @@
+[
+  {
+    "run": "20261128T183645Z-bdbb8e9c",
+    "launch": "BDD03-02",
+    "bdd": "BDD03",
+    "contract": "BSN-C01",
+    "nodeid": "steps/test_check_bsn.py::test_the_central_hub_receives_the_vital_sign_reading_reported_by_a_body_sensor_bsnp08[the ECG sensor]",
+    "case": "test_the_central_hub_receives_the_vital_sign_reading_reported_by_a_body_sensor_bsnp08[the ECG sensor]",
+    "native_outcome": "PASS",
+    "outcome": "PASS",
+    "category": "oracle",
+    "duration_s": 33.584,
+    "junit": "native/BDD03-02/inner/junit.xml",
+    "observations": "native/BDD03-02/inner/observations.jsonl",
+    "message": ""
+  },
+  {
+    "run": "20261128T183645Z-bdbb8e9c",
+    "launch": "BDD03-05",
+    "bdd": "BDD03",
+    "contract": "BSN-C01",
+    "nodeid": "steps/test_check_bsn.py::test_the_central_hub_receives_the_vital_sign_reading_reported_by_a_body_sensor_bsnp08[the DBP sensor]",
+    "case": "test_the_central_hub_receives_the_vital_sign_reading_reported_by_a_body_sensor_bsnp08[the DBP sensor]",
+    "native_outcome": "PASS",
+    "outcome": "PASS",
+    "category": "oracle",
+    "duration_s": 32.323,
+    "junit": "native/BDD03-05/inner/junit.xml",
+    "observations": "native/BDD03-05/inner/observations.jsonl",
+    "message": ""
+  }
+]

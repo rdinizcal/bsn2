@@ -1,0 +1,13 @@
+[INFO] [1795891530.051842554] [reli_engine]: Engine reliability_engine initialized
+[INFO] [1795891530.053108157] [reli_engine]: ReliabilityEngine initialized
+[INFO] [1795891530.351440355] [reli_engine]: Formula setup complete with 21 terms
+[INFO] [1795891530.351997491] [reli_engine]: Initial QoS: 1.0
+[INFO] [1795891530.352778127] [reli_engine]: Engine setup complete - QoS: reliability
+[INFO] [1795891530.354485984] [reli_engine]: ReliabilityEngine setup - setpoint: 0.9, tolerance: 0.02
+[INFO] [1795891530.354970781] [reli_engine]: Starting ReliabilityEngine...
+[INFO] [1795891530.355439007] [reli_engine]: Starting engine body loop...
+[INFO] [1795891539.383967872] [reli_engine]: Formula setup complete with 21 terms
+[INFO] [1795891539.384336669] [reli_engine]: Initial QoS: 1.0
+[INFO] [1795891549.523870826] [reli_engine]: Formula setup complete with 21 terms
+[INFO] [1795891549.524306548] [reli_engine]: Initial QoS: 1.0
+[INFO] [1795891555.865092701] [reli_engine]: Engine body loop interrupted

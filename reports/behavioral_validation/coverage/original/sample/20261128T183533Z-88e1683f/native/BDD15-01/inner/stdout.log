@@ -1,0 +1,15 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-7.4.4, pluggy-1.4.0 -- /usr/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/gabri/projetos/bdd/bsn2/features
+configfile: pytest.ini
+plugins: ament-lint-0.17.5, launch-testing-3.4.12, ament-pep257-0.17.5, launch-testing-ros-0.26.13, ament-copyright-0.17.5, ament-xmllint-0.17.5, ament-flake8-0.17.5, cov-4.1.0, colcon-core-0.21.3, bdd-5.0.0
+collecting ... collected 1 item
+
+steps/test_managing_system.py::test_the_system_log_receives_each_topic_collected_by_the_log_collector[sensor event] <- ../../../../../../usr/lib/python3/dist-packages/pytest_bdd/scenario.py PASSED [100%]
+
+==================================== PASSES ====================================
+- generated xml file: /home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/original/sample/20261128T183533Z-88e1683f/native/BDD15-01/inner/junit.xml -
+=========================== short test summary info ============================
+PASSED steps/test_managing_system.py::test_the_system_log_receives_each_topic_collected_by_the_log_collector[sensor event]
+============================== 1 passed in 18.23s ==============================

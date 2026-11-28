@@ -1,0 +1,55 @@
+{
+  "origin": "https://github.com/rdinizcal/bsn2/blob/e06541e63788439303ec6e5aa3ed03178f06dda4/reports/class_modularity/metadata.json",
+  "field": "sources_sha256",
+  "compared_files": 54,
+  "monograph_classes": [
+    "RosComponent",
+    "LifecycleManager",
+    "BatteryManager",
+    "Sensor",
+    "DataProcessor",
+    "RiskManager",
+    "RiskEvaluator",
+    "ConfigManager (sensor)",
+    "PublisherManager (sensor)",
+    "CentralHub",
+    "SensorDataHandler",
+    "DataFusionEngine",
+    "PublisherManager (central)",
+    "SystemMonitor"
+  ],
+  "comparison": [
+    {
+      "commit": "e06541e63788439303ec6e5aa3ed03178f06dda4",
+      "mismatched_source_paths": []
+    },
+    {
+      "commit": "83e3946ff6e44d37327d299020d39f4a8c2f4bb4",
+      "mismatched_source_paths": []
+    },
+    {
+      "commit": "6dc0b4eaa9eae05efef04734ff92f0ea86a4c54f",
+      "mismatched_source_paths": [
+        "adaptation/adaptation/data_access/data_access.py",
+        "adaptation/adaptation/enactor/controller.py",
+        "adaptation/adaptation/enactor/enactor.py",
+        "adaptation/adaptation/engines/base_engine.py",
+        "adaptation/adaptation/engines/reli_engine.py",
+        "system_monitor/system_monitor/logger.py",
+        "system_monitor/system_monitor/param_adapter.py"
+      ]
+    }
+  ],
+  "common_hashes_in_reported_classes": true,
+  "procedure": "git show COMMIT:PATH, SHA-256 of the Git blob bytes, compare against existing metadata",
+  "tool_versions": {
+    "pyscn": "1.33.2",
+    "pylint": "4.1.3",
+    "astroid": "4.3.4",
+    "lizard": "1.26.0",
+    "networkx": "3.7",
+    "pydot": "4.0.1",
+    "jinja2": "3.1.6"
+  },
+  "recollected": false
+}

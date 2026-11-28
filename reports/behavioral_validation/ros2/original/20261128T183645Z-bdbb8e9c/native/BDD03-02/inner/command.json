@@ -1,0 +1,17 @@
+{
+  "argv": [
+    "/usr/bin/python3",
+    "-m",
+    "pytest",
+    "-vv",
+    "steps/test_check_bsn.py::test_the_central_hub_receives_the_vital_sign_reading_reported_by_a_body_sensor_bsnp08[the ECG sensor]",
+    "-rA",
+    "--show-capture=all",
+    "-o",
+    "junit_logging=all",
+    "--junitxml",
+    "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/ros2/original/20261128T183645Z-bdbb8e9c/native/BDD03-02/inner/junit.xml"
+  ],
+  "cwd": "/tmp/bsn2-ros2-replicacao.yW1amP/bsn2/features",
+  "hub_pid": "107341"
+}

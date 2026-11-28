@@ -1,0 +1,56 @@
+[INFO] [1795891529.877571988] [abps_node]: Initialized sensor: abps, vital sign: abps, frequency: 1.0Hz
+[INFO] [1795891529.891309279] [abps_node]: Lifecycle Manager initialized
+[INFO] [1795891529.901189953] [abps_node]: PublisherManagerBase initialized successfully
+[INFO] [1795891530.155583258] [abps_node]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795891530.156152131] [abps_node]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795891530.161331949] [abps_node]: Starting individual lifecycle management...
+[INFO] [1795891530.162701758] [abps_node]: Lifecycle auto-management started
+[INFO] [1795891530.165616071] [abps_node]: Successfully registered with ParamAdapter
+[INFO] [1795891532.162547667] [abps_node]: Auto-configuring node...
+[INFO] [1795891532.163194288] [abps_node]: Triggering node configuration...
+[INFO] [1795891532.163803746] [abps_node]: Configuring abps sensor...
+[INFO] [1795891532.169651249] [abps_node]: Risk ranges configured for abps: HR0=(-1.0, -1.0), MR0=(-1.0, -1.0), LR=(0.0, 120.0), MR1=(120.0, 140.0), HR1=(140.0, 300.0)
+[INFO] [1795891532.171237280] [abps_node]: Node configuration successful
+[INFO] [1795891533.173652922] [abps_node]: Triggering node activation...
+[INFO] [1795891533.174792301] [abps_node]: Activating abps sensor...
+[INFO] [1795891533.176565702] [abps_node]: Node activation successful
+[INFO] [1795891534.160730219] [abps_node]: Insufficient data for moving average. Current window size: 1
+[INFO] [1795891535.161086905] [abps_node]: Insufficient data for moving average. Current window size: 2
+[INFO] [1795891536.161684064] [abps_node]: Insufficient data for moving average. Current window size: 3
+[INFO] [1795891537.161215005] [abps_node]: Insufficient data for moving average. Current window size: 4
+[INFO] [1795891538.162759620] [abps_node]: ++Transfer++
+ Value: 59.04525136700319, Risk: 0.32%, Level: low, Battery: 99.6%
+[INFO] [1795891539.162096834] [abps_node]: ++Transfer++
+ Value: 73.88563667390426, Risk: 4.63%, Level: low, Battery: 99.4%
+[INFO] [1795891540.160974336] [abps_node]: ++Transfer++
+ Value: 79.27855881722795, Risk: 6.43%, Level: low, Battery: 99.3%
+[INFO] [1795891541.161669831] [abps_node]: ++Transfer++
+ Value: 70.60302856555721, Risk: 3.53%, Level: low, Battery: 99.2%
+[INFO] [1795891542.163515252] [abps_node]: ++Transfer++
+ Value: 63.46934162987791, Risk: 1.16%, Level: low, Battery: 99.1%
+[INFO] [1795891543.161142661] [abps_node]: ++Transfer++
+ Value: 81.23395757617499, Risk: 7.08%, Level: low, Battery: 98.9%
+[INFO] [1795891544.161141259] [abps_node]: ++Transfer++
+ Value: 82.8469972634925, Risk: 7.62%, Level: low, Battery: 98.8%
+[INFO] [1795891545.161302020] [abps_node]: ++Transfer++
+ Value: 74.51227159364184, Risk: 4.84%, Level: low, Battery: 98.7%
+[INFO] [1795891546.161191500] [abps_node]: ++Transfer++
+ Value: 78.77136200898889, Risk: 6.26%, Level: low, Battery: 98.6%
+[INFO] [1795891547.162557713] [abps_node]: ++Transfer++
+ Value: 73.56294203282592, Risk: 4.52%, Level: low, Battery: 98.4%
+[INFO] [1795891548.161082419] [abps_node]: ++Transfer++
+ Value: 55.448815277966844, Risk: 1.52%, Level: low, Battery: 98.3%
+[INFO] [1795891549.161053209] [abps_node]: ++Transfer++
+ Value: 35.84056705055839, Risk: 8.05%, Level: low, Battery: 98.2%
+[INFO] [1795891550.160775594] [abps_node]: ++Transfer++
+ Value: 29.55260460104206, Risk: 10.15%, Level: low, Battery: 98.1%
+[INFO] [1795891551.162142023] [abps_node]: ++Transfer++
+ Value: 23.285864421876234, Risk: 12.24%, Level: low, Battery: 97.9%
+[INFO] [1795891552.161279225] [abps_node]: ++Transfer++
+ Value: 39.2024004631106, Risk: 6.93%, Level: low, Battery: 97.8%
+[INFO] [1795891553.162864919] [abps_node]: ++Transfer++
+ Value: 39.32241201906923, Risk: 6.89%, Level: low, Battery: 97.7%
+[INFO] [1795891554.161452913] [abps_node]: ++Transfer++
+ Value: 50.49830861141266, Risk: 3.17%, Level: low, Battery: 97.6%
+[INFO] [1795891555.163198409] [abps_node]: ++Transfer++
+ Value: 48.56691044174609, Risk: 3.81%, Level: low, Battery: 97.4%

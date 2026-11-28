@@ -1,0 +1,42 @@
+{
+  "id": "20261128T184836Z-8d847860",
+  "branch": "metrics-bdd",
+  "repository": "git@github.com:rdinizcal/bsn2.git",
+  "head": "6dc0b4eaa9eae05efef04734ff92f0ea86a4c54f",
+  "started_at": "2026-11-28T18:48:36.289239+00:00",
+  "evidence": "derived from native coverage databases",
+  "scope": "union",
+  "sources": [
+    "adaptation/adaptation",
+    "central_hub/central_hub",
+    "patient/patient",
+    "sensor/sensor",
+    "shared_components/shared_components",
+    "system_monitor/system_monitor"
+  ],
+  "omit": [
+    "*/test_components/*",
+    "*/*_tests.py"
+  ],
+  "coverage_version": "7.4.4",
+  "inputs": [
+    {
+      "run": "20261128T183532Z-9df4bd76",
+      "scope": "bdd",
+      "head": "6dc0b4eaa9eae05efef04734ff92f0ea86a4c54f",
+      "tests_and_reports_success": false,
+      "path": "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/original/bdd/20261128T183532Z-9df4bd76/native/coverage/combined.sqlite",
+      "sha256": "40f669acc183e612d092ba73e44736484992446c1bece99e6904b8ff336ef349"
+    },
+    {
+      "run": "20261128T172109Z-7c9c102f",
+      "scope": "packages",
+      "head": "3f4bf041372811925c939aa9a8d73b5d6628a2ea",
+      "tests_and_reports_success": false,
+      "path": "/home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/packages/20261128T172109Z-7c9c102f/native/coverage/combined.sqlite",
+      "sha256": "fe7a7be3886cbb0bdf7a199b5158b373d5c922a9e4d8c1d73019c839de8d1148"
+    }
+  ],
+  "success": true,
+  "ended_at": "2026-11-28T18:48:37.915956+00:00"
+}

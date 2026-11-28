@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites><testsuite name="pytest" errors="0" failures="0" skipped="0" tests="1" time="33.675" timestamp="2026-11-28T15:39:10.050240" hostname="gabripc"><testcase classname="steps.test_check_bsn" name="test_the_central_hub_receives_the_vital_sign_reading_reported_by_a_body_sensor_bsnp08[the SBP sensor]" time="33.645"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase></testsuite></testsuites>

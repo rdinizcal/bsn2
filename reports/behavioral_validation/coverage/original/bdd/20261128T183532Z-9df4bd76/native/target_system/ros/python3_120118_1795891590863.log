@@ -1,0 +1,26 @@
+[INFO] [1795891591.019834079] [reli_engine]: Engine reliability_engine initialized
+[INFO] [1795891591.025729381] [reli_engine]: ReliabilityEngine initialized
+[INFO] [1795891591.101732302] [reli_engine]: Formula setup complete with 21 terms
+[INFO] [1795891591.102530100] [reli_engine]: Initial QoS: 1.0
+[INFO] [1795891591.103249415] [reli_engine]: Engine setup complete - QoS: reliability
+[INFO] [1795891591.107233250] [reli_engine]: ReliabilityEngine setup - setpoint: 0.9, tolerance: 0.02
+[INFO] [1795891591.107961234] [reli_engine]: Starting ReliabilityEngine...
+[INFO] [1795891591.108875156] [reli_engine]: Starting engine body loop...
+[INFO] [1795891600.197376232] [reli_engine]: Formula setup complete with 21 terms
+[INFO] [1795891600.197781644] [reli_engine]: Initial QoS: 1.0
+[INFO] [1795891610.297128404] [reli_engine]: Formula setup complete with 21 terms
+[INFO] [1795891610.297770197] [reli_engine]: Initial QoS: 1.0
+[INFO] [1795891620.327519104] [reli_engine]: Formula setup complete with 21 terms
+[INFO] [1795891620.327924316] [reli_engine]: Initial QoS: 1.0
+[INFO] [1795891630.379698100] [reli_engine]: Formula setup complete with 21 terms
+[INFO] [1795891630.380148873] [reli_engine]: Initial QoS: 1.0
+[INFO] [1795891640.415498766] [reli_engine]: Formula setup complete with 21 terms
+[INFO] [1795891640.416131227] [reli_engine]: Initial QoS: 1.0
+[INFO] [1795891640.418880218] [reli_engine]: Reliability error detected: 0.9000 - Planning adaptation
+[INFO] [1795891640.440455453] [reli_engine]: Found solution with reliability: 0.8910
+[INFO] [1795891640.441151468] [reli_engine]: Published strategy: /g3t1_1:1.000000,/g3t1_6:1.000000,/g3t1_4:1.000000,/g3t1_5:1.000000,/g3t1_2:1.000000,/g4t1:0.891000,/g3t1_3:1.000000
+[INFO] [1795891650.491092889] [reli_engine]: Formula setup complete with 21 terms
+[INFO] [1795891650.491569576] [reli_engine]: Initial QoS: 1.0
+[INFO] [1795891660.807259284] [reli_engine]: Formula setup complete with 21 terms
+[INFO] [1795891660.807682446] [reli_engine]: Initial QoS: 1.0
+[INFO] [1795891669.869488796] [reli_engine]: Engine body loop interrupted

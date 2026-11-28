@@ -1,0 +1,49 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-7.4.4, pluggy-1.4.0 -- /usr/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/gabri/projetos/bdd/bsn2/features
+configfile: pytest.ini
+plugins: ament-lint-0.17.5, launch-testing-3.4.12, ament-pep257-0.17.5, launch-testing-ros-0.26.13, ament-copyright-0.17.5, ament-xmllint-0.17.5, ament-flake8-0.17.5, cov-4.1.0, colcon-core-0.21.3, bdd-5.0.0
+collecting ... collected 18 items
+
+steps/test_target_system.py::test_each_body_sensor_sends_its_readings_to_the_central_hub[the oximeter] <- ../../../../../../usr/lib/python3/dist-packages/pytest_bdd/scenario.py PASSED [  5%]
+steps/test_target_system.py::test_each_body_sensor_sends_its_readings_to_the_central_hub[the ECG sensor] <- ../../../../../../usr/lib/python3/dist-packages/pytest_bdd/scenario.py PASSED [ 11%]
+steps/test_target_system.py::test_each_body_sensor_sends_its_readings_to_the_central_hub[the thermometer] <- ../../../../../../usr/lib/python3/dist-packages/pytest_bdd/scenario.py PASSED [ 16%]
+steps/test_target_system.py::test_each_body_sensor_sends_its_readings_to_the_central_hub[the SBP sensor] <- ../../../../../../usr/lib/python3/dist-packages/pytest_bdd/scenario.py PASSED [ 22%]
+steps/test_target_system.py::test_each_body_sensor_sends_its_readings_to_the_central_hub[the DBP sensor] <- ../../../../../../usr/lib/python3/dist-packages/pytest_bdd/scenario.py PASSED [ 27%]
+steps/test_target_system.py::test_each_body_sensor_sends_its_readings_to_the_central_hub[the glucometer] <- ../../../../../../usr/lib/python3/dist-packages/pytest_bdd/scenario.py PASSED [ 33%]
+steps/test_target_system.py::test_the_parameter_adapter_forwards_reconfiguration_commands_to_each_target[the oximeter] <- ../../../../../../usr/lib/python3/dist-packages/pytest_bdd/scenario.py PASSED [ 38%]
+steps/test_target_system.py::test_the_parameter_adapter_forwards_reconfiguration_commands_to_each_target[the ECG sensor] <- ../../../../../../usr/lib/python3/dist-packages/pytest_bdd/scenario.py PASSED [ 44%]
+steps/test_target_system.py::test_the_parameter_adapter_forwards_reconfiguration_commands_to_each_target[the thermometer] <- ../../../../../../usr/lib/python3/dist-packages/pytest_bdd/scenario.py PASSED [ 50%]
+steps/test_target_system.py::test_the_parameter_adapter_forwards_reconfiguration_commands_to_each_target[the SBP sensor] <- ../../../../../../usr/lib/python3/dist-packages/pytest_bdd/scenario.py PASSED [ 55%]
+steps/test_target_system.py::test_the_parameter_adapter_forwards_reconfiguration_commands_to_each_target[the DBP sensor] <- ../../../../../../usr/lib/python3/dist-packages/pytest_bdd/scenario.py PASSED [ 61%]
+steps/test_target_system.py::test_the_parameter_adapter_forwards_reconfiguration_commands_to_each_target[the glucometer] <- ../../../../../../usr/lib/python3/dist-packages/pytest_bdd/scenario.py PASSED [ 66%]
+steps/test_target_system.py::test_the_parameter_adapter_forwards_reconfiguration_commands_to_each_target[the central hub] <- ../../../../../../usr/lib/python3/dist-packages/pytest_bdd/scenario.py PASSED [ 72%]
+steps/test_target_system.py::test_the_patient_simulator_returns_a_current_value_for_each_monitored_vital_sign[blood oxygenation] <- ../../../../../../usr/lib/python3/dist-packages/pytest_bdd/scenario.py PASSED [ 77%]
+steps/test_target_system.py::test_the_patient_simulator_returns_a_current_value_for_each_monitored_vital_sign[heart rate] <- ../../../../../../usr/lib/python3/dist-packages/pytest_bdd/scenario.py PASSED [ 83%]
+steps/test_target_system.py::test_the_patient_simulator_returns_a_current_value_for_each_monitored_vital_sign[systolic blood pressure] <- ../../../../../../usr/lib/python3/dist-packages/pytest_bdd/scenario.py PASSED [ 88%]
+steps/test_target_system.py::test_the_patient_simulator_returns_a_current_value_for_each_monitored_vital_sign[diastolic blood pressure] <- ../../../../../../usr/lib/python3/dist-packages/pytest_bdd/scenario.py PASSED [ 94%]
+steps/test_target_system.py::test_the_patient_simulator_returns_a_current_value_for_each_monitored_vital_sign[blood glucose] <- ../../../../../../usr/lib/python3/dist-packages/pytest_bdd/scenario.py PASSED [100%]
+
+==================================== PASSES ====================================
+- generated xml file: /home/gabri/projetos/bdd/bsn2/reports/behavioral_validation/coverage/original/bdd/20261128T183532Z-9df4bd76/native/target_system/inner/junit.xml -
+=========================== short test summary info ============================
+PASSED steps/test_target_system.py::test_each_body_sensor_sends_its_readings_to_the_central_hub[the oximeter]
+PASSED steps/test_target_system.py::test_each_body_sensor_sends_its_readings_to_the_central_hub[the ECG sensor]
+PASSED steps/test_target_system.py::test_each_body_sensor_sends_its_readings_to_the_central_hub[the thermometer]
+PASSED steps/test_target_system.py::test_each_body_sensor_sends_its_readings_to_the_central_hub[the SBP sensor]
+PASSED steps/test_target_system.py::test_each_body_sensor_sends_its_readings_to_the_central_hub[the DBP sensor]
+PASSED steps/test_target_system.py::test_each_body_sensor_sends_its_readings_to_the_central_hub[the glucometer]
+PASSED steps/test_target_system.py::test_the_parameter_adapter_forwards_reconfiguration_commands_to_each_target[the oximeter]
+PASSED steps/test_target_system.py::test_the_parameter_adapter_forwards_reconfiguration_commands_to_each_target[the ECG sensor]
+PASSED steps/test_target_system.py::test_the_parameter_adapter_forwards_reconfiguration_commands_to_each_target[the thermometer]
+PASSED steps/test_target_system.py::test_the_parameter_adapter_forwards_reconfiguration_commands_to_each_target[the SBP sensor]
+PASSED steps/test_target_system.py::test_the_parameter_adapter_forwards_reconfiguration_commands_to_each_target[the DBP sensor]
+PASSED steps/test_target_system.py::test_the_parameter_adapter_forwards_reconfiguration_commands_to_each_target[the glucometer]
+PASSED steps/test_target_system.py::test_the_parameter_adapter_forwards_reconfiguration_commands_to_each_target[the central hub]
+PASSED steps/test_target_system.py::test_the_patient_simulator_returns_a_current_value_for_each_monitored_vital_sign[blood oxygenation]
+PASSED steps/test_target_system.py::test_the_patient_simulator_returns_a_current_value_for_each_monitored_vital_sign[heart rate]
+PASSED steps/test_target_system.py::test_the_patient_simulator_returns_a_current_value_for_each_monitored_vital_sign[systolic blood pressure]
+PASSED steps/test_target_system.py::test_the_patient_simulator_returns_a_current_value_for_each_monitored_vital_sign[diastolic blood pressure]
+PASSED steps/test_target_system.py::test_the_patient_simulator_returns_a_current_value_for_each_monitored_vital_sign[blood glucose]
+============================= 18 passed in 52.57s ==============================

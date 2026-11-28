@@ -1,0 +1,11 @@
+{
+  "commands.json": "8f4b57c9bc63f39dd35beb0c532c863fe1f548441a6a61b78b8c90a95eb508a5",
+  "derived/selection.json": "99b10e7ffb4ecd87cfcfc6a4baaae86de5d6bce1261ee5c8dffea9a0414c500c",
+  "environment.txt": "08df0cf031ae108081f57faea98009c345a2f55b44563c7804a56d62b6d7280c",
+  "execution.log": "0228a8229a7be01f1bd1179c22517c82928bfaaff9aa183ae6b6fccef3b63cfd",
+  "git_diff.patch": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "git_head.txt": "612e790e9702be641023b4eae20b739710332c8fa96161f317918271d8023765",
+  "git_status.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "manifest.json": "8fa978ee62169a1a6e63e117892ceda968e8d8e3c6848ac2e5ef9b8f58437330",
+  "native/collect.log": "256a28b1ff57a93f0e550e4d38d99cf5dee01cc949c11fe64377f988ac0f4f0a"
+}

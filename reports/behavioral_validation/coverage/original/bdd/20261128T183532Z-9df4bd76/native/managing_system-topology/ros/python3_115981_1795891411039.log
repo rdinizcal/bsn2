@@ -1,0 +1,19 @@
+[INFO] [1795891411.300426252] [data_access]: Starting DataAccess component
+[INFO] [1795891411.307874661] [data_access]: Initializing component in status and events: g3t1_1
+[INFO] [1795891411.308600363] [data_access]: Initializing component in status and events: g3t1_4
+[INFO] [1795891411.309189658] [data_access]: Initializing component in status and events: g3t1_3
+[INFO] [1795891411.309804969] [data_access]: Initializing component in status and events: g3t1_5
+[INFO] [1795891411.310344167] [data_access]: Initializing component in status and events: g4t1
+[INFO] [1795891411.310868759] [data_access]: Initializing component in status and events: g3t1_6
+[INFO] [1795891411.311375431] [data_access]: Initializing component in status and events: g3t1_2
+[INFO] [1795891411.322097853] [data_access]: Loaded and parsed reliability formula: ((CTX_G3_T1_1*F_G3_T1_1*R_G3_T1_1*CTX_G3_T1_2*F_G3_T1_2*R_G3_T1_2*CTX_G3_T1_3*F_G3_T1_3*R_G3_T1_3*CTX_G3_T1_4*F_G3_T1_4*R_G3_T1_4*CTX_G3_T1_5*F_G3_T1_5*R_G3_T1_5*CTX_G3_T1_6*F_G3_T1_6*R_G3_T1_6)*CTX_G4_T1*F_G4_T1*R_G4_T1)
+[INFO] [1795891411.323034782] [data_access]: Loaded cost formula
+[INFO] [1795891411.323950325] [data_access]: Loaded goal model
+[INFO] [1795891411.324542465] [data_access]: DataAccess initialized successfully
+[INFO] [1795891411.325490804] [data_access]: DataAccess node started
+[INFO] [1795891421.325486855] [data_access]: Loaded and parsed reliability formula: ((CTX_G3_T1_1*F_G3_T1_1*R_G3_T1_1*CTX_G3_T1_2*F_G3_T1_2*R_G3_T1_2*CTX_G3_T1_3*F_G3_T1_3*R_G3_T1_3*CTX_G3_T1_4*F_G3_T1_4*R_G3_T1_4*CTX_G3_T1_5*F_G3_T1_5*R_G3_T1_5*CTX_G3_T1_6*F_G3_T1_6*R_G3_T1_6)*CTX_G4_T1*F_G4_T1*R_G4_T1)
+[INFO] [1795891421.326161716] [data_access]: Loaded cost formula
+[INFO] [1795891421.326820899] [data_access]: Loaded goal model
+[INFO] [1795891431.326076530] [data_access]: Loaded and parsed reliability formula: ((CTX_G3_T1_1*F_G3_T1_1*R_G3_T1_1*CTX_G3_T1_2*F_G3_T1_2*R_G3_T1_2*CTX_G3_T1_3*F_G3_T1_3*R_G3_T1_3*CTX_G3_T1_4*F_G3_T1_4*R_G3_T1_4*CTX_G3_T1_5*F_G3_T1_5*R_G3_T1_5*CTX_G3_T1_6*F_G3_T1_6*R_G3_T1_6)*CTX_G4_T1*F_G4_T1*R_G4_T1)
+[INFO] [1795891431.326926887] [data_access]: Loaded cost formula
+[INFO] [1795891431.328069320] [data_access]: Loaded goal model

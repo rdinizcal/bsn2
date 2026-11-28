@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites><testsuite name="pytest" errors="0" failures="0" skipped="7" tests="7" time="28.915" timestamp="2026-11-28T15:42:10.293322" hostname="gabripc"><testcase classname="steps.test_injector" name="test_injector_wired_to_each_body_sensor[the oximeter]" time="26.535"><skipped type="pytest.xfail" message="no uncertainty-injector node (nor a log_uncertainty publisher) exists in this ROS2 port - see ../INJECTOR_GAPS.md" /><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="steps.test_injector" name="test_injector_wired_to_each_body_sensor[the ECG sensor]" time="0.357"><skipped type="pytest.xfail" message="no uncertainty-injector node (nor a log_uncertainty publisher) exists in this ROS2 port - see ../INJECTOR_GAPS.md" /><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="steps.test_injector" name="test_injector_wired_to_each_body_sensor[the thermometer]" time="0.388"><skipped type="pytest.xfail" message="no uncertainty-injector node (nor a log_uncertainty publisher) exists in this ROS2 port - see ../INJECTOR_GAPS.md" /><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="steps.test_injector" name="test_injector_wired_to_each_body_sensor[the SBP sensor]" time="0.437"><skipped type="pytest.xfail" message="no uncertainty-injector node (nor a log_uncertainty publisher) exists in this ROS2 port - see ../INJECTOR_GAPS.md" /><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="steps.test_injector" name="test_injector_wired_to_each_body_sensor[the DBP sensor]" time="0.372"><skipped type="pytest.xfail" message="no uncertainty-injector node (nor a log_uncertainty publisher) exists in this ROS2 port - see ../INJECTOR_GAPS.md" /><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="steps.test_injector" name="test_injector_wired_to_each_body_sensor[the glucometer]" time="0.352"><skipped type="pytest.xfail" message="no uncertainty-injector node (nor a log_uncertainty publisher) exists in this ROS2 port - see ../INJECTOR_GAPS.md" /><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="steps.test_injector" name="test_injector_wired_to_system_log" time="0.349"><skipped type="pytest.xfail" message="no uncertainty-injector node (nor a log_uncertainty publisher) exists in this ROS2 port - see ../INJECTOR_GAPS.md" /><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase></testsuite></testsuites>

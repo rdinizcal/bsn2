@@ -1,0 +1,39 @@
+{
+  "archives_checked": {
+    "reports/behavioral_validation/coverage/bdd/20261128T172109Z-f61f859e": 37,
+    "reports/behavioral_validation/coverage/bdd/20261128T172308Z-e6e705d3": 890,
+    "reports/behavioral_validation/coverage/original/bdd/20261128T183532Z-9df4bd76": 808,
+    "reports/behavioral_validation/coverage/original/sample/20261128T183533Z-88e1683f": 906,
+    "reports/behavioral_validation/coverage/original/union/20261128T184836Z-8d847860": 76,
+    "reports/behavioral_validation/coverage/packages/20261128T172109Z-7c9c102f": 231,
+    "reports/behavioral_validation/coverage/rechecks/20261128T175909Z-6a843aff": 144,
+    "reports/behavioral_validation/coverage/rechecks/20261128T175909Z-fd7f60e6": 158,
+    "reports/behavioral_validation/coverage/sample/20261128T172109Z-7f22ea79": 37,
+    "reports/behavioral_validation/coverage/sample/20261128T172307Z-aa2da275": 879,
+    "reports/behavioral_validation/coverage/union/20261128T175829Z-5de748f2": 76,
+    "reports/behavioral_validation/replication/clean-collection/20261128T183644Z-b7b2224a": 9,
+    "reports/behavioral_validation/ros2/original/20261128T170319Z-c1ca1b43": 291,
+    "reports/behavioral_validation/ros2/original/20261128T183645Z-bdbb8e9c": 100,
+    "reports/behavioral_validation/ros2/revised/20261128T171300Z-5378b050": 273,
+    "reports/behavioral_validation/ros2/revised/20261128T172108Z-e6a0cd35": 14,
+    "reports/behavioral_validation/ros2/revised/20261128T172308Z-651859e2": 95
+  },
+  "coverage_tool_version": "7.4.4",
+  "coverage_json_xml_totals_equal": [
+    "sample",
+    "bdd",
+    "packages",
+    "union"
+  ],
+  "coverage_html_index_present": [
+    "sample",
+    "bdd",
+    "packages",
+    "union"
+  ],
+  "native_union_checked_via_CoverageData": {
+    "files": 54,
+    "arcs_match_union_of_inputs": true
+  },
+  "provenance_records": 119
+}

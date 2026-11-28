@@ -1,0 +1,2335 @@
+[INFO] [1795891530.074812742] [central_hub_node]: Initialized Central Hub with frequency: 6.0Hz
+[INFO] [1795891530.079893762] [central_hub_node]: Lifecycle Manager initialized
+[INFO] [1795891530.084581242] [central_hub_node]: PublisherManagerBase initialized successfully
+[INFO] [1795891530.087046985] [central_hub_node]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=False
+[INFO] [1795891530.087642158] [central_hub_node]: Battery thresholds updated: low=2.0%, recovery=15.0%
+[INFO] [1795891530.088329508] [central_hub_node]: Lifecycle auto-management started
+[INFO] [1795891530.093179702] [central_hub_node]: Successfully registered with ParamAdapter
+[WARN] [1795891530.099181139] [central_hub_node]: Checking if hub is active: False
+[WARN] [1795891530.257385261] [central_hub_node]: Checking if hub is active: False
+[WARN] [1795891530.423900419] [central_hub_node]: Checking if hub is active: False
+[WARN] [1795891530.590878191] [central_hub_node]: Checking if hub is active: False
+[WARN] [1795891530.757269082] [central_hub_node]: Checking if hub is active: False
+[WARN] [1795891530.923940927] [central_hub_node]: Checking if hub is active: False
+[WARN] [1795891531.090449401] [central_hub_node]: Checking if hub is active: False
+[WARN] [1795891531.257708500] [central_hub_node]: Checking if hub is active: False
+[WARN] [1795891531.424037732] [central_hub_node]: Checking if hub is active: False
+[WARN] [1795891531.591022527] [central_hub_node]: Checking if hub is active: False
+[WARN] [1795891531.757585933] [central_hub_node]: Checking if hub is active: False
+[WARN] [1795891531.924016236] [central_hub_node]: Checking if hub is active: False
+[INFO] [1795891532.088297794] [central_hub_node]: Auto-configuring node...
+[INFO] [1795891532.088716154] [central_hub_node]: Triggering node configuration...
+[INFO] [1795891532.089119201] [central_hub_node]: Configuring Central Hub...
+[INFO] [1795891532.099805458] [central_hub_node]: Node configuration successful
+[WARN] [1795891532.101308491] [central_hub_node]: Checking if hub is active: False
+[WARN] [1795891532.258466943] [central_hub_node]: Checking if hub is active: False
+[WARN] [1795891532.425380503] [central_hub_node]: Checking if hub is active: False
+[WARN] [1795891532.591183531] [central_hub_node]: Checking if hub is active: False
+[WARN] [1795891532.757643503] [central_hub_node]: Checking if hub is active: False
+[WARN] [1795891532.924567960] [central_hub_node]: Checking if hub is active: False
+[WARN] [1795891533.090889853] [central_hub_node]: Checking if hub is active: False
+[INFO] [1795891533.100873482] [central_hub_node]: Triggering node activation...
+[INFO] [1795891533.101344077] [central_hub_node]: Activating Central Hub...
+[INFO] [1795891533.102095604] [central_hub_node]: Node activation successful
+[WARN] [1795891533.257997141] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891533.258604678] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891533.259230001] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            | waiting data      |                           |
+| abps            | waiting data      |                           |
+| ecg             | waiting data      |                           |
+| glucosemeter    | waiting data      |                           |
+| oximeter        | waiting data      |                           |
+| thermometer     | waiting data      |                           |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891533.260221361] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891533.425720154] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891533.426362504] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891533.427084928] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            | waiting data      |                           |
+| abps            | waiting data      |                           |
+| ecg             | waiting data      |                           |
+| glucosemeter    | waiting data      |                           |
+| oximeter        | waiting data      |                           |
+| thermometer     | waiting data      |                           |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891533.428341154] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891533.590989525] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891533.591554631] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891533.624928151] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            | waiting data      |                           |
+| abps            | waiting data      |                           |
+| ecg             | waiting data      |                           |
+| glucosemeter    | waiting data      |                           |
+| oximeter        | waiting data      |                           |
+| thermometer     | waiting data      |                           |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891533.626297879] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891533.758046574] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891533.758505601] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891533.759236823] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            | waiting data      |                           |
+| abps            | waiting data      |                           |
+| ecg             | waiting data      |                           |
+| glucosemeter    | waiting data      |                           |
+| oximeter        | waiting data      |                           |
+| thermometer     | waiting data      |                           |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891533.760294579] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891533.924221531] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891533.924780277] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891533.925418648] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            | waiting data      |                           |
+| abps            | waiting data      |                           |
+| ecg             | waiting data      |                           |
+| glucosemeter    | waiting data      |                           |
+| oximeter        | waiting data      |                           |
+| thermometer     | waiting data      |                           |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891533.926092222] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891534.090722016] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891534.091359381] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891534.092065598] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            | waiting data      |                           |
+| abps            | waiting data      |                           |
+| ecg             | waiting data      |                           |
+| glucosemeter    | waiting data      |                           |
+| oximeter        | waiting data      |                           |
+| thermometer     | waiting data      |                           |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891534.093512734] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891534.257555190] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891534.257965946] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891534.258480046] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            | waiting data      |                           |
+| abps            | waiting data      |                           |
+| ecg             | waiting data      |                           |
+| glucosemeter    | waiting data      |                           |
+| oximeter        | waiting data      |                           |
+| thermometer     | waiting data      |                           |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891534.259159093] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891534.424315815] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891534.424855726] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891534.425481341] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            | waiting data      |                           |
+| abps            | waiting data      |                           |
+| ecg             | waiting data      |                           |
+| glucosemeter    | waiting data      |                           |
+| oximeter        | waiting data      |                           |
+| thermometer     | waiting data      |                           |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891534.426213377] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891534.591438069] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891534.591950840] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891534.592539813] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            | waiting data      |                           |
+| abps            | waiting data      |                           |
+| ecg             | waiting data      |                           |
+| glucosemeter    | waiting data      |                           |
+| oximeter        | waiting data      |                           |
+| thermometer     | waiting data      |                           |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891534.593195858] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891534.757795376] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891534.758228353] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891534.758754013] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            | waiting data      |                           |
+| abps            | waiting data      |                           |
+| ecg             | waiting data      |                           |
+| glucosemeter    | waiting data      |                           |
+| oximeter        | waiting data      |                           |
+| thermometer     | waiting data      |                           |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891534.759493812] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891534.924462475] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891534.924983665] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891534.925519156] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            | waiting data      |                           |
+| abps            | waiting data      |                           |
+| ecg             | waiting data      |                           |
+| glucosemeter    | waiting data      |                           |
+| oximeter        | waiting data      |                           |
+| thermometer     | waiting data      |                           |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891534.926199082] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891535.090648690] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891535.091054372] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891535.091577012] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            | waiting data      |                           |
+| abps            | waiting data      |                           |
+| ecg             | waiting data      |                           |
+| glucosemeter    | waiting data      |                           |
+| oximeter        | waiting data      |                           |
+| thermometer     | waiting data      |                           |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891535.092242739] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891535.257513122] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891535.257928016] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891535.258459939] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            | waiting data      |                           |
+| abps            | waiting data      |                           |
+| ecg             | waiting data      |                           |
+| glucosemeter    | waiting data      |                           |
+| oximeter        | waiting data      |                           |
+| thermometer     | waiting data      |                           |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891535.259329337] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891535.424692374] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891535.425378486] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891535.426116010] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            | waiting data      |                           |
+| abps            | waiting data      |                           |
+| ecg             | waiting data      |                           |
+| glucosemeter    | waiting data      |                           |
+| oximeter        | waiting data      |                           |
+| thermometer     | waiting data      |                           |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891535.426819426] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891535.591010209] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891535.591438596] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891535.592092490] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            | waiting data      |                           |
+| abps            | waiting data      |                           |
+| ecg             | waiting data      |                           |
+| glucosemeter    | waiting data      |                           |
+| oximeter        | waiting data      |                           |
+| thermometer     | waiting data      |                           |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891535.592991545] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891535.757739029] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891535.758240284] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891535.758853438] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            | waiting data      |                           |
+| abps            | waiting data      |                           |
+| ecg             | waiting data      |                           |
+| glucosemeter    | waiting data      |                           |
+| oximeter        | waiting data      |                           |
+| thermometer     | waiting data      |                           |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891535.759520045] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891535.924466318] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891535.925004433] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891535.925607474] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            | waiting data      |                           |
+| abps            | waiting data      |                           |
+| ecg             | waiting data      |                           |
+| glucosemeter    | waiting data      |                           |
+| oximeter        | waiting data      |                           |
+| thermometer     | waiting data      |                           |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891535.926313680] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891536.090812352] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891536.091244820] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891536.091774681] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            | waiting data      |                           |
+| abps            | waiting data      |                           |
+| ecg             | waiting data      |                           |
+| glucosemeter    | waiting data      |                           |
+| oximeter        | waiting data      |                           |
+| thermometer     | waiting data      |                           |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891536.092578030] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891536.258176961] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891536.258680970] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891536.259243434] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            | waiting data      |                           |
+| abps            | waiting data      |                           |
+| ecg             | waiting data      |                           |
+| glucosemeter    | waiting data      |                           |
+| oximeter        | waiting data      |                           |
+| thermometer     | waiting data      |                           |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891536.260040001] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891536.424318890] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891536.424837355] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891536.425355540] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            | waiting data      |                           |
+| abps            | waiting data      |                           |
+| ecg             | waiting data      |                           |
+| glucosemeter    | waiting data      |                           |
+| oximeter        | waiting data      |                           |
+| thermometer     | waiting data      |                           |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891536.426121423] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891536.591017120] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891536.591505732] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891536.592080682] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            | waiting data      |                           |
+| abps            | waiting data      |                           |
+| ecg             | waiting data      |                           |
+| glucosemeter    | waiting data      |                           |
+| oximeter        | waiting data      |                           |
+| thermometer     | waiting data      |                           |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891536.592930132] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891536.758648515] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891536.759212651] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891536.759758368] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            | waiting data      |                           |
+| abps            | waiting data      |                           |
+| ecg             | waiting data      |                           |
+| glucosemeter    | waiting data      |                           |
+| oximeter        | waiting data      |                           |
+| thermometer     | waiting data      |                           |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891536.760482193] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891536.924406927] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891536.924891768] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891536.925456103] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            | waiting data      |                           |
+| abps            | waiting data      |                           |
+| ecg             | waiting data      |                           |
+| glucosemeter    | waiting data      |                           |
+| oximeter        | waiting data      |                           |
+| thermometer     | waiting data      |                           |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891536.926118691] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891537.090612214] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891537.091009501] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891537.091493230] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            | waiting data      |                           |
+| abps            | waiting data      |                           |
+| ecg             | waiting data      |                           |
+| glucosemeter    | waiting data      |                           |
+| oximeter        | waiting data      |                           |
+| thermometer     | waiting data      |                           |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891537.092212787] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891537.257618649] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891537.258118725] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891537.258681141] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            | waiting data      |                           |
+| abps            | waiting data      |                           |
+| ecg             | waiting data      |                           |
+| glucosemeter    | waiting data      |                           |
+| oximeter        | waiting data      |                           |
+| thermometer     | waiting data      |                           |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891537.259535731] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891537.424247478] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891537.424747446] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891537.425301196] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            | waiting data      |                           |
+| abps            | waiting data      |                           |
+| ecg             | waiting data      |                           |
+| glucosemeter    | waiting data      |                           |
+| oximeter        | waiting data      |                           |
+| thermometer     | waiting data      |                           |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891537.426011850] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891537.590902953] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891537.591406834] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891537.592136799] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            | waiting data      |                           |
+| abps            | waiting data      |                           |
+| ecg             | waiting data      |                           |
+| glucosemeter    | waiting data      |                           |
+| oximeter        | waiting data      |                           |
+| thermometer     | waiting data      |                           |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891537.592983785] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891537.757601526] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891537.758041828] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891537.758571044] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            | waiting data      |                           |
+| abps            | waiting data      |                           |
+| ecg             | waiting data      |                           |
+| glucosemeter    | waiting data      |                           |
+| oximeter        | waiting data      |                           |
+| thermometer     | waiting data      |                           |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891537.759466968] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891537.924243653] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891537.924730983] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891537.925398862] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            | waiting data      |                           |
+| abps            | waiting data      |                           |
+| ecg             | waiting data      |                           |
+| glucosemeter    | waiting data      |                           |
+| oximeter        | waiting data      |                           |
+| thermometer     | waiting data      |                           |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891537.926063228] [central_hub_node]: Published TargetSystemData
+[INFO] [1795891538.054315451] [central_hub_node]: Received data from oximeter: 86.44410456574835 with risk: low
+[INFO] [1795891538.055439120] [central_hub_node]: Received data from glucosemeter: 73.36106166133989 with risk: low
+[INFO] [1795891538.085263517] [central_hub_node]: Received data from thermometer: 36.72288390656189 with risk: low
+[WARN] [1795891538.090538446] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891538.090909500] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891538.091374463] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            | waiting data      |                           |
+| abps            | waiting data      |                           |
+| ecg             | waiting data      |                           |
+| glucosemeter    |   73.36 mg/dL   | Risk: low                   |
+| oximeter        |   86.44 % SpO2  | Risk: low                   |
+| thermometer     |   36.72 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891538.091826586] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 4.5%
+
+[INFO] [1795891538.092451958] [central_hub_node]: Published TargetSystemData
+[INFO] [1795891538.162035396] [central_hub_node]: Received data from abps: 59.04525136700319 with risk: low
+[INFO] [1795891538.235590095] [central_hub_node]: Received data from ecg: 89.21644169790473 with risk: low
+[INFO] [1795891538.256587226] [central_hub_node]: Received data from abpd: 21.87090389437214 with risk: low
+[WARN] [1795891538.258277354] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891538.258695222] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891538.259191948] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   21.87 mmHg    | Risk: low                   |
+| abps            |   59.05 mmHg    | Risk: low                   |
+| ecg             |   89.22 bpm     | Risk: low                   |
+| glucosemeter    |   73.36 mg/dL   | Risk: low                   |
+| oximeter        |   86.44 % SpO2  | Risk: low                   |
+| thermometer     |   36.72 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891538.259679300] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 5.3%
+
+[INFO] [1795891538.260490656] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891538.424227211] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891538.424860928] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891538.425470618] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   21.87 mmHg    | Risk: low                   |
+| abps            |   59.05 mmHg    | Risk: low                   |
+| ecg             |   89.22 bpm     | Risk: low                   |
+| glucosemeter    |   73.36 mg/dL   | Risk: low                   |
+| oximeter        |   86.44 % SpO2  | Risk: low                   |
+| thermometer     |   36.72 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891538.426080848] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 5.3%
+
+[INFO] [1795891538.427125959] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891538.591300718] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891538.592111226] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891538.593041362] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   21.87 mmHg    | Risk: low                   |
+| abps            |   59.05 mmHg    | Risk: low                   |
+| ecg             |   89.22 bpm     | Risk: low                   |
+| glucosemeter    |   73.36 mg/dL   | Risk: low                   |
+| oximeter        |   86.44 % SpO2  | Risk: low                   |
+| thermometer     |   36.72 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891538.593629466] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 5.3%
+
+[INFO] [1795891538.594705870] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891538.757598510] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891538.758044289] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891538.758600729] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   21.87 mmHg    | Risk: low                   |
+| abps            |   59.05 mmHg    | Risk: low                   |
+| ecg             |   89.22 bpm     | Risk: low                   |
+| glucosemeter    |   73.36 mg/dL   | Risk: low                   |
+| oximeter        |   86.44 % SpO2  | Risk: low                   |
+| thermometer     |   36.72 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891538.759030746] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 5.3%
+
+[INFO] [1795891538.759682297] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891538.924367791] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891538.924920699] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891538.925497615] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   21.87 mmHg    | Risk: low                   |
+| abps            |   59.05 mmHg    | Risk: low                   |
+| ecg             |   89.22 bpm     | Risk: low                   |
+| glucosemeter    |   73.36 mg/dL   | Risk: low                   |
+| oximeter        |   86.44 % SpO2  | Risk: low                   |
+| thermometer     |   36.72 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891538.925943934] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 5.3%
+
+[INFO] [1795891538.926914500] [central_hub_node]: Published TargetSystemData
+[INFO] [1795891539.054902784] [central_hub_node]: Received data from oximeter: 87.29206727985029 with risk: low
+[INFO] [1795891539.056693016] [central_hub_node]: Received data from glucosemeter: 75.02269093033122 with risk: low
+[INFO] [1795891539.084823289] [central_hub_node]: Received data from thermometer: 37.027676719778 with risk: low
+[WARN] [1795891539.090957203] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891539.091569841] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891539.092360972] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   21.87 mmHg    | Risk: low                   |
+| abps            |   59.05 mmHg    | Risk: low                   |
+| ecg             |   89.22 bpm     | Risk: low                   |
+| glucosemeter    |   75.02 mg/dL   | Risk: low                   |
+| oximeter        |   87.29 % SpO2  | Risk: low                   |
+| thermometer     |   37.03 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891539.093053249] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 5.4%
+
+[INFO] [1795891539.093791775] [central_hub_node]: Published TargetSystemData
+[INFO] [1795891539.162937791] [central_hub_node]: Received data from abps: 73.88563667390426 with risk: low
+[INFO] [1795891539.235761380] [central_hub_node]: Received data from ecg: 88.51268346114 with risk: low
+[INFO] [1795891539.256780960] [central_hub_node]: Received data from abpd: 26.385221450315544 with risk: low
+[WARN] [1795891539.258540483] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891539.258949876] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891539.259457577] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   26.39 mmHg    | Risk: low                   |
+| abps            |   73.89 mmHg    | Risk: low                   |
+| ecg             |   88.51 bpm     | Risk: low                   |
+| glucosemeter    |   75.02 mg/dL   | Risk: low                   |
+| oximeter        |   87.29 % SpO2  | Risk: low                   |
+| thermometer     |   37.03 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891539.259900540] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 6.7%
+
+[INFO] [1795891539.260530269] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891539.424326748] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891539.424839454] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891539.425395517] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   26.39 mmHg    | Risk: low                   |
+| abps            |   73.89 mmHg    | Risk: low                   |
+| ecg             |   88.51 bpm     | Risk: low                   |
+| glucosemeter    |   75.02 mg/dL   | Risk: low                   |
+| oximeter        |   87.29 % SpO2  | Risk: low                   |
+| thermometer     |   37.03 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891539.426035295] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 6.7%
+
+[INFO] [1795891539.426785982] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891539.590989943] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891539.591705869] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891539.592339492] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   26.39 mmHg    | Risk: low                   |
+| abps            |   73.89 mmHg    | Risk: low                   |
+| ecg             |   88.51 bpm     | Risk: low                   |
+| glucosemeter    |   75.02 mg/dL   | Risk: low                   |
+| oximeter        |   87.29 % SpO2  | Risk: low                   |
+| thermometer     |   37.03 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891539.592834231] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 6.7%
+
+[INFO] [1795891539.593726713] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891539.757643740] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891539.758067566] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891539.758679690] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   26.39 mmHg    | Risk: low                   |
+| abps            |   73.89 mmHg    | Risk: low                   |
+| ecg             |   88.51 bpm     | Risk: low                   |
+| glucosemeter    |   75.02 mg/dL   | Risk: low                   |
+| oximeter        |   87.29 % SpO2  | Risk: low                   |
+| thermometer     |   37.03 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891539.759202214] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 6.7%
+
+[INFO] [1795891539.759842862] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891539.924431225] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891539.924968963] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891539.925624575] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   26.39 mmHg    | Risk: low                   |
+| abps            |   73.89 mmHg    | Risk: low                   |
+| ecg             |   88.51 bpm     | Risk: low                   |
+| glucosemeter    |   75.02 mg/dL   | Risk: low                   |
+| oximeter        |   87.29 % SpO2  | Risk: low                   |
+| thermometer     |   37.03 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891539.926062113] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 6.7%
+
+[INFO] [1795891539.926722360] [central_hub_node]: Published TargetSystemData
+[INFO] [1795891540.054745738] [central_hub_node]: Received data from oximeter: 90.65745348658655 with risk: low
+[INFO] [1795891540.055947555] [central_hub_node]: Received data from glucosemeter: 76.31373015865654 with risk: low
+[INFO] [1795891540.084945596] [central_hub_node]: Received data from thermometer: 37.00376268927324 with risk: low
+[WARN] [1795891540.090846182] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891540.091455579] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891540.092071292] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   26.39 mmHg    | Risk: low                   |
+| abps            |   73.89 mmHg    | Risk: low                   |
+| ecg             |   88.51 bpm     | Risk: low                   |
+| glucosemeter    |   76.31 mg/dL   | Risk: low                   |
+| oximeter        |   90.66 % SpO2  | Risk: low                   |
+| thermometer     |   37.00 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891540.092564344] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 7.9%
+
+[INFO] [1795891540.093178395] [central_hub_node]: Published TargetSystemData
+[INFO] [1795891540.161510550] [central_hub_node]: Received data from abps: 79.27855881722795 with risk: low
+[INFO] [1795891540.236476621] [central_hub_node]: Received data from ecg: 88.25691719212679 with risk: low
+[INFO] [1795891540.259763544] [central_hub_node]: Received data from abpd: 29.810918559891235 with risk: low
+[WARN] [1795891540.261074893] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891540.261542688] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891540.262123687] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   29.81 mmHg    | Risk: low                   |
+| abps            |   79.28 mmHg    | Risk: low                   |
+| ecg             |   88.26 bpm     | Risk: low                   |
+| glucosemeter    |   76.31 mg/dL   | Risk: low                   |
+| oximeter        |   90.66 % SpO2  | Risk: low                   |
+| thermometer     |   37.00 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891540.262568400] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 8.2%
+
+[INFO] [1795891540.263509327] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891540.425712060] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891540.426645089] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891540.427703143] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   29.81 mmHg    | Risk: low                   |
+| abps            |   79.28 mmHg    | Risk: low                   |
+| ecg             |   88.26 bpm     | Risk: low                   |
+| glucosemeter    |   76.31 mg/dL   | Risk: low                   |
+| oximeter        |   90.66 % SpO2  | Risk: low                   |
+| thermometer     |   37.00 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891540.428382690] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 8.2%
+
+[INFO] [1795891540.429515428] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891540.591300337] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891540.591814650] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891540.592395168] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   29.81 mmHg    | Risk: low                   |
+| abps            |   79.28 mmHg    | Risk: low                   |
+| ecg             |   88.26 bpm     | Risk: low                   |
+| glucosemeter    |   76.31 mg/dL   | Risk: low                   |
+| oximeter        |   90.66 % SpO2  | Risk: low                   |
+| thermometer     |   37.00 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891540.592944945] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 8.2%
+
+[INFO] [1795891540.593849116] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891540.758445164] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891540.759148054] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891540.760055168] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   29.81 mmHg    | Risk: low                   |
+| abps            |   79.28 mmHg    | Risk: low                   |
+| ecg             |   88.26 bpm     | Risk: low                   |
+| glucosemeter    |   76.31 mg/dL   | Risk: low                   |
+| oximeter        |   90.66 % SpO2  | Risk: low                   |
+| thermometer     |   37.00 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891540.760704885] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 8.2%
+
+[INFO] [1795891540.761721557] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891540.924213321] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891540.924694380] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891540.925250644] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   29.81 mmHg    | Risk: low                   |
+| abps            |   79.28 mmHg    | Risk: low                   |
+| ecg             |   88.26 bpm     | Risk: low                   |
+| glucosemeter    |   76.31 mg/dL   | Risk: low                   |
+| oximeter        |   90.66 % SpO2  | Risk: low                   |
+| thermometer     |   37.00 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891540.925674506] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 8.2%
+
+[INFO] [1795891540.926304303] [central_hub_node]: Published TargetSystemData
+[INFO] [1795891541.054412569] [central_hub_node]: Received data from oximeter: 86.61769347780209 with risk: low
+[INFO] [1795891541.055858636] [central_hub_node]: Received data from glucosemeter: 71.87997358590708 with risk: low
+[INFO] [1795891541.085100747] [central_hub_node]: Received data from thermometer: 36.92791249529632 with risk: low
+[WARN] [1795891541.090599315] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891541.091090161] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891541.091752162] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   29.81 mmHg    | Risk: low                   |
+| abps            |   79.28 mmHg    | Risk: low                   |
+| ecg             |   88.26 bpm     | Risk: low                   |
+| glucosemeter    |   71.88 mg/dL   | Risk: low                   |
+| oximeter        |   86.62 % SpO2  | Risk: low                   |
+| thermometer     |   36.93 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891541.092259806] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 6.8%
+
+[INFO] [1795891541.092997861] [central_hub_node]: Published TargetSystemData
+[INFO] [1795891541.161905496] [central_hub_node]: Received data from abps: 70.60302856555721 with risk: low
+[INFO] [1795891541.236071047] [central_hub_node]: Received data from ecg: 87.89471161265966 with risk: low
+[INFO] [1795891541.256603107] [central_hub_node]: Received data from abpd: 39.109373431352594 with risk: low
+[WARN] [1795891541.258167393] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891541.258566629] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891541.259053900] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   39.11 mmHg    | Risk: low                   |
+| abps            |   70.60 mmHg    | Risk: low                   |
+| ecg             |   87.89 bpm     | Risk: low                   |
+| glucosemeter    |   71.88 mg/dL   | Risk: low                   |
+| oximeter        |   86.62 % SpO2  | Risk: low                   |
+| thermometer     |   36.93 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891541.259565548] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 7.8%
+
+[INFO] [1795891541.260205566] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891541.424812828] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891541.425429050] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891541.426235169] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   39.11 mmHg    | Risk: low                   |
+| abps            |   70.60 mmHg    | Risk: low                   |
+| ecg             |   87.89 bpm     | Risk: low                   |
+| glucosemeter    |   71.88 mg/dL   | Risk: low                   |
+| oximeter        |   86.62 % SpO2  | Risk: low                   |
+| thermometer     |   36.93 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891541.426695151] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 7.8%
+
+[INFO] [1795891541.427575481] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891541.590958520] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891541.591411674] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891541.592000347] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   39.11 mmHg    | Risk: low                   |
+| abps            |   70.60 mmHg    | Risk: low                   |
+| ecg             |   87.89 bpm     | Risk: low                   |
+| glucosemeter    |   71.88 mg/dL   | Risk: low                   |
+| oximeter        |   86.62 % SpO2  | Risk: low                   |
+| thermometer     |   36.93 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891541.592444020] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 7.8%
+
+[INFO] [1795891541.593310846] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891541.757650886] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891541.758197882] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891541.758797896] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   39.11 mmHg    | Risk: low                   |
+| abps            |   70.60 mmHg    | Risk: low                   |
+| ecg             |   87.89 bpm     | Risk: low                   |
+| glucosemeter    |   71.88 mg/dL   | Risk: low                   |
+| oximeter        |   86.62 % SpO2  | Risk: low                   |
+| thermometer     |   36.93 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891541.759163916] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 7.8%
+
+[INFO] [1795891541.759950261] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891541.924480691] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891541.925213190] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891541.925905295] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   39.11 mmHg    | Risk: low                   |
+| abps            |   70.60 mmHg    | Risk: low                   |
+| ecg             |   87.89 bpm     | Risk: low                   |
+| glucosemeter    |   71.88 mg/dL   | Risk: low                   |
+| oximeter        |   86.62 % SpO2  | Risk: low                   |
+| thermometer     |   36.93 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891541.926582341] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 7.8%
+
+[INFO] [1795891541.927561538] [central_hub_node]: Published TargetSystemData
+[INFO] [1795891542.054363153] [central_hub_node]: Received data from oximeter: 86.40713939884824 with risk: low
+[INFO] [1795891542.056138547] [central_hub_node]: Received data from glucosemeter: 74.14664737885701 with risk: low
+[INFO] [1795891542.084504789] [central_hub_node]: Received data from thermometer: 36.97669321182987 with risk: low
+[WARN] [1795891542.090630596] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891542.091207253] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891542.091842528] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   39.11 mmHg    | Risk: low                   |
+| abps            |   70.60 mmHg    | Risk: low                   |
+| ecg             |   87.89 bpm     | Risk: low                   |
+| glucosemeter    |   74.15 mg/dL   | Risk: low                   |
+| oximeter        |   86.41 % SpO2  | Risk: low                   |
+| thermometer     |   36.98 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891542.092299414] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 7.6%
+
+[INFO] [1795891542.093047872] [central_hub_node]: Published TargetSystemData
+[INFO] [1795891542.163948871] [central_hub_node]: Received data from abps: 63.46934162987791 with risk: low
+[INFO] [1795891542.236007039] [central_hub_node]: Received data from ecg: 89.84712695544837 with risk: low
+[INFO] [1795891542.257552838] [central_hub_node]: Received data from abpd: 40.472051213957535 with risk: low
+[WARN] [1795891542.260231603] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891542.261057460] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891542.261891518] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   40.47 mmHg    | Risk: low                   |
+| abps            |   63.47 mmHg    | Risk: low                   |
+| ecg             |   89.85 bpm     | Risk: low                   |
+| glucosemeter    |   74.15 mg/dL   | Risk: low                   |
+| oximeter        |   86.41 % SpO2  | Risk: low                   |
+| thermometer     |   36.98 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891542.262738342] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 3.7%
+
+[INFO] [1795891542.263714227] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891542.425417134] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891542.425859033] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891542.426519648] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   40.47 mmHg    | Risk: low                   |
+| abps            |   63.47 mmHg    | Risk: low                   |
+| ecg             |   89.85 bpm     | Risk: low                   |
+| glucosemeter    |   74.15 mg/dL   | Risk: low                   |
+| oximeter        |   86.41 % SpO2  | Risk: low                   |
+| thermometer     |   36.98 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891542.426980939] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 3.7%
+
+[INFO] [1795891542.427652297] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891542.591124491] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891542.591570294] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891542.592164461] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   40.47 mmHg    | Risk: low                   |
+| abps            |   63.47 mmHg    | Risk: low                   |
+| ecg             |   89.85 bpm     | Risk: low                   |
+| glucosemeter    |   74.15 mg/dL   | Risk: low                   |
+| oximeter        |   86.41 % SpO2  | Risk: low                   |
+| thermometer     |   36.98 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891542.592595526] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 3.7%
+
+[INFO] [1795891542.593298351] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891542.757736798] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891542.758235023] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891542.758823633] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   40.47 mmHg    | Risk: low                   |
+| abps            |   63.47 mmHg    | Risk: low                   |
+| ecg             |   89.85 bpm     | Risk: low                   |
+| glucosemeter    |   74.15 mg/dL   | Risk: low                   |
+| oximeter        |   86.41 % SpO2  | Risk: low                   |
+| thermometer     |   36.98 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891542.759246189] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 3.7%
+
+[INFO] [1795891542.759918488] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891542.924260545] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891542.924897632] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891542.925451970] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   40.47 mmHg    | Risk: low                   |
+| abps            |   63.47 mmHg    | Risk: low                   |
+| ecg             |   89.85 bpm     | Risk: low                   |
+| glucosemeter    |   74.15 mg/dL   | Risk: low                   |
+| oximeter        |   86.41 % SpO2  | Risk: low                   |
+| thermometer     |   36.98 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891542.926014811] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 3.7%
+
+[INFO] [1795891542.926767074] [central_hub_node]: Published TargetSystemData
+[INFO] [1795891543.054800849] [central_hub_node]: Received data from oximeter: 82.2687140889046 with risk: low
+[INFO] [1795891543.056323445] [central_hub_node]: Received data from glucosemeter: 68.38664127268746 with risk: low
+[INFO] [1795891543.084441447] [central_hub_node]: Received data from thermometer: 36.83470961342083 with risk: low
+[WARN] [1795891543.090648257] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891543.091106938] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891543.091571877] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   40.47 mmHg    | Risk: low                   |
+| abps            |   63.47 mmHg    | Risk: low                   |
+| ecg             |   89.85 bpm     | Risk: low                   |
+| glucosemeter    |   68.39 mg/dL   | Risk: low                   |
+| oximeter        |   82.27 % SpO2  | Risk: low                   |
+| thermometer     |   36.83 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891543.092019973] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 5.1%
+
+[INFO] [1795891543.092713537] [central_hub_node]: Published TargetSystemData
+[INFO] [1795891543.161805806] [central_hub_node]: Received data from abps: 81.23395757617499 with risk: low
+[INFO] [1795891543.235696413] [central_hub_node]: Received data from ecg: 89.94827338166277 with risk: low
+[INFO] [1795891543.258427569] [central_hub_node]: Received data from abpd: 37.64631005224534 with risk: low
+[WARN] [1795891543.259463319] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891543.259876644] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891543.260387160] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   37.65 mmHg    | Risk: low                   |
+| abps            |   81.23 mmHg    | Risk: low                   |
+| ecg             |   89.95 bpm     | Risk: low                   |
+| glucosemeter    |   68.39 mg/dL   | Risk: low                   |
+| oximeter        |   82.27 % SpO2  | Risk: low                   |
+| thermometer     |   36.83 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891543.261013240] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 5.0%
+
+[INFO] [1795891543.261758409] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891543.424167026] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891543.424595099] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891543.425168033] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   37.65 mmHg    | Risk: low                   |
+| abps            |   81.23 mmHg    | Risk: low                   |
+| ecg             |   89.95 bpm     | Risk: low                   |
+| glucosemeter    |   68.39 mg/dL   | Risk: low                   |
+| oximeter        |   82.27 % SpO2  | Risk: low                   |
+| thermometer     |   36.83 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891543.425652086] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 5.0%
+
+[INFO] [1795891543.426446125] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891543.592813439] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891543.593551819] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891543.594297137] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   37.65 mmHg    | Risk: low                   |
+| abps            |   81.23 mmHg    | Risk: low                   |
+| ecg             |   89.95 bpm     | Risk: low                   |
+| glucosemeter    |   68.39 mg/dL   | Risk: low                   |
+| oximeter        |   82.27 % SpO2  | Risk: low                   |
+| thermometer     |   36.83 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891543.594745686] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 5.0%
+
+[INFO] [1795891543.596024058] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891543.758069481] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891543.758507116] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891544.034886293] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   37.65 mmHg    | Risk: low                   |
+| abps            |   81.23 mmHg    | Risk: low                   |
+| ecg             |   89.95 bpm     | Risk: low                   |
+| glucosemeter    |   68.39 mg/dL   | Risk: low                   |
+| oximeter        |   82.27 % SpO2  | Risk: low                   |
+| thermometer     |   36.83 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891544.035424267] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 5.0%
+
+[INFO] [1795891544.048772385] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891544.049359444] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891544.049765185] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891544.050275042] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   37.65 mmHg    | Risk: low                   |
+| abps            |   81.23 mmHg    | Risk: low                   |
+| ecg             |   89.95 bpm     | Risk: low                   |
+| glucosemeter    |   68.39 mg/dL   | Risk: low                   |
+| oximeter        |   82.27 % SpO2  | Risk: low                   |
+| thermometer     |   36.83 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891544.050693180] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 5.0%
+
+[INFO] [1795891544.051479850] [central_hub_node]: Published TargetSystemData
+[INFO] [1795891544.055519297] [central_hub_node]: Received data from oximeter: 85.21259161490275 with risk: low
+[INFO] [1795891544.057077547] [central_hub_node]: Received data from glucosemeter: 68.77801767043634 with risk: low
+[INFO] [1795891544.085169126] [central_hub_node]: Received data from thermometer: 36.61545908627763 with risk: low
+[WARN] [1795891544.090704012] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891544.091265757] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891544.091832519] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   37.65 mmHg    | Risk: low                   |
+| abps            |   81.23 mmHg    | Risk: low                   |
+| ecg             |   89.95 bpm     | Risk: low                   |
+| glucosemeter    |   68.78 mg/dL   | Risk: low                   |
+| oximeter        |   85.21 % SpO2  | Risk: low                   |
+| thermometer     |   36.62 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891544.092287835] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 6.7%
+
+[INFO] [1795891544.092996854] [central_hub_node]: Published TargetSystemData
+[INFO] [1795891544.161738533] [central_hub_node]: Received data from abps: 82.8469972634925 with risk: low
+[INFO] [1795891544.237940462] [central_hub_node]: Received data from ecg: 90.51965455614024 with risk: low
+[INFO] [1795891544.258759526] [central_hub_node]: Received data from abpd: 39.383002165820656 with risk: low
+[WARN] [1795891544.260396689] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891544.261064984] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891544.261771178] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   39.38 mmHg    | Risk: low                   |
+| abps            |   82.85 mmHg    | Risk: low                   |
+| ecg             |   90.52 bpm     | Risk: low                   |
+| glucosemeter    |   68.78 mg/dL   | Risk: low                   |
+| oximeter        |   85.21 % SpO2  | Risk: low                   |
+| thermometer     |   36.62 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891544.262250426] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 6.2%
+
+[INFO] [1795891544.263228896] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891544.425254547] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891544.425881738] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891544.426494200] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   39.38 mmHg    | Risk: low                   |
+| abps            |   82.85 mmHg    | Risk: low                   |
+| ecg             |   90.52 bpm     | Risk: low                   |
+| glucosemeter    |   68.78 mg/dL   | Risk: low                   |
+| oximeter        |   85.21 % SpO2  | Risk: low                   |
+| thermometer     |   36.62 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891544.426888826] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 6.2%
+
+[INFO] [1795891544.427545466] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891544.591070701] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891544.591515954] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891544.592074575] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   39.38 mmHg    | Risk: low                   |
+| abps            |   82.85 mmHg    | Risk: low                   |
+| ecg             |   90.52 bpm     | Risk: low                   |
+| glucosemeter    |   68.78 mg/dL   | Risk: low                   |
+| oximeter        |   85.21 % SpO2  | Risk: low                   |
+| thermometer     |   36.62 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891544.592521030] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 6.2%
+
+[INFO] [1795891544.593341233] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891544.758659024] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891544.759367211] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891544.760222791] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   39.38 mmHg    | Risk: low                   |
+| abps            |   82.85 mmHg    | Risk: low                   |
+| ecg             |   90.52 bpm     | Risk: low                   |
+| glucosemeter    |   68.78 mg/dL   | Risk: low                   |
+| oximeter        |   85.21 % SpO2  | Risk: low                   |
+| thermometer     |   36.62 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891544.760985559] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 6.2%
+
+[INFO] [1795891544.762065653] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891544.924336005] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891544.924788678] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891544.925337977] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   39.38 mmHg    | Risk: low                   |
+| abps            |   82.85 mmHg    | Risk: low                   |
+| ecg             |   90.52 bpm     | Risk: low                   |
+| glucosemeter    |   68.78 mg/dL   | Risk: low                   |
+| oximeter        |   85.21 % SpO2  | Risk: low                   |
+| thermometer     |   36.62 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891544.925776912] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 6.2%
+
+[INFO] [1795891544.926479782] [central_hub_node]: Published TargetSystemData
+[INFO] [1795891545.054946090] [central_hub_node]: Received data from oximeter: 80.8881636258421 with risk: low
+[INFO] [1795891545.056782625] [central_hub_node]: Received data from glucosemeter: 70.18888075325657 with risk: low
+[INFO] [1795891545.085017231] [central_hub_node]: Received data from thermometer: 36.6660990181594 with risk: low
+[WARN] [1795891545.090605296] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891545.091005181] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891545.091484726] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   39.38 mmHg    | Risk: low                   |
+| abps            |   82.85 mmHg    | Risk: low                   |
+| ecg             |   90.52 bpm     | Risk: low                   |
+| glucosemeter    |   70.19 mg/dL   | Risk: low                   |
+| oximeter        |   80.89 % SpO2  | Risk: low                   |
+| thermometer     |   36.67 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891545.091994291] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 5.5%
+
+[INFO] [1795891545.092811166] [central_hub_node]: Published TargetSystemData
+[INFO] [1795891545.162012570] [central_hub_node]: Received data from abps: 74.51227159364184 with risk: low
+[INFO] [1795891545.237242921] [central_hub_node]: Received data from ecg: 91.02457632958192 with risk: low
+[INFO] [1795891545.256327981] [central_hub_node]: Received data from abpd: 37.08279007321669 with risk: low
+[WARN] [1795891545.257965085] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891545.258417202] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891545.258938774] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   37.08 mmHg    | Risk: low                   |
+| abps            |   74.51 mmHg    | Risk: low                   |
+| ecg             |   91.02 bpm     | Risk: low                   |
+| glucosemeter    |   70.19 mg/dL   | Risk: low                   |
+| oximeter        |   80.89 % SpO2  | Risk: low                   |
+| thermometer     |   36.67 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891545.259442411] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 5.0%
+
+[INFO] [1795891545.260211340] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891545.424277906] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891545.424800999] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891545.425297607] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   37.08 mmHg    | Risk: low                   |
+| abps            |   74.51 mmHg    | Risk: low                   |
+| ecg             |   91.02 bpm     | Risk: low                   |
+| glucosemeter    |   70.19 mg/dL   | Risk: low                   |
+| oximeter        |   80.89 % SpO2  | Risk: low                   |
+| thermometer     |   36.67 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891545.425840678] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 5.0%
+
+[INFO] [1795891545.426536237] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891545.591225114] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891545.591696497] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891545.592268928] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   37.08 mmHg    | Risk: low                   |
+| abps            |   74.51 mmHg    | Risk: low                   |
+| ecg             |   91.02 bpm     | Risk: low                   |
+| glucosemeter    |   70.19 mg/dL   | Risk: low                   |
+| oximeter        |   80.89 % SpO2  | Risk: low                   |
+| thermometer     |   36.67 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891545.592789128] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 5.0%
+
+[INFO] [1795891545.593450019] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891545.757554087] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891545.758043152] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891545.758594114] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   37.08 mmHg    | Risk: low                   |
+| abps            |   74.51 mmHg    | Risk: low                   |
+| ecg             |   91.02 bpm     | Risk: low                   |
+| glucosemeter    |   70.19 mg/dL   | Risk: low                   |
+| oximeter        |   80.89 % SpO2  | Risk: low                   |
+| thermometer     |   36.67 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891545.758999907] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 5.0%
+
+[INFO] [1795891545.759710056] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891545.924360239] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891545.924962190] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891545.925497490] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   37.08 mmHg    | Risk: low                   |
+| abps            |   74.51 mmHg    | Risk: low                   |
+| ecg             |   91.02 bpm     | Risk: low                   |
+| glucosemeter    |   70.19 mg/dL   | Risk: low                   |
+| oximeter        |   80.89 % SpO2  | Risk: low                   |
+| thermometer     |   36.67 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891545.925938782] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 5.0%
+
+[INFO] [1795891545.926554743] [central_hub_node]: Published TargetSystemData
+[INFO] [1795891546.055595005] [central_hub_node]: Received data from oximeter: 81.19530939562809 with risk: low
+[INFO] [1795891546.057252047] [central_hub_node]: Received data from glucosemeter: 68.8561293119376 with risk: low
+[INFO] [1795891546.085077714] [central_hub_node]: Received data from thermometer: 36.9234178841276 with risk: low
+[WARN] [1795891546.090603922] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891546.091026569] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891546.091570427] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   37.08 mmHg    | Risk: low                   |
+| abps            |   74.51 mmHg    | Risk: low                   |
+| ecg             |   91.02 bpm     | Risk: low                   |
+| glucosemeter    |   68.86 mg/dL   | Risk: low                   |
+| oximeter        |   81.20 % SpO2  | Risk: low                   |
+| thermometer     |   36.92 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891546.092082892] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 4.5%
+
+[INFO] [1795891546.092795458] [central_hub_node]: Published TargetSystemData
+[INFO] [1795891546.161793851] [central_hub_node]: Received data from abps: 78.77136200898889 with risk: low
+[INFO] [1795891546.235775626] [central_hub_node]: Received data from ecg: 92.19649154549695 with risk: low
+[INFO] [1795891546.256802546] [central_hub_node]: Received data from abpd: 27.74449263438214 with risk: low
+[WARN] [1795891546.258690664] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891546.259093884] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891546.259597095] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   27.74 mmHg    | Risk: low                   |
+| abps            |   78.77 mmHg    | Risk: low                   |
+| ecg             |   92.20 bpm     | Risk: low                   |
+| glucosemeter    |   68.86 mg/dL   | Risk: low                   |
+| oximeter        |   81.20 % SpO2  | Risk: low                   |
+| thermometer     |   36.92 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891546.259999403] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 5.8%
+
+[INFO] [1795891546.260620421] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891546.424218050] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891546.424793933] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891546.425395093] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   27.74 mmHg    | Risk: low                   |
+| abps            |   78.77 mmHg    | Risk: low                   |
+| ecg             |   92.20 bpm     | Risk: low                   |
+| glucosemeter    |   68.86 mg/dL   | Risk: low                   |
+| oximeter        |   81.20 % SpO2  | Risk: low                   |
+| thermometer     |   36.92 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891546.425878416] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 5.8%
+
+[INFO] [1795891546.426767542] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891546.590916490] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891546.591436494] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891546.592030273] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   27.74 mmHg    | Risk: low                   |
+| abps            |   78.77 mmHg    | Risk: low                   |
+| ecg             |   92.20 bpm     | Risk: low                   |
+| glucosemeter    |   68.86 mg/dL   | Risk: low                   |
+| oximeter        |   81.20 % SpO2  | Risk: low                   |
+| thermometer     |   36.92 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891546.592417630] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 5.8%
+
+[INFO] [1795891546.593115106] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891546.757604849] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891546.758037931] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891546.758615116] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   27.74 mmHg    | Risk: low                   |
+| abps            |   78.77 mmHg    | Risk: low                   |
+| ecg             |   92.20 bpm     | Risk: low                   |
+| glucosemeter    |   68.86 mg/dL   | Risk: low                   |
+| oximeter        |   81.20 % SpO2  | Risk: low                   |
+| thermometer     |   36.92 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891546.759046476] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 5.8%
+
+[INFO] [1795891546.759684077] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891546.924409715] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891546.925012457] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891546.925783166] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   27.74 mmHg    | Risk: low                   |
+| abps            |   78.77 mmHg    | Risk: low                   |
+| ecg             |   92.20 bpm     | Risk: low                   |
+| glucosemeter    |   68.86 mg/dL   | Risk: low                   |
+| oximeter        |   81.20 % SpO2  | Risk: low                   |
+| thermometer     |   36.92 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891546.926154440] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 5.8%
+
+[INFO] [1795891546.926779443] [central_hub_node]: Published TargetSystemData
+[INFO] [1795891547.054119530] [central_hub_node]: Received data from oximeter: 78.5814191609594 with risk: low
+[INFO] [1795891547.055336030] [central_hub_node]: Received data from glucosemeter: 71.37601024386055 with risk: low
+[INFO] [1795891547.084400129] [central_hub_node]: Received data from thermometer: 36.939007500165204 with risk: low
+[WARN] [1795891547.090858389] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891547.091252363] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891547.091736207] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   27.74 mmHg    | Risk: low                   |
+| abps            |   78.77 mmHg    | Risk: low                   |
+| ecg             |   92.20 bpm     | Risk: low                   |
+| glucosemeter    |   71.38 mg/dL   | Risk: low                   |
+| oximeter        |   78.58 % SpO2  | Risk: low                   |
+| thermometer     |   36.94 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891547.092127607] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 4.9%
+
+[INFO] [1795891547.092804301] [central_hub_node]: Published TargetSystemData
+[INFO] [1795891547.163011130] [central_hub_node]: Received data from abps: 73.56294203282592 with risk: low
+[INFO] [1795891547.235627737] [central_hub_node]: Received data from ecg: 92.21868087794337 with risk: low
+[INFO] [1795891547.259653678] [central_hub_node]: Received data from abpd: 35.33673547945723 with risk: low
+[WARN] [1795891547.260553893] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891547.261006842] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891547.261500521] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   35.34 mmHg    | Risk: low                   |
+| abps            |   73.56 mmHg    | Risk: low                   |
+| ecg             |   92.22 bpm     | Risk: low                   |
+| glucosemeter    |   71.38 mg/dL   | Risk: low                   |
+| oximeter        |   78.58 % SpO2  | Risk: low                   |
+| thermometer     |   36.94 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891547.262159740] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 4.0%
+
+[INFO] [1795891547.262903282] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891547.424154649] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891547.424750393] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891547.425331028] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   35.34 mmHg    | Risk: low                   |
+| abps            |   73.56 mmHg    | Risk: low                   |
+| ecg             |   92.22 bpm     | Risk: low                   |
+| glucosemeter    |   71.38 mg/dL   | Risk: low                   |
+| oximeter        |   78.58 % SpO2  | Risk: low                   |
+| thermometer     |   36.94 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891547.425738396] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 4.0%
+
+[INFO] [1795891547.426349098] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891547.590941282] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891547.591372064] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891547.591913455] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   35.34 mmHg    | Risk: low                   |
+| abps            |   73.56 mmHg    | Risk: low                   |
+| ecg             |   92.22 bpm     | Risk: low                   |
+| glucosemeter    |   71.38 mg/dL   | Risk: low                   |
+| oximeter        |   78.58 % SpO2  | Risk: low                   |
+| thermometer     |   36.94 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891547.592371960] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 4.0%
+
+[INFO] [1795891547.593217996] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891547.757775725] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891547.758299563] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891547.758967252] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   35.34 mmHg    | Risk: low                   |
+| abps            |   73.56 mmHg    | Risk: low                   |
+| ecg             |   92.22 bpm     | Risk: low                   |
+| glucosemeter    |   71.38 mg/dL   | Risk: low                   |
+| oximeter        |   78.58 % SpO2  | Risk: low                   |
+| thermometer     |   36.94 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891547.759342370] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 4.0%
+
+[INFO] [1795891547.759961437] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891547.924383829] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891547.924905263] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891547.925425825] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   35.34 mmHg    | Risk: low                   |
+| abps            |   73.56 mmHg    | Risk: low                   |
+| ecg             |   92.22 bpm     | Risk: low                   |
+| glucosemeter    |   71.38 mg/dL   | Risk: low                   |
+| oximeter        |   78.58 % SpO2  | Risk: low                   |
+| thermometer     |   36.94 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891547.925855185] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 4.0%
+
+[INFO] [1795891547.926489832] [central_hub_node]: Published TargetSystemData
+[INFO] [1795891548.054357394] [central_hub_node]: Received data from oximeter: 78.61788289550402 with risk: low
+[INFO] [1795891548.055411230] [central_hub_node]: Received data from glucosemeter: 76.08753838115116 with risk: low
+[INFO] [1795891548.084959905] [central_hub_node]: Received data from thermometer: 37.02622822114658 with risk: low
+[WARN] [1795891548.090722320] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891548.091113703] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891548.091607452] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   35.34 mmHg    | Risk: low                   |
+| abps            |   73.56 mmHg    | Risk: low                   |
+| ecg             |   92.22 bpm     | Risk: low                   |
+| glucosemeter    |   76.09 mg/dL   | Risk: low                   |
+| oximeter        |   78.62 % SpO2  | Risk: low                   |
+| thermometer     |   37.03 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891548.092034975] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 4.0%
+
+[INFO] [1795891548.092734410] [central_hub_node]: Published TargetSystemData
+[INFO] [1795891548.161722430] [central_hub_node]: Received data from abps: 55.448815277966844 with risk: low
+[WARN] [1795891548.257598799] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891548.258057291] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891548.258819997] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   35.34 mmHg    | Risk: low                   |
+| abps            |   55.45 mmHg    | Risk: low                   |
+| ecg             |   92.22 bpm     | Risk: low                   |
+| glucosemeter    |   76.09 mg/dL   | Risk: low                   |
+| oximeter        |   78.62 % SpO2  | Risk: low                   |
+| thermometer     |   37.03 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891548.259219396] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 3.9%
+
+[INFO] [1795891548.259921306] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891548.424869480] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891548.425381074] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891548.426100007] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   35.34 mmHg    | Risk: low                   |
+| abps            |   55.45 mmHg    | Risk: low                   |
+| ecg             |   92.22 bpm     | Risk: low                   |
+| glucosemeter    |   76.09 mg/dL   | Risk: low                   |
+| oximeter        |   78.62 % SpO2  | Risk: low                   |
+| thermometer     |   37.03 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891548.426550854] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 3.9%
+
+[INFO] [1795891548.427317125] [central_hub_node]: Published TargetSystemData
+[INFO] [1795891548.514079594] [central_hub_node]: Received data from ecg: 93.00362830252108 with risk: low
+[INFO] [1795891548.522618969] [central_hub_node]: Received data from abpd: 38.34903011923401 with risk: low
+[WARN] [1795891548.591047935] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891548.591530333] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891548.592036737] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   38.35 mmHg    | Risk: low                   |
+| abps            |   55.45 mmHg    | Risk: low                   |
+| ecg             |   93.00 bpm     | Risk: low                   |
+| glucosemeter    |   76.09 mg/dL   | Risk: low                   |
+| oximeter        |   78.62 % SpO2  | Risk: low                   |
+| thermometer     |   37.03 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891548.592479008] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 5.5%
+
+[INFO] [1795891548.593368328] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891548.758357739] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891548.758834787] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891548.759389935] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   38.35 mmHg    | Risk: low                   |
+| abps            |   55.45 mmHg    | Risk: low                   |
+| ecg             |   93.00 bpm     | Risk: low                   |
+| glucosemeter    |   76.09 mg/dL   | Risk: low                   |
+| oximeter        |   78.62 % SpO2  | Risk: low                   |
+| thermometer     |   37.03 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891548.759849990] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 5.5%
+
+[INFO] [1795891548.760493558] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891548.925129410] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891548.925559157] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891548.926109796] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   38.35 mmHg    | Risk: low                   |
+| abps            |   55.45 mmHg    | Risk: low                   |
+| ecg             |   93.00 bpm     | Risk: low                   |
+| glucosemeter    |   76.09 mg/dL   | Risk: low                   |
+| oximeter        |   78.62 % SpO2  | Risk: low                   |
+| thermometer     |   37.03 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891548.926543831] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 5.5%
+
+[INFO] [1795891548.927212267] [central_hub_node]: Published TargetSystemData
+[INFO] [1795891549.054919547] [central_hub_node]: Received data from oximeter: 73.59738767674659 with risk: low
+[INFO] [1795891549.056143762] [central_hub_node]: Received data from glucosemeter: 75.02052896314571 with risk: low
+[INFO] [1795891549.085242745] [central_hub_node]: Received data from thermometer: 37.244911217165864 with risk: low
+[WARN] [1795891549.090681552] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891549.091073168] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891549.091551063] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   38.35 mmHg    | Risk: low                   |
+| abps            |   55.45 mmHg    | Risk: low                   |
+| ecg             |   93.00 bpm     | Risk: low                   |
+| glucosemeter    |   75.02 mg/dL   | Risk: low                   |
+| oximeter        |   73.60 % SpO2  | Risk: low                   |
+| thermometer     |   37.24 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891549.091920826] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 7.7%
+
+[INFO] [1795891549.092560958] [central_hub_node]: Published TargetSystemData
+[INFO] [1795891549.161539901] [central_hub_node]: Received data from abps: 35.84056705055839 with risk: low
+[INFO] [1795891549.235225339] [central_hub_node]: Received data from ecg: 92.64538508237855 with risk: low
+[INFO] [1795891549.260014332] [central_hub_node]: Received data from abpd: 31.62699235932787 with risk: low
+[WARN] [1795891549.261511260] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891549.261971791] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891549.262640599] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   31.63 mmHg    | Risk: low                   |
+| abps            |   35.84 mmHg    | Risk: low                   |
+| ecg             |   92.65 bpm     | Risk: low                   |
+| glucosemeter    |   75.02 mg/dL   | Risk: low                   |
+| oximeter        |   73.60 % SpO2  | Risk: low                   |
+| thermometer     |   37.24 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891549.263071101] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 7.4%
+
+[INFO] [1795891549.263826699] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891549.424352303] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891549.424981103] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891549.425561949] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   31.63 mmHg    | Risk: low                   |
+| abps            |   35.84 mmHg    | Risk: low                   |
+| ecg             |   92.65 bpm     | Risk: low                   |
+| glucosemeter    |   75.02 mg/dL   | Risk: low                   |
+| oximeter        |   73.60 % SpO2  | Risk: low                   |
+| thermometer     |   37.24 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891549.425969636] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 7.4%
+
+[INFO] [1795891549.426620329] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891549.591186430] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891549.591728450] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891549.592430599] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   31.63 mmHg    | Risk: low                   |
+| abps            |   35.84 mmHg    | Risk: low                   |
+| ecg             |   92.65 bpm     | Risk: low                   |
+| glucosemeter    |   75.02 mg/dL   | Risk: low                   |
+| oximeter        |   73.60 % SpO2  | Risk: low                   |
+| thermometer     |   37.24 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891549.592939454] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 7.4%
+
+[INFO] [1795891549.593587802] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891549.759026947] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891549.759601220] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891549.760396736] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   31.63 mmHg    | Risk: low                   |
+| abps            |   35.84 mmHg    | Risk: low                   |
+| ecg             |   92.65 bpm     | Risk: low                   |
+| glucosemeter    |   75.02 mg/dL   | Risk: low                   |
+| oximeter        |   73.60 % SpO2  | Risk: low                   |
+| thermometer     |   37.24 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891549.760875602] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 7.4%
+
+[INFO] [1795891549.761592875] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891549.924474653] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891549.924965032] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891549.925503364] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   31.63 mmHg    | Risk: low                   |
+| abps            |   35.84 mmHg    | Risk: low                   |
+| ecg             |   92.65 bpm     | Risk: low                   |
+| glucosemeter    |   75.02 mg/dL   | Risk: low                   |
+| oximeter        |   73.60 % SpO2  | Risk: low                   |
+| thermometer     |   37.24 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891549.926039729] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 7.4%
+
+[INFO] [1795891549.926751371] [central_hub_node]: Published TargetSystemData
+[INFO] [1795891550.054326408] [central_hub_node]: Received data from oximeter: 77.3536276564341 with risk: low
+[INFO] [1795891550.055483194] [central_hub_node]: Received data from glucosemeter: 72.16426573347127 with risk: low
+[INFO] [1795891550.084824014] [central_hub_node]: Received data from thermometer: 37.22706382101137 with risk: low
+[WARN] [1795891550.090567660] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891550.091079295] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891550.091643164] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   31.63 mmHg    | Risk: low                   |
+| abps            |   35.84 mmHg    | Risk: low                   |
+| ecg             |   92.65 bpm     | Risk: low                   |
+| glucosemeter    |   72.16 mg/dL   | Risk: low                   |
+| oximeter        |   77.35 % SpO2  | Risk: low                   |
+| thermometer     |   37.23 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891550.092159328] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 5.7%
+
+[INFO] [1795891550.092848506] [central_hub_node]: Published TargetSystemData
+[INFO] [1795891550.161608562] [central_hub_node]: Received data from abps: 29.55260460104206 with risk: low
+[INFO] [1795891550.235534515] [central_hub_node]: Received data from ecg: 97.09486727728233 with risk: moderate
+[INFO] [1795891550.260077384] [central_hub_node]: Received data from abpd: 46.10640082129527 with risk: low
+[WARN] [1795891550.260981904] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891550.261417488] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891550.261959844] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   46.11 mmHg    | Risk: low                   |
+| abps            |   29.55 mmHg    | Risk: low                   |
+| ecg             |   97.09 bpm     | Risk: moderate              |
+| glucosemeter    |   72.16 mg/dL   | Risk: low                   |
+| oximeter        |   77.35 % SpO2  | Risk: low                   |
+| thermometer     |   37.23 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891550.262412152] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 16.8%
+
+[INFO] [1795891550.263083454] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891550.424496005] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891550.425276093] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891550.426271087] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   46.11 mmHg    | Risk: low                   |
+| abps            |   29.55 mmHg    | Risk: low                   |
+| ecg             |   97.09 bpm     | Risk: moderate              |
+| glucosemeter    |   72.16 mg/dL   | Risk: low                   |
+| oximeter        |   77.35 % SpO2  | Risk: low                   |
+| thermometer     |   37.23 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891550.426842751] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 16.8%
+
+[INFO] [1795891550.427518993] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891550.590901376] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891550.591363964] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891550.592202024] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   46.11 mmHg    | Risk: low                   |
+| abps            |   29.55 mmHg    | Risk: low                   |
+| ecg             |   97.09 bpm     | Risk: moderate              |
+| glucosemeter    |   72.16 mg/dL   | Risk: low                   |
+| oximeter        |   77.35 % SpO2  | Risk: low                   |
+| thermometer     |   37.23 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891550.592671256] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 16.8%
+
+[INFO] [1795891550.593346525] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891550.758956738] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891550.759791113] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891550.760707902] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   46.11 mmHg    | Risk: low                   |
+| abps            |   29.55 mmHg    | Risk: low                   |
+| ecg             |   97.09 bpm     | Risk: moderate              |
+| glucosemeter    |   72.16 mg/dL   | Risk: low                   |
+| oximeter        |   77.35 % SpO2  | Risk: low                   |
+| thermometer     |   37.23 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891550.761489102] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 16.8%
+
+[INFO] [1795891550.762547503] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891550.924299636] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891550.924812814] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891550.925401352] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   46.11 mmHg    | Risk: low                   |
+| abps            |   29.55 mmHg    | Risk: low                   |
+| ecg             |   97.09 bpm     | Risk: moderate              |
+| glucosemeter    |   72.16 mg/dL   | Risk: low                   |
+| oximeter        |   77.35 % SpO2  | Risk: low                   |
+| thermometer     |   37.23 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891550.925879260] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 16.8%
+
+[INFO] [1795891550.926519100] [central_hub_node]: Published TargetSystemData
+[INFO] [1795891551.053959058] [central_hub_node]: Received data from oximeter: 78.68744097939933 with risk: low
+[INFO] [1795891551.055743983] [central_hub_node]: Received data from glucosemeter: 70.05961757271328 with risk: low
+[INFO] [1795891551.084464173] [central_hub_node]: Received data from thermometer: 36.97334217245922 with risk: low
+[WARN] [1795891551.090629188] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891551.091070044] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891551.091605370] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   46.11 mmHg    | Risk: low                   |
+| abps            |   29.55 mmHg    | Risk: low                   |
+| ecg             |   97.09 bpm     | Risk: moderate              |
+| glucosemeter    |   70.06 mg/dL   | Risk: low                   |
+| oximeter        |   78.69 % SpO2  | Risk: low                   |
+| thermometer     |   36.97 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891551.092176738] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 14.7%
+
+[INFO] [1795891551.092991735] [central_hub_node]: Published TargetSystemData
+[INFO] [1795891551.162909424] [central_hub_node]: Received data from abps: 23.285864421876234 with risk: low
+[INFO] [1795891551.235386758] [central_hub_node]: Received data from ecg: 97.52289912210394 with risk: moderate
+[INFO] [1795891551.260969336] [central_hub_node]: Received data from abpd: 58.793351108940875 with risk: low
+[WARN] [1795891551.261897320] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891551.262316713] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891551.262823461] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   58.79 mmHg    | Risk: low                   |
+| abps            |   23.29 mmHg    | Risk: low                   |
+| ecg             |   97.52 bpm     | Risk: moderate              |
+| glucosemeter    |   70.06 mg/dL   | Risk: low                   |
+| oximeter        |   78.69 % SpO2  | Risk: low                   |
+| thermometer     |   36.97 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891551.263212071] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 15.6%
+
+[INFO] [1795891551.263893160] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891551.424530994] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891551.425109557] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891551.425775234] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   58.79 mmHg    | Risk: low                   |
+| abps            |   23.29 mmHg    | Risk: low                   |
+| ecg             |   97.52 bpm     | Risk: moderate              |
+| glucosemeter    |   70.06 mg/dL   | Risk: low                   |
+| oximeter        |   78.69 % SpO2  | Risk: low                   |
+| thermometer     |   36.97 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891551.426199837] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 15.6%
+
+[INFO] [1795891551.426979313] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891551.591106870] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891551.591591333] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891551.592149575] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   58.79 mmHg    | Risk: low                   |
+| abps            |   23.29 mmHg    | Risk: low                   |
+| ecg             |   97.52 bpm     | Risk: moderate              |
+| glucosemeter    |   70.06 mg/dL   | Risk: low                   |
+| oximeter        |   78.69 % SpO2  | Risk: low                   |
+| thermometer     |   36.97 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891551.592680081] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 15.6%
+
+[INFO] [1795891551.593393033] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891551.759069219] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891551.759702321] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891551.760538801] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   58.79 mmHg    | Risk: low                   |
+| abps            |   23.29 mmHg    | Risk: low                   |
+| ecg             |   97.52 bpm     | Risk: moderate              |
+| glucosemeter    |   70.06 mg/dL   | Risk: low                   |
+| oximeter        |   78.69 % SpO2  | Risk: low                   |
+| thermometer     |   36.97 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891551.761171142] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 15.6%
+
+[INFO] [1795891551.762102734] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891551.924744474] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891551.925255160] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891551.925934565] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   58.79 mmHg    | Risk: low                   |
+| abps            |   23.29 mmHg    | Risk: low                   |
+| ecg             |   97.52 bpm     | Risk: moderate              |
+| glucosemeter    |   70.06 mg/dL   | Risk: low                   |
+| oximeter        |   78.69 % SpO2  | Risk: low                   |
+| thermometer     |   36.97 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891551.926331212] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 15.6%
+
+[INFO] [1795891551.926962660] [central_hub_node]: Published TargetSystemData
+[INFO] [1795891552.054920102] [central_hub_node]: Received data from oximeter: 76.24742072272348 with risk: low
+[INFO] [1795891552.056250443] [central_hub_node]: Received data from glucosemeter: 63.497866661654086 with risk: low
+[INFO] [1795891552.085340941] [central_hub_node]: Received data from thermometer: 36.610504569208786 with risk: low
+[WARN] [1795891552.090648061] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891552.091054807] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891552.091553440] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   58.79 mmHg    | Risk: low                   |
+| abps            |   23.29 mmHg    | Risk: low                   |
+| ecg             |   97.52 bpm     | Risk: moderate              |
+| glucosemeter    |   63.50 mg/dL   | Risk: low                   |
+| oximeter        |   76.25 % SpO2  | Risk: low                   |
+| thermometer     |   36.61 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891552.092013670] [central_hub_node]: [Emergency Detection]
+ System Status: VERY LOW RISK - 18.2%
+
+[INFO] [1795891552.092862965] [central_hub_node]: Published TargetSystemData
+[INFO] [1795891552.161959828] [central_hub_node]: Received data from abps: 39.2024004631106 with risk: low
+[INFO] [1795891552.236762167] [central_hub_node]: Received data from ecg: 101.19796515403506 with risk: moderate
+[WARN] [1795891552.259969196] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891552.260507990] [central_hub_node]: Received data from abpd: 62.54110696954778 with risk: low
+[WARN] [1795891552.261611481] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891552.262131337] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   62.54 mmHg    | Risk: low                   |
+| abps            |   39.20 mmHg    | Risk: low                   |
+| ecg             |  101.20 bpm     | Risk: moderate              |
+| glucosemeter    |   63.50 mg/dL   | Risk: low                   |
+| oximeter        |   76.25 % SpO2  | Risk: low                   |
+| thermometer     |   36.61 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891552.262562613] [central_hub_node]: [Emergency Detection]
+ System Status: LOW RISK - 26.6%
+
+[INFO] [1795891552.263271142] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891552.424867574] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891552.425326596] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891552.425946295] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   62.54 mmHg    | Risk: low                   |
+| abps            |   39.20 mmHg    | Risk: low                   |
+| ecg             |  101.20 bpm     | Risk: moderate              |
+| glucosemeter    |   63.50 mg/dL   | Risk: low                   |
+| oximeter        |   76.25 % SpO2  | Risk: low                   |
+| thermometer     |   36.61 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891552.426737452] [central_hub_node]: [Emergency Detection]
+ System Status: LOW RISK - 26.6%
+
+[INFO] [1795891552.431531517] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891552.590926179] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891552.591384069] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891552.592002575] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   62.54 mmHg    | Risk: low                   |
+| abps            |   39.20 mmHg    | Risk: low                   |
+| ecg             |  101.20 bpm     | Risk: moderate              |
+| glucosemeter    |   63.50 mg/dL   | Risk: low                   |
+| oximeter        |   76.25 % SpO2  | Risk: low                   |
+| thermometer     |   36.61 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891552.592525557] [central_hub_node]: [Emergency Detection]
+ System Status: LOW RISK - 26.6%
+
+[INFO] [1795891552.593465246] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891552.757686102] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891552.758136427] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891552.758686874] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   62.54 mmHg    | Risk: low                   |
+| abps            |   39.20 mmHg    | Risk: low                   |
+| ecg             |  101.20 bpm     | Risk: moderate              |
+| glucosemeter    |   63.50 mg/dL   | Risk: low                   |
+| oximeter        |   76.25 % SpO2  | Risk: low                   |
+| thermometer     |   36.61 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891552.759439468] [central_hub_node]: [Emergency Detection]
+ System Status: LOW RISK - 26.6%
+
+[INFO] [1795891552.760501966] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891552.924748500] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891552.925239307] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891552.925781779] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   62.54 mmHg    | Risk: low                   |
+| abps            |   39.20 mmHg    | Risk: low                   |
+| ecg             |  101.20 bpm     | Risk: moderate              |
+| glucosemeter    |   63.50 mg/dL   | Risk: low                   |
+| oximeter        |   76.25 % SpO2  | Risk: low                   |
+| thermometer     |   36.61 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891552.926265832] [central_hub_node]: [Emergency Detection]
+ System Status: LOW RISK - 26.6%
+
+[INFO] [1795891552.926991857] [central_hub_node]: Published TargetSystemData
+[INFO] [1795891553.054323548] [central_hub_node]: Received data from oximeter: 79.8408861400949 with risk: low
+[INFO] [1795891553.055399423] [central_hub_node]: Received data from glucosemeter: 60.47876807243042 with risk: low
+[INFO] [1795891553.085044591] [central_hub_node]: Received data from thermometer: 36.51623413746112 with risk: low
+[WARN] [1795891553.090724313] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891553.091288509] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891553.092021983] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   62.54 mmHg    | Risk: low                   |
+| abps            |   39.20 mmHg    | Risk: low                   |
+| ecg             |  101.20 bpm     | Risk: moderate              |
+| glucosemeter    |   60.48 mg/dL   | Risk: low                   |
+| oximeter        |   79.84 % SpO2  | Risk: low                   |
+| thermometer     |   36.52 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891553.092413856] [central_hub_node]: [Emergency Detection]
+ System Status: LOW RISK - 22.3%
+
+[INFO] [1795891553.093093970] [central_hub_node]: Published TargetSystemData
+[INFO] [1795891553.163724461] [central_hub_node]: Received data from abps: 39.32241201906923 with risk: low
+[INFO] [1795891553.235847570] [central_hub_node]: Received data from ecg: 105.31039337942931 with risk: moderate
+[INFO] [1795891553.256425837] [central_hub_node]: Received data from abpd: 71.63367356683125 with risk: low
+[WARN] [1795891553.258033673] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891553.258577788] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891553.259363679] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   71.63 mmHg    | Risk: low                   |
+| abps            |   39.32 mmHg    | Risk: low                   |
+| ecg             |  105.31 bpm     | Risk: moderate              |
+| glucosemeter    |   60.48 mg/dL   | Risk: low                   |
+| oximeter        |   79.84 % SpO2  | Risk: low                   |
+| thermometer     |   36.52 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891553.260057351] [central_hub_node]: [Emergency Detection]
+ System Status: LOW RISK - 29.5%
+
+[INFO] [1795891553.261023011] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891553.424366812] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891553.424948033] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891553.425632537] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   71.63 mmHg    | Risk: low                   |
+| abps            |   39.32 mmHg    | Risk: low                   |
+| ecg             |  105.31 bpm     | Risk: moderate              |
+| glucosemeter    |   60.48 mg/dL   | Risk: low                   |
+| oximeter        |   79.84 % SpO2  | Risk: low                   |
+| thermometer     |   36.52 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891553.426091818] [central_hub_node]: [Emergency Detection]
+ System Status: LOW RISK - 29.5%
+
+[INFO] [1795891553.426806403] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891553.591042348] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891553.591496539] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891553.592147874] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   71.63 mmHg    | Risk: low                   |
+| abps            |   39.32 mmHg    | Risk: low                   |
+| ecg             |  105.31 bpm     | Risk: moderate              |
+| glucosemeter    |   60.48 mg/dL   | Risk: low                   |
+| oximeter        |   79.84 % SpO2  | Risk: low                   |
+| thermometer     |   36.52 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891553.592917612] [central_hub_node]: [Emergency Detection]
+ System Status: LOW RISK - 29.5%
+
+[INFO] [1795891553.593958967] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891553.757704488] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891553.758195073] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891553.758754801] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   71.63 mmHg    | Risk: low                   |
+| abps            |   39.32 mmHg    | Risk: low                   |
+| ecg             |  105.31 bpm     | Risk: moderate              |
+| glucosemeter    |   60.48 mg/dL   | Risk: low                   |
+| oximeter        |   79.84 % SpO2  | Risk: low                   |
+| thermometer     |   36.52 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891553.759303015] [central_hub_node]: [Emergency Detection]
+ System Status: LOW RISK - 29.5%
+
+[INFO] [1795891553.759990083] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891553.924444386] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891553.924951576] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891553.925497906] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   71.63 mmHg    | Risk: low                   |
+| abps            |   39.32 mmHg    | Risk: low                   |
+| ecg             |  105.31 bpm     | Risk: moderate              |
+| glucosemeter    |   60.48 mg/dL   | Risk: low                   |
+| oximeter        |   79.84 % SpO2  | Risk: low                   |
+| thermometer     |   36.52 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891553.925914610] [central_hub_node]: [Emergency Detection]
+ System Status: LOW RISK - 29.5%
+
+[INFO] [1795891553.926714299] [central_hub_node]: Published TargetSystemData
+[INFO] [1795891554.054905140] [central_hub_node]: Received data from oximeter: 84.2168337965552 with risk: low
+[INFO] [1795891554.056232183] [central_hub_node]: Received data from glucosemeter: 61.32543493859922 with risk: low
+[INFO] [1795891554.085550012] [central_hub_node]: Received data from thermometer: 36.389529536559245 with risk: low
+[WARN] [1795891554.090922584] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891554.091561314] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891554.092376398] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   71.63 mmHg    | Risk: low                   |
+| abps            |   39.32 mmHg    | Risk: low                   |
+| ecg             |  105.31 bpm     | Risk: moderate              |
+| glucosemeter    |   61.33 mg/dL   | Risk: low                   |
+| oximeter        |   84.22 % SpO2  | Risk: low                   |
+| thermometer     |   36.39 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891554.092969574] [central_hub_node]: [Emergency Detection]
+ System Status: LOW RISK - 28.5%
+
+[INFO] [1795891554.093933787] [central_hub_node]: Published TargetSystemData
+[INFO] [1795891554.162160315] [central_hub_node]: Received data from abps: 50.49830861141266 with risk: low
+[INFO] [1795891554.236042533] [central_hub_node]: Received data from ecg: 107.8407268317485 with risk: moderate
+[INFO] [1795891554.256465363] [central_hub_node]: Received data from abpd: 85.17746514498583 with risk: moderate
+[WARN] [1795891554.258398177] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891554.259065887] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891554.259845378] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   85.18 mmHg    | Risk: moderate              |
+| abps            |   50.50 mmHg    | Risk: low                   |
+| ecg             |  107.84 bpm     | Risk: moderate              |
+| glucosemeter    |   61.33 mg/dL   | Risk: low                   |
+| oximeter        |   84.22 % SpO2  | Risk: low                   |
+| thermometer     |   36.39 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891554.260533470] [central_hub_node]: [Emergency Detection]
+ System Status: LOW RISK - 33.2%
+
+[INFO] [1795891554.261580494] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891554.424780522] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891554.425210480] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891554.425763633] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   85.18 mmHg    | Risk: moderate              |
+| abps            |   50.50 mmHg    | Risk: low                   |
+| ecg             |  107.84 bpm     | Risk: moderate              |
+| glucosemeter    |   61.33 mg/dL   | Risk: low                   |
+| oximeter        |   84.22 % SpO2  | Risk: low                   |
+| thermometer     |   36.39 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891554.426237282] [central_hub_node]: [Emergency Detection]
+ System Status: LOW RISK - 33.2%
+
+[INFO] [1795891554.426897436] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891554.590920114] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891554.591411991] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891554.591976908] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   85.18 mmHg    | Risk: moderate              |
+| abps            |   50.50 mmHg    | Risk: low                   |
+| ecg             |  107.84 bpm     | Risk: moderate              |
+| glucosemeter    |   61.33 mg/dL   | Risk: low                   |
+| oximeter        |   84.22 % SpO2  | Risk: low                   |
+| thermometer     |   36.39 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891554.592468083] [central_hub_node]: [Emergency Detection]
+ System Status: LOW RISK - 33.2%
+
+[INFO] [1795891554.593184443] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891554.757718167] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891554.758150050] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891554.758782296] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   85.18 mmHg    | Risk: moderate              |
+| abps            |   50.50 mmHg    | Risk: low                   |
+| ecg             |  107.84 bpm     | Risk: moderate              |
+| glucosemeter    |   61.33 mg/dL   | Risk: low                   |
+| oximeter        |   84.22 % SpO2  | Risk: low                   |
+| thermometer     |   36.39 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891554.759268982] [central_hub_node]: [Emergency Detection]
+ System Status: LOW RISK - 33.2%
+
+[INFO] [1795891554.759934086] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891554.924300375] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891554.924903812] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891554.925596023] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   85.18 mmHg    | Risk: moderate              |
+| abps            |   50.50 mmHg    | Risk: low                   |
+| ecg             |  107.84 bpm     | Risk: moderate              |
+| glucosemeter    |   61.33 mg/dL   | Risk: low                   |
+| oximeter        |   84.22 % SpO2  | Risk: low                   |
+| thermometer     |   36.39 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891554.926021091] [central_hub_node]: [Emergency Detection]
+ System Status: LOW RISK - 33.2%
+
+[INFO] [1795891554.926726549] [central_hub_node]: Published TargetSystemData
+[INFO] [1795891555.054177273] [central_hub_node]: Received data from oximeter: 85.52884467375489 with risk: low
+[INFO] [1795891555.055988452] [central_hub_node]: Received data from glucosemeter: 63.92790363104551 with risk: low
+[INFO] [1795891555.085041254] [central_hub_node]: Received data from thermometer: 36.53917802263874 with risk: low
+[WARN] [1795891555.090578595] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891555.091013530] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891555.091583827] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   85.18 mmHg    | Risk: moderate              |
+| abps            |   50.50 mmHg    | Risk: low                   |
+| ecg             |  107.84 bpm     | Risk: moderate              |
+| glucosemeter    |   63.93 mg/dL   | Risk: low                   |
+| oximeter        |   85.53 % SpO2  | Risk: low                   |
+| thermometer     |   36.54 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891555.092027269] [central_hub_node]: [Emergency Detection]
+ System Status: LOW RISK - 34.8%
+
+[INFO] [1795891555.092616556] [central_hub_node]: Published TargetSystemData
+[INFO] [1795891555.162794813] [central_hub_node]: Received data from abps: 48.56691044174609 with risk: low
+[INFO] [1795891555.235673175] [central_hub_node]: Received data from ecg: 107.38320643586951 with risk: moderate
+[INFO] [1795891555.256806129] [central_hub_node]: Received data from abpd: 84.07130019874417 with risk: moderate
+[WARN] [1795891555.258484522] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891555.258882089] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891555.259409226] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   84.07 mmHg    | Risk: moderate              |
+| abps            |   48.57 mmHg    | Risk: low                   |
+| ecg             |  107.38 bpm     | Risk: moderate              |
+| glucosemeter    |   63.93 mg/dL   | Risk: low                   |
+| oximeter        |   85.53 % SpO2  | Risk: low                   |
+| thermometer     |   36.54 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891555.259867931] [central_hub_node]: [Emergency Detection]
+ System Status: LOW RISK - 33.8%
+
+[INFO] [1795891555.260506269] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891555.424575947] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891555.425181535] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891555.426133487] [central_hub_node]:  
++-----------------+-----------------+-----------------------------+
+| Vital Sign      | Value           | Risk Level                  |
++-----------------+-----------------+-----------------------------+
+| abpd            |   84.07 mmHg    | Risk: moderate              |
+| abps            |   48.57 mmHg    | Risk: low                   |
+| ecg             |  107.38 bpm     | Risk: moderate              |
+| glucosemeter    |   63.93 mg/dL   | Risk: low                   |
+| oximeter        |   85.53 % SpO2  | Risk: low                   |
+| thermometer     |   36.54 °C      | Risk: low                   |
++-----------------+-----------------+-----------------------------+
+[INFO] [1795891555.426541016] [central_hub_node]: [Emergency Detection]
+ System Status: LOW RISK - 33.8%
+
+[INFO] [1795891555.427205448] [central_hub_node]: Published TargetSystemData
+[WARN] [1795891555.590875780] [central_hub_node]: Checking if hub is active: True
+[WARN] [1795891555.591314169] [central_hub_node]: Checking if hub is active: True
+[INFO] [1795891

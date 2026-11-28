@@ -1,0 +1,7 @@
+?? reports/behavioral_validation/coverage/original/bdd/20261128T183532Z-9df4bd76/coverage.ini
+?? reports/behavioral_validation/coverage/original/bdd/20261128T183532Z-9df4bd76/environment.txt
+?? reports/behavioral_validation/coverage/original/bdd/20261128T183532Z-9df4bd76/git_diff.patch
+?? reports/behavioral_validation/coverage/original/bdd/20261128T183532Z-9df4bd76/git_head.txt
+?? reports/behavioral_validation/coverage/original/bdd/20261128T183532Z-9df4bd76/git_status.txt
+?? reports/behavioral_validation/coverage/original/bdd/20261128T183532Z-9df4bd76/manifest.json
+?? reports/behavioral_validation/coverage/original/bdd/20261128T183532Z-9df4bd76/native/collect.log

@@ -1,0 +1,49 @@
+[INFO] [1795890938.090424388] [thermometer_node]: Initialized sensor: thermometer, vital sign: temperature, frequency: 1.0Hz
+[INFO] [1795890938.095296593] [thermometer_node]: Lifecycle Manager initialized
+[INFO] [1795890938.102430269] [thermometer_node]: PublisherManagerBase initialized successfully
+[INFO] [1795890939.104617134] [thermometer_node]: Service not available, waiting again...
+[INFO] [1795890940.105913137] [thermometer_node]: Service not available, waiting again...
+[INFO] [1795890941.107527557] [thermometer_node]: Service not available, waiting again...
+[INFO] [1795890941.690946226] [thermometer_node]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795890941.691620559] [thermometer_node]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795890941.695262818] [thermometer_node]: Starting individual lifecycle management...
+[INFO] [1795890941.696833888] [thermometer_node]: Lifecycle auto-management started
+[INFO] [1795890941.697520823] [thermometer_node]: Successfully registered with ParamAdapter
+[INFO] [1795890943.695991143] [thermometer_node]: Auto-configuring node...
+[INFO] [1795890943.696478316] [thermometer_node]: Triggering node configuration...
+[INFO] [1795890943.697019290] [thermometer_node]: Configuring thermometer sensor...
+[INFO] [1795890943.699944613] [thermometer_node]: Risk ranges configured for thermometer: HR0=(0.0, 31.99), MR0=(32.0, 35.99), LR=(36.0, 37.99), MR1=(38.0, 40.99), HR1=(41.0, 50.0)
+[INFO] [1795890943.700741469] [thermometer_node]: Node configuration successful
+[INFO] [1795890944.702388384] [thermometer_node]: Triggering node activation...
+[INFO] [1795890944.703383613] [thermometer_node]: Activating thermometer sensor...
+[INFO] [1795890944.704153291] [thermometer_node]: Node activation successful
+[INFO] [1795890945.697026478] [thermometer_node]: Insufficient data for moving average. Current window size: 1
+[INFO] [1795890946.697886025] [thermometer_node]: Insufficient data for moving average. Current window size: 2
+[INFO] [1795890947.697561401] [thermometer_node]: Insufficient data for moving average. Current window size: 3
+[INFO] [1795890948.696077758] [thermometer_node]: Insufficient data for moving average. Current window size: 4
+[INFO] [1795890949.707312392] [thermometer_node]: ++Transfer++
+ Value: 37.11611405166385, Risk: 2.43%, Level: low, Battery: 99.6%
+[INFO] [1795890950.697607685] [thermometer_node]: ++Transfer++
+ Value: 37.272513709469216, Risk: 5.58%, Level: low, Battery: 99.4%
+[INFO] [1795890951.703749671] [thermometer_node]: ++Transfer++
+ Value: 37.163761908333626, Risk: 3.39%, Level: low, Battery: 99.3%
+[INFO] [1795890952.704422100] [thermometer_node]: ++Transfer++
+ Value: 37.13023591651073, Risk: 2.72%, Level: low, Battery: 99.2%
+[INFO] [1795890953.720682146] [thermometer_node]: ++Transfer++
+ Value: 36.898037335227116, Risk: 1.95%, Level: low, Battery: 99.1%
+[INFO] [1795890954.722685885] [thermometer_node]: ++Transfer++
+ Value: 37.00713609981402, Risk: 0.24%, Level: low, Battery: 98.9%
+[INFO] [1795890955.700924004] [thermometer_node]: ++Transfer++
+ Value: 37.12847045928254, Risk: 2.68%, Level: low, Battery: 98.8%
+[INFO] [1795890956.696697785] [thermometer_node]: ++Transfer++
+ Value: 37.32241494245407, Risk: 6.58%, Level: low, Battery: 98.7%
+[INFO] [1795890957.698040802] [thermometer_node]: ++Transfer++
+ Value: 37.141750191134435, Risk: 2.95%, Level: low, Battery: 98.6%
+[INFO] [1795890958.697260068] [thermometer_node]: ++Transfer++
+ Value: 37.335740454006135, Risk: 6.85%, Level: low, Battery: 98.4%
+[INFO] [1795890959.697645933] [thermometer_node]: ++Transfer++
+ Value: 37.18033503354336, Risk: 3.73%, Level: low, Battery: 98.3%
+[INFO] [1795890960.696494996] [thermometer_node]: ++Transfer++
+ Value: 37.08968941312461, Risk: 1.90%, Level: low, Battery: 98.2%
+[INFO] [1795890961.697745713] [thermometer_node]: ++Transfer++
+ Value: 36.874092356953625, Risk: 2.43%, Level: low, Battery: 98.1%

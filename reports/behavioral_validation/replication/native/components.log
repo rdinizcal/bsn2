@@ -1,0 +1,56 @@
+6dc0b4eaa9eae05efef04734ff92f0ea86a4c54f
+adaptation	adaptation	(ros.ament_python)
+bsn_bdd	features	(ros.ament_python)
+bsn_interfaces	bsn_interfaces	(ros.ament_cmake)
+central_hub	central_hub	(ros.ament_python)
+patient	patient	(ros.ament_python)
+sensor	sensor	(ros.ament_python)
+shared_components	shared_components	(ros.ament_python)
+system_monitor	system_monitor	(ros.ament_python)
+central_hub emergency_detection
+system_monitor logger
+system_monitor param_adapter
+system_monitor system_monitor
+# This message sends a sensor identifier, a sensor type and a sensor datapoint, e.g. "37°C".
+std_msgs/Header header
+	builtin_interfaces/Time stamp
+		int32 sec
+		uint32 nanosec
+	string frame_id
+string sensor_id
+string sensor_type
+float64 sensor_datapoint
+float64 risk
+string risk_level
+float64 battery_level
+Python 3.12.3
+13.3.0
+13.3.0
+usage: run_ros2.py [-h] [--version {original}]
+                   [--scope {collect,sample,bdd,packages}]
+                   [--scenario {BDD03,BDD04,BDD05,BDD08,BDD09,BDD15}]
+                   [--nodeid NODEID] [--individual] [--coverage]
+                   [--domain DOMAIN] [--output OUTPUT]
+
+Execute existing ROS 2 test entry points and preserve their evidence.
+
+options:
+  -h, --help            show this help message and exit
+  --version {original}
+  --scope {collect,sample,bdd,packages}
+  --scenario {BDD03,BDD04,BDD05,BDD08,BDD09,BDD15}
+  --nodeid NODEID
+  --individual
+  --coverage
+  --domain DOMAIN
+  --output OUTPUT
+usage: combine_coverage.py [-h] [--output OUTPUT] runs [runs ...]
+
+Combine independent coverage.py campaigns while preserving every input.
+
+positional arguments:
+  runs
+
+options:
+  -h, --help       show this help message and exit
+  --output OUTPUT

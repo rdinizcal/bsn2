@@ -1,0 +1,56 @@
+[INFO] [1795891529.961295246] [ecg_node]: Initialized sensor: ecg, vital sign: heart_rate, frequency: 1.0Hz
+[INFO] [1795891529.968046416] [ecg_node]: Lifecycle Manager initialized
+[INFO] [1795891529.972200388] [ecg_node]: PublisherManagerBase initialized successfully
+[INFO] [1795891530.229332398] [ecg_node]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795891530.230004076] [ecg_node]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795891530.237202833] [ecg_node]: Successfully registered with ParamAdapter
+[INFO] [1795891530.239905626] [ecg_node]: Starting individual lifecycle management...
+[INFO] [1795891530.240963384] [ecg_node]: Lifecycle auto-management started
+[INFO] [1795891532.240786083] [ecg_node]: Auto-configuring node...
+[INFO] [1795891532.241188200] [ecg_node]: Triggering node configuration...
+[INFO] [1795891532.241616525] [ecg_node]: Configuring ecg sensor...
+[INFO] [1795891532.245944044] [ecg_node]: Risk ranges configured for ecg: HR0=(0.0, 70.0), MR0=(70.0, 85.0), LR=(85.0, 97.0), MR1=(97.0, 115.0), HR1=(115.0, 300.0)
+[INFO] [1795891532.246602879] [ecg_node]: Node configuration successful
+[INFO] [1795891533.247771971] [ecg_node]: Triggering node activation...
+[INFO] [1795891533.248551703] [ecg_node]: Activating ecg sensor...
+[INFO] [1795891533.249347582] [ecg_node]: Node activation successful
+[INFO] [1795891534.234791851] [ecg_node]: Insufficient data for moving average. Current window size: 1
+[INFO] [1795891535.234867326] [ecg_node]: Insufficient data for moving average. Current window size: 2
+[INFO] [1795891536.234843362] [ecg_node]: Insufficient data for moving average. Current window size: 3
+[INFO] [1795891537.235336506] [ecg_node]: Insufficient data for moving average. Current window size: 4
+[INFO] [1795891538.235206522] [ecg_node]: ++Transfer++
+ Value: 89.21644169790473, Risk: 5.95%, Level: low, Battery: 99.6%
+[INFO] [1795891539.235256825] [ecg_node]: ++Transfer++
+ Value: 88.51268346114, Risk: 8.29%, Level: low, Battery: 99.4%
+[INFO] [1795891540.235958385] [ecg_node]: ++Transfer++
+ Value: 88.25691719212679, Risk: 9.14%, Level: low, Battery: 99.3%
+[INFO] [1795891541.235521227] [ecg_node]: ++Transfer++
+ Value: 87.89471161265966, Risk: 10.35%, Level: low, Battery: 99.2%
+[INFO] [1795891542.235231248] [ecg_node]: ++Transfer++
+ Value: 89.84712695544837, Risk: 3.84%, Level: low, Battery: 99.1%
+[INFO] [1795891543.235116671] [ecg_node]: ++Transfer++
+ Value: 89.94827338166277, Risk: 3.51%, Level: low, Battery: 98.9%
+[INFO] [1795891544.237174832] [ecg_node]: ++Transfer++
+ Value: 90.51965455614024, Risk: 1.60%, Level: low, Battery: 98.8%
+[INFO] [1795891545.236651718] [ecg_node]: ++Transfer++
+ Value: 91.02457632958192, Risk: 0.08%, Level: low, Battery: 98.7%
+[INFO] [1795891546.235209536] [ecg_node]: ++Transfer++
+ Value: 92.19649154549695, Risk: 3.99%, Level: low, Battery: 98.6%
+[INFO] [1795891547.234909462] [ecg_node]: ++Transfer++
+ Value: 92.21868087794337, Risk: 4.06%, Level: low, Battery: 98.4%
+[INFO] [1795891548.513177592] [ecg_node]: ++Transfer++
+ Value: 93.00362830252108, Risk: 6.68%, Level: low, Battery: 98.3%
+[INFO] [1795891549.234868090] [ecg_node]: ++Transfer++
+ Value: 92.64538508237855, Risk: 5.48%, Level: low, Battery: 98.2%
+[INFO] [1795891550.235009729] [ecg_node]: ++Transfer++
+ Value: 97.09486727728233, Risk: 21.23%, Level: moderate, Battery: 98.1%
+[INFO] [1795891551.234978768] [ecg_node]: ++Transfer++
+ Value: 97.52289912210394, Risk: 22.28%, Level: moderate, Battery: 97.9%
+[INFO] [1795891552.235886840] [ecg_node]: ++Transfer++
+ Value: 101.19796515403506, Risk: 31.26%, Level: moderate, Battery: 97.8%
+[INFO] [1795891553.235370657] [ecg_node]: ++Transfer++
+ Value: 105.31039337942931, Risk: 41.31%, Level: moderate, Battery: 97.7%
+[INFO] [1795891554.235229681] [ecg_node]: ++Transfer++
+ Value: 107.8407268317485, Risk: 47.50%, Level: moderate, Battery: 97.6%
+[INFO] [1795891555.235195056] [ecg_node]: ++Transfer++
+ Value: 107.38320643586951, Risk: 46.38%, Level: moderate, Battery: 97.4%

@@ -1,0 +1,817 @@
+Starting >>> bsn_interfaces
+Starting >>> system_monitor
+Starting >>> adaptation
+--- output: adaptation
+running develop
+running egg_info
+creating adaptation.egg-info
+writing adaptation.egg-info/PKG-INFO
+writing dependency_links to adaptation.egg-info/dependency_links.txt
+writing entry points to adaptation.egg-info/entry_points.txt
+writing requirements to adaptation.egg-info/requires.txt
+writing top-level names to adaptation.egg-info/top_level.txt
+writing manifest file 'adaptation.egg-info/SOURCES.txt'
+reading manifest file 'adaptation.egg-info/SOURCES.txt'
+writing manifest file 'adaptation.egg-info/SOURCES.txt'
+running build_ext
+Creating /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/adaptation/lib/python3.12/site-packages/adaptation.egg-link (link to .)
+Installing data_access script to /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/adaptation/lib/adaptation
+Installing enactor script to /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/adaptation/lib/adaptation
+Installing reli_engine script to /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/adaptation/lib/adaptation
+
+Installed /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/build/adaptation
+running symlink_data
+creating /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/adaptation/share/ament_index
+creating /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/adaptation/share/ament_index/resource_index
+creating /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/adaptation/share/ament_index/resource_index/packages
+symbolically linking /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/build/adaptation/resource/adaptation -> /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/adaptation/share/ament_index/resource_index/packages
+symbolically linking /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/build/adaptation/package.xml -> /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/adaptation/share/adaptation
+creating /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/adaptation/share/adaptation/config
+symbolically linking /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/build/adaptation/config/enactor.yaml -> /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/adaptation/share/adaptation/config
+symbolically linking /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/build/adaptation/config/param_adapter.yaml -> /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/adaptation/share/adaptation/config
+symbolically linking /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/build/adaptation/config/data_access.yaml -> /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/adaptation/share/adaptation/config
+symbolically linking /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/build/adaptation/config/cost_engine.yaml -> /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/adaptation/share/adaptation/config
+symbolically linking /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/build/adaptation/config/reli_engine.yaml -> /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/adaptation/share/adaptation/config
+creating /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/adaptation/share/adaptation/resource
+creating /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/adaptation/share/adaptation/resource/model
+symbolically linking /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/build/adaptation/resource/model/param.zip -> /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/adaptation/share/adaptation/resource/model
+symbolically linking /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/build/adaptation/resource/model/cost.formula -> /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/adaptation/share/adaptation/resource/model
+symbolically linking /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/build/adaptation/resource/model/goalModel.json -> /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/adaptation/share/adaptation/resource/model
+symbolically linking /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/build/adaptation/resource/model/reliability.formula -> /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/adaptation/share/adaptation/resource/model
+---
+Finished <<< adaptation [2.09s]
+--- output: system_monitor
+running develop
+running egg_info
+creating system_monitor.egg-info
+writing system_monitor.egg-info/PKG-INFO
+writing dependency_links to system_monitor.egg-info/dependency_links.txt
+writing entry points to system_monitor.egg-info/entry_points.txt
+writing requirements to system_monitor.egg-info/requires.txt
+writing top-level names to system_monitor.egg-info/top_level.txt
+writing manifest file 'system_monitor.egg-info/SOURCES.txt'
+reading manifest file 'system_monitor.egg-info/SOURCES.txt'
+writing manifest file 'system_monitor.egg-info/SOURCES.txt'
+running build_ext
+Creating /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/system_monitor/lib/python3.12/site-packages/system-monitor.egg-link (link to .)
+Installing logger script to /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/system_monitor/lib/system_monitor
+Installing param_adapter script to /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/system_monitor/lib/system_monitor
+Installing system_monitor script to /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/system_monitor/lib/system_monitor
+
+Installed /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/build/system_monitor
+running symlink_data
+creating /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/system_monitor/share/ament_index
+creating /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/system_monitor/share/ament_index/resource_index
+creating /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/system_monitor/share/ament_index/resource_index/packages
+symbolically linking /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/build/system_monitor/resource/system_monitor -> /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/system_monitor/share/ament_index/resource_index/packages
+creating /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/system_monitor/share/system_monitor/config
+symbolically linking /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/build/system_monitor/config/monitor_config.yaml -> /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/system_monitor/share/system_monitor/config
+symbolically linking /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/build/system_monitor/package.xml -> /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/system_monitor/share/system_monitor
+---
+Finished <<< system_monitor [2.10s]
+--- output: bsn_interfaces
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Found std_msgs: 5.3.8 (/opt/ros/jazzy/share/std_msgs/cmake)
+-- Found rosidl_generator_c: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+-- Found rosidl_generator_cpp: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rosidl_default_generators: 1.6.1 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+-- Found rosidl_adapter: 4.6.9 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+-- Found ament_cmake_ros: 0.12.2 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+-- Found PythonExtra: /usr/bin/python3  
+-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+-- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+-- Added test 'lint_cmake' to check CMake code style
+-- Added test 'xmllint' to check XML markup files
+-- Found geometry_msgs: 5.3.8 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+-- Configuring done (4.8s)
+-- Generating done (0.1s)
+-- Build files have been written to: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/build/bsn_interfaces
+[  2%] Generating type hashes for ROS interfaces
+[  2%] Generating Rust code for ROS interfaces
+[  2%] Built target ament_cmake_python_symlink_bsn_interfaces
+running egg_info
+creating bsn_interfaces.egg-info
+writing bsn_interfaces.egg-info/PKG-INFO
+writing dependency_links to bsn_interfaces.egg-info/dependency_links.txt
+writing top-level names to bsn_interfaces.egg-info/top_level.txt
+writing manifest file 'bsn_interfaces.egg-info/SOURCES.txt'
+reading manifest file 'bsn_interfaces.egg-info/SOURCES.txt'
+writing manifest file 'bsn_interfaces.egg-info/SOURCES.txt'
+[  2%] Built target ament_cmake_python_build_bsn_interfaces_egg
+[  2%] Built target bsn_interfaces__rosidl_generator_type_description
+[  2%] Generating C code for ROS interfaces
+[  2%] Generating C++ code for ROS interfaces
+[  2%] Built target bsn_interfaces__rs
+[  2%] Built target bsn_interfaces__cpp
+[  4%] Building C object CMakeFiles/bsn_interfaces__rosidl_generator_c.dir/rosidl_generator_c/bsn_interfaces/msg/detail/target_system_data__description.c.o
+[  4%] Building C object CMakeFiles/bsn_interfaces__rosidl_generator_c.dir/rosidl_generator_c/bsn_interfaces/msg/detail/target_system_data__functions.c.o
+[  4%] Building C object CMakeFiles/bsn_interfaces__rosidl_generator_c.dir/rosidl_generator_c/bsn_interfaces/msg/detail/energy_status__description.c.o
+[  4%] Building C object CMakeFiles/bsn_interfaces__rosidl_generator_c.dir/rosidl_generator_c/bsn_interfaces/msg/detail/sensor_data__functions.c.o
+[  5%] Building C object CMakeFiles/bsn_interfaces__rosidl_generator_c.dir/rosidl_generator_c/bsn_interfaces/msg/detail/event__functions.c.o
+[  6%] Building C object CMakeFiles/bsn_interfaces__rosidl_generator_c.dir/rosidl_generator_c/bsn_interfaces/msg/detail/energy_status__type_support.c.o
+[  7%] Building C object CMakeFiles/bsn_interfaces__rosidl_generator_c.dir/rosidl_generator_c/bsn_interfaces/msg/detail/event__description.c.o
+[  4%] Building C object CMakeFiles/bsn_interfaces__rosidl_generator_c.dir/rosidl_generator_c/bsn_interfaces/msg/detail/sensor_data__description.c.o
+[  8%] Building C object CMakeFiles/bsn_interfaces__rosidl_generator_c.dir/rosidl_generator_c/bsn_interfaces/msg/detail/target_system_data__type_support.c.o
+[  8%] Building C object CMakeFiles/bsn_interfaces__rosidl_generator_c.dir/rosidl_generator_c/bsn_interfaces/msg/detail/event__type_support.c.o
+[  9%] Building C object CMakeFiles/bsn_interfaces__rosidl_generator_c.dir/rosidl_generator_c/bsn_interfaces/msg/detail/energy_status__functions.c.o
+[ 10%] Building C object CMakeFiles/bsn_interfaces__rosidl_generator_c.dir/rosidl_generator_c/bsn_interfaces/msg/detail/sensor_data__type_support.c.o
+[ 10%] Building C object CMakeFiles/bsn_interfaces__rosidl_generator_c.dir/rosidl_generator_c/bsn_interfaces/msg/detail/adaptation_command__description.c.o
+[ 11%] Building C object CMakeFiles/bsn_interfaces__rosidl_generator_c.dir/rosidl_generator_c/bsn_interfaces/msg/detail/status__description.c.o
+[ 11%] Building C object CMakeFiles/bsn_interfaces__rosidl_generator_c.dir/rosidl_generator_c/bsn_interfaces/msg/detail/adaptation_command__type_support.c.o
+[ 12%] Building C object CMakeFiles/bsn_interfaces__rosidl_generator_c.dir/rosidl_generator_c/bsn_interfaces/msg/detail/adaptation_command__functions.c.o
+[ 13%] Building C object CMakeFiles/bsn_interfaces__rosidl_generator_c.dir/rosidl_generator_c/bsn_interfaces/msg/detail/status__functions.c.o
+[ 13%] Building C object CMakeFiles/bsn_interfaces__rosidl_generator_c.dir/rosidl_generator_c/bsn_interfaces/msg/detail/status__type_support.c.o
+[ 13%] Building C object CMakeFiles/bsn_interfaces__rosidl_generator_c.dir/rosidl_generator_c/bsn_interfaces/msg/detail/persist__functions.c.o
+[ 14%] Building C object CMakeFiles/bsn_interfaces__rosidl_generator_c.dir/rosidl_generator_c/bsn_interfaces/msg/detail/persist__description.c.o
+[ 15%] Building C object CMakeFiles/bsn_interfaces__rosidl_generator_c.dir/rosidl_generator_c/bsn_interfaces/msg/detail/persist__type_support.c.o
+[ 16%] Building C object CMakeFiles/bsn_interfaces__rosidl_generator_c.dir/rosidl_generator_c/bsn_interfaces/msg/detail/uncertainty__description.c.o
+[ 16%] Building C object CMakeFiles/bsn_interfaces__rosidl_generator_c.dir/rosidl_generator_c/bsn_interfaces/msg/detail/uncertainty__functions.c.o
+[ 17%] Building C object CMakeFiles/bsn_interfaces__rosidl_generator_c.dir/rosidl_generator_c/bsn_interfaces/msg/detail/uncertainty__type_support.c.o
+[ 17%] Building C object CMakeFiles/bsn_interfaces__rosidl_generator_c.dir/rosidl_generator_c/bsn_interfaces/msg/detail/exception__description.c.o
+[ 18%] Building C object CMakeFiles/bsn_interfaces__rosidl_generator_c.dir/rosidl_generator_c/bsn_interfaces/msg/detail/exception__functions.c.o
+[ 18%] Building C object CMakeFiles/bsn_interfaces__rosidl_generator_c.dir/rosidl_generator_c/bsn_interfaces/msg/detail/strategy__description.c.o
+[ 19%] Building C object CMakeFiles/bsn_interfaces__rosidl_generator_c.dir/rosidl_generator_c/bsn_interfaces/msg/detail/exception__type_support.c.o
+[ 19%] Building C object CMakeFiles/bsn_interfaces__rosidl_generator_c.dir/rosidl_generator_c/bsn_interfaces/srv/detail/patient_data__description.c.o
+[ 20%] Building C object CMakeFiles/bsn_interfaces__rosidl_generator_c.dir/rosidl_generator_c/bsn_interfaces/msg/detail/strategy__functions.c.o
+[ 21%] Building C object CMakeFiles/bsn_interfaces__rosidl_generator_c.dir/rosidl_generator_c/bsn_interfaces/msg/detail/strategy__type_support.c.o
+[ 22%] Building C object CMakeFiles/bsn_interfaces__rosidl_generator_c.dir/rosidl_generator_c/bsn_interfaces/srv/detail/patient_data__functions.c.o
+[ 22%] Building C object CMakeFiles/bsn_interfaces__rosidl_generator_c.dir/rosidl_generator_c/bsn_interfaces/srv/detail/patient_data__type_support.c.o
+[ 23%] Building C object CMakeFiles/bsn_interfaces__rosidl_generator_c.dir/rosidl_generator_c/bsn_interfaces/srv/detail/effector_register__description.c.o
+[ 24%] Building C object CMakeFiles/bsn_interfaces__rosidl_generator_c.dir/rosidl_generator_c/bsn_interfaces/srv/detail/effector_register__functions.c.o
+[ 25%] Building C object CMakeFiles/bsn_interfaces__rosidl_generator_c.dir/rosidl_generator_c/bsn_interfaces/srv/detail/data_access_request__description.c.o
+[ 25%] Building C object CMakeFiles/bsn_interfaces__rosidl_generator_c.dir/rosidl_generator_c/bsn_interfaces/srv/detail/data_access_request__functions.c.o
+[ 25%] Building C object CMakeFiles/bsn_interfaces__rosidl_generator_c.dir/rosidl_generator_c/bsn_interfaces/srv/detail/effector_register__type_support.c.o
+[ 26%] Building C object CMakeFiles/bsn_interfaces__rosidl_generator_c.dir/rosidl_generator_c/bsn_interfaces/srv/detail/data_access_request__type_support.c.o
+[ 27%] Building C object CMakeFiles/bsn_interfaces__rosidl_generator_c.dir/rosidl_generator_c/bsn_interfaces/srv/detail/engine_request__description.c.o
+[ 28%] Building C object CMakeFiles/bsn_interfaces__rosidl_generator_c.dir/rosidl_generator_c/bsn_interfaces/srv/detail/engine_request__type_support.c.o
+[ 27%] Building C object CMakeFiles/bsn_interfaces__rosidl_generator_c.dir/rosidl_generator_c/bsn_interfaces/srv/detail/engine_request__functions.c.o
+[ 28%] Linking C shared library libbsn_interfaces__rosidl_generator_c.so
+[ 28%] Built target bsn_interfaces__rosidl_generator_c
+[ 28%] Generating C++ type support dispatch for ROS interfaces
+[ 29%] Generating C type support dispatch for ROS interfaces
+[ 29%] Generating C++ introspection for ROS interfaces
+[ 30%] Generating C type support for eProsima Fast-RTPS
+[ 31%] Generating C++ type support for eProsima Fast-RTPS
+[ 31%] Generating C introspection for ROS interfaces
+[ 31%] Building CXX object CMakeFiles/bsn_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/bsn_interfaces/msg/event__type_support.cpp.o
+[ 32%] Building CXX object CMakeFiles/bsn_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/bsn_interfaces/msg/target_system_data__type_support.cpp.o
+[ 33%] Building CXX object CMakeFiles/bsn_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/bsn_interfaces/msg/sensor_data__type_support.cpp.o
+[ 33%] Building CXX object CMakeFiles/bsn_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/bsn_interfaces/msg/energy_status__type_support.cpp.o
+[ 34%] Building CXX object CMakeFiles/bsn_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/bsn_interfaces/msg/adaptation_command__type_support.cpp.o
+[ 34%] Building CXX object CMakeFiles/bsn_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/bsn_interfaces/msg/status__type_support.cpp.o
+[ 35%] Building CXX object CMakeFiles/bsn_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/bsn_interfaces/msg/event__type_support.cpp.o
+[ 36%] Building CXX object CMakeFiles/bsn_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/bsn_interfaces/msg/persist__type_support.cpp.o
+[ 37%] Building CXX object CMakeFiles/bsn_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/bsn_interfaces/msg/uncertainty__type_support.cpp.o
+[ 37%] Building CXX object CMakeFiles/bsn_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/bsn_interfaces/msg/exception__type_support.cpp.o
+[ 38%] Building CXX object CMakeFiles/bsn_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/bsn_interfaces/msg/sensor_data__type_support.cpp.o
+[ 39%] Building CXX object CMakeFiles/bsn_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/bsn_interfaces/msg/strategy__type_support.cpp.o
+[ 39%] Building CXX object CMakeFiles/bsn_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/bsn_interfaces/srv/patient_data__type_support.cpp.o
+[ 39%] Building CXX object CMakeFiles/bsn_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/bsn_interfaces/msg/target_system_data__type_support.cpp.o
+[ 40%] Building CXX object CMakeFiles/bsn_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/bsn_interfaces/msg/energy_status__type_support.cpp.o
+[ 40%] Building CXX object CMakeFiles/bsn_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/bsn_interfaces/msg/adaptation_command__type_support.cpp.o
+[ 41%] Building CXX object CMakeFiles/bsn_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/bsn_interfaces/msg/status__type_support.cpp.o
+[ 42%] Building CXX object CMakeFiles/bsn_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/bsn_interfaces/msg/persist__type_support.cpp.o
+[ 43%] Building CXX object CMakeFiles/bsn_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/bsn_interfaces/srv/effector_register__type_support.cpp.o
+[ 44%] Building CXX object CMakeFiles/bsn_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/bsn_interfaces/srv/data_access_request__type_support.cpp.o
+[ 44%] Building CXX object CMakeFiles/bsn_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/bsn_interfaces/srv/engine_request__type_support.cpp.o
+[ 45%] Linking CXX shared library libbsn_interfaces__rosidl_typesupport_c.so
+[ 46%] Building CXX object CMakeFiles/bsn_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/bsn_interfaces/msg/detail/event__type_support.cpp.o
+[ 46%] Building CXX object CMakeFiles/bsn_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/bsn_interfaces/msg/uncertainty__type_support.cpp.o
+[ 46%] Built target bsn_interfaces__rosidl_typesupport_c
+[ 46%] Building CXX object CMakeFiles/bsn_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/bsn_interfaces/msg/detail/sensor_data__type_support.cpp.o
+[ 46%] Building CXX object CMakeFiles/bsn_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/bsn_interfaces/msg/strategy__type_support.cpp.o
+[ 47%] Building CXX object CMakeFiles/bsn_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/bsn_interfaces/msg/detail/target_system_data__type_support.cpp.o
+[ 48%] Building CXX object CMakeFiles/bsn_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/bsn_interfaces/msg/exception__type_support.cpp.o
+[ 49%] Building CXX object CMakeFiles/bsn_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/bsn_interfaces/srv/patient_data__type_support.cpp.o
+[ 50%] Building C object CMakeFiles/bsn_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/bsn_interfaces/msg/detail/event__type_support.c.o
+[ 51%] Building CXX object CMakeFiles/bsn_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/bsn_interfaces/msg/detail/energy_status__type_support.cpp.o
+[ 52%] Building CXX object CMakeFiles/bsn_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/bsn_interfaces/srv/effector_register__type_support.cpp.o
+[ 53%] Building C object CMakeFiles/bsn_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/bsn_interfaces/msg/detail/sensor_data__type_support.c.o
+[ 53%] Building C object CMakeFiles/bsn_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/bsn_interfaces/msg/detail/target_system_data__type_support.c.o
+[ 54%] Building C object CMakeFiles/bsn_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/bsn_interfaces/msg/detail/energy_status__type_support.c.o
+[ 54%] Building CXX object CMakeFiles/bsn_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/bsn_interfaces/msg/detail/dds_fastrtps/event__type_support.cpp.o
+[ 55%] Building C object CMakeFiles/bsn_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/bsn_interfaces/msg/detail/adaptation_command__type_support.c.o
+[ 56%] Building C object CMakeFiles/bsn_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/bsn_interfaces/msg/detail/status__type_support.c.o
+[ 56%] Building CXX object CMakeFiles/bsn_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/bsn_interfaces/msg/detail/dds_fastrtps/sensor_data__type_support.cpp.o
+[ 56%] Building CXX object CMakeFiles/bsn_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/bsn_interfaces/msg/detail/adaptation_command__type_support.cpp.o
+[ 57%] Building CXX object CMakeFiles/bsn_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/bsn_interfaces/msg/detail/dds_fastrtps/target_system_data__type_support.cpp.o
+[ 57%] Building CXX object CMakeFiles/bsn_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/bsn_interfaces/srv/data_access_request__type_support.cpp.o
+[ 58%] Building C object CMakeFiles/bsn_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/bsn_interfaces/msg/detail/persist__type_support.c.o
+[ 59%] Building CXX object CMakeFiles/bsn_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/bsn_interfaces/msg/detail/status__type_support.cpp.o
+[ 59%] Building CXX object CMakeFiles/bsn_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/bsn_interfaces/msg/detail/dds_fastrtps/energy_status__type_support.cpp.o
+[ 60%] Building CXX object CMakeFiles/bsn_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/bsn_interfaces/msg/detail/event__type_support_c.cpp.o
+[ 60%] Building C object CMakeFiles/bsn_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/bsn_interfaces/msg/detail/uncertainty__type_support.c.o
+[ 61%] Building C object CMakeFiles/bsn_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/bsn_interfaces/msg/detail/exception__type_support.c.o
+[ 61%] Building CXX object CMakeFiles/bsn_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/bsn_interfaces/msg/detail/persist__type_support.cpp.o
+[ 62%] Building C object CMakeFiles/bsn_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/bsn_interfaces/msg/detail/strategy__type_support.c.o
+[ 62%] Building CXX object CMakeFiles/bsn_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/bsn_interfaces/msg/detail/sensor_data__type_support_c.cpp.o
+[ 63%] Building CXX object CMakeFiles/bsn_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/bsn_interfaces/msg/detail/target_system_data__type_support_c.cpp.o
+[ 63%] Building C object CMakeFiles/bsn_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/bsn_interfaces/srv/detail/patient_data__type_support.c.o
+[ 65%] Building C object CMakeFiles/bsn_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/bsn_interfaces/srv/detail/effector_register__type_support.c.o
+[ 65%] Building CXX object CMakeFiles/bsn_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/bsn_interfaces/msg/detail/energy_status__type_support_c.cpp.o
+[ 65%] Building C object CMakeFiles/bsn_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/bsn_interfaces/srv/detail/data_access_request__type_support.c.o
+[ 66%] Building CXX object CMakeFiles/bsn_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/bsn_interfaces/msg/detail/dds_fastrtps/adaptation_command__type_support.cpp.o
+[ 67%] Building C object CMakeFiles/bsn_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/bsn_interfaces/srv/detail/engine_request__type_support.c.o
+[ 68%] Building CXX object CMakeFiles/bsn_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/bsn_interfaces/msg/detail/uncertainty__type_support.cpp.o
+[ 69%] Linking C shared library libbsn_interfaces__rosidl_typesupport_introspection_c.so
+[ 69%] Building CXX object CMakeFiles/bsn_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/bsn_interfaces/msg/detail/dds_fastrtps/status__type_support.cpp.o
+[ 70%] Building CXX object CMakeFiles/bsn_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/bsn_interfaces/srv/engine_request__type_support.cpp.o
+[ 71%] Building CXX object CMakeFiles/bsn_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/bsn_interfaces/msg/detail/dds_fastrtps/persist__type_support.cpp.o
+[ 72%] Building CXX object CMakeFiles/bsn_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/bsn_interfaces/msg/detail/dds_fastrtps/uncertainty__type_support.cpp.o
+[ 72%] Building CXX object CMakeFiles/bsn_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/bsn_interfaces/msg/detail/dds_fastrtps/exception__type_support.cpp.o
+[ 72%] Building CXX object CMakeFiles/bsn_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/bsn_interfaces/msg/detail/adaptation_command__type_support_c.cpp.o
+[ 72%] Built target bsn_interfaces__rosidl_typesupport_introspection_c
+[ 73%] Building CXX object CMakeFiles/bsn_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/bsn_interfaces/msg/detail/exception__type_support.cpp.o
+[ 74%] Building CXX object CMakeFiles/bsn_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/bsn_interfaces/msg/detail/status__type_support_c.cpp.o
+[ 74%] Building CXX object CMakeFiles/bsn_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/bsn_interfaces/msg/detail/strategy__type_support.cpp.o
+[ 74%] Building CXX object CMakeFiles/bsn_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/bsn_interfaces/msg/detail/persist__type_support_c.cpp.o
+[ 75%] Building CXX object CMakeFiles/bsn_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/bsn_interfaces/msg/detail/dds_fastrtps/strategy__type_support.cpp.o
+[ 76%] Building CXX object CMakeFiles/bsn_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/bsn_interfaces/msg/detail/uncertainty__type_support_c.cpp.o
+[ 77%] Building CXX object CMakeFiles/bsn_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/bsn_interfaces/srv/detail/patient_data__type_support.cpp.o
+[ 77%] Linking CXX shared library libbsn_interfaces__rosidl_typesupport_cpp.so
+[ 78%] Building CXX object CMakeFiles/bsn_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/bsn_interfaces/msg/detail/exception__type_support_c.cpp.o
+[ 78%] Building CXX object CMakeFiles/bsn_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/bsn_interfaces/srv/detail/effector_register__type_support.cpp.o
+[ 78%] Building CXX object CMakeFiles/bsn_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/bsn_interfaces/srv/detail/dds_fastrtps/patient_data__type_support.cpp.o
+[ 79%] Building CXX object CMakeFiles/bsn_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/bsn_interfaces/srv/detail/data_access_request__type_support.cpp.o
+[ 79%] Building CXX object CMakeFiles/bsn_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/bsn_interfaces/msg/detail/strategy__type_support_c.cpp.o
+[ 79%] Built target bsn_interfaces__rosidl_typesupport_cpp
+[ 80%] Building CXX object CMakeFiles/bsn_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/bsn_interfaces/srv/detail/engine_request__type_support.cpp.o
+[ 81%] Building CXX object CMakeFiles/bsn_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/bsn_interfaces/srv/detail/dds_fastrtps/effector_register__type_support.cpp.o
+[ 82%] Building CXX object CMakeFiles/bsn_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/bsn_interfaces/srv/detail/patient_data__type_support_c.cpp.o
+[ 83%] Building CXX object CMakeFiles/bsn_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/bsn_interfaces/srv/detail/dds_fastrtps/data_access_request__type_support.cpp.o
+[ 83%] Building CXX object CMakeFiles/bsn_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/bsn_interfaces/srv/detail/effector_register__type_support_c.cpp.o
+[ 84%] Building CXX object CMakeFiles/bsn_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/bsn_interfaces/srv/detail/data_access_request__type_support_c.cpp.o
+[ 85%] Building CXX object CMakeFiles/bsn_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/bsn_interfaces/srv/detail/engine_request__type_support_c.cpp.o
+[ 85%] Building CXX object CMakeFiles/bsn_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/bsn_interfaces/srv/detail/dds_fastrtps/engine_request__type_support.cpp.o
+[ 85%] Linking CXX shared library libbsn_interfaces__rosidl_typesupport_introspection_cpp.so
+[ 85%] Built target bsn_interfaces__rosidl_typesupport_introspection_cpp
+[ 85%] Linking CXX shared library libbsn_interfaces__rosidl_typesupport_fastrtps_c.so
+[ 86%] Linking CXX shared library libbsn_interfaces__rosidl_typesupport_fastrtps_cpp.so
+[ 86%] Built target bsn_interfaces__rosidl_typesupport_fastrtps_c
+[ 86%] Built target bsn_interfaces__rosidl_typesupport_fastrtps_cpp
+[ 86%] Built target bsn_interfaces
+[ 87%] Generating Python code for ROS interfaces
+[ 87%] Built target bsn_interfaces__py
+[ 88%] Building C object CMakeFiles/bsn_interfaces__rosidl_generator_py.dir/rosidl_generator_py/bsn_interfaces/msg/_sensor_data_s.c.o
+[ 88%] Building C object CMakeFiles/bsn_interfaces__rosidl_generator_py.dir/rosidl_generator_py/bsn_interfaces/msg/_adaptation_command_s.c.o
+[ 89%] Building C object CMakeFiles/bsn_interfaces__rosidl_generator_py.dir/rosidl_generator_py/bsn_interfaces/msg/_target_system_data_s.c.o
+[ 89%] Building C object CMakeFiles/bsn_interfaces__rosidl_generator_py.dir/rosidl_generator_py/bsn_interfaces/msg/_uncertainty_s.c.o
+[ 91%] Building C object CMakeFiles/bsn_interfaces__rosidl_generator_py.dir/rosidl_generator_py/bsn_interfaces/msg/_status_s.c.o
+[ 91%] Building C object CMakeFiles/bsn_interfaces__rosidl_generator_py.dir/rosidl_generator_py/bsn_interfaces/msg/_exception_s.c.o
+[ 91%] Building C object CMakeFiles/bsn_interfaces__rosidl_generator_py.dir/rosidl_generator_py/bsn_interfaces/msg/_strategy_s.c.o
+[ 91%] Building C object CMakeFiles/bsn_interfaces__rosidl_generator_py.dir/rosidl_generator_py/bsn_interfaces/msg/_energy_status_s.c.o
+[ 93%] Building C object CMakeFiles/bsn_interfaces__rosidl_generator_py.dir/rosidl_generator_py/bsn_interfaces/msg/_persist_s.c.o
+[ 94%] Building C object CMakeFiles/bsn_interfaces__rosidl_generator_py.dir/rosidl_generator_py/bsn_interfaces/srv/_effector_register_s.c.o
+[ 94%] Building C object CMakeFiles/bsn_interfaces__rosidl_generator_py.dir/rosidl_generator_py/bsn_interfaces/msg/_event_s.c.o
+[ 95%] Building C object CMakeFiles/bsn_interfaces__rosidl_generator_py.dir/rosidl_generator_py/bsn_interfaces/srv/_patient_data_s.c.o
+[ 96%] Building C object CMakeFiles/bsn_interfaces__rosidl_generator_py.dir/rosidl_generator_py/bsn_interfaces/srv/_data_access_request_s.c.o
+[ 96%] Building C object CMakeFiles/bsn_interfaces__rosidl_generator_py.dir/rosidl_generator_py/bsn_interfaces/srv/_engine_request_s.c.o
+[ 96%] Linking C shared library libbsn_interfaces__rosidl_generator_py.so
+[ 96%] Built target bsn_interfaces__rosidl_generator_py
+[ 98%] Building C object CMakeFiles/bsn_interfaces_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/bsn_interfaces/_bsn_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o
+[ 98%] Building C object CMakeFiles/bsn_interfaces_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/bsn_interfaces/_bsn_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o
+[ 98%] Building C object CMakeFiles/bsn_interfaces_s__rosidl_typesupport_c.dir/rosidl_generator_py/bsn_interfaces/_bsn_interfaces_s.ep.rosidl_typesupport_c.c.o
+[100%] Linking C shared module rosidl_generator_py/bsn_interfaces/bsn_interfaces_s__rosidl_typesupport_introspection_c.so
+[100%] Linking C shared module rosidl_generator_py/bsn_interfaces/bsn_interfaces_s__rosidl_typesupport_c.so
+[100%] Linking C shared module rosidl_generator_py/bsn_interfaces/bsn_interfaces_s__rosidl_typesupport_fastrtps_c.so
+[100%] Built target bsn_interfaces_s__rosidl_typesupport_c
+[100%] Built target bsn_interfaces_s__rosidl_typesupport_introspection_c
+[100%] Built target bsn_interfaces_s__rosidl_typesupport_fastrtps_c
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/ament_index/resource_index/rosidl_interfaces/bsn_interfaces
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/msg/Event.json
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/msg/SensorData.json
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/msg/TargetSystemData.json
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/msg/EnergyStatus.json
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/msg/AdaptationCommand.json
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/msg/Status.json
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/msg/Persist.json
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/msg/Uncertainty.json
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/msg/Exception.json
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/msg/Strategy.json
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/srv/PatientData.json
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/srv/EffectorRegister.json
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/srv/DataAccessRequest.json
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/srv/EngineRequest.json
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/adaptation_command.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/adaptation_command__functions.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/adaptation_command__struct.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/adaptation_command__type_support.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/energy_status__functions.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/energy_status__struct.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/energy_status__type_support.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/event__functions.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/event__struct.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/event__type_support.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/exception__functions.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/exception__struct.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/exception__type_support.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/persist__functions.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/persist__struct.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/persist__type_support.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/sensor_data__functions.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/sensor_data__struct.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/sensor_data__type_support.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/status__functions.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/status__struct.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/status__type_support.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/strategy__functions.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/strategy__struct.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/strategy__type_support.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/target_system_data__functions.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/target_system_data__struct.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/target_system_data__type_support.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/uncertainty__functions.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/uncertainty__struct.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/uncertainty__type_support.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/energy_status.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/event.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/exception.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/persist.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/rosidl_generator_c__visibility_control.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/sensor_data.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/status.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/strategy.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/target_system_data.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/uncertainty.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/srv/data_access_request.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/srv/detail/data_access_request__functions.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/srv/detail/data_access_request__struct.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/srv/detail/data_access_request__type_support.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/srv/detail/effector_register__functions.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/srv/detail/effector_register__struct.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/srv/detail/effector_register__type_support.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/srv/detail/engine_request__functions.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/srv/detail/engine_request__struct.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/srv/detail/engine_request__type_support.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/srv/detail/patient_data__functions.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/srv/detail/patient_data__struct.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/srv/detail/patient_data__type_support.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/srv/effector_register.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/srv/engine_request.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/srv/patient_data.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/environment/library_path.sh
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/environment/library_path.dsv
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/adaptation_command__rosidl_typesupport_fastrtps_c.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/energy_status__rosidl_typesupport_fastrtps_c.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/event__rosidl_typesupport_fastrtps_c.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/exception__rosidl_typesupport_fastrtps_c.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/persist__rosidl_typesupport_fastrtps_c.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/sensor_data__rosidl_typesupport_fastrtps_c.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/status__rosidl_typesupport_fastrtps_c.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/strategy__rosidl_typesupport_fastrtps_c.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/target_system_data__rosidl_typesupport_fastrtps_c.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/uncertainty__rosidl_typesupport_fastrtps_c.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/srv/detail/data_access_request__rosidl_typesupport_fastrtps_c.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/srv/detail/effector_register__rosidl_typesupport_fastrtps_c.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/srv/detail/engine_request__rosidl_typesupport_fastrtps_c.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/srv/detail/patient_data__rosidl_typesupport_fastrtps_c.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/adaptation_command.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/adaptation_command__builder.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/adaptation_command__struct.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/adaptation_command__traits.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/adaptation_command__type_support.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/energy_status__builder.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/energy_status__struct.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/energy_status__traits.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/energy_status__type_support.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/event__builder.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/event__struct.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/event__traits.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/event__type_support.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/exception__builder.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/exception__struct.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/exception__traits.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/exception__type_support.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/persist__builder.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/persist__struct.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/persist__traits.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/persist__type_support.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/sensor_data__builder.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/sensor_data__struct.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/sensor_data__traits.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/sensor_data__type_support.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/status__builder.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/status__struct.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/status__traits.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/status__type_support.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/strategy__builder.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/strategy__struct.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/strategy__traits.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/strategy__type_support.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/target_system_data__builder.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/target_system_data__struct.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/target_system_data__traits.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/target_system_data__type_support.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/uncertainty__builder.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/uncertainty__struct.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/uncertainty__traits.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/uncertainty__type_support.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/energy_status.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/event.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/exception.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/persist.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/sensor_data.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/status.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/strategy.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/target_system_data.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/uncertainty.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/srv/data_access_request.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/srv/detail/data_access_request__builder.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/srv/detail/data_access_request__struct.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/srv/detail/data_access_request__traits.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/srv/detail/data_access_request__type_support.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/srv/detail/effector_register__builder.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/srv/detail/effector_register__struct.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/srv/detail/effector_register__traits.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/srv/detail/effector_register__type_support.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/srv/detail/engine_request__builder.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/srv/detail/engine_request__struct.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/srv/detail/engine_request__traits.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/srv/detail/engine_request__type_support.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/srv/detail/patient_data__builder.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/srv/detail/patient_data__struct.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/srv/detail/patient_data__traits.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/srv/detail/patient_data__type_support.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/srv/effector_register.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/srv/engine_request.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/srv/patient_data.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/adaptation_command__rosidl_typesupport_fastrtps_cpp.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/energy_status__rosidl_typesupport_fastrtps_cpp.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/event__rosidl_typesupport_fastrtps_cpp.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/exception__rosidl_typesupport_fastrtps_cpp.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/persist__rosidl_typesupport_fastrtps_cpp.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/sensor_data__rosidl_typesupport_fastrtps_cpp.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/status__rosidl_typesupport_fastrtps_cpp.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/strategy__rosidl_typesupport_fastrtps_cpp.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/target_system_data__rosidl_typesupport_fastrtps_cpp.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/uncertainty__rosidl_typesupport_fastrtps_cpp.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/srv/detail/data_access_request__rosidl_typesupport_fastrtps_cpp.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/srv/detail/effector_register__rosidl_typesupport_fastrtps_cpp.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/srv/detail/engine_request__rosidl_typesupport_fastrtps_cpp.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/srv/detail/patient_data__rosidl_typesupport_fastrtps_cpp.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/adaptation_command__rosidl_typesupport_introspection_c.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/energy_status__rosidl_typesupport_introspection_c.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/event__rosidl_typesupport_introspection_c.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/exception__rosidl_typesupport_introspection_c.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/persist__rosidl_typesupport_introspection_c.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/sensor_data__rosidl_typesupport_introspection_c.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/status__rosidl_typesupport_introspection_c.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/strategy__rosidl_typesupport_introspection_c.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/target_system_data__rosidl_typesupport_introspection_c.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/uncertainty__rosidl_typesupport_introspection_c.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/srv/detail/data_access_request__rosidl_typesupport_introspection_c.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/srv/detail/effector_register__rosidl_typesupport_introspection_c.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/srv/detail/engine_request__rosidl_typesupport_introspection_c.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/srv/detail/patient_data__rosidl_typesupport_introspection_c.h
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/adaptation_command__rosidl_typesupport_introspection_cpp.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/energy_status__rosidl_typesupport_introspection_cpp.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/event__rosidl_typesupport_introspection_cpp.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/exception__rosidl_typesupport_introspection_cpp.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/persist__rosidl_typesupport_introspection_cpp.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/sensor_data__rosidl_typesupport_introspection_cpp.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/status__rosidl_typesupport_introspection_cpp.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/strategy__rosidl_typesupport_introspection_cpp.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/target_system_data__rosidl_typesupport_introspection_cpp.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/msg/detail/uncertainty__rosidl_typesupport_introspection_cpp.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/srv/detail/data_access_request__rosidl_typesupport_introspection_cpp.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/srv/detail/effector_register__rosidl_typesupport_introspection_cpp.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/srv/detail/engine_request__rosidl_typesupport_introspection_cpp.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/include/bsn_interfaces/bsn_interfaces/srv/detail/patient_data__rosidl_typesupport_introspection_cpp.hpp
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/environment/pythonpath.sh
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/environment/pythonpath.dsv
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/python3.12/site-packages/bsn_interfaces-0.0.0-py3.12.egg-info/PKG-INFO
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/python3.12/site-packages/bsn_interfaces-0.0.0-py3.12.egg-info/SOURCES.txt
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/python3.12/site-packages/bsn_interfaces-0.0.0-py3.12.egg-info/dependency_links.txt
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/python3.12/site-packages/bsn_interfaces-0.0.0-py3.12.egg-info/top_level.txt
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/python3.12/site-packages/bsn_interfaces/__init__.py
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/python3.12/site-packages/bsn_interfaces/_bsn_interfaces_s.ep.rosidl_typesupport_c.c
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/python3.12/site-packages/bsn_interfaces/_bsn_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/python3.12/site-packages/bsn_interfaces/_bsn_interfaces_s.ep.rosidl_typesupport_introspection_c.c
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/python3.12/site-packages/bsn_interfaces/bsn_interfaces_s__rosidl_typesupport_c.so
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/python3.12/site-packages/bsn_interfaces/bsn_interfaces_s__rosidl_typesupport_fastrtps_c.so
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/python3.12/site-packages/bsn_interfaces/bsn_interfaces_s__rosidl_typesupport_introspection_c.so
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/python3.12/site-packages/bsn_interfaces/msg/__init__.py
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/python3.12/site-packages/bsn_interfaces/msg/_adaptation_command.py
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/python3.12/site-packages/bsn_interfaces/msg/_adaptation_command_s.c
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/python3.12/site-packages/bsn_interfaces/msg/_energy_status.py
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/python3.12/site-packages/bsn_interfaces/msg/_energy_status_s.c
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/python3.12/site-packages/bsn_interfaces/msg/_event.py
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/python3.12/site-packages/bsn_interfaces/msg/_event_s.c
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/python3.12/site-packages/bsn_interfaces/msg/_exception.py
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/python3.12/site-packages/bsn_interfaces/msg/_exception_s.c
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/python3.12/site-packages/bsn_interfaces/msg/_persist.py
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/python3.12/site-packages/bsn_interfaces/msg/_persist_s.c
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/python3.12/site-packages/bsn_interfaces/msg/_sensor_data.py
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/python3.12/site-packages/bsn_interfaces/msg/_sensor_data_s.c
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/python3.12/site-packages/bsn_interfaces/msg/_status.py
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/python3.12/site-packages/bsn_interfaces/msg/_status_s.c
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/python3.12/site-packages/bsn_interfaces/msg/_strategy.py
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/python3.12/site-packages/bsn_interfaces/msg/_strategy_s.c
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/python3.12/site-packages/bsn_interfaces/msg/_target_system_data.py
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/python3.12/site-packages/bsn_interfaces/msg/_target_system_data_s.c
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/python3.12/site-packages/bsn_interfaces/msg/_uncertainty.py
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/python3.12/site-packages/bsn_interfaces/msg/_uncertainty_s.c
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/python3.12/site-packages/bsn_interfaces/srv/__init__.py
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/python3.12/site-packages/bsn_interfaces/srv/_data_access_request.py
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/python3.12/site-packages/bsn_interfaces/srv/_data_access_request_s.c
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/python3.12/site-packages/bsn_interfaces/srv/_effector_register.py
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/python3.12/site-packages/bsn_interfaces/srv/_effector_register_s.c
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/python3.12/site-packages/bsn_interfaces/srv/_engine_request.py
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/python3.12/site-packages/bsn_interfaces/srv/_engine_request_s.c
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/python3.12/site-packages/bsn_interfaces/srv/_patient_data.py
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/python3.12/site-packages/bsn_interfaces/srv/_patient_data_s.c
+-- Up-to-date symlink: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/python3.12/site-packages/bsn_interfaces/bsn_interfaces_s__rosidl_typesupport_fastrtps_c.so
+-- Up-to-date symlink: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/python3.12/site-packages/bsn_interfaces/bsn_interfaces_s__rosidl_typesupport_introspection_c.so
+-- Up-to-date symlink: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/python3.12/site-packages/bsn_interfaces/bsn_interfaces_s__rosidl_typesupport_c.so
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/rust/Cargo.toml
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/rust/build.rs
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/rust/src/lib.rs
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/rust/src/msg.rs
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/rust/src/msg/rmw.rs
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/rust/src/srv.rs
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/rust/src/srv/rmw.rs
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/msg/Event.idl
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/msg/SensorData.idl
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/msg/TargetSystemData.idl
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/msg/EnergyStatus.idl
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/msg/AdaptationCommand.idl
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/msg/Status.idl
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/msg/Persist.idl
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/msg/Uncertainty.idl
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/msg/Exception.idl
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/msg/Strategy.idl
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/srv/PatientData.idl
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/srv/EffectorRegister.idl
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/srv/DataAccessRequest.idl
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/srv/EngineRequest.idl
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/msg/Event.msg
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/msg/SensorData.msg
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/msg/TargetSystemData.msg
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/msg/EnergyStatus.msg
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/msg/AdaptationCommand.msg
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/msg/Status.msg
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/msg/Persist.msg
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/msg/Uncertainty.msg
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/msg/Exception.msg
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/msg/Strategy.msg
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/srv/PatientData.srv
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/srv/EffectorRegister.srv
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/srv/DataAccessRequest.srv
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/srv/EngineRequest.srv
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/ament_index/resource_index/package_run_dependencies/bsn_interfaces
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/ament_index/resource_index/parent_prefix_path/bsn_interfaces
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/environment/ament_prefix_path.sh
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/environment/ament_prefix_path.dsv
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/environment/path.sh
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/environment/path.dsv
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/local_setup.bash
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/local_setup.sh
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/local_setup.zsh
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/local_setup.dsv
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/package.dsv
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/ament_index/resource_index/packages/bsn_interfaces
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/cmake/rosidl_cmake-extras.cmake
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/cmake/ament_cmake_export_libraries-extras.cmake
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/cmake/ament_cmake_export_targets-extras.cmake
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/cmake/rosidl_cmake_aggregate_target-extras.cmake
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/cmake/bsn_interfacesConfig.cmake
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/cmake/bsn_interfacesConfig-version.cmake
+-- Symlinking: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/package.xml
+-- Installing: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/libbsn_interfaces__rosidl_generator_c.so
+-- Set non-toolchain portion of runtime path of "/tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/libbsn_interfaces__rosidl_generator_c.so" to ""
+-- Installing: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/libbsn_interfaces__rosidl_typesupport_fastrtps_c.so
+-- Set non-toolchain portion of runtime path of "/tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/libbsn_interfaces__rosidl_typesupport_fastrtps_c.so" to ""
+-- Installing: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/libbsn_interfaces__rosidl_typesupport_fastrtps_cpp.so
+-- Set non-toolchain portion of runtime path of "/tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/libbsn_interfaces__rosidl_typesupport_fastrtps_cpp.so" to ""
+-- Installing: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/libbsn_interfaces__rosidl_typesupport_introspection_c.so
+-- Set non-toolchain portion of runtime path of "/tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/libbsn_interfaces__rosidl_typesupport_introspection_c.so" to ""
+-- Installing: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/libbsn_interfaces__rosidl_typesupport_c.so
+-- Set non-toolchain portion of runtime path of "/tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/libbsn_interfaces__rosidl_typesupport_c.so" to ""
+-- Installing: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/libbsn_interfaces__rosidl_typesupport_introspection_cpp.so
+-- Set non-toolchain portion of runtime path of "/tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/libbsn_interfaces__rosidl_typesupport_introspection_cpp.so" to ""
+-- Installing: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/libbsn_interfaces__rosidl_typesupport_cpp.so
+-- Set non-toolchain portion of runtime path of "/tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/libbsn_interfaces__rosidl_typesupport_cpp.so" to ""
+Listing '/tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/python3.12/site-packages/bsn_interfaces'...
+Compiling '/tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/python3.12/site-packages/bsn_interfaces/__init__.py'...
+Listing '/tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/python3.12/site-packages/bsn_interfaces/msg'...
+Compiling '/tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/python3.12/site-packages/bsn_interfaces/msg/__init__.py'...
+Compiling '/tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/python3.12/site-packages/bsn_interfaces/msg/_adaptation_command.py'...
+Compiling '/tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/python3.12/site-packages/bsn_interfaces/msg/_energy_status.py'...
+Compiling '/tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/python3.12/site-packages/bsn_interfaces/msg/_event.py'...
+Compiling '/tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/python3.12/site-packages/bsn_interfaces/msg/_exception.py'...
+Compiling '/tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/python3.12/site-packages/bsn_interfaces/msg/_persist.py'...
+Compiling '/tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/python3.12/site-packages/bsn_interfaces/msg/_sensor_data.py'...
+Compiling '/tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/python3.12/site-packages/bsn_interfaces/msg/_status.py'...
+Compiling '/tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/python3.12/site-packages/bsn_interfaces/msg/_strategy.py'...
+Compiling '/tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/python3.12/site-packages/bsn_interfaces/msg/_target_system_data.py'...
+Compiling '/tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/python3.12/site-packages/bsn_interfaces/msg/_uncertainty.py'...
+Listing '/tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/python3.12/site-packages/bsn_interfaces/srv'...
+Compiling '/tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/python3.12/site-packages/bsn_interfaces/srv/__init__.py'...
+Compiling '/tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/python3.12/site-packages/bsn_interfaces/srv/_data_access_request.py'...
+Compiling '/tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/python3.12/site-packages/bsn_interfaces/srv/_effector_register.py'...
+Compiling '/tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/python3.12/site-packages/bsn_interfaces/srv/_engine_request.py'...
+Compiling '/tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/python3.12/site-packages/bsn_interfaces/srv/_patient_data.py'...
+-- Installing: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/libbsn_interfaces__rosidl_generator_py.so
+-- Set non-toolchain portion of runtime path of "/tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/libbsn_interfaces__rosidl_generator_py.so" to ""
+-- Installing: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/cmake/export_bsn_interfaces__rosidl_generator_cExport.cmake
+-- Installing: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/cmake/export_bsn_interfaces__rosidl_generator_cExport-noconfig.cmake
+-- Installing: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/cmake/export_bsn_interfaces__rosidl_typesupport_fastrtps_cExport.cmake
+-- Installing: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/cmake/export_bsn_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+-- Installing: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/cmake/export_bsn_interfaces__rosidl_generator_cppExport.cmake
+-- Installing: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/cmake/export_bsn_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake
+-- Installing: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/cmake/export_bsn_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+-- Installing: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/cmake/bsn_interfaces__rosidl_typesupport_introspection_cExport.cmake
+-- Installing: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/cmake/bsn_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake
+-- Installing: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/cmake/bsn_interfaces__rosidl_typesupport_cExport.cmake
+-- Installing: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/cmake/bsn_interfaces__rosidl_typesupport_cExport-noconfig.cmake
+-- Installing: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/cmake/bsn_interfaces__rosidl_typesupport_introspection_cppExport.cmake
+-- Installing: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/cmake/bsn_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+-- Installing: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/cmake/bsn_interfaces__rosidl_typesupport_cppExport.cmake
+-- Installing: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/cmake/bsn_interfaces__rosidl_typesupport_cppExport-noconfig.cmake
+-- Installing: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/cmake/export_bsn_interfaces__rosidl_generator_pyExport.cmake
+-- Installing: /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/share/bsn_interfaces/cmake/export_bsn_interfaces__rosidl_generator_pyExport-noconfig.cmake
+---
+Finished <<< bsn_interfaces [17.9s]
+Starting >>> shared_components
+Starting >>> patient
+Starting >>> sensor
+--- output: patient
+running develop
+running egg_info
+creating patient.egg-info
+writing patient.egg-info/PKG-INFO
+writing dependency_links to patient.egg-info/dependency_links.txt
+writing entry points to patient.egg-info/entry_points.txt
+writing requirements to patient.egg-info/requires.txt
+writing top-level names to patient.egg-info/top_level.txt
+writing manifest file 'patient.egg-info/SOURCES.txt'
+reading manifest file 'patient.egg-info/SOURCES.txt'
+writing manifest file 'patient.egg-info/SOURCES.txt'
+running build_ext
+Creating /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/patient/lib/python3.12/site-packages/patient.egg-link (link to .)
+Installing patient script to /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/patient/lib/patient
+
+Installed /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/build/patient
+running symlink_data
+creating /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/patient/share/ament_index
+creating /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/patient/share/ament_index/resource_index
+creating /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/patient/share/ament_index/resource_index/packages
+symbolically linking /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/build/patient/resource/patient -> /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/patient/share/ament_index/resource_index/packages
+symbolically linking /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/build/patient/package.xml -> /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/patient/share/patient
+creating /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/patient/share/patient/launch
+symbolically linking /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/build/patient/launch/patient_test_launch.py -> /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/patient/share/patient/launch
+creating /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/patient/share/patient/config
+symbolically linking /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/build/patient/config/patient_test_params.yaml -> /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/patient/share/patient/config
+symbolically linking /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/build/patient/config/mock_patient.yaml -> /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/patient/share/patient/config
+symbolically linking /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/build/patient/config/patient_params.yaml -> /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/patient/share/patient/config
+---
+Finished <<< patient [1.97s]
+--- output: shared_components
+running develop
+running egg_info
+creating shared_components.egg-info
+writing shared_components.egg-info/PKG-INFO
+writing dependency_links to shared_components.egg-info/dependency_links.txt
+writing requirements to shared_components.egg-info/requires.txt
+writing top-level names to shared_components.egg-info/top_level.txt
+writing manifest file 'shared_components.egg-info/SOURCES.txt'
+reading manifest file 'shared_components.egg-info/SOURCES.txt'
+writing manifest file 'shared_components.egg-info/SOURCES.txt'
+running build_ext
+Creating /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/shared_components/lib/python3.12/site-packages/shared-components.egg-link (link to .)
+
+Installed /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/build/shared_components
+running symlink_data
+creating /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/shared_components/share/ament_index
+creating /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/shared_components/share/ament_index/resource_index
+creating /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/shared_components/share/ament_index/resource_index/packages
+symbolically linking /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/build/shared_components/resource/shared_components -> /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/shared_components/share/ament_index/resource_index/packages
+symbolically linking /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/build/shared_components/package.xml -> /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/shared_components/share/shared_components
+---
+Finished <<< shared_components [2.01s]
+Starting >>> central_hub
+--- output: sensor
+running develop
+running egg_info
+creating sensor.egg-info
+writing sensor.egg-info/PKG-INFO
+writing dependency_links to sensor.egg-info/dependency_links.txt
+writing entry points to sensor.egg-info/entry_points.txt
+writing requirements to sensor.egg-info/requires.txt
+writing top-level names to sensor.egg-info/top_level.txt
+writing manifest file 'sensor.egg-info/SOURCES.txt'
+reading manifest file 'sensor.egg-info/SOURCES.txt'
+writing manifest file 'sensor.egg-info/SOURCES.txt'
+running build_ext
+Creating /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/sensor/lib/python3.12/site-packages/sensor.egg-link (link to .)
+Installing sensor script to /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/sensor/lib/sensor
+
+Installed /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/build/sensor
+running symlink_data
+creating /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/sensor/share/ament_index
+creating /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/sensor/share/ament_index/resource_index
+creating /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/sensor/share/ament_index/resource_index/packages
+symbolically linking /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/build/sensor/resource/sensor -> /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/sensor/share/ament_index/resource_index/packages
+symbolically linking /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/build/sensor/package.xml -> /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/sensor/share/sensor
+creating /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/sensor/share/sensor/launch
+symbolically linking /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/build/sensor/launch/sensor_testing_launch.py -> /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/sensor/share/sensor/launch
+creating /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/sensor/share/sensor/config
+symbolically linking /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/build/sensor/config/glucosemeter.yaml -> /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/sensor/share/sensor/config
+symbolically linking /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/build/sensor/config/abpd.yaml -> /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/sensor/share/sensor/config
+symbolically linking /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/build/sensor/config/oximeter.yaml -> /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/sensor/share/sensor/config
+symbolically linking /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/build/sensor/config/ecg.yaml -> /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/sensor/share/sensor/config
+symbolically linking /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/build/sensor/config/abps.yaml -> /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/sensor/share/sensor/config
+symbolically linking /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/build/sensor/config/thermometer.yaml -> /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/sensor/share/sensor/config
+---
+Finished <<< sensor [2.18s]
+--- output: central_hub
+running develop
+running egg_info
+creating central_hub.egg-info
+writing central_hub.egg-info/PKG-INFO
+writing dependency_links to central_hub.egg-info/dependency_links.txt
+writing entry points to central_hub.egg-info/entry_points.txt
+writing requirements to central_hub.egg-info/requires.txt
+writing top-level names to central_hub.egg-info/top_level.txt
+writing manifest file 'central_hub.egg-info/SOURCES.txt'
+reading manifest file 'central_hub.egg-info/SOURCES.txt'
+writing manifest file 'central_hub.egg-info/SOURCES.txt'
+running build_ext
+Creating /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/central_hub/lib/python3.12/site-packages/central-hub.egg-link (link to .)
+Installing emergency_detection script to /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/central_hub/lib/central_hub
+
+Installed /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/build/central_hub
+running symlink_data
+creating /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/central_hub/share/ament_index
+creating /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/central_hub/share/ament_index/resource_index
+creating /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/central_hub/share/ament_index/resource_index/packages
+symbolically linking /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/build/central_hub/resource/central_hub -> /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/central_hub/share/ament_index/resource_index/packages
+symbolically linking /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/build/central_hub/package.xml -> /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/central_hub/share/central_hub
+creating /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/central_hub/share/central_hub/launch
+symbolically linking /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/build/central_hub/launch/high_frequency_launch.py -> /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/central_hub/share/central_hub/launch
+symbolically linking /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/build/central_hub/launch/emergency_detection_launch.py -> /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/central_hub/share/central_hub/launch
+symbolically linking /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/build/central_hub/launch/ED_no_adaptation_launch.py -> /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/central_hub/share/central_hub/launch
+symbolically linking /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/build/central_hub/launch/emergency_detection_simplified.launch.py -> /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/central_hub/share/central_hub/launch
+symbolically linking /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/build/central_hub/launch/patient_mock_launch.py -> /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/central_hub/share/central_hub/launch
+symbolically linking /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/build/central_hub/launch/central_hub_standalone_launch.py -> /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/central_hub/share/central_hub/launch
+symbolically linking /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/build/central_hub/launch/persistance_launch.py -> /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/central_hub/share/central_hub/launch
+creating /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/central_hub/share/central_hub/config
+symbolically linking /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/build/central_hub/config/central_hub.yaml -> /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/central_hub/share/central_hub/config
+---
+Finished <<< central_hub [2.35s]
+Starting >>> bsn_bdd
+--- output: bsn_bdd
+running develop
+running egg_info
+creating bsn_bdd.egg-info
+writing bsn_bdd.egg-info/PKG-INFO
+writing dependency_links to bsn_bdd.egg-info/dependency_links.txt
+writing requirements to bsn_bdd.egg-info/requires.txt
+writing top-level names to bsn_bdd.egg-info/top_level.txt
+writing manifest file 'bsn_bdd.egg-info/SOURCES.txt'
+reading manifest file 'bsn_bdd.egg-info/SOURCES.txt'
+writing manifest file 'bsn_bdd.egg-info/SOURCES.txt'
+running build_ext
+Creating /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_bdd/lib/python3.12/site-packages/bsn-bdd.egg-link (link to .)
+
+Installed /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/build/bsn_bdd
+running symlink_data
+creating /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_bdd/share/ament_index
+creating /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_bdd/share/ament_index/resource_index
+creating /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_bdd/share/ament_index/resource_index/packages
+symbolically linking /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/build/bsn_bdd/resource/bsn_bdd -> /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_bdd/share/ament_index/resource_index/packages
+symbolically linking /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/build/bsn_bdd/package.xml -> /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_bdd/share/bsn_bdd
+---
+Finished <<< bsn_bdd [3.18s]
+
+Summary: 8 packages finished [25.8s]

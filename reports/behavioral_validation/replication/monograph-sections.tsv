@@ -1,0 +1,14 @@
+section	source	line	title
+5.3	tex/5_resultados.tex	162	Resultados da Identificação das Realizações dos Comportamentos
+5.3.1	tex/5_resultados.tex	169	Comportamentos e interfaces selecionadas
+5.3.2	tex/5_resultados.tex	192	Localização das realizações no ROS 1
+5.3.3	tex/5_resultados.tex	407	Delimitação das responsabilidades para o planejamento
+5.4	tex/5_resultados.tex	674	Reconstrução das Transformações de Migração e Implementação em ROS 2
+5.4.1	tex/5_resultados.tex	685	Transformações identificadas
+5.4.2	tex/5_resultados.tex	734	Registro das Transformações de Migração
+5.5	tex/5_resultados.tex	820	Estabelecimento da Ground Truth e Validação Comportamental da BSN
+5.5.1	tex/5_resultados.tex	834	Preparação dos testes e delimitação dos comportamentos
+5.5.2	tex/5_resultados.tex	1016	Interpretação dos oráculos e correspondência entre as versões
+5.5.3	tex/5_resultados.tex	1109	Confronto das evidências de execução
+6.2	tex/6_avaliacao.tex	49	RQ2 — Preservação Comportamental
+6.3	tex/6_avaliacao.tex	224	RQ3 — Caracterização das Transformações de Migração

@@ -1,0 +1,2 @@
+2026-11-28T18:36:44.252077+00:00 /usr/bin/python3 -m pytest --collect-only -q steps
+0 (0.766 s) native/collect.log

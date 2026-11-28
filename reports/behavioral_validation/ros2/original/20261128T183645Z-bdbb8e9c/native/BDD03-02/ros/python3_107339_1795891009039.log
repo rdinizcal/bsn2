@@ -1,0 +1,124 @@
+[INFO] [1795891009.200925589] [abpd_node]: Initialized sensor: abpd, vital sign: abpd, frequency: 1.0Hz
+[INFO] [1795891009.206723683] [abpd_node]: Lifecycle Manager initialized
+[INFO] [1795891009.212619894] [abpd_node]: PublisherManagerBase initialized successfully
+[INFO] [1795891009.470582244] [abpd_node]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795891009.470945538] [abpd_node]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795891009.475788351] [abpd_node]: Successfully registered with ParamAdapter
+[INFO] [1795891009.480263532] [abpd_node]: Starting individual lifecycle management...
+[INFO] [1795891009.480694258] [abpd_node]: Lifecycle auto-management started
+[INFO] [1795891011.481035003] [abpd_node]: Auto-configuring node...
+[INFO] [1795891011.481314781] [abpd_node]: Triggering node configuration...
+[INFO] [1795891011.481686943] [abpd_node]: Configuring abpd sensor...
+[INFO] [1795891011.485930094] [abpd_node]: Risk ranges configured for abpd: HR0=(-1.0, -1.0), MR0=(-1.0, -1.0), LR=(0.0, 80.0), MR1=(80.0, 90.0), HR1=(90.0, 300.0)
+[INFO] [1795891011.486515851] [abpd_node]: Node configuration successful
+[INFO] [1795891012.487091869] [abpd_node]: Triggering node activation...
+[INFO] [1795891012.487372847] [abpd_node]: Activating abpd sensor...
+[INFO] [1795891012.488039026] [abpd_node]: Node activation successful
+[INFO] [1795891013.477489591] [abpd_node]: Insufficient data for moving average. Current window size: 1
+[INFO] [1795891014.475393711] [abpd_node]: Insufficient data for moving average. Current window size: 2
+[INFO] [1795891015.475399980] [abpd_node]: Insufficient data for moving average. Current window size: 3
+[INFO] [1795891016.475454133] [abpd_node]: Insufficient data for moving average. Current window size: 4
+[INFO] [1795891017.476239840] [abpd_node]: ++Transfer++
+ Value: 37.108501641955, Risk: 1.45%, Level: low, Battery: 99.6%
+[INFO] [1795891018.475358622] [abpd_node]: ++Transfer++
+ Value: 39.87995759157619, Risk: 0.06%, Level: low, Battery: 99.4%
+[INFO] [1795891019.476071417] [abpd_node]: ++Transfer++
+ Value: 49.29729920136457, Risk: 4.65%, Level: low, Battery: 99.3%
+[INFO] [1795891020.475369257] [abpd_node]: ++Transfer++
+ Value: 50.06473225434179, Risk: 5.03%, Level: low, Battery: 99.2%
+[INFO] [1795891021.475050465] [abpd_node]: ++Transfer++
+ Value: 58.43309656184967, Risk: 9.22%, Level: low, Battery: 99.1%
+[INFO] [1795891022.475781063] [abpd_node]: ++Transfer++
+ Value: 56.36133014213523, Risk: 8.18%, Level: low, Battery: 98.9%
+[INFO] [1795891023.475249902] [abpd_node]: ++Transfer++
+ Value: 44.248216787665484, Risk: 2.12%, Level: low, Battery: 98.8%
+[INFO] [1795891024.476027016] [abpd_node]: ++Transfer++
+ Value: 44.14914806238366, Risk: 2.07%, Level: low, Battery: 98.7%
+[INFO] [1795891025.476252743] [abpd_node]: ++Transfer++
+ Value: 47.639162691507096, Risk: 3.82%, Level: low, Battery: 98.6%
+[INFO] [1795891026.476249645] [abpd_node]: ++Transfer++
+ Value: 47.527381351658235, Risk: 3.76%, Level: low, Battery: 98.4%
+[INFO] [1795891027.475861337] [abpd_node]: ++Transfer++
+ Value: 54.2456196984679, Risk: 7.12%, Level: low, Battery: 98.3%
+[INFO] [1795891028.475900840] [abpd_node]: ++Transfer++
+ Value: 53.42569561334544, Risk: 6.71%, Level: low, Battery: 98.2%
+[INFO] [1795891029.476044468] [abpd_node]: ++Transfer++
+ Value: 54.20008117472007, Risk: 7.10%, Level: low, Battery: 98.1%
+[INFO] [1795891030.475629242] [abpd_node]: ++Transfer++
+ Value: 43.84618633414918, Risk: 1.92%, Level: low, Battery: 97.9%
+[INFO] [1795891031.475563262] [abpd_node]: ++Transfer++
+ Value: 46.73021463195735, Risk: 3.37%, Level: low, Battery: 97.8%
+[INFO] [1795891032.476546808] [abpd_node]: ++Transfer++
+ Value: 47.15969573393441, Risk: 3.58%, Level: low, Battery: 97.7%
+[INFO] [1795891033.476069651] [abpd_node]: ++Transfer++
+ Value: 55.789318462478114, Risk: 7.89%, Level: low, Battery: 97.6%
+[INFO] [1795891034.476599532] [abpd_node]: ++Transfer++
+ Value: 54.31724413680617, Risk: 7.16%, Level: low, Battery: 97.4%
+[INFO] [1795891035.476652856] [abpd_node]: ++Transfer++
+ Value: 67.35112284435586, Risk: 13.68%, Level: low, Battery: 97.3%
+[INFO] [1795891036.477139657] [abpd_node]: ++Transfer++
+ Value: 68.45957430579674, Risk: 14.23%, Level: low, Battery: 97.2%
+[INFO] [1795891037.475540961] [abpd_node]: ++Transfer++
+ Value: 55.17568432235184, Risk: 7.59%, Level: low, Battery: 97.1%
+[INFO] [1795891038.475678225] [abpd_node]: ++Transfer++
+ Value: 56.63138949522005, Risk: 8.32%, Level: low, Battery: 96.9%
+[INFO] [1795891039.476791974] [abpd_node]: ++Transfer++
+ Value: 43.416445884763384, Risk: 1.71%, Level: low, Battery: 96.8%
+[INFO] [1795891040.475662948] [abpd_node]: ++Transfer++
+ Value: 33.81600357076809, Risk: 3.09%, Level: low, Battery: 96.7%
+[INFO] [1795891041.476781219] [abpd_node]: ++Transfer++
+ Value: 27.55545051368618, Risk: 6.22%, Level: low, Battery: 96.6%
+[INFO] [1795891042.477232975] [abpd_node]: ++Transfer++
+ Value: 34.66457280829245, Risk: 2.67%, Level: low, Battery: 96.4%
+[INFO] [1795891043.476174779] [abpd_node]: ++Transfer++
+ Value: 33.32880748806955, Risk: 3.34%, Level: low, Battery: 96.3%
+[INFO] [1795891044.476039998] [abpd_node]: ++Transfer++
+ Value: 35.209679359437494, Risk: 2.40%, Level: low, Battery: 96.2%
+[INFO] [1795891045.476137031] [abpd_node]: ++Transfer++
+ Value: 39.28464036879685, Risk: 0.36%, Level: low, Battery: 96.1%
+[INFO] [1795891046.476821751] [abpd_node]: ++Transfer++
+ Value: 34.30415394672521, Risk: 2.85%, Level: low, Battery: 95.9%
+[INFO] [1795891047.478285487] [abpd_node]: ++Transfer++
+ Value: 40.73686438347179, Risk: 0.37%, Level: low, Battery: 95.8%
+[INFO] [1795891048.479725998] [abpd_node]: ++Transfer++
+ Value: 46.0452330020405, Risk: 3.02%, Level: low, Battery: 95.7%
+[INFO] [1795891049.475697658] [abpd_node]: ++Transfer++
+ Value: 50.24086388306495, Risk: 5.12%, Level: low, Battery: 95.6%
+[INFO] [1795891050.476081651] [abpd_node]: ++Transfer++
+ Value: 45.188424326763524, Risk: 2.59%, Level: low, Battery: 95.4%
+[INFO] [1795891051.476382491] [abpd_node]: ++Transfer++
+ Value: 46.220197353518216, Risk: 3.11%, Level: low, Battery: 95.3%
+[INFO] [1795891052.477234552] [abpd_node]: ++Transfer++
+ Value: 39.50171799617299, Risk: 0.25%, Level: low, Battery: 95.2%
+[INFO] [1795891053.478790280] [abpd_node]: ++Transfer++
+ Value: 30.63503899321838, Risk: 4.68%, Level: low, Battery: 95.1%
+[INFO] [1795891054.476054285] [abpd_node]: ++Transfer++
+ Value: 34.7440384491921, Risk: 2.63%, Level: low, Battery: 94.9%
+[INFO] [1795891055.475551949] [abpd_node]: ++Transfer++
+ Value: 37.471322757058864, Risk: 1.26%, Level: low, Battery: 94.8%
+[INFO] [1795891056.475451130] [abpd_node]: ++Transfer++
+ Value: 36.19931672450989, Risk: 1.90%, Level: low, Battery: 94.7%
+[INFO] [1795891057.475422191] [abpd_node]: ++Transfer++
+ Value: 42.31614708447603, Risk: 1.16%, Level: low, Battery: 94.6%
+[INFO] [1795891058.475490505] [abpd_node]: ++Transfer++
+ Value: 48.88152262677341, Risk: 4.44%, Level: low, Battery: 94.4%
+[INFO] [1795891059.475261605] [abpd_node]: ++Transfer++
+ Value: 48.60876959734448, Risk: 4.30%, Level: low, Battery: 94.3%
+[INFO] [1795891060.475830805] [abpd_node]: ++Transfer++
+ Value: 60.232309658151436, Risk: 10.12%, Level: low, Battery: 94.2%
+[INFO] [1795891061.476358176] [abpd_node]: ++Transfer++
+ Value: 72.8978242267608, Risk: 16.45%, Level: low, Battery: 94.1%
+[INFO] [1795891062.490022157] [abpd_node]: ++Transfer++
+ Value: 76.14158851708305, Risk: 18.07%, Level: low, Battery: 93.9%
+[INFO] [1795891063.478751661] [abpd_node]: ++Transfer++
+ Value: 80.93667313835833, Risk: 25.12%, Level: moderate, Battery: 93.8%
+[INFO] [1795891064.476625717] [abpd_node]: ++Transfer++
+ Value: 87.63158441817356, Risk: 54.58%, Level: moderate, Battery: 93.7%
+[INFO] [1795891065.476498767] [abpd_node]: ++Transfer++
+ Value: 87.69564812777762, Risk: 54.86%, Level: moderate, Battery: 93.6%
+[INFO] [1795891066.478164245] [abpd_node]: ++Transfer++
+ Value: 87.08783654745524, Risk: 52.19%, Level: moderate, Battery: 93.4%
+[INFO] [1795891067.475476251] [abpd_node]: ++Transfer++
+ Value: 87.30147136755122, Risk: 53.13%, Level: moderate, Battery: 93.3%
+[INFO] [1795891068.475704390] [abpd_node]: ++Transfer++
+ Value: 87.24899821388075, Risk: 52.90%, Level: moderate, Battery: 93.2%

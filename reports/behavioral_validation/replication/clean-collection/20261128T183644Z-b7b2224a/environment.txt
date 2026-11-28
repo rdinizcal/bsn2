@@ -1,0 +1,40 @@
+3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]
+Python executable: /usr/bin/python3
+6.18.33.2-microsoft-standard-WSL2
+PRETTY_NAME="Ubuntu 24.04.5 LTS"
+NAME="Ubuntu"
+VERSION_ID="24.04"
+VERSION="24.04.5 LTS (Noble Numbat)"
+VERSION_CODENAME=noble
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=noble
+LOGO=ubuntu-logo
+pytest: 7.4.4
+pytest-bdd: 5.0.0
+pytest-cov: 4.1.0
+coverage: 7.4.4
+colcon-core: 0.21.3
+colcon-ros: 0.5.0
+launch: 3.4.12
+launch-ros: 0.26.13
+launch-testing: 3.4.12
+launch-testing-ros: 0.26.13
+rclpy: 7.1.12
+ros2cli: 0.32.13
+numpy: 1.26.4
+lark: 1.1.9
+PyYAML: 6.0.1
+setuptools: 68.1.2
+ROS_DISTRO=jazzy
+ROS_DOMAIN_ID=117
+ROS_AUTOMATIC_DISCOVERY_RANGE=LOCALHOST
+RMW_IMPLEMENTATION=rmw_fastrtps_cpp
+PYTHONPATH=/tmp/bsn2-ros2-replicacao.yW1amP/bsn2/build/sensor:/tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/sensor/lib/python3.12/site-packages:/tmp/bsn2-ros2-replicacao.yW1amP/bsn2/build/central_hub:/tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/central_hub/lib/python3.12/site-packages:/tmp/bsn2-ros2-replicacao.yW1amP/bsn2/build/system_monitor:/tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/system_monitor/lib/python3.12/site-packages:/tmp/bsn2-ros2-replicacao.yW1amP/bsn2/build/shared_components:/tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/shared_components/lib/python3.12/site-packages:/tmp/bsn2-ros2-replicacao.yW1amP/bsn2/build/patient:/tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/patient/lib/python3.12/site-packages:/tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib/python3.12/site-packages:/tmp/bsn2-ros2-replicacao.yW1amP/bsn2/build/bsn_bdd:/tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_bdd/lib/python3.12/site-packages:/tmp/bsn2-ros2-replicacao.yW1amP/bsn2/build/adaptation:/tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/adaptation/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages
+AMENT_PREFIX_PATH=/tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/sensor:/tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/central_hub:/tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/system_monitor:/tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/shared_components:/tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/patient:/tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces:/tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_bdd:/tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/adaptation:/opt/ros/jazzy
+COLCON_PREFIX_PATH=/tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install
+LD_LIBRARY_PATH=/tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/bsn_interfaces/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib

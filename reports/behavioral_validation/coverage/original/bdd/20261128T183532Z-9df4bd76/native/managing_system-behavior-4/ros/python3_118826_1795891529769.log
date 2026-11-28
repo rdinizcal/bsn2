@@ -1,0 +1,56 @@
+[INFO] [1795891529.975882694] [abpd_node]: Initialized sensor: abpd, vital sign: abpd, frequency: 1.0Hz
+[INFO] [1795891529.984089283] [abpd_node]: Lifecycle Manager initialized
+[INFO] [1795891529.989214586] [abpd_node]: PublisherManagerBase initialized successfully
+[INFO] [1795891530.246534242] [abpd_node]: Auto-management flags updated: configure=True, activate=True, battery_aware=True, recovery=True
+[INFO] [1795891530.247285261] [abpd_node]: Battery thresholds updated: low=5.0%, recovery=15.0%
+[INFO] [1795891530.250539236] [abpd_node]: Successfully registered with ParamAdapter
+[INFO] [1795891530.253930548] [abpd_node]: Starting individual lifecycle management...
+[INFO] [1795891530.255195453] [abpd_node]: Lifecycle auto-management started
+[INFO] [1795891532.254576414] [abpd_node]: Auto-configuring node...
+[INFO] [1795891532.254947387] [abpd_node]: Triggering node configuration...
+[INFO] [1795891532.255336740] [abpd_node]: Configuring abpd sensor...
+[INFO] [1795891532.259561159] [abpd_node]: Risk ranges configured for abpd: HR0=(-1.0, -1.0), MR0=(-1.0, -1.0), LR=(0.0, 80.0), MR1=(80.0, 90.0), HR1=(90.0, 300.0)
+[INFO] [1795891532.260088976] [abpd_node]: Node configuration successful
+[INFO] [1795891533.260977632] [abpd_node]: Triggering node activation...
+[INFO] [1795891533.261395078] [abpd_node]: Activating abpd sensor...
+[INFO] [1795891533.262089697] [abpd_node]: Node activation successful
+[INFO] [1795891534.255995760] [abpd_node]: Insufficient data for moving average. Current window size: 1
+[INFO] [1795891535.255903940] [abpd_node]: Insufficient data for moving average. Current window size: 2
+[INFO] [1795891536.256616122] [abpd_node]: Insufficient data for moving average. Current window size: 3
+[INFO] [1795891537.255839026] [abpd_node]: Insufficient data for moving average. Current window size: 4
+[INFO] [1795891538.256346359] [abpd_node]: ++Transfer++
+ Value: 21.87090389437214, Risk: 9.06%, Level: low, Battery: 99.6%
+[INFO] [1795891539.256398181] [abpd_node]: ++Transfer++
+ Value: 26.385221450315544, Risk: 6.81%, Level: low, Battery: 99.4%
+[INFO] [1795891540.256789212] [abpd_node]: ++Transfer++
+ Value: 29.810918559891235, Risk: 5.09%, Level: low, Battery: 99.3%
+[INFO] [1795891541.256225325] [abpd_node]: ++Transfer++
+ Value: 39.109373431352594, Risk: 0.45%, Level: low, Battery: 99.2%
+[INFO] [1795891542.256262514] [abpd_node]: ++Transfer++
+ Value: 40.472051213957535, Risk: 0.24%, Level: low, Battery: 99.1%
+[INFO] [1795891543.256428769] [abpd_node]: ++Transfer++
+ Value: 37.64631005224534, Risk: 1.18%, Level: low, Battery: 98.9%
+[INFO] [1795891544.256538342] [abpd_node]: ++Transfer++
+ Value: 39.383002165820656, Risk: 0.31%, Level: low, Battery: 98.8%
+[INFO] [1795891545.255958106] [abpd_node]: ++Transfer++
+ Value: 37.08279007321669, Risk: 1.46%, Level: low, Battery: 98.7%
+[INFO] [1795891546.256129736] [abpd_node]: ++Transfer++
+ Value: 27.74449263438214, Risk: 6.13%, Level: low, Battery: 98.6%
+[INFO] [1795891547.257313948] [abpd_node]: ++Transfer++
+ Value: 35.33673547945723, Risk: 2.33%, Level: low, Battery: 98.4%
+[INFO] [1795891548.522491143] [abpd_node]: ++Transfer++
+ Value: 38.34903011923401, Risk: 0.83%, Level: low, Battery: 98.3%
+[INFO] [1795891549.257502143] [abpd_node]: ++Transfer++
+ Value: 31.62699235932787, Risk: 4.19%, Level: low, Battery: 98.2%
+[INFO] [1795891550.258061764] [abpd_node]: ++Transfer++
+ Value: 46.10640082129527, Risk: 3.05%, Level: low, Battery: 98.1%
+[INFO] [1795891551.258204834] [abpd_node]: ++Transfer++
+ Value: 58.793351108940875, Risk: 9.40%, Level: low, Battery: 97.9%
+[INFO] [1795891552.257637651] [abpd_node]: ++Transfer++
+ Value: 62.54110696954778, Risk: 11.27%, Level: low, Battery: 97.8%
+[INFO] [1795891553.255979287] [abpd_node]: ++Transfer++
+ Value: 71.63367356683125, Risk: 15.82%, Level: low, Battery: 97.7%
+[INFO] [1795891554.256221382] [abpd_node]: ++Transfer++
+ Value: 85.17746514498583, Risk: 43.78%, Level: moderate, Battery: 97.6%
+[INFO] [1795891555.256259552] [abpd_node]: ++Transfer++
+ Value: 84.07130019874417, Risk: 38.91%, Level: moderate, Battery: 97.4%

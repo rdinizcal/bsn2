@@ -1,0 +1,56 @@
+NOTE: This is only a simulation!
+      apt-get needs root privileges for real execution.
+      Keep also in mind that locking is deactivated,
+      so don't depend on the relevance to the real current situation!
+Reading package lists...
+Building dependency tree...
+Reading state information...
+git is already the newest version (1:2.43.0-1ubuntu7.4).
+git set to manually installed.
+build-essential is already the newest version (12.10ubuntu1).
+build-essential set to manually installed.
+cmake is already the newest version (3.28.3-1build7).
+cmake set to manually installed.
+python3-colcon-common-extensions is already the newest version (0.3.0-100).
+python3-colcon-common-extensions set to manually installed.
+python3-pytest is already the newest version (7.4.4-1).
+python3-pytest set to manually installed.
+python3-pytest-bdd is already the newest version (5.0.0-1).
+python3-pytest-cov is already the newest version (4.1.0-1).
+python3-pytest-cov set to manually installed.
+python3-coverage is already the newest version (7.4.4+dfsg1-0ubuntu2).
+python3-coverage set to manually installed.
+python3-setuptools is already the newest version (68.1.2-2ubuntu1.2).
+python3-setuptools set to manually installed.
+python3-pyparsing is already the newest version (3.1.1-1).
+python3-pyparsing set to manually installed.
+python3-yaml is already the newest version (6.0.1-2build2).
+python3-yaml set to manually installed.
+python3-numpy is already the newest version (1:1.26.4+ds-6ubuntu1).
+python3-numpy set to manually installed.
+python3-lark is already the newest version (1.1.9-1).
+python3-lark set to manually installed.
+The following packages will be upgraded:
+  ros-jazzy-ament-cmake ros-jazzy-ament-lint-common ros-jazzy-launch-testing
+  ros-jazzy-launch-testing-ros ros-jazzy-lifecycle-msgs
+  ros-jazzy-rmw-fastrtps-cpp ros-jazzy-ros-base
+  ros-jazzy-rosidl-default-generators ros-jazzy-rosidl-default-runtime
+9 upgraded, 0 newly installed, 0 to remove and 264 not upgraded.
+Inst ros-jazzy-ament-cmake [2.5.6-2noble.20260225.222913] (2.5.7-1noble.20261025.225914 ROS noble:noble [amd64])
+Inst ros-jazzy-ament-lint-common [0.17.5-1noble.20260410.114154] (0.17.5-1noble.20261031.121345 ROS noble:noble [amd64])
+Inst ros-jazzy-launch-testing [3.4.12-1noble.20260920.233733] (3.4.13-1noble.20261025.202303 ROS noble:noble [amd64])
+Inst ros-jazzy-launch-testing-ros [0.26.13-1noble.20260920.234129] (0.26.13-1noble.20261105.101710 ROS noble:noble [amd64])
+Inst ros-jazzy-rosidl-default-runtime [1.6.1-1noble.20260911.052508] (1.6.1-1noble.20261105.052217 ROS noble:noble [amd64])
+Inst ros-jazzy-lifecycle-msgs [2.0.4-1noble.20260911.054418] (2.0.4-1noble.20261105.053320 ROS noble:noble [amd64])
+Inst ros-jazzy-rmw-fastrtps-cpp [8.4.4-1noble.20260911.100940] (8.4.5-1noble.20261105.065411 ROS noble:noble [amd64])
+Inst ros-jazzy-ros-base [0.11.0-1noble.20261006.035407] (0.11.0-1noble.20261105.164630 ROS noble:noble [amd64])
+Inst ros-jazzy-rosidl-default-generators [1.6.1-1noble.20260911.052510] (1.6.1-1noble.20261105.052201 ROS noble:noble [amd64])
+Conf ros-jazzy-ament-cmake (2.5.7-1noble.20261025.225914 ROS noble:noble [amd64])
+Conf ros-jazzy-ament-lint-common (0.17.5-1noble.20261031.121345 ROS noble:noble [amd64])
+Conf ros-jazzy-launch-testing (3.4.13-1noble.20261025.202303 ROS noble:noble [amd64])
+Conf ros-jazzy-launch-testing-ros (0.26.13-1noble.20261105.101710 ROS noble:noble [amd64])
+Conf ros-jazzy-rosidl-default-runtime (1.6.1-1noble.20261105.052217 ROS noble:noble [amd64])
+Conf ros-jazzy-lifecycle-msgs (2.0.4-1noble.20261105.053320 ROS noble:noble [amd64])
+Conf ros-jazzy-rmw-fastrtps-cpp (8.4.5-1noble.20261105.065411 ROS noble:noble [amd64])
+Conf ros-jazzy-ros-base (0.11.0-1noble.20261105.164630 ROS noble:noble [amd64])
+Conf ros-jazzy-rosidl-default-generators (1.6.1-1noble.20261105.052201 ROS noble:noble [amd64])

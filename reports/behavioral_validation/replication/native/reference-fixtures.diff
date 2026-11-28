@@ -1,0 +1,3 @@
+M	features/steps/test_bsn_p03.py
+A	features/test/launch/emergency_detection_adaptation_launch.py
+M	features/test/test_bsn_p03_bdd.py

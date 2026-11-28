@@ -1,0 +1,22 @@
+[INFO] [1795891124.422632904] [reli_engine]: Engine reliability_engine initialized
+[INFO] [1795891124.425188177] [reli_engine]: ReliabilityEngine initialized
+[INFO] [1795891124.517680899] [reli_engine]: Formula setup complete with 21 terms
+[INFO] [1795891124.518192116] [reli_engine]: Initial QoS: 1.0
+[INFO] [1795891124.518902965] [reli_engine]: Engine setup complete - QoS: reliability
+[INFO] [1795891124.523152370] [reli_engine]: ReliabilityEngine setup - setpoint: 0.9, tolerance: 0.02
+[INFO] [1795891124.523761513] [reli_engine]: Starting ReliabilityEngine...
+[INFO] [1795891124.524353702] [reli_engine]: Starting engine body loop...
+[INFO] [1795891133.561723600] [reli_engine]: Formula setup complete with 21 terms
+[INFO] [1795891133.562303087] [reli_engine]: Initial QoS: 1.0
+[INFO] [1795891143.594123055] [reli_engine]: Formula setup complete with 21 terms
+[INFO] [1795891143.594574642] [reli_engine]: Initial QoS: 1.0
+[INFO] [1795891153.634200368] [reli_engine]: Formula setup complete with 21 terms
+[INFO] [1795891153.634652254] [reli_engine]: Initial QoS: 1.0
+[INFO] [1795891163.663628626] [reli_engine]: Formula setup complete with 21 terms
+[INFO] [1795891163.664047390] [reli_engine]: Initial QoS: 1.0
+[INFO] [1795891173.695457590] [reli_engine]: Formula setup complete with 21 terms
+[INFO] [1795891173.697647566] [reli_engine]: Initial QoS: 1.0
+[INFO] [1795891173.708060468] [reli_engine]: Reliability error detected: 0.9000 - Planning adaptation
+[INFO] [1795891173.813247773] [reli_engine]: Found solution with reliability: 0.8910
+[INFO] [1795891173.830647233] [reli_engine]: Published strategy: /g3t1_4:1.000000,/g3t1_2:1.000000,/g4t1:0.891000,/g3t1_6:1.000000,/g3t1_3:1.000000,/g3t1_5:1.000000,/g3t1_1:1.000000
+[INFO] [1795891183.797909905] [reli_engine]: Engine body loop interrupted

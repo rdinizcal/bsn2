@@ -1,0 +1,61 @@
+6dc0b4e Restaura os oráculos de origem na análise observacional
+M	features/steps/conftest.py
+M	features/steps/test_bsn_p03.py
+M	features/steps/test_check_bsn.py
+M	features/steps/test_health_status.py
+D	features/steps/utils/reading_oracles.py
+D	features/steps/utils/typed_observation.py
+R100	central_hub/launch/emergency_detection_adaptation_launch.py	features/test/launch/emergency_detection_adaptation_launch.py
+M	features/test/test_bsn_p03_bdd.py
+M	features/test/test_managing_system_bdd.py
+M	tools/behavioral_validation/README.md
+M	tools/behavioral_validation/run_ros2.py
+D	tools/behavioral_validation/test_oracles.py
+af6cd21 Preserva evidências ROS 2 e consolida resultados da monografia
+M	tools/behavioral_validation/consolidate.py
+M	tools/behavioral_validation/summarize_junit.py
+M	tools/behavioral_validation/test_evidence.py
+8124579 Consolida JUnit e cobertura com referências aos relatórios nativos
+A	tools/behavioral_validation/README.md
+A	tools/behavioral_validation/consolidate.py
+M	tools/behavioral_validation/coverage_evidence.py
+M	tools/behavioral_validation/run_ros2.py
+M	tools/behavioral_validation/summarize_junit.py
+M	tools/behavioral_validation/test_evidence.py
+8f4ecff Ignora o nó interno da CLI na verificação do domínio DDS
+M	tools/behavioral_validation/run_ros2.py
+3f4bf04 Registra a descoberta DDS e separa os domínios das montagens BDD
+M	features/steps/test_check_bsn.py
+M	features/steps/test_health_status.py
+M	features/steps/utils/typed_observation.py
+M	tools/behavioral_validation/run_ros2.py
+60e0348 Documenta a integração e conserva a referência comportamental nativa
+A	tools/behavioral_validation/combine_coverage.py
+A	tools/behavioral_validation/summarize_junit.py
+A	tools/behavioral_validation/test_evidence.py
+9e04e5d Recupera a montagem BSN-P03 e isola a adaptação na suíte BDD
+A	central_hub/launch/emergency_detection_adaptation_launch.py
+M	features/test/test_managing_system_bdd.py
+M	tools/behavioral_validation/run_ros2.py
+6f29d7f Instrumenta processos ROS 2 com coverage.py e preserva perfis por processo
+A	tools/behavioral_validation/coverage_bootstrap/sitecustomize.py
+A	tools/behavioral_validation/coverage_evidence.py
+M	tools/behavioral_validation/run_ros2.py
+4940aac Correlaciona leituras e valida a ausência de saída nos oráculos ROS 2
+M	features/steps/conftest.py
+M	features/steps/test_check_bsn.py
+M	features/steps/test_health_status.py
+A	features/steps/utils/reading_oracles.py
+A	features/steps/utils/typed_observation.py
+A	tools/behavioral_validation/test_oracles.py
+9c7a955 Preserva a execução e as evidências nativas dos testes BDD ROS 2
+M	features/steps/conftest.py
+M	features/steps/test_managing_system.py
+A	features/steps/utils/observations.py
+M	features/steps/utils/parsers.py
+M	features/test/harness.py
+M	features/test/test_check_bsn_bdd.py
+M	features/test/test_health_status_bdd.py
+M	features/test/test_managing_system_bdd.py
+A	tools/behavioral_validation/run_ros2.py
+A	tools/behavioral_validation/sample.json

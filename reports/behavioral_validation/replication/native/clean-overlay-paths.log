@@ -1,0 +1,3 @@
+central_hub launch /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/install/central_hub/share/central_hub/launch/emergency_detection_launch.py -> /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/central_hub/launch/emergency_detection_launch.py
+central_hub source /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/build/central_hub/central_hub/central_hub.py -> /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/central_hub/central_hub/central_hub.py
+sensor source /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/build/sensor/sensor/sensor.py -> /tmp/bsn2-ros2-replicacao.yW1amP/bsn2/sensor/sensor/sensor.py

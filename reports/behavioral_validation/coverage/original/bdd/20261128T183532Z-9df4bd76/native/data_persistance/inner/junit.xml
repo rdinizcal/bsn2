@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites><testsuite name="pytest" errors="0" failures="1" skipped="1" tests="2" time="34.909" timestamp="2026-11-28T15:39:57.079087" hostname="gabripc"><testcase classname="steps.test_data_persistance" name="test_reading_persisted_in_knowledge_repository" time="33.652"><failure message="AssertionError: Nothing the thermometer reported reached the knowledge repository's persistence channel (/persist) while it was publishing readings. Expected records with source='thermometer_node' - the chain is component_status -&gt; node_monitor -&gt; log_status -&gt; logger -&gt; /persist; captured instead: {'header_stamp_sec': [], 'header_stamp_nanosec': [], 'header_frame_id': [], 'source': [], 'target': [], 'content': [], 'type': [], 'timestamp': []}&#10;assert []">request = &lt;FixtureRequest for &lt;Function test_reading_persisted_in_knowledge_repository&gt;&gt;
+_pytest_bdd_example = {}
+
+    @pytest.mark.usefixtures(*args)
+    def scenario_wrapper(request, _pytest_bdd_example):
+        scenario = templated_scenario.render(_pytest_bdd_example)
+&gt;       _execute_scenario(feature, scenario, request)
+
+/usr/lib/python3/dist-packages/pytest_bdd/scenario.py:174: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/lib/python3/dist-packages/pytest_bdd/scenario.py:144: in _execute_scenario
+    _execute_step_function(request, scenario, step, step_func)
+/usr/lib/python3/dist-packages/pytest_bdd/scenario.py:114: in _execute_step_function
+    return_value = step_func(**kwargs)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+bdd = namespace(topic_data={'/sensor_data/thermometer': {'header_stamp_sec': ['1795891219', '1795891220', '1795891221', '179...er_stamp_nanosec': [], 'header_frame_id': [], 'source': [], 'target': [], 'content': [], 'type': [], 'timestamp': []}})
+
+    @then("that reading should be retrievable from the knowledge repository with the value reported")
+    def reading_retrievable_from_knowledge_repository(bdd):
+        # Asserts what ROS1's equivalent step asserted (the sensor's activity reaches /persist), not the literal
+        # "with the value reported", which no version satisfies; stricter than ROS1 in tying the record to *this* sensor.
+        sensor_data = bdd.topic_data[THERMOMETER_TOPIC]
+        persist_data = bdd.topic_data[PERSIST_TOPIC]
+    
+        assert any(sensor_data.values()), (
+            f"No thermometer reading was captured during the window, so this "
+            f"scenario proved nothing either way: {sensor_data}"
+        )
+    
+        # The shared When filters /persist to this sensor's records (source == 'thermometer_node'); the type
+        # check keeps an empty/garbled row from counting as a record.
+        persisted_types = [t for t in persist_data.get("type", []) if t]
+&gt;       assert persisted_types, (
+            f"Nothing the thermometer reported reached the knowledge repository's "
+            f"persistence channel ({PERSIST_TOPIC}) while it was publishing "
+            f"readings. Expected records with source='{THERMOMETER_NODE}' - the "
+            f"chain is component_status -&gt; node_monitor -&gt; log_status -&gt; logger -&gt; "
+            f"{PERSIST_TOPIC}; captured instead: {persist_data}"
+        )
+E       AssertionError: Nothing the thermometer reported reached the knowledge repository's persistence channel (/persist) while it was publishing readings. Expected records with source='thermometer_node' - the chain is component_status -&gt; node_monitor -&gt; log_status -&gt; logger -&gt; /persist; captured instead: {'header_stamp_sec': [], 'header_stamp_nanosec': [], 'header_frame_id': [], 'source': [], 'target': [], 'content': [], 'type': [], 'timestamp': []}
+E       assert []
+
+steps/test_data_persistance.py:79: AssertionError</failure><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="steps.test_data_persistance" name="test_persistence_failure_recorded" time="1.206"><skipped type="pytest.xfail" message="gap in both versions, not a regression: no storage-failure branch in ROS1 (DataAccess.cpp) or ROS2 (logger.py); ROS1's old 'fail' check passed only via /g4t1's unrelated 'fail' Status. See ../DATA_PERSISTANCE_GAPS.md" /><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase></testsuite></testsuites>

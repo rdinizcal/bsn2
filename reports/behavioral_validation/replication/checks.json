@@ -1,0 +1,282 @@
+[
+  {
+    "command": [
+      "git",
+      "diff",
+      "--exit-code",
+      "4efc19bf1f8ba2c331e0457e469bb1f54af4b36b",
+      "6dc0b4eaa9eae05efef04734ff92f0ea86a4c54f",
+      "--",
+      "adaptation",
+      "bsn_interfaces",
+      "central_hub",
+      "patient",
+      "sensor",
+      "shared_components",
+      "system_monitor"
+    ],
+    "cwd": "/home/gabri/projetos/bdd/bsn2",
+    "report": "native/production.diff",
+    "returncode": 0
+  },
+  {
+    "command": [
+      "git",
+      "diff",
+      "--exit-code",
+      "46cba804ef9faae3c8173a05f4246ee96b2f7dbf",
+      "6dc0b4eaa9eae05efef04734ff92f0ea86a4c54f",
+      "--",
+      ":(glob)features/*.feature",
+      "features/steps/test_check_bsn.py",
+      "features/steps/test_health_status.py",
+      "features/steps/utils/asserts.py"
+    ],
+    "cwd": "/home/gabri/projetos/bdd/bsn2",
+    "report": "native/gherkin-oracles.diff",
+    "returncode": 0
+  },
+  {
+    "command": [
+      "git",
+      "diff",
+      "46cba804ef9faae3c8173a05f4246ee96b2f7dbf",
+      "6dc0b4eaa9eae05efef04734ff92f0ea86a4c54f",
+      "--",
+      "features/steps/conftest.py",
+      "features/steps/utils/parsers.py",
+      "features/steps/test_managing_system.py",
+      "features/steps/test_bsn_p03.py",
+      "features/steps/utils/observations.py",
+      "features/test"
+    ],
+    "cwd": "/home/gabri/projetos/bdd/bsn2",
+    "report": "native/prep-capture.diff",
+    "returncode": 0
+  },
+  {
+    "command": [
+      "git",
+      "diff",
+      "--exit-code",
+      "83e3946ff6e44d37327d299020d39f4a8c2f4bb4",
+      "e06541e63788439303ec6e5aa3ed03178f06dda4",
+      "--",
+      "adaptation",
+      "bsn_interfaces",
+      "central_hub",
+      "patient",
+      "sensor",
+      "shared_components",
+      "system_monitor"
+    ],
+    "cwd": "/home/gabri/projetos/bdd/bsn2",
+    "report": "native/structural-source.diff",
+    "returncode": 0
+  },
+  {
+    "command": [
+      "git",
+      "diff",
+      "--name-status",
+      "e06541e63788439303ec6e5aa3ed03178f06dda4",
+      "4efc19bf1f8ba2c331e0457e469bb1f54af4b36b",
+      "--",
+      "adaptation",
+      "bsn_interfaces",
+      "central_hub",
+      "patient",
+      "sensor",
+      "shared_components",
+      "system_monitor"
+    ],
+    "cwd": "/home/gabri/projetos/bdd/bsn2",
+    "report": "native/integration-delta.diff",
+    "returncode": 0
+  },
+  {
+    "command": [
+      "git",
+      "log",
+      "--oneline",
+      "--name-status",
+      "4efc19bf1f8ba2c331e0457e469bb1f54af4b36b..6dc0b4eaa9eae05efef04734ff92f0ea86a4c54f",
+      "--",
+      "features",
+      "tools/behavioral_validation",
+      "adaptation",
+      "bsn_interfaces",
+      "central_hub",
+      "patient",
+      "sensor",
+      "shared_components",
+      "system_monitor"
+    ],
+    "cwd": "/home/gabri/projetos/bdd/bsn2",
+    "report": "native/history.log",
+    "returncode": 0
+  },
+  {
+    "command": [
+      "git",
+      "log",
+      "-1",
+      "--format=%H%n%aI%n%s"
+    ],
+    "cwd": "/tmp/bsn2-monografia.CedRiL/source",
+    "report": "native/monograph-head.txt",
+    "returncode": 0
+  },
+  {
+    "command": [
+      "dpkg-query",
+      "-W",
+      "-f=${Package}\t${Version}\n",
+      "git",
+      "build-essential",
+      "cmake",
+      "python3-colcon-common-extensions",
+      "python3-pytest",
+      "python3-pytest-bdd",
+      "python3-pytest-cov",
+      "python3-coverage",
+      "python3-setuptools",
+      "python3-pyparsing",
+      "python3-yaml",
+      "python3-numpy",
+      "python3-lark",
+      "ros-jazzy-ros-base",
+      "ros-jazzy-ament-cmake",
+      "ros-jazzy-ament-lint-common",
+      "ros-jazzy-rosidl-default-generators",
+      "ros-jazzy-rosidl-default-runtime",
+      "ros-jazzy-lifecycle-msgs",
+      "ros-jazzy-launch-testing",
+      "ros-jazzy-launch-testing-ros",
+      "ros-jazzy-rmw-fastrtps-cpp",
+      "ros-jazzy-rclpy",
+      "ros-jazzy-ros2cli",
+      "python3-colcon-core",
+      "gcc",
+      "g++"
+    ],
+    "cwd": "/home/gabri/projetos/bdd/bsn2",
+    "report": "native/packages-versions.tsv",
+    "returncode": 0
+  },
+  {
+    "command": [
+      "apt-get",
+      "-s",
+      "install",
+      "git",
+      "build-essential",
+      "cmake",
+      "python3-colcon-common-extensions",
+      "python3-pytest",
+      "python3-pytest-bdd",
+      "python3-pytest-cov",
+      "python3-coverage",
+      "python3-setuptools",
+      "python3-pyparsing",
+      "python3-yaml",
+      "python3-numpy",
+      "python3-lark",
+      "ros-jazzy-ros-base",
+      "ros-jazzy-ament-cmake",
+      "ros-jazzy-ament-lint-common",
+      "ros-jazzy-rosidl-default-generators",
+      "ros-jazzy-rosidl-default-runtime",
+      "ros-jazzy-lifecycle-msgs",
+      "ros-jazzy-launch-testing",
+      "ros-jazzy-launch-testing-ros",
+      "ros-jazzy-rmw-fastrtps-cpp"
+    ],
+    "cwd": "/home/gabri/projetos/bdd/bsn2",
+    "report": "native/apt-simulation.log",
+    "returncode": 0
+  },
+  {
+    "command": [
+      "bash",
+      "-c",
+      "source /opt/ros/jazzy/setup.bash && source install/local_setup.bash && git rev-parse HEAD && git status --porcelain=v1 && colcon list --base-paths . && ros2 pkg executables central_hub && ros2 pkg executables system_monitor && ros2 interface show bsn_interfaces/msg/SensorData && python3 --version && gcc -dumpfullversion && g++ -dumpfullversion && python3 tools/behavioral_validation/run_ros2.py --help && python3 tools/behavioral_validation/combine_coverage.py --help"
+    ],
+    "cwd": "/tmp/bsn2-ros2-replicacao.yW1amP/bsn2",
+    "report": "native/components.log",
+    "returncode": 0
+  },
+  {
+    "command": [
+      "colcon",
+      "build",
+      "--symlink-install",
+      "--event-handlers",
+      "console_cohesion+"
+    ],
+    "environment": "source /opt/ros/jazzy/setup.bash",
+    "cwd": "/tmp/bsn2-ros2-replicacao.yW1amP/bsn2",
+    "report": "native/colcon-build.log",
+    "returncode": 0
+  },
+  {
+    "command": [
+      "git",
+      "diff",
+      "--name-status",
+      "9c7a955a287320a49717a63f4093c5284e528f67",
+      "6dc0b4eaa9eae05efef04734ff92f0ea86a4c54f",
+      "--",
+      "features"
+    ],
+    "cwd": "/home/gabri/projetos/bdd/bsn2",
+    "report": "native/reference-fixtures.diff",
+    "returncode": 0
+  },
+  {
+    "command": [
+      "bash",
+      "-c",
+      "source /opt/ros/jazzy/setup.bash && source install/local_setup.bash && python3 - <<'PROBE'\nfrom ament_index_python.packages import get_package_share_directory\nfrom importlib.util import find_spec\nfrom pathlib import Path\n\nroot = Path.cwd()\npaths = {\n    'central_hub launch': (Path(get_package_share_directory('central_hub')) / 'launch/emergency_detection_launch.py',\n                           root / 'central_hub/launch/emergency_detection_launch.py'),\n    'central_hub source': (Path(find_spec('central_hub.central_hub').origin), root / 'central_hub/central_hub/central_hub.py'),\n    'sensor source': (Path(find_spec('sensor.sensor').origin), root / 'sensor/sensor/sensor.py'),\n}\nfor name, (installed, source) in paths.items():\n    print(f'{name} {installed} -> {installed.resolve()}')\n    assert installed.resolve() == source\nPROBE\n"
+    ],
+    "cwd": "/home/gabri/projetos/bdd/bsn2",
+    "report": "native/overlay-paths.log",
+    "returncode": 0
+  },
+  {
+    "command": [
+      "bash",
+      "-c",
+      "source /opt/ros/jazzy/setup.bash && source install/local_setup.bash && python3 - <<'PROBE'\nfrom ament_index_python.packages import get_package_share_directory\nfrom importlib.util import find_spec\nfrom pathlib import Path\n\nroot = Path.cwd()\npaths = {\n    'central_hub launch': (Path(get_package_share_directory('central_hub')) / 'launch/emergency_detection_launch.py',\n                           root / 'central_hub/launch/emergency_detection_launch.py'),\n    'central_hub source': (Path(find_spec('central_hub.central_hub').origin), root / 'central_hub/central_hub/central_hub.py'),\n    'sensor source': (Path(find_spec('sensor.sensor').origin), root / 'sensor/sensor/sensor.py'),\n}\nfor name, (installed, source) in paths.items():\n    print(f'{name} {installed} -> {installed.resolve()}')\n    assert installed.resolve() == source\nPROBE\n"
+    ],
+    "cwd": "/tmp/bsn2-ros2-replicacao.yW1amP/bsn2",
+    "report": "native/clean-overlay-paths.log",
+    "returncode": 0
+  },
+  {
+    "command": [
+      "apt-get",
+      "-s",
+      "install",
+      "python3-venv",
+      "graphviz"
+    ],
+    "cwd": "/home/gabri/projetos/bdd/bsn2",
+    "report": "native/apt-metrics-simulation.log",
+    "returncode": 0
+  },
+  {
+    "command": [
+      "python3",
+      "-m",
+      "pytest",
+      "-q",
+      "-o",
+      "cache_dir=/tmp/bsn2-ros2-replicacao.yW1amP/evidence-pytest-cache",
+      "tools/behavioral_validation/test_evidence.py"
+    ],
+    "cwd": "/tmp/bsn2-ros2-replicacao.yW1amP/bsn2",
+    "report": "native/evidence-pytest.log",
+    "returncode": 0
+  }
+]
