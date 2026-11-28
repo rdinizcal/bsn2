@@ -1,9 +1,29 @@
 import subprocess
 import importlib
 import concurrent.futures
+import os
+import select
 import time
 from utils.constants import SENSOR_TOPICS, NON_SENSOR_TOPICS
-import os
+
+
+def _stop_capture_process(process):
+    """Stop a ``ros2 topic echo`` process without invalidating the capture timeout.
+
+    The command-line client can keep its pipes open briefly after SIGTERM.  A
+    bare ``wait()`` then turns a deliberately bounded capture into an
+    unbounded test step.  Escalating to SIGKILL keeps the caller's observation
+    window meaningful while preserving all data already read from stdout.
+    """
+    if process.poll() is not None:
+        return
+    process.terminate()
+    try:
+        process.wait(timeout=1.0)
+    except subprocess.TimeoutExpired:
+        process.kill()
+        process.wait(timeout=1.0)
+
 
 def format_entity(raw_string):
     # Check if any words in the string start with an uppercase letter
@@ -94,21 +114,39 @@ def deactivate_node(node_name):
         return False
 
 
-def get_message_attributes(topic_name):
-    """Dynamically get the attributes of a ROS2 message type."""
-    # Convert 'format_data/msg/Data' to 'format_data.msg.Data'
-    result = subprocess.run(
-        ["ros2", "topic", "type", topic_name],
-        stdout=subprocess.PIPE,
-        stderr=subprocess.PIPE,
-        timeout=5,
-    )
-    if result.returncode != 0:
-        #raise Exception(f"Error getting topic info: {result.stderr.decode('utf-8')}")
-        print(f"Error getting topic info: {result.stderr.decode('utf-8')}")
-        return {}
+# Interface contracts used by health_status. Explicit types also allow an
+# observer to subscribe while the publisher is deliberately unavailable.
+KNOWN_TOPIC_TYPES = {
+    "/sensor_data/thermometer": "bsn_interfaces/msg/SensorData",
+    "/target_system_data": "bsn_interfaces/msg/TargetSystemData",
+    "/persist": "bsn_interfaces/msg/Persist",
+}
 
-    message_type = result.stdout.decode("utf-8").strip()
+
+def _topic_echo_command(topic, filter_expr=None):
+    cmd = ["ros2", "topic", "echo", "--csv"]
+    if filter_expr:
+        cmd += ["--filter", filter_expr]
+    cmd.append(topic)
+    if topic in KNOWN_TOPIC_TYPES:
+        cmd.append(KNOWN_TOPIC_TYPES[topic])
+    return cmd
+
+
+def get_message_attributes(topic_name):
+    """Use declared BSN interfaces; discover types only for other topics."""
+    message_type = KNOWN_TOPIC_TYPES.get(topic_name)
+    if message_type is None:
+        result = subprocess.run(
+            ["ros2", "topic", "type", topic_name],
+            stdout=subprocess.PIPE,
+            stderr=subprocess.PIPE,
+            timeout=30,
+        )
+        if result.returncode != 0:
+            raise RuntimeError("Cannot discover type of %s: %s" % (
+                topic_name, result.stderr.decode("utf-8")))
+        message_type = result.stdout.decode("utf-8").strip()
 
     module_name = message_type.replace("/", ".")
     class_name = module_name.split(".")[-1]  # Extract the last part as the class name
@@ -141,9 +179,24 @@ def get_message_attributes(topic_name):
     ]
 
 
-def capture_csv_data(topic, line_limit=10, timeout=10):
+def capture_csv_data(topic, line_limit=10, timeout=15.0, filter_expr=None):
     """
-    Capture CSV data from a ROS2 topic in real-time with timeout support.
+    Capture CSV data from a ROS2 topic and organize it into a dictionary with keys based on message keys.
+
+    `timeout` is a safety net, not the normal exit path: a live topic reaches
+    `line_limit` well before it and this returns early as always. It only
+    matters when the publisher is gone (e.g. a step reuses this exact-worded
+    step in a "hub is down" scenario) - without it, waiting on a line count
+    that will never arrive hangs forever instead of returning whatever (empty)
+    data was captured.
+
+    `filter_expr`: optional `ros2 topic echo --filter` Python expression
+    (using `m` for the message). Needed for a topic that many sources
+    publish onto at very different rates - without it, `line_limit` counts
+    against whatever is loudest, not against the source a step actually
+    cares about (e.g. /persist: measured 841 lines in 15s system-wide, only
+    14 of them a single sensor's readings - `line_limit=10` would almost
+    never see one unfiltered).
     """
     message_keys = get_message_attributes(topic)
     if message_keys is None:
@@ -152,68 +205,49 @@ def capture_csv_data(topic, line_limit=10, timeout=10):
     
     output = {key[1:]: [] for key in message_keys}
 
+    cmd = _topic_echo_command(topic, filter_expr)
     process = subprocess.Popen(
-        ["ros2", "topic", "echo", "--csv", topic],
+        cmd,
         stdout=subprocess.PIPE,
         stderr=subprocess.PIPE,
         text=True
     )
 
+    deadline = time.time() + timeout
     try:
-        import time
-        start_time = time.time()
-        
-        while time.time() - start_time < timeout:
-            # Non-blocking read with timeout
-            import select
-            
-            # Wait up to 1 second for data to be available
-            ready, _, _ = select.select([process.stdout], [], [], 1.0)
-            
-            if ready:
-                line = process.stdout.readline()
-                if not line:  # Process ended
-                    break
-                
-                line = line.strip()
-                if line:  # Skip empty lines
-                    values = line.split(",")
-                    if len(values) == len(output):
-                        for key, value in zip(output.keys(), values):
-                            output[key].append(value)
-                        
-                        # Check if we have enough data
-                        if all(len(v) >= line_limit for v in output.values()):
-                            print(f"Finished capturing {line_limit} lines from {topic}")
-                            break
-            else:
-                # No data available in the last 1 second
-                # Check if we have any data yet
-                total_data = sum(len(v) for v in output.values())
-                if total_data == 0:
-                    continue  # Keep waiting if no data yet
-                else:
-                    # We have some data but no new data coming
-                    print(f"No new data from {topic}, stopping capture")
-                    break
-        
-        # Check final results
-        total_data = sum(len(v) for v in output.values())
-        if total_data == 0:
-            print(f"No data captured from {topic} within {timeout}s timeout")
-        else:
-            print(f"Captured {total_data} data columns from {topic}")
-            
+        while True:
+            remaining = deadline - time.time()
+            if remaining <= 0:
+                break
+            ready, _, _ = select.select([process.stdout], [], [], remaining)
+            if not ready:  # timed out waiting for the next line
+                break
+            line = process.stdout.readline()
+            if not line:  # Break if no more lines to read
+                break
+
+            values = line.strip().split(",")  # Split the CSV line into values
+
+            if len(values) == len(
+                output
+            ):  # Ensure the line has the correct number of values
+                # Map values to their respective keys in the output dictionary
+                for key, value in zip(output.keys(), values):
+                    output[key].append(value)
+
+            # Break if all lists have at least `line_limit` items
+            if all(len(v) >= line_limit for v in output.values()):
+                break
+
     except Exception as e:
         print(f"Error capturing data from {topic}: {e}")
     finally:
-        process.terminate()
-        process.wait()
+        _stop_capture_process(process)
 
     return output
 
 
-def capture_topic_data(context, topics, line_limit=10):
+def capture_topic_data(context, topics, line_limit=10, timeout=15.0, filters=None):
     """
     Captures data from multiple ROS 2 topics using a ThreadPoolExecutor.
 
@@ -221,22 +255,117 @@ def capture_topic_data(context, topics, line_limit=10):
         context: Behave context object to store topic data.
         topics (list): A list of ROS 2 topic names to capture data from.
         line_limit (int): Optional line limit for the data capture.
+        timeout (float): Safety-net max wait per topic - see capture_csv_data.
+        filters (dict): Optional {topic: filter_expr} - see capture_csv_data's
+            filter_expr for why a shared/noisy topic needs one.
 
     Returns:
         None: Updates context.topic_data with the captured data for each topic.
+
+    Raises:
+        RuntimeError: if capturing any topic raised - re-raised rather than
+            logged and swallowed. Leaving a topic out of context.topic_data
+            instead would be indistinguishable from "the system genuinely
+            published nothing on it", which a sad-path step asserting
+            *absence* of data (via topic_data.get(...)) would then read as a
+            pass for the wrong reason - the capture broke, not the system.
     """
-    
+    filters = filters or {}
     with concurrent.futures.ThreadPoolExecutor() as executor:
         futures = {}
         for topic in topics:
-            futures[executor.submit(capture_csv_data, topic, line_limit)] = topic
+            futures[executor.submit(
+                capture_csv_data, topic, line_limit, timeout, filters.get(topic)
+            )] = topic
 
         for future in concurrent.futures.as_completed(futures):
             topic = futures[future]
             try:
                 context.topic_data[topic] = future.result()
             except Exception as e:
-                print(f"Error while capturing data from {topic}: {e}")
+                raise RuntimeError(f"Error while capturing data from {topic}: {e}") from e
+
+
+def capture_csv_data_with_timeout(topic, timeout=3.0, filter_expr=None):
+    """
+    Capture CSV data from a ROS2 topic for at most `timeout` seconds.
+
+    Unlike capture_csv_data (which blocks until `line_limit` full rows have
+    arrived), this returns whatever rows arrived - possibly none - once the
+    time budget runs out. Two kinds of caller need that:
+
+    - steps asserting *absence* of data, where waiting for a line count on a
+      topic that legitimately publishes nothing (e.g. a deactivated node)
+      would hang forever;
+    - steps comparing two topics published at very different rates, where a
+      per-topic line count closes each window at a different wall-clock
+      moment and the two can end up describing disjoint stretches of time
+      (see conftest.py's sensor_reports_reading for the failure that caused).
+
+    `filter_expr`: same `ros2 topic echo --filter` expression capture_csv_data
+    takes - see its docstring for why a shared, noisy topic needs one.
+    """
+    message_keys = get_message_attributes(topic)
+    output = {key[1:]: [] for key in message_keys}
+
+    cmd = _topic_echo_command(topic, filter_expr)
+    process = subprocess.Popen(
+        cmd,
+        stdout=subprocess.PIPE,
+        stderr=subprocess.PIPE,
+        text=True,
+    )
+
+    deadline = time.time() + timeout
+    try:
+        while True:
+            remaining = deadline - time.time()
+            if remaining <= 0:
+                break
+            ready, _, _ = select.select([process.stdout], [], [], remaining)
+            if not ready:  # timed out waiting for the next line
+                break
+            line = process.stdout.readline()
+            if not line:
+                break
+            values = line.strip().split(",")
+            if len(values) == len(output):
+                for key, value in zip(output.keys(), values):
+                    output[key].append(value)
+    finally:
+        _stop_capture_process(process)
+
+    return output
+
+
+def capture_topic_data_with_timeout(context, topics, timeout=3.0, filters=None):
+    """Same as capture_topic_data, bounded by wall-clock time instead of a line
+    count - see its docstring for why a capture failure is raised, not logged
+    and swallowed. That matters even more for callers of *this* function:
+    they use it specifically to assert *absence* of data, so a swallowed
+    capture error and a topic that genuinely published nothing would
+    otherwise be indistinguishable.
+
+    Because every topic here shares one wall-clock window, this is also the
+    right choice whenever a step compares values across topics published at
+    different rates - a line count would close each window at a different
+    moment. `filters` is the same {topic: filter_expr} map capture_topic_data
+    takes.
+    """
+    filters = filters or {}
+    with concurrent.futures.ThreadPoolExecutor() as executor:
+        futures = {
+            executor.submit(
+                capture_csv_data_with_timeout, topic, timeout, filters.get(topic)
+            ): topic
+            for topic in topics
+        }
+        for future in concurrent.futures.as_completed(futures):
+            topic = futures[future]
+            try:
+                context.topic_data[topic] = future.result()
+            except Exception as e:
+                raise RuntimeError(f"Error while capturing data from {topic}: {e}") from e
 
 
 def get_rosnode_info_ros2(lines):
