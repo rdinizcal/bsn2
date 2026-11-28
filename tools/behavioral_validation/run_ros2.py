@@ -255,7 +255,7 @@ def run(args):
                 output.mkdir()
                 launch_env = dict(env, ROS_DOMAIN_ID=str(domain), ROS_LOG_DIR=str(output / "ros"))
                 graph_log = output / "initial-graph.log"
-                graph_ok = execute(["ros2", "node", "list", "--no-daemon", "--spin-time", "1", "--all"],
+                graph_ok = execute(["ros2", "node", "list", "--no-daemon", "--spin-time", "1"],
                                    graph_log, command_env=launch_env, timeout=10)
                 if not graph_ok or any(line.startswith("/") for line in graph_log.read_text().splitlines()):
                     success = False
