@@ -1,8 +1,36 @@
 import subprocess
+
+
+def matching_elements(list1, list2):
+    """Values common to both lists - unlike count_matching_elements, callers
+    that need to inspect *which* values matched (not just how many) use this
+    directly."""
+    return set(list1) & set(list2)
+
+
 def count_matching_elements(list1, list2):
-    matching_elements = set(list1) & set(list2)
-    # Return the count of matching elements
-    return len(matching_elements)
+    return len(matching_elements(list1, list2))
+
+
+def is_valid_percentage(values):
+    """True if `values` is non-empty and every item parses as a number in [0, 100]."""
+    if not values:
+        return False
+    try:
+        return all(0.0 <= float(v) <= 100.0 for v in values)
+    except (TypeError, ValueError):
+        return False
+
+
+def any_high_risk_percentage(values):
+    """True if at least one item in `values` parses as a number in the high-risk band (66-100).
+    Any match, not every value (unlike is_valid_percentage); stricter than ROS1's `risk > 10` because
+    check_bsn.feature drives the patient into HighRisk1 (conftest.patient_vital_pinned_to_high_risk)."""
+    try:
+        return any(66.0 <= float(v) <= 100.0 for v in values)
+    except (TypeError, ValueError):
+        return False
+
 
 def node_is_active(node_names):
     if isinstance(node_names, str):
@@ -13,6 +41,7 @@ def node_is_active(node_names):
     
     for node_name in node_names:
         assert node_name in node_list, f"{node_name} is not online. Make sure to give the system more time to start up."
+
 
 def check_time_performance(sensor_data, target_system_data, key, value, evaluate):
     time_threshold=250000
