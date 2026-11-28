@@ -4,8 +4,120 @@ import rclpy
 from bsn_interfaces.msg import SensorData
 from rclpy.node import Node
 import threading
-from fixtures import lifecycle_sensor
+from contextlib import suppress
+from rclpy.executors import ExternalShutdownException
 
+@pytest.fixture(scope="module")
+def ros_context():
+    """Initialize ROS once for all tests in this module."""
+    # Check if ROS is already initialized to avoid errors
+    try:
+        if not rclpy.ok():
+            rclpy.init()
+    except:
+        # Already initialized
+        pass
+    
+    yield
+    
+    # Don't shutdown ROS here - let the global teardown handle that
+
+@pytest.fixture
+def lifecycle_sensor(ros_context):
+    """Create a fresh sensor node for each test."""
+    from sensor.sensor import Sensor
+    from bsn_interfaces.srv import PatientData
+    from ament_index_python.packages import get_package_share_directory
+    import os
+    import yaml
+    from rclpy.parameter import Parameter
+    from rclpy.executors import SingleThreadedExecutor
+    from shared_components.test_components.node_setups import (
+        setup_effector_register_service,
+    )
+
+    # Create a unique node name for each test to avoid conflicts
+    import random
+    random_suffix = str(random.randint(1000, 9999))
+    
+    # Create a separate node for the mock service
+    mock_service_node = Node(f"mock_service_provider_{random_suffix}")
+
+    def mock_patient_service(req, res):
+        mock_service_node.get_logger().info(f"Mock service called for {req.vital_sign}")
+        res.datapoint = 37.0
+        return res
+
+    test_service = mock_service_node.create_service(
+        PatientData, "get_sensor_reading", mock_patient_service
+    )
+    
+    # Load params from YAML file - we'll use thermometer for testing
+    params_path = os.path.join(
+        get_package_share_directory("sensor"), "config", "thermometer.yaml"
+    )
+    with open(params_path, "r") as f:
+        full_params = yaml.safe_load(f)
+
+    # Prepare parameters
+    ros_params = full_params["thermometer_node"]["ros__parameters"]
+    
+    # Fix any topic names that could have trailing slashes
+    for key, value in ros_params.items():
+        if isinstance(value, str) and value.endswith('/'):
+            ros_params[key] = value[:-1]
+    
+    params = [Parameter(name=k, value=v) for k, v in ros_params.items()]
+
+    # enable_adaptation: true makes RosComponent.__init__ block in register_with_effector() unless
+    # EffectorRegister is mocked before the Sensor is built (same helper as sensor/test/fixtures.py).
+    mock_effector_register = setup_effector_register_service()
+
+    # Create node with a unique name to avoid conflicts
+    sensor_name = f"lifecycle_test_node_{random_suffix}"
+    node = Sensor(sensor_name, parameters=params)
+
+    # Set up executor
+    executor = SingleThreadedExecutor()
+    executor.add_node(mock_effector_register)
+    executor.add_node(mock_service_node)
+    executor.add_node(node)
+
+    # Start executor in a separate thread
+    def spin_executor():
+        with suppress(ExternalShutdownException, RuntimeError):
+            executor.spin()
+
+    executor_thread = threading.Thread(target=spin_executor, daemon=True)
+    executor_thread.start()
+    
+    # Configure the node and wait a bit
+    if hasattr(node, 'trigger_configure'):
+        node.trigger_configure()
+    time.sleep(0.5)  # Give time for configuration
+    
+    # Store services and nodes as attributes for cleanup
+    node.mock_service_node = mock_service_node
+    node.test_service = test_service
+    node.executor_thread = executor_thread
+    node.executor = executor
+    
+    # Yield the sensor node for testing
+    yield node
+    
+    # Always clean up properly
+    try:
+        # Shutdown executor first
+        executor.shutdown()
+        if executor_thread.is_alive():
+            executor_thread.join(timeout=1.0)
+            
+        # Always destroy nodes
+        mock_effector_register.destroy_node()
+        mock_service_node.destroy_node()
+        node.destroy_node()
+    except Exception as e:
+        print(f"Error during lifecycle node cleanup: {e}")
 
 
 # Function to wait for messages - useful utility
@@ -16,14 +128,9 @@ def wait_for_messages(node, count=1, timeout=2.0):
     def sensor_data_callback(msg):
         received_messages.append(msg)
     
-    # Create subscription, using flexible topic name check
-    topic = None
-    if hasattr(node, 'config') and hasattr(node.config, 'sensor'):
-        topic = f"sensor_data/{node.config.sensor}"
-    elif hasattr(node, 'sensor'):
-        topic = f"sensor_data/{node.sensor}"
-    else:
-        topic = "sensor_data/thermometer"  # Default
+    # Production code (publishers.py) always publishes on
+    # sensor_data/{config.component} - config.sensor doesn't exist.
+    topic = f"sensor_data/{node.config.component}"
         
     sub = node.create_subscription(
         SensorData, topic, sensor_data_callback, 10
@@ -48,7 +155,7 @@ def test_configuration(lifecycle_sensor):
     
     # Test basic configuration
     assert hasattr(node, 'config')
-    assert node.config.sensor == "thermometer"
+    assert node.config.component == "thermometer"
     assert node.config.vital_sign == "temperature"
     assert hasattr(node, 'processor')
     assert hasattr(node, 'battery_manager')
